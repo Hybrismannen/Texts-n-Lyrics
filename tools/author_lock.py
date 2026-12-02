@@ -10,19 +10,28 @@ def data(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
 def blob(p):
     b=p.read_bytes()
     return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
-# Explicit source bindings; no title punctuation normalization or source rewriting.
-EDITORIAL_BINDINGS = {
-    "W-c82a4475373b": "readable/chat-poetry/_editorial/Nu är det så här!.txt",
-    "W-e56397495026": "readable/chat-poetry/_editorial/Trubadur O - En kastanj faller sällan ensam.txt",
-}
-def editorial_source(work, atlas, baseline):
-    path = EDITORIAL_BINDINGS.get(work["id"])
-    if path is None or path not in baseline:
-        raise ValueError("Unregistered editorial binding: " + work["id"])
-    matches = [e for e in atlas["editorial_transcriptions"] if e["path"] == path]
-    if len(matches) != 1:
-        raise ValueError("Ambiguous editorial binding: " + work["id"])
-    return path
+def editorial_bindings(homes, atlas, manifest, baseline):
+    """Validate explicit work-ID -> locked transcript bindings; no title joins."""
+    if manifest.get("schema_version")!="1.0":
+        raise ValueError("Editorial binding schema invalid")
+    rows=manifest["bindings"]
+    ids=[r["work_id"] for r in rows]
+    paths=[r["path"] for r in rows]
+    if len(set(ids))!=len(ids) or len(set(paths))!=len(paths):
+        raise ValueError("Duplicate editorial binding")
+    expected_ids={w["id"] for w in homes if w["status"]=="editorial_only"}
+    expected_paths={e["path"] for e in atlas["editorial_transcriptions"]}
+    if set(ids)!=expected_ids or set(paths)!=expected_paths:
+        raise ValueError("Editorial binding coverage drift; explicit review required")
+    if any(not p.startswith("readable/chat-poetry/_editorial/") or p not in baseline for p in paths):
+        raise ValueError("Editorial binding refers to unprotected source")
+    return dict(zip(ids,paths))
+
+def check_editorial_blocks(blocks, source_text, page):
+    # The existing work-home fence renderer strips trailing whitespace and adds
+    # one terminal LF. Protected source bytes are independently hash-checked.
+    if blocks!=[source_text.rstrip()+"\n"]:
+        raise ValueError("Editorial transcript drift: "+page)
 
 def check():
     baseline=data("harp/AUTHOR-LOCK-MANIFEST.json")["files"]
@@ -40,6 +49,7 @@ def check():
         if s["full_text"] not in docs[s["source"]]["full_text"]:
             raise ValueError("Segment not a verbatim source excerpt: "+s["id"])
     homes=data("docs/data/work_homes.json")["works"]
+    bindings=editorial_bindings(homes,atlas,data("catalog/editorial-transcript-bindings.json"),baseline)
     for w in homes:
         raw=(ROOT/w["page"]).read_text(encoding="utf-8")
         # Work-home full text is carried inside fenced blocks; no author text is inferred.
@@ -62,9 +72,7 @@ def check():
             candidates=[s["full_text"].rstrip()+"\n" for s in atlas["subworks"] if s["source"]==w["segment_source"] and s["title"]==w["title"]]
             if len(blocks)!=1 or blocks[0] not in candidates:raise ValueError("Work-home segment drift: "+w["page"])
         elif status=="editorial_only":
-            path=editorial_source(w, atlas, baseline)
-            expected=[(ROOT/path).read_text(encoding="utf-8").rstrip()+"\n"]
-            if blocks!=expected:raise ValueError("Editorial transcript drift: "+w["page"])
+            check_editorial_blocks(blocks,(ROOT/bindings[w["id"]]).read_text(encoding="utf-8"),w["page"])
         elif blocks:raise ValueError("Unexpected text in non-source work home: "+w["page"])
     print("AUTHOR LOCK: source byte integrity and full-text view fidelity PASS; not proof of approval or authorship.")
 if __name__=="__main__":
