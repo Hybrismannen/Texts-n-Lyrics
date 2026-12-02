@@ -10,6 +10,20 @@ def data(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
 def blob(p):
     b=p.read_bytes()
     return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
+# Explicit source bindings; no title punctuation normalization or source rewriting.
+EDITORIAL_BINDINGS = {
+    "W-c82a4475373b": "readable/chat-poetry/_editorial/Nu är det så här!.txt",
+    "W-e56397495026": "readable/chat-poetry/_editorial/Trubadur O - En kastanj faller sällan ensam.txt",
+}
+def editorial_source(work, atlas, baseline):
+    path = EDITORIAL_BINDINGS.get(work["id"])
+    if path is None or path not in baseline:
+        raise ValueError("Unregistered editorial binding: " + work["id"])
+    matches = [e for e in atlas["editorial_transcriptions"] if e["path"] == path]
+    if len(matches) != 1:
+        raise ValueError("Ambiguous editorial binding: " + work["id"])
+    return path
+
 def check():
     baseline=data("harp/AUTHOR-LOCK-MANIFEST.json")["files"]
     actual={p.relative_to(ROOT).as_posix():blob(p) for d in ("originals","readable") for p in (ROOT/d).rglob("*") if p.is_file()}
@@ -48,7 +62,8 @@ def check():
             candidates=[s["full_text"].rstrip()+"\n" for s in atlas["subworks"] if s["source"]==w["segment_source"] and s["title"]==w["title"]]
             if len(blocks)!=1 or blocks[0] not in candidates:raise ValueError("Work-home segment drift: "+w["page"])
         elif status=="editorial_only":
-            expected=[(ROOT/e["path"]).read_text(encoding="utf-8").rstrip()+"\n" for e in atlas["editorial_transcriptions"] if e["title"]==w["title"]]
+            path=editorial_source(w, atlas, baseline)
+            expected=[(ROOT/path).read_text(encoding="utf-8").rstrip()+"\n"]
             if blocks!=expected:raise ValueError("Editorial transcript drift: "+w["page"])
         elif blocks:raise ValueError("Unexpected text in non-source work home: "+w["page"])
     print("AUTHOR LOCK: source byte integrity and full-text view fidelity PASS; not proof of approval or authorship.")
