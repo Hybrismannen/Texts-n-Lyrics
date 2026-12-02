@@ -46,7 +46,7 @@ Author-directed premise, summarised as metadata: humanity's restricted relationa
 
 ## Analys
 
-The governing architecture is the author's five frames. See [series architecture](an-aboundance-of-love/series-architecture.md). Interpretive developments are provisional editorial material, not author-approved literary text. No ethological or scientific claims have been verified; the Gonggong is a fictional device. No corpus statistics have been generated for the unpublished opening.
+The governing architecture is the author's six frames, followed by a short epilogue. See [series architecture](an-aboundance-of-love/series-architecture.md). Interpretive developments are provisional editorial material, not author-approved literary text. No ethological or scientific claims have been verified; the Gonggong is a fictional device. No corpus statistics have been generated for the unpublished opening.
 
 ## Taggar
 

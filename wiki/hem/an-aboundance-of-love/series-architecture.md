@@ -8,7 +8,9 @@
 | II | The Adjustment Period | Planned |
 | III | How different species conceive relations: A Dolphin, A Lion, An Ant, A Bird | Planned |
 | IV | We among others / We amongst our selfs | Planned |
-| V | Dating, Mating, Eating, Speaking and all the rest | Planned / open-ended |
+| V | Dating, Mating, Eating, Speaking and all the rest | Planned |
+| VI | One Love as a lifeworld of pleasentries | Planned — concluding part |
+| — | Epilogue | Planned — short closing text |
 
 The fictional apparatus is named “Chromotional Gonggong” in the opening; “Goggong” appears in the author's later frame directive. Both are retained as source variants, pending the author's choice. The original source wording of the frame titles is preserved where quoted; the table uses the standard spelling of species as editorial metadata only.
 
@@ -18,6 +20,6 @@ Each frame can contain independent short novels or essays within the same fictio
 
 ## Source and editorial provenance
 
-The five frames are grounded in the author's current ChatGPT conversation (consulted 2 December 2026). Earlier assistant interpretations remain working suggestions rather than plot canon. Full text and detailed private manuscript notes are not copied to the public repository.
+The six frames and short epilogue are grounded in the author's current ChatGPT conversation (consulted 2 December 2026). Earlier assistant interpretations remain working suggestions rather than plot canon. Full text and detailed private manuscript notes are not copied to the public repository.
 
 [Return to work home](../an-aboundance-of-love.md).
