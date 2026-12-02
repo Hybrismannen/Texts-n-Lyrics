@@ -18,3 +18,9 @@ Use the review queue. Check access/reuse conditions, visit official guidelines, 
 Keep a private tracker outside the public repository. Suggested fields: work_version_id, route_id, call_id, manual gate checks, decision, sent_at, response, contract, payment. Never commit private manuscripts, author eligibility attributes or correspondence. No private tracker provisioned and no submission sent.
 
 The corpus-statistics workflow rebuilds the work bridge and derived dashboard data after source changes. The validation workflow checks for drift; no external source fetch is scheduled.
+
+## Private eligibility contract 1.1
+Use `python3 tools/private_submission_gate.py /absolute/private/case.json --as-of YYYY-MM-DD`. Every receipt and author approval must bind the same exact version, route and call ID (null for no call). Unknown exposure is HOLD; publicly exposed or performed work requires specific publisher exception evidence before passing prior-publication. Synthetic READY is only a local contract result, not independent identity or rule verification. No private records in Git. Review cached supplemental evidence and staged route using `python3 tools/check_publication_rechecks.py`; it validates a copy only, never promotes.
+
+## Editorial samples (staged)
+`python3 tools/check_publication_round3.py` validates the combined proposed route overlay and sample metadata without promoting. Editorial observations describe individually read samples only; no acceptance probability, representative editorial DNA or author eligibility is inferred. Never store external poem full text; use factual attribution, source locator and original analysis. All source and route approvals remain HOLD.

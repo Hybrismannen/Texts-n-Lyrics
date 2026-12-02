@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "status": "HOLD_NOT_PROMOTED",
+  "selection": "purposive, accessible publisher pages; not representative of entire editorial corpus",
+  "samples": [
+    {
+      "sample_id": "SAMPLE-CORR-0001",
+      "publication_id": "PUB-000011",
+      "title": "Still, It Won’t Save You",
+      "author": "Christopher Crawford",
+      "translator": null,
+      "url": "https://poetrylondon.co.uk/still-it-wont-save-you/",
+      "published": "Summer 2026, issue 114",
+      "locator": "lines 6–30, complete displayed poem",
+      "text_units": 1,
+      "observations": {
+        "form": "short free verse; short lines and isolated statements",
+        "devices": [
+          "repetition",
+          "second-person address",
+          "ethical paradox"
+        ],
+        "themes": [
+          "responsibility",
+          "atonement",
+          "unrewarded care"
+        ]
+      },
+      "interpretation": "The poem distinguishes ethical action from redemption; responsibility is not resolved by a consoling ending.",
+      "observed_on": "2026-12-02",
+      "scope": "complete displayed sample text; original-language comparison not performed",
+      "retrieval": "official_cached",
+      "attribution": "publisher displayed",
+      "review": "AI_SAMPLE_READ_HUMAN_PENDING",
+      "representativeness": "NOT_ESTABLISHED",
+      "permission": "factual metadata and original commentary only; no poem text reproduced",
+      "itr6": "HOLD"
+    },
+    {
+      "sample_id": "SAMPLE-CORR-0002",
+      "publication_id": "PUB-000010",
+      "title": "The Father’s Sin",
+      "author": "Immanuel Mifsud",
+      "translator": "Ruth Ward",
+      "url": "https://www.guernicamag.com/the-fathers-sin/",
+      "published": "2026-04-14",
+      "locator": "lines 26–70, complete displayed English translation",
+      "text_units": 1,
+      "observations": {
+        "form": "lyric address with variable line lengths",
+        "devices": [
+          "recurring imagery",
+          "temporal contrast",
+          "confession"
+        ],
+        "themes": [
+          "parenthood",
+          "distance",
+          "responsibility"
+        ]
+      },
+      "interpretation": "The speaker contrasts earlier intimacy with estrangement and examines the cost of creative absorption.",
+      "observed_on": "2026-12-02",
+      "scope": "complete displayed sample text; original-language comparison not performed",
+      "retrieval": "official_cached",
+      "attribution": "publisher displayed",
+      "review": "AI_SAMPLE_READ_HUMAN_PENDING",
+      "representativeness": "NOT_ESTABLISHED",
+      "permission": "factual metadata and original commentary only; no poem text reproduced",
+      "itr6": "HOLD"
+    },
+    {
+      "sample_id": "SAMPLE-CORR-0003",
+      "publication_id": "PUB-000065",
+      "title": "from Foreign Softness",
+      "author": "Natalija Milovanović",
+      "translator": "Lukas Debeljak",
+      "url": "https://www.asymptotejournal.com/special-feature/foreign-softness-natalija-milovanovic/",
+      "published": "2026 issue special feature (exact article date not established)",
+      "locator": "lines 51–190, five displayed English translations; translator note lines 195–202",
+      "text_units": 5,
+      "observations": {
+        "form": "translated lyric sequence; variable stanza lengths and shifts between scene and reflection",
+        "devices": [
+          "concrete imagery",
+          "perspective shifts",
+          "repetition",
+          "juxtaposition"
+        ],
+        "themes": [
+          "migration",
+          "memory",
+          "belonging",
+          "care",
+          "historical uncertainty"
+        ]
+      },
+      "interpretation": "Ordinary scenes become vehicles for questions about displacement, memory and ethical perception. Translator note independently describes restraint and formal precision.",
+      "observed_on": "2026-12-02",
+      "scope": "complete displayed sample text; original-language comparison not performed",
+      "retrieval": "official_cached",
+      "attribution": "publisher displayed",
+      "review": "AI_SAMPLE_READ_HUMAN_PENDING",
+      "representativeness": "NOT_ESTABLISHED",
+      "permission": "factual metadata and original commentary only; no poem text reproduced",
+      "itr6": "HOLD"
+    }
+  ],
+  "blocked_attempts": [
+    {
+      "url": "https://www.guernicamag.com/another-country/",
+      "reason": "direct open failed"
+    },
+    {
+      "url": "https://poetrylondon.co.uk/the-spare-room/",
+      "reason": "direct open failed"
+    },
+    {
+      "url": "https://www.foglifterjournal.com/oe-issue/proteus-poems",
+      "reason": "direct open failed"
+    }
+  ]
+}
