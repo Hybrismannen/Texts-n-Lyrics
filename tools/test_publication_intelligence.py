@@ -6,9 +6,12 @@ class LibraryTests(unittest.TestCase):
     def test_registry(self):self.assertTrue(validate(self.r,self.tax))
     def test_generated_views(self):
         self.assertEqual(self.wb,read(BRIDGE));self.assertEqual(self.view,read(VIEW))
-    def test_initial_status(self):
-        self.assertEqual(self.view["summary"]["live_calls"],0)
-        self.assertTrue(all(x["live_status"]=="unknown" for x in self.r["routes"]))
+    def test_live_status_requires_evidence(self):
+        import copy
+        bad=copy.deepcopy(self.r)
+        if bad["routes"]:
+            bad["routes"][0]["live_status"]="live_verified"
+            with self.assertRaises(ValueError):validate(bad,self.tax)
     def test_gate(self):
         checks=dict.fromkeys(REQUIRED,"pass")
         self.assertEqual(clearance(checks),"HOLD")

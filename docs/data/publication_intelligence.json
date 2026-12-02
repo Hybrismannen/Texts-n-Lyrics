@@ -9,7 +9,7 @@
     "live_calls": 0,
     "sources": 98,
     "field_observations": 839,
-    "work_homes": 199
+    "work_homes": 233
   },
   "publications": [
     {
@@ -3999,6 +3999,30 @@
       "source_page": "wiki/hem/a-warriors-interior-c5f29532fc.md"
     },
     {
+      "work_id": "W-8fe5df222e7a",
+      "title": "A woman who feeds from the shadow",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/a-woman-who-feeds-from-the-shadow-8fe5df222e.md"
+    },
+    {
+      "work_id": "W-d0ab858a4eeb",
+      "title": "AI models are less fun than models",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/ai-models-are-less-fun-than-models-d0ab858a4e.md"
+    },
+    {
       "work_id": "W-d75e8e348c7e",
       "title": "Aks mi bout lyrics",
       "source_status": "source_available",
@@ -4033,6 +4057,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/alla-sover-sott-6b3bb4feea.md"
+    },
+    {
+      "work_id": "W-f1042d188e81",
+      "title": "Allt eller tinget",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/allt-eller-tinget-f1042d188e.md"
     },
     {
       "work_id": "W-bcb65bdb0eab",
@@ -4095,6 +4131,18 @@
       "source_page": "wiki/hem/atlas-to-di-wap-4104f6b120.md"
     },
     {
+      "work_id": "W-71eb2c4cef1f",
+      "title": "Att vara tjenixen med Fenixen",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md"
+    },
+    {
       "work_id": "W-f00d4be3563b",
       "title": "Backseat mind",
       "source_status": "source_available",
@@ -4117,6 +4165,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/bad-bwy-16cea51db8.md"
+    },
+    {
+      "work_id": "W-173a46d93568",
+      "title": "Bakom orden intet nytt",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/bakom-orden-intet-nytt-173a46d935.md"
     },
     {
       "work_id": "W-a0065b80ba7c",
@@ -4177,6 +4237,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/blood-first-abaeee421d.md"
+    },
+    {
+      "work_id": "W-637c2a4a960e",
+      "title": "Bromsmedicinen som försvann",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/bromsmedicinen-som-forsvann-637c2a4a96.md"
     },
     {
       "work_id": "W-d75a29e4995e",
@@ -4575,6 +4647,18 @@
       "source_page": "wiki/hem/delicately-addressing-temptations-e42760c786.md"
     },
     {
+      "work_id": "W-f7c419ba1f70",
+      "title": "Den där",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/den-dar-f7c419ba1f.md"
+    },
+    {
       "work_id": "W-55be00a0e461",
       "title": "Det bästa är / Blodigeln distanslöpning",
       "source_status": "awaiting_original",
@@ -4719,6 +4803,42 @@
       "source_page": "wiki/hem/emberance-33d4b6ef6e.md"
     },
     {
+      "work_id": "W-123245f286a6",
+      "title": "Emmalj: Så särsdeles",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/emmalj-sa-sarsdeles-123245f286.md"
+    },
+    {
+      "work_id": "W-08b489e6d0bc",
+      "title": "En mittfältare mitt i livet",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/en-mittfaltare-mitt-i-livet-08b489e6d0.md"
+    },
+    {
+      "work_id": "W-a7d8f8a8cf72",
+      "title": "En text till en youghurt (blåbär).",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/en-text-till-en-youghurt-blabar-a7d8f8a8cf.md"
+    },
+    {
       "work_id": "W-b3dba2772c71",
       "title": "En tidafördriven lexikån",
       "source_status": "awaiting_original",
@@ -4729,6 +4849,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/en-tidafordriven-lexikan-b3dba2772c.md"
+    },
+    {
+      "work_id": "W-580913a01f6e",
+      "title": "En typis obelisk i arslet",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/en-typis-obelisk-i-arslet-580913a01f.md"
     },
     {
       "work_id": "W-ebb5d277260f",
@@ -4753,6 +4885,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/ett-medikament-for-is-711ee3e762.md"
+    },
+    {
+      "work_id": "W-3561cb047607",
+      "title": "Ett moment klockan 22",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/ett-moment-klockan-22-3561cb0476.md"
     },
     {
       "work_id": "W-c8bf82c2cbf5",
@@ -4813,6 +4957,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/ferma-dj-texter-d3ad7a88d0.md"
+    },
+    {
+      "work_id": "W-6a4764a7f560",
+      "title": "Flätar och flätar",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/flatar-och-flatar-6a4764a7f5.md"
     },
     {
       "work_id": "W-125bdfbc6c65",
@@ -4909,6 +5065,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md"
+    },
+    {
+      "work_id": "W-9d5fb9cbc41a",
+      "title": "Går på glas",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/gar-pa-glas-9d5fb9cbc4.md"
     },
     {
       "work_id": "W-73cef0eb7840",
@@ -5047,6 +5215,18 @@
       "source_page": "wiki/hem/interrogation-x-962b7b92c0.md"
     },
     {
+      "work_id": "W-e3208bf6043d",
+      "title": "Ironisk Yoga",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/ironisk-yoga-e3208bf604.md"
+    },
+    {
       "work_id": "W-72d2a3225585",
       "title": "It is such a bigga riddim",
       "source_status": "source_available",
@@ -5117,6 +5297,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/just-a-d374dd7252.md"
+    },
+    {
+      "work_id": "W-62eb627f39eb",
+      "title": "Kärlekens plasticitet - i en tid av åderl...",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/karlekens-plasticitet-i-en-tid-av-aderl-62eb627f39.md"
     },
     {
       "work_id": "W-33c771ff13a6",
@@ -5383,6 +5575,18 @@
       "source_page": "wiki/hem/not-so-much-of-anything-moment-is-now-a7e88c125d.md"
     },
     {
+      "work_id": "W-ed5eb9a37e2d",
+      "title": "Now",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/now-ed5eb9a37e.md"
+    },
+    {
       "work_id": "W-c82a4475373b",
       "title": "Nu är det så här!",
       "source_status": "editorial_only",
@@ -5455,6 +5659,18 @@
       "source_page": "wiki/hem/oral-quest-c62ebc1133.md"
     },
     {
+      "work_id": "W-775b6bcb563e",
+      "title": "Ovanför kansliet",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/ovanfor-kansliet-775b6bcb56.md"
+    },
+    {
       "work_id": "W-fe3dcdfc801a",
       "title": "Ovasize selecta",
       "source_status": "source_available",
@@ -5501,6 +5717,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md"
+    },
+    {
+      "work_id": "W-cd207eed9a4c",
+      "title": "Pappa Panda Pilot",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/pappa-panda-pilot-cd207eed9a.md"
     },
     {
       "work_id": "W-0745c846ca44",
@@ -5748,6 +5976,30 @@
       "source_page": "wiki/hem/sound-roam-silence-0d6be17b0a.md"
     },
     {
+      "work_id": "W-20709ea2d510",
+      "title": "Spiller",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/spiller-20709ea2d5.md"
+    },
+    {
+      "work_id": "W-e9951eacf7ae",
+      "title": "Spirulina from the Ironclad city",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/spirulina-from-the-ironclad-city-e9951eacf7.md"
+    },
+    {
       "work_id": "W-22275945af23",
       "title": "Stock Market",
       "source_status": "source_available",
@@ -5820,6 +6072,18 @@
       "source_page": "wiki/hem/sweet-dreams-3a53b17acd.md"
     },
     {
+      "work_id": "W-1596a0ec41b3",
+      "title": "Talar tillbaka",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/talar-tillbaka-1596a0ec41.md"
+    },
+    {
       "work_id": "W-d752e9cb392c",
       "title": "Tell soo",
       "source_status": "source_available",
@@ -5854,6 +6118,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/tellusen-terrangen-82caa08c41.md"
+    },
+    {
+      "work_id": "W-964664d103b7",
+      "title": "Tema: Jag Vill Också Ha!",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/tema-jag-vill-ocksa-ha-964664d103.md"
     },
     {
       "work_id": "W-4eb8a7962e5d",
@@ -5928,6 +6204,18 @@
       "source_page": "wiki/hem/the-hatter-03b0d191d0.md"
     },
     {
+      "work_id": "W-e80c89dfd5a6",
+      "title": "The Homo Sapian involuntarily Arsonist",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/the-homo-sapian-involuntarily-arsonist-e80c89dfd5.md"
+    },
+    {
       "work_id": "W-f0ef90b37141",
       "title": "The Hy The Man the story",
       "source_status": "source_available",
@@ -5964,6 +6252,18 @@
       "source_page": "wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md"
     },
     {
+      "work_id": "W-e5bac0d50712",
+      "title": "The Tilt",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/the-tilt-e5bac0d507.md"
+    },
+    {
       "work_id": "W-b1eb42640b61",
       "title": "There is no benevolent benefits",
       "source_status": "awaiting_original",
@@ -5986,6 +6286,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/three-citys-c03498d37b.md"
+    },
+    {
+      "work_id": "W-0aa816a85a3d",
+      "title": "Till alla er som har grattt och kommer...",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/till-alla-er-som-har-grattt-och-kommer-0aa816a85a.md"
     },
     {
       "work_id": "W-0f91657395fa",
@@ -6024,6 +6336,18 @@
       "source_page": "wiki/hem/to-a-friend-db20e2d7e7.md"
     },
     {
+      "work_id": "W-dd9ec8b225c4",
+      "title": "To her - To hear - To here (to Jabou)",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/to-her-to-hear-to-here-to-jabou-dd9ec8b225.md"
+    },
+    {
       "work_id": "W-bf6715093c14",
       "title": "Ton Load",
       "source_status": "source_available",
@@ -6055,6 +6379,30 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/trains-show-us-40b43820da.md"
+    },
+    {
+      "work_id": "W-f637f6dc5483",
+      "title": "Trance Europe Express",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/trance-europe-express-f637f6dc54.md"
+    },
+    {
+      "work_id": "W-af23992f41c3",
+      "title": "Travers:",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/travers-af23992f41.md"
     },
     {
       "work_id": "W-c87dbe2c00da",
@@ -6091,6 +6439,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md"
+    },
+    {
+      "work_id": "W-5529da4daa70",
+      "title": "Trägen terräng",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/tragen-terrang-5529da4daa.md"
     },
     {
       "work_id": "W-c3915884415c",
@@ -6141,6 +6501,18 @@
       "source_page": "wiki/hem/unboxing-heist-a-cypher-wid-a-far-out-schematic-144aa22a03.md"
     },
     {
+      "work_id": "W-df7198286473",
+      "title": "Undran om var gränsen går?",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/undran-om-var-gransen-gar-df71982864.md"
+    },
+    {
       "work_id": "W-42cb86be3800",
       "title": "Untitled-archive-01",
       "source_status": "source_available",
@@ -6163,6 +6535,18 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/utter-disregard-for-petulant-subtleties-64c4b28481.md"
+    },
+    {
+      "work_id": "W-f78a6547ac8c",
+      "title": "Vad betyder förlåt",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/vad-betyder-forlat-f78a6547ac.md"
     },
     {
       "work_id": "W-96c5e6ff8abc",
@@ -6288,6 +6672,18 @@
       "source_page": "wiki/hem/we-are-the-fungi-fd064c6dc2.md"
     },
     {
+      "work_id": "W-28e519a847db",
+      "title": "We love when we be dancing",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/we-love-when-we-be-dancing-28e519a847.md"
+    },
+    {
       "work_id": "W-2f389b59c630",
       "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
       "source_status": "source_available",
@@ -6346,6 +6742,18 @@
       "language": null,
       "public_exposure": "potentially_public",
       "source_page": "wiki/hem/you-and-mr-pan-c94e8af352.md"
+    },
+    {
+      "work_id": "W-4a2224c3159c",
+      "title": "Ögon som fryser / Blickar som värmer",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/ogon-som-fryser-blickar-som-varmer-4a2224c315.md"
     },
     {
       "work_id": "W-867f671fca8e",

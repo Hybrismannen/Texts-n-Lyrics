@@ -16,3 +16,5 @@ Use the review queue. Check access/reuse conditions, visit official guidelines, 
 
 ## Privacy
 Keep a private tracker outside the public repository. Suggested fields: work_version_id, route_id, call_id, manual gate checks, decision, sent_at, response, contract, payment. Never commit private manuscripts, author eligibility attributes or correspondence. No private tracker provisioned and no submission sent.
+
+The corpus-statistics workflow rebuilds the work bridge and derived dashboard data after source changes. The validation workflow checks for drift; no external source fetch is scheduled.
