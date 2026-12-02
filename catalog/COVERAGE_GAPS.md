@@ -9,6 +9,7 @@
 | `originals/` i GitHub | 120 | Fysiska originalfiler och källnära textfiler | 117 efter deduplicering av 3 versioner |
 | `readable/` i GitHub | 116 | Läsbara representationer, ofta av samma källfil | Nej, de räknas inte som nya verk |
 | Apple Anteckningar, sökning `#poesi` | 72 sökträffar | Skärmbild visar 2 ”Bästa sökträffar” och 70 under ”Anteckningar” i iCloud | 72 titlar registrerade; fulltext ej inhämtad |
+| Apple Anteckningar, sökning `#lyrics` | 22 synliga titlar | 20 träffar under Anteckningar och två överst i separat grupp | 22 titlar registrerade; fulltext ej inhämtad |
 | Historiskt chattregister | 62 titlar/arbetsrubriker | Bibliografiska referenser, ibland varianter eller fragment | Enbart verifierade importerade original räknas |
 | Identiferade delverk i samlingsfiler | Minst 11 textblock i 3 källfiler vid senaste segmenteringsgenomgång | Delavsnitt, ännu inte samtliga verifierade individuella verk | Ingår redan i respektive källfil |
 
@@ -17,6 +18,8 @@
 ## Apple Anteckningar: konkret lucka
 
 Tio skärmbilder från författaren dokumenterar sökningen `#poesi` i iCloud-Anteckningar. Alla 72 observerade titlar finns nu i [titelmanifestet](apple_notes_screenshots.json) och har kopplats till individuella [verkshem](../wiki/Verkshem.md). Åtta nya bilder gav 60 nya titelposter, 34 nya verkshem och uppdaterad metadata för 27 befintliga verkshem. Sex titelkopplingar är uttryckligen preliminära. Ingen fulltext har inhämtats genom dessa bilder; sökträffar och verkshem får inte likställas med verifierat unika verk.
+
+Tre ytterligare skärmbilder för `#lyrics` gav 22 titelposter, varav 14 nya verkshem och åtta kopplingar till befintliga chattverk. Totalt 94 registrerade anteckningstitlar från 13 bilder. Artistnamn i två anteckningstitlar bevaras som källmetadata; kopplingen Daddy Ferma – Love Algebra är preliminär.
 
 Exempel på titlar som syns i skärmbilden:
 

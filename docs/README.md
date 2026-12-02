@@ -1,8 +1,8 @@
 # Texts-n-Lyrics – webbdashboard
 
-`docs/index.html` är startsidan. Hela registret med 233 verkshem och källstatus finns i `homes.html`. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
+`docs/index.html` är startsidan. Hela registret med 247 verkshem och källstatus finns i `homes.html`. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
 
-**Verkshem:** [233 katalogposter inklusive titlar utan inhämtad fulltext](../wiki/Verkshem.md). Varje hem visar textstatus, metadata, Om verket, analys och taggar. Verkshem är inte verifierat antal unika litterära verk.
+**Verkshem:** [247 katalogposter inklusive titlar utan inhämtad fulltext](../wiki/Verkshem.md). Varje hem visar textstatus, metadata, Om verket, analys och taggar. Verkshem är inte verifierat antal unika litterära verk.
 
 Sidorna läser källbundna data från `docs/data/atlas.json` och delar källregister med `wiki/Texts-Index.md`. En webbläsare behöver JavaScript och en HTTP-server; dubbelklick i filsystemet fungerar inte nödvändigtvis eftersom `fetch` läser lokal JSON. Lokalt: `cd docs && python3 -m http.server 8000`; öppna `http://localhost:8000/`.
 
