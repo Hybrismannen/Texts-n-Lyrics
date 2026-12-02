@@ -182,7 +182,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kritik av konkurrens utan samverkan.
+- Bild-/berättargrepp: Baksätet som möjlig positionsmetafor.
+- Föreslagna teman: Samarbete, Prestige, Dancehall.
+- Redaktionell kommentar: Berättarrösten ifrågasätter scenpersoner som påstår sig kontrollera allt men inte värdesätter samarbete..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> nuh need fi cooperation
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

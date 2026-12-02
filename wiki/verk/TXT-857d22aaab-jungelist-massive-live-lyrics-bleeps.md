@@ -177,7 +177,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Liveframträdandets energi.
+- Bild-/berättargrepp: Basgång som kroppslig rörelse.
+- Föreslagna teman: Jungle, Basgång, Klubb.
+- Redaktionell kommentar: Junglistframträdandet binds till klubb, basgång och publik, medan lyrikjaget beskriver sitt eget snabba och levande flöde..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Bassline a gwaan
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

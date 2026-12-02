@@ -188,7 +188,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Basdriven kollektiv energi.
+- Bild-/berättargrepp: Trance som effekt av rytm.
+- Föreslagna teman: Drum and bass, Rytm, Framträdande.
+- Redaktionell kommentar: Rytm- och performancetext som kopplar basens kraft till uppdraget att föra publiken in i trance..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Mission is to get you into di trance
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

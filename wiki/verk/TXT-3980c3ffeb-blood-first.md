@@ -184,7 +184,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Motstånd mot destruktivt umgänge.
+- Bild-/berättargrepp: Negativitet som antagonist.
+- Föreslagna teman: Negativitet, Motsättning, Gemenskap.
+- Redaktionell kommentar: Texten kritiserar en person som sprider negativitet och dramatiserar motsättningen genom battle-estetik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> negativity you bring
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

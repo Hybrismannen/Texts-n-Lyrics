@@ -177,7 +177,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: En biografupplevelse som eskalerar.
+- Bild-/berättargrepp: Filmen som utlösande incident.
+- Föreslagna teman: Berättande, Film, Absurdism.
+- Redaktionell kommentar: En narrativ dancehallhistoria som börjar i biografen och övergår i absurd konflikt om upprepade filmvisningar. En iscensatt berättelse, inte en biografisk händelse..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Sittin inna di cineman watch pon di big screen
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

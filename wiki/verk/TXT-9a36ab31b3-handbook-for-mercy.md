@@ -181,7 +181,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att möta kommande svårigheter.
+- Bild-/berättargrepp: Knackningen som varning.
+- Föreslagna teman: Motgång, Utkast, Moral.
+- Redaktionell kommentar: Texten skildrar press och motstånd genom överhängande svårigheter och ett återkommande slags varselsignal. Ett tidigare utkast finns också i Draftlyrics..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hard times are coming by the knock
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

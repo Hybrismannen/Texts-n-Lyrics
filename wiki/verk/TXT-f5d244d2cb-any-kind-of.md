@@ -168,7 +168,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Tillhörighet på dansgolvet.
+- Bild-/berättargrepp: Blicken som social distans.
+- Föreslagna teman: Dans, Gemenskap, Öppenhet.
+- Redaktionell kommentar: Ett kort dansgolvstilltal som öppnar för olika människor och ifrågasätter behovet av att betrakta varandra på avstånd..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> any kind a people come a dance
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

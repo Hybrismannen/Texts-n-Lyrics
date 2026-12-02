@@ -191,7 +191,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Girighet i relationer.
+- Bild-/berättargrepp: Gold digger som antagonisttyp.
+- Föreslagna teman: Relation, Konflikt, Ekonomi.
+- Redaktionell kommentar: En konfliktdriven relationslyrik där jaget riktar anklagelser om girighet mot en partner. Den stereotypa rollen är lyrikens perspektiv, inte ett faktapåstående..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Gal yuh to greedy
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -194,7 +194,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kritisk relation till marknadsvärdering.
+- Bild-/berättargrepp: Aktiemarknaden som instabil webb.
+- Föreslagna teman: Ekonomi, Aktiemarknad, Version.
+- Redaktionell kommentar: Texten återanvänder ett centralt refrängmaterial som även finns i Stock Market. Den bör betraktas som möjlig alternativ version tills verkgräns och versionsföljd verifierats..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> How should we relate to the stock-market
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

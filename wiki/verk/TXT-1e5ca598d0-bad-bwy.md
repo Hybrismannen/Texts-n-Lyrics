@@ -188,7 +188,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Avskräckande scenpersona.
+- Bild-/berättargrepp: Den upprepade provokationen.
+- Föreslagna teman: Battle, Konflikt, Överdrift.
+- Redaktionell kommentar: Upprepad utmaning mot en antagonistisk bad boy, där våldsamma överdrifter fungerar som konfrontativt battle-språk..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Bad bwy, if yuh insist
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

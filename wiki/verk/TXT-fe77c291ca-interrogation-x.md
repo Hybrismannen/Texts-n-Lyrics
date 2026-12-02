@@ -185,7 +185,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Konfrontation under förhör.
+- Bild-/berättargrepp: Den frågande rösten som dominansmarkör.
+- Föreslagna teman: Förhör, Makt, Fiktion.
+- Redaktionell kommentar: Dramatiserad förhörssituation som använder upprepade frågor och hotfullt tilltal. Lyriken iscensätter en maktrelation, inte ett faktiskt förhör..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Interrogation X
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

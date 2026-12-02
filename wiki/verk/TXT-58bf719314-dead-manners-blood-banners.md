@@ -172,7 +172,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Aggressiv scenposition.
+- Bild-/berättargrepp: Blod och vapen som överdrivna battle-symboler.
+- Föreslagna teman: Grime, Battle, Våldsbildspråk.
+- Redaktionell kommentar: Ett kort grime-/dubsteptextutkast som bygger aggressivt självframställande genom våldsmetaforer och hårda slutrim. Battle-rösten är genrekodad, inte ett faktapåstående..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I do kill wid perspective
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -183,7 +183,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att framträda som textskapare.
+- Bild-/berättargrepp: Lyrikens överraskningsattack.
+- Föreslagna teman: Musik, Artistpersona, Improvisation.
+- Redaktionell kommentar: Metatext om improvisationskapacitet och artistens lyriska anspråk, med soundclashliknande hotbilder som teatraliskt tävlingsspråk..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Mi come fi drop lyrics straight pon di spot
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

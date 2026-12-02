@@ -186,7 +186,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Två skilda arbetsblock inom samma fil.
+- Bild-/berättargrepp: Redaktionell anteckning och variant.
+- Föreslagna teman: Utkast, Textåteranvändning, Riddim.
+- Redaktionell kommentar: Ett arbetsdokument med en kort fristående öppning och en utkastversion av Handbook for mercy. Källöverlappet är dokumenterat separat och texten ska inte behandlas som en enda färdig komposition..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Namn: Handbook for mercery
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -186,7 +186,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Överdrivet styrkebudskap.
+- Bild-/berättargrepp: Hundratal och vikt som refräng.
+- Föreslagna teman: Scenpersona, Hyperbol, Riddim.
+- Redaktionell kommentar: Ett kort textutkast som bygger sin sceniska auktoritet genom upprepad hyperbol om stora mängder och vikt..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I've got 100 bags of weights
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -185,7 +185,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att stoppa ett fiktivt hot.
+- Bild-/berättargrepp: Agent- och vampyrbilder.
+- Föreslagna teman: Skräck, Fiktion, Samarbete.
+- Redaktionell kommentar: Agenter, vampyrer och brottsutredning kombineras i en fiktiv deckar-/skräckram där publikens samlade kraft betonas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> We stop vampire from commit murder
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

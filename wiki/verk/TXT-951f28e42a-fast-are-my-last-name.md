@@ -192,7 +192,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Den snabba toastingstilen.
+- Bild-/berättargrepp: Namnet som rytmisk identitet.
+- Föreslagna teman: Hastighet, Artistpersona, Språk.
+- Redaktionell kommentar: En metatext om att behärska snabb dancehall-toastning, med namnleken Fast/Ferma som artistens offentliga rollmarkör..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Seh dis one a dedication fast chat style
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
