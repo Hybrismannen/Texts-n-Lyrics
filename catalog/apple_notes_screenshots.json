@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Apple Notes screenshot title evidence; title/visible tags only, no inferred original text or work count",
+  "observation_date": "2026-12-02",
+  "source_app": "Apple Anteckningar — iCloud",
+  "search_query": "#poesi",
+  "search_result_display": {
+    "best_matches": 2,
+    "other_notes": 70,
+    "total_displayed": 72,
+    "interpretation": "Sökträffar i appen, ej antal unika litterära verk"
+  },
+  "screenshot_evidence": [
+    {
+      "id": "notes-poesi-01",
+      "filename": "F46A9613-0207-4B3A-9059-004E2153DF51.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "2 best matches and first five notes"
+    },
+    {
+      "id": "notes-poesi-02",
+      "filename": "9156F9DF-C324-44BC-96D4-8A8A8B1F20DA.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "continuation list; titles and three dated entries"
+    }
+  ],
+  "entries": [
+    {
+      "title": "Ingen blöt filt vid bästfronten",
+      "source_ids": [
+        "notes-poesi-01"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#svensk"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete"
+    },
+    {
+      "title": "Gemener",
+      "source_ids": [
+        "notes-poesi-01"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete",
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Bygg en bro till vår mentala Ö",
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete"
+    },
+    {
+      "title": "Vårätt",
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete"
+    },
+    {
+      "title": "Nya tider är alltid här",
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete"
+    },
+    {
+      "title": "Natten",
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete",
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Reder ut oreda…",
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "truncated_in_interface"
+    },
+    {
+      "title": "Sjurätters matprosa",
+      "source_ids": [
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete"
+    },
+    {
+      "title": "Eventually",
+      "source_ids": [
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-10-10",
+      "date_iso": "2026-10-10",
+      "title_visibility": "complete",
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Circles",
+      "source_ids": [
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-10-01",
+      "date_iso": "2026-10-01",
+      "title_visibility": "complete"
+    },
+    {
+      "title": "The graunlarity of you",
+      "source_ids": [
+        "notes-poesi-02"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-09-30",
+      "date_iso": "2026-09-30",
+      "title_visibility": "complete",
+      "spelling_note": "Stavning återges exakt som i skärmbilden, inte normaliserad till granularity."
+    },
+    {
+      "title": "Välkommen till dig",
+      "source_ids": [
+        "notes-poesi-02"
+      ],
+      "visible_tags": [],
+      "date_label": null,
+      "date_iso": null,
+      "title_visibility": "visible_title_only",
+      "note": "Nedre delen av resultatet är täckt av sökfältet; tagg och datum syns inte i sin helhet."
+    }
+  ],
+  "deduplication_policy": "Exact normalized title can add screenshot provenance to ONE existing work-home, but cannot by itself prove a second source is the same literary work.",
+  "future_import_instructions": "Append new screenshot titles in entries; preserve screenshot filename, observed tags and date labels; run build_work_homes.py. Do not invent text or semantic tags."
+}
