@@ -9,6 +9,8 @@ on:
       - 'tools/analyze_archive.py'
       - 'tools/unique_texts.py'
       - 'tools/build_library.py'
+      - 'tools/deep_analyze.py'
+      - 'tools/test_deep_wiki.py'
       - '.github/workflows/corpus-statistics.yml'
 permissions:
   contents: write
