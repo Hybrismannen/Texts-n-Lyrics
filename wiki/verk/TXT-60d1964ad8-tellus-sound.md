@@ -1,0 +1,203 @@
+# Tellus sound
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Tellus%20sound.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-60d1964ad8 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Dubplate |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/dubplates/Tellus sound.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Tellus%20sound.rtf) |
+| Läsbar text | [readable/dubplates/Tellus sound.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Tellus%20sound.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 393 / 139 |
+| MATTR (50 ord) | 0.702 |
+| Hapax – unika engångsformer | 89 |
+| Icke-tomma textrader | 57 |
+| Median ord per textrad | 7 |
+| Längsta textrad | 11 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 6 |
+| Liknande slutändelse på intilliggande rader | 5 / 36 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| sound | 14 | 17 |
+| tellus | 12 | 3 |
+| everybody | 8 | 14 |
+| whole | 7 | 17 |
+| dance | 7 | 22 |
+| along | 7 | 10 |
+| don | 6 | 12 |
+| wooorld | 6 | 1 |
+| hand | 6 | 17 |
+| champion | 6 | 2 |
+| mastaplan | 6 | 1 |
+| live | 3 | 30 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| tellus | 12 | 3 |
+| wooorld | 6 | 1 |
+| champion | 6 | 2 |
+| mastaplan | 6 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 69 | di, mi, fi, yuh, dem, inna, pon, gwaan, wid, neva |
+| Engelska funktionsord | 27 | the, and, have, your |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| tellus sound you a di don | 6 |
+| you have di whole wooorld in your hand | 6 |
+| you a di champion wid di mastaplan | 6 |
+| each and everybody inna di dance get along | 4 |
+| and each and everybody inna di dance get along | 2 |
+| in our life | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: beach / breach, breach / reach, appear / clear, clear / gear, awake / earthquake.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| a di | 13 |
+| tellus sound | 12 |
+| you a | 12 |
+| inna di | 7 |
+| di dance | 7 |
+| sound you | 6 |
+| di don | 6 |
+| you have | 6 |
+| have di | 6 |
+| di whole | 6 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Duposition – ordindikatorer | 28 | you, your, yuh |
+| Viposition – ordindikatorer | 9 | we, our |
+| De-position – ordindikatorer | 4 | dem |
+| Jagposition – ordindikatorer | 2 | mi |
+
+
+Negationsmarkörer: **6**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Musik, ljud och dans | 23 |
+| Liv, existens och identitet | 7 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Musik, scen och ljud | 16 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Ljud och musik | 23 | sound, riddim, music, dance |
+| Kropp och sinnen | 7 | hand, body, hand |
+| Natur och landskap | 2 | sun, sky |
+| Tid och rörelse | 1 | time |
+| Teknik och maskiner | 1 | system |
+| Makt och institutioner | 1 | police |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Glädje och lek | 7 | dance |
+| Kärlek och ömhet | 2 | love |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.13 |
+| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.104 |
+| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.1 |
+| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.094 |
+| [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.092 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Tellus sound
+> leave it to me riddim
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

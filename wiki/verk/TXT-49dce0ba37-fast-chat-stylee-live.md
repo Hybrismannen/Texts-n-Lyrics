@@ -1,0 +1,186 @@
+# Fast chat stylee live
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20chat%20stylee%20live.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-49dce0ba37 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/lyrics/Fast chat stylee live.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20chat%20stylee%20live.rtf) |
+| Läsbar text | [readable/lyrics/Fast chat stylee live.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Fast%20chat%20stylee%20live.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 148 / 77 |
+| MATTR (50 ord) | 0.658 |
+| Hapax – unika engångsformer | 53 |
+| Icke-tomma textrader | 17 |
+| Median ord per textrad | 8 |
+| Längsta textrad | 13 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 2 |
+| Liknande slutändelse på intilliggande rader | 3 / 6 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| fast | 7 | 10 |
+| chat | 7 | 13 |
+| everybody | 6 | 14 |
+| stylee | 6 | 6 |
+| nobody | 2 | 9 |
+| tell | 2 | 40 |
+| money | 2 | 14 |
+| live | 1 | 30 |
+| ting | 1 | 31 |
+| riddim | 1 | 44 |
+| vilken | 1 | 1 |
+| helst | 1 | 1 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+_Inga ord uppfyller kriterierna (minst två förekomster här och högst tre filer totalt)._
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 29 | di, mi, fi, yuh, dem, nuh, seh, inna, caw |
+| Svenska funktionsord | 1 | som |
+| Engelska funktionsord | 1 | and |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| well everybody waah fi chat di fast stylee | 6 |
+| but nobody can do it like we, a waah mi tell yuh seh | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: lend / attend, attend / bend, bend / fend.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| well everybody | 6 |
+| everybody waah | 6 |
+| waah fi | 6 |
+| fi chat | 6 |
+| chat di | 6 |
+| di fast | 6 |
+| fast stylee | 6 |
+| but nobody | 2 |
+| nobody can | 2 |
+| can do | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 4 | mi, i |
+| Duposition – ordindikatorer | 3 | yuh |
+| Viposition – ordindikatorer | 2 | we |
+| De-position – ordindikatorer | 1 | dem |
+
+
+Negationsmarkörer: **3**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Vardag, hem och arbete | 4 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Ekonomi, marknad och klass | 3 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Ekonomi och värde | 2 | money |
+| Ljud och musik | 1 | riddim |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.135 |
+| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.134 |
+| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.1 |
+| [refräng](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md) | 0.099 |
+| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.093 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Fast chat live ting - 80s riddim vilken som helst.
+> Well everybody waah fi chat di fast stylee
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

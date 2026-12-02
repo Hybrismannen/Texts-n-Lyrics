@@ -1,0 +1,192 @@
+# We are the Fungi
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/We%20are%20the%20Fungi.txt)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-537480a410 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Fristående text |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/other/We are the Fungi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/We%20are%20the%20Fungi.txt) |
+| Läsbar text | [originals/other/We are the Fungi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/We%20are%20the%20Fungi.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 178 / 100 |
+| MATTR (50 ord) | 0.725 |
+| Hapax – unika engångsformer | 81 |
+| Icke-tomma textrader | 44 |
+| Median ord per textrad | 4.0 |
+| Längsta textrad | 9 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 2 |
+| Liknande slutändelse på intilliggande rader | 3 / 41 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| fungi | 10 | 1 |
+| ding | 9 | 1 |
+| it’s | 4 | 8 |
+| band | 4 | 3 |
+| wild | 2 | 4 |
+| schottis | 2 | 1 |
+| let | 2 | 20 |
+| internet | 1 | 1 |
+| funghi | 1 | 1 |
+| deep | 1 | 9 |
+| underground | 1 | 2 |
+| forest | 1 | 2 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| fungi | 10 | 1 |
+| ding | 9 | 1 |
+| band | 4 | 3 |
+| schottis | 2 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 19 | the, with, they, your |
+| Jamaicansk patois – markörer | 1 | inna |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| we are the fungi | 9 |
+| band ding ding. | 4 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: colonization / foundation, foundation / civilisation, song / bong.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| we are | 9 |
+| are the | 9 |
+| the fungi | 9 |
+| band ding | 4 |
+| ding ding | 4 |
+| this is | 3 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Viposition – ordindikatorer | 12 | we |
+| Duposition – ordindikatorer | 3 | you, your |
+| De-position – ordindikatorer | 1 | they |
+
+
+Negationsmarkörer: **2**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Natur, rum och kosmos | 4 |
+| Musik, ljud och dans | 3 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Musik, scen och ljud | 2 |
+| Natur, väder och årstider | 2 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Natur och landskap | 3 | tree, forest, nature |
+| Ljud och musik | 3 | sound, music, song |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Parentalhood in the stars](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) | 0.048 |
+| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.044 |
+| [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | 0.043 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.043 |
+| [Bed](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58fde89082-bed.md) | 0.041 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+
+- Möjligt textfokus: Ömsesidigt beroende.
+- Bild-/berättargrepp: Mycel som nätverksbild.
+- Föreslagna teman: Natur, Gemenskap, Ekologi.
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> WE ARE THE FUNGI
+> It’s an internet of funghi
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

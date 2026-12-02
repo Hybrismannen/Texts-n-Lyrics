@@ -1,0 +1,171 @@
+# Bed
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Bed.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-58fde89082 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Dikt och prosalyrik |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/poetry/Bed.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Bed.rtf) |
+| Läsbar text | [readable/poetry/Bed.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Bed.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 214 / 125 |
+| MATTR (50 ord) | 0.791 |
+| Hapax – unika engångsformer | 96 |
+| Icke-tomma textrader | 18 |
+| Median ord per textrad | 13.5 |
+| Längsta textrad | 21 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 0 / 12 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| time | 3 | 35 |
+| set | 2 | 26 |
+| another | 2 | 14 |
+| sleep | 2 | 7 |
+| it’s | 2 | 8 |
+| good | 2 | 38 |
+| mark | 1 | 5 |
+| mutual | 1 | 1 |
+| agreement | 1 | 4 |
+| self | 1 | 11 |
+| bed | 1 | 6 |
+| revival | 1 | 1 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+_Inga ord uppfyller kriterierna (minst två förekomster här och högst tre filer totalt)._
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 23 | the, and, with, which, have, would |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Inga sådana ändelsepar identifierades med den restriktiva metoden.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| of the | 3 |
+| with my | 2 |
+| i would | 2 |
+| to be | 2 |
+| the more | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 14 | my, i |
+| Viposition – ordindikatorer | 4 | we, our |
+
+
+Negationsmarkörer: **6**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Resor och geografi | 2 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Tid och rörelse | 4 | time, journey |
+| Natur och landskap | 1 | sea |
+| Kropp och sinnen | 1 | hands |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.085 |
+| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.068 |
+| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.068 |
+| [You and Mr Pan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d36c2d30e5-you-and-mr-pan.md) | 0.056 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.056 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Mark 070515
+> Time is set to 00.15
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

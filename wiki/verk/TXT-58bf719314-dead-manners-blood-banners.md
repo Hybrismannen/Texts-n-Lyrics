@@ -1,0 +1,182 @@
+# Dead manners, Blood banners
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/grime/Dead%20manners%2C%20Blood%20banners.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-58bf719314 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Grime / junglist |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/grime/Dead manners, Blood banners.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/grime/Dead%20manners%2C%20Blood%20banners.rtf) |
+| Läsbar text | [readable/grime/Dead manners, Blood banners.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/grime/Dead%20manners%2C%20Blood%20banners.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 187 / 133 |
+| MATTR (50 ord) | 0.878 |
+| Hapax – unika engångsformer | 106 |
+| Icke-tomma textrader | 37 |
+| Median ord per textrad | 5 |
+| Längsta textrad | 10 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 11 / 26 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| dead | 3 | 10 |
+| kill | 3 | 14 |
+| lyrics | 2 | 23 |
+| brain | 2 | 5 |
+| life | 2 | 47 |
+| reaper | 2 | 2 |
+| badman | 2 | 3 |
+| lets | 2 | 16 |
+| grime | 1 | 3 |
+| dubstep | 1 | 1 |
+| manners | 1 | 5 |
+| blood | 1 | 10 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| reaper | 2 | 2 |
+| badman | 2 | 3 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 11 | the, and, their, have, your |
+| Jamaicansk patois – markörer | 7 | di, mi, inna, wid |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: adjective / perspective, perspective / effective, effective / passive, issue / tissue, science / alliance, bits / misfits, badman / sandman, spike / like.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| dead bwy | 2 |
+| i like | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 12 | my, mi, i |
+| Duposition – ordindikatorer | 6 | you, your |
+| Viposition – ordindikatorer | 1 | we |
+| De-position – ordindikatorer | 1 | their |
+
+
+Negationsmarkörer: **0**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Konflikt, hot och våld | 9 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Krig och våld | 5 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kropp och sinnen | 3 | brain, blood |
+| Tid och rörelse | 2 | time, move |
+| Ljud och musik | 2 | lyrics |
+| Natur och landskap | 1 | sun |
+| Ekonomi och värde | 1 | cash |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Vrede och konflikt | 3 | kill |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | 0.09 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.09 |
+| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.081 |
+| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.065 |
+| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.061 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Grime/Dubstep lyrics
+> Dead manners, Blood banners
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

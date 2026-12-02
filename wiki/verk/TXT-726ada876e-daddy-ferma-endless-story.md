@@ -1,0 +1,192 @@
+# Daddy Ferma - Endless story
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Daddy%20Ferma%20-%20Endless%20story.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-726ada876e |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
+| Artist-/röstmarkör | daddy-ferma |
+| Original | [originals/lyrics/Daddy Ferma - Endless story.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Daddy%20Ferma%20-%20Endless%20story.rtf) |
+| Läsbar text | [readable/lyrics/Daddy Ferma - Endless story.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Daddy%20Ferma%20-%20Endless%20story.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 128 / 69 |
+| MATTR (50 ord) | 0.742 |
+| Hapax – unika engångsformer | 47 |
+| Icke-tomma textrader | 26 |
+| Median ord per textrad | 4.0 |
+| Längsta textrad | 10 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 4 |
+| Liknande slutändelse på intilliggande rader | 0 / 9 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| neva | 8 | 35 |
+| away | 8 | 14 |
+| endless | 3 | 3 |
+| story | 3 | 23 |
+| listen | 2 | 17 |
+| keenly | 2 | 1 |
+| wash | 2 | 2 |
+| veteran | 2 | 3 |
+| music | 2 | 22 |
+| bigger | 1 | 8 |
+| boss | 1 | 2 |
+| riddim | 1 | 44 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| endless | 3 | 3 |
+| keenly | 2 | 1 |
+| wash | 2 | 2 |
+| veteran | 2 | 3 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 23 | di, mi, fi, nuh, gwaan, caw, neva |
+| Engelska funktionsord | 1 | and |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| neva go away | 6 |
+| listen keenly wash mi say, ey | 2 |
+| neva go away, ey | 2 |
+| endless story a mi say | 2 |
+
+
+### Slutordens skrivna likheter
+
+Inga sådana ändelsepar identifierades med den restriktiva metoden.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| neva go | 8 |
+| go away | 8 |
+| mi say | 4 |
+| endless story | 3 |
+| a mi | 3 |
+| listen keenly | 2 |
+| keenly wash | 2 |
+| wash mi | 2 |
+| say ey | 2 |
+| away ey | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 7 | mi, i |
+| Viposition – ordindikatorer | 1 | we |
+
+
+Negationsmarkörer: **12**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Musik, ljud och dans | 4 |
+| Språk, kunskap och tänkande | 4 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Musik, scen och ljud | 4 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Ljud och musik | 3 | riddim, music |
+| Tid och rörelse | 1 | future |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **daddy-ferma**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.124 |
+| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.088 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.083 |
+| [Daddy Ferma - Tribute to di woman](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-80a3695a43-daddy-ferma-tribute-to-di-woman.md) | 0.078 |
+| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.077 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Bigger boss riddim
+> Daddy Ferma - Endless story
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

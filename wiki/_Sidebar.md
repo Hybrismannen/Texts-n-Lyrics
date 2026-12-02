@@ -9,3 +9,8 @@
 - [Semantik](Semantik.md)
 - [Redaktionell analys](Redaktionell-analys.md)
 - [Korpus och metod](Korpus-och-metod.md)
+
+- [Individuella textenheter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+- [Fördjupat analysramverk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+- [Fördjupade genreprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
+- [Fördjupade artistprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)

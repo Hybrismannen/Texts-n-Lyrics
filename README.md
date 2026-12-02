@@ -1,5 +1,13 @@
 # Texts-n-Lyrics · Linus Fast
 
+## Fördjupad text-för-text-analys
+
+- [Alla 117 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+- [Analysmetod och tolv dimensioner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+- [Genre- och formgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
+- [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+
+
 Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
 
 ## Arkivet i siffror – unika källtexter
@@ -127,4 +135,4 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 [Arkivets källstatus](catalog/INDEX.md) · [62 tidigare identifierade chattverk](catalog/chat-register-2024-2026.md) · [Källmanifest](catalog/SOURCE_MANIFEST.md)
 
-*Statistik genererad 2026-11-12 med tools/analyze_archive.py.*
+*Statistik genererad 2026-12-02 med tools/analyze_archive.py.*

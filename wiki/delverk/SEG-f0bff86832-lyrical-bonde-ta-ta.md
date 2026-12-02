@@ -1,0 +1,30 @@
+# Lyrical Bonde – Ta Ta
+
+> **Status: Delverk från samlingsdokument.** Titeln och gränsen mellan delverk har härletts ur explicita rubriker i originalfilen. Fortfarande redaktionellt preliminär.
+
+## Källbindning
+
+- Delverk-ID: SEG-f0bff86832
+- Kanonisk källa: [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
+- Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
+- Antal ord i deltext: 280
+- Artistindikation: lyrical-bonde
+
+## Individuell textprofil
+
+**Innehållsord:** ask (3), back (2), inside (2), hole (2), fuck (2), let (2), fat (2), mind (2), lyrical (1), bonde (1), thats (1), found (1).
+
+**Temaindikatorer, automatisk kodning:** Liv, existens och identitet (3).
+
+**Frågetecken:** 0. **Utropstecken:** 12.
+
+## Separat analytisk status
+
+Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Den kan granskas och klassificeras separat när fullständig verksegmentering har validerats.
+
+### Källutdrag
+
+> Lyrical Bonde - Ta Ta
+> Back, inside di hole!!
+
+[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)

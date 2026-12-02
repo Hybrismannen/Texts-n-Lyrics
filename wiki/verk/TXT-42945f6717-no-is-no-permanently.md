@@ -1,0 +1,163 @@
+# No is no - permanently
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/No%20is%20no%20-%20permanently.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-42945f6717 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Inspelningslyrik (blandat) |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/recording/No is no - permanently.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/No%20is%20no%20-%20permanently.rtf) |
+| Läsbar text | [readable/recording/No is no - permanently.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/No%20is%20no%20-%20permanently.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 89 / 69 |
+| MATTR (50 ord) | 0.819 |
+| Hapax – unika engångsformer | 59 |
+| Icke-tomma textrader | 15 |
+| Median ord per textrad | 6 |
+| Längsta textrad | 9 ord |
+| Frågetecken / utropstecken | 0 / 2 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 0 / 5 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| neva | 2 | 35 |
+| nah | 2 | 28 |
+| dancehall | 1 | 10 |
+| permanently | 1 | 1 |
+| cut | 1 | 16 |
+| afro | 1 | 1 |
+| proud | 1 | 6 |
+| still | 1 | 26 |
+| beard | 1 | 1 |
+| trim | 1 | 3 |
+| thou | 1 | 5 |
+| betta | 1 | 14 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+_Inga ord uppfyller kriterierna (minst två förekomster här och högst tre filer totalt)._
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 25 | mi, fi, yuh, dem, nuh, dat, inna, gwaan, wid, neva |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Inga sådana ändelsepar identifierades med den restriktiva metoden.
+
+### Återkommande tvåordsföljder
+
+_Inga upprepade bigram identifierades._
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 6 | mi |
+| De-position – ordindikatorer | 4 | dem |
+| Duposition – ordindikatorer | 2 | yuh |
+
+
+Negationsmarkörer: **9**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+_Inget sakområde passerade tröskeln._
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Makt och institutioner | 2 | power, president |
+| Natur och landskap | 1 | sun |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Sorg och förlust | 1 | sorrow, sorrow |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.077 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.06 |
+| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | 0.06 |
+| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | 0.052 |
+| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.052 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Dancehall
+> No is no - permanently
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

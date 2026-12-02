@@ -1,0 +1,200 @@
+# All good is digital
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/All%20good%20is%20digital.doc)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-cc7bbbf1cf |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
+| Artist-/röstmarkör | daddy-ferma |
+| Original | [originals/lyrics/All good is digital.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/All%20good%20is%20digital.doc) |
+| Läsbar text | [readable/lyrics/All good is digital.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/All%20good%20is%20digital.doc.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 434 / 187 |
+| MATTR (50 ord) | 0.753 |
+| Hapax – unika engångsformer | 139 |
+| Icke-tomma textrader | 45 |
+| Median ord per textrad | 9 |
+| Längsta textrad | 15 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 3 |
+| Liknande slutändelse på intilliggande rader | 7 / 40 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| digital | 25 | 2 |
+| digita | 13 | 1 |
+| tell | 7 | 40 |
+| naah | 7 | 5 |
+| prefer | 6 | 1 |
+| less | 6 | 16 |
+| logical | 6 | 1 |
+| good | 3 | 38 |
+| life | 3 | 47 |
+| sång | 2 | 5 |
+| bionic | 2 | 1 |
+| look | 2 | 32 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| digital | 25 | 2 |
+| digita | 13 | 1 |
+| prefer | 6 | 1 |
+| logical | 6 | 1 |
+| bionic | 2 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 38 | di, mi, fi, yuh, nuh, seh, dat |
+| Engelska funktionsord | 8 | the, and, with, your |
+| Svenska funktionsord | 2 | och, det |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| digital we digita a al - if that is waah yuh prefer, it is less logical | 6 |
+| digital we digita a al - why you come fi tell mi seh we naah digital | 4 |
+| digital we digita a al - why you come fi tell mi seh yuh naah digital | 3 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: engagement / iron-ment, connect / protect, push / rush, concent / incitament, touch / much, softness / progress, progress / meaningless.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| digital we | 13 |
+| we digita | 13 |
+| digita a | 13 |
+| a al | 13 |
+| al why | 7 |
+| why you | 7 |
+| you come | 7 |
+| come fi | 7 |
+| fi tell | 7 |
+| tell mi | 7 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Duposition – ordindikatorer | 21 | you, your, yuh |
+| Viposition – ordindikatorer | 21 | we, us |
+| Jagposition – ordindikatorer | 9 | my, mi |
+
+
+Negationsmarkörer: **6**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Liv, existens och identitet | 4 |
+| Kärlek och relationer | 3 |
+| Musik, ljud och dans | 3 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Teknik och digitalisering | 28 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Teknik och maskiner | 27 | computer, digital, system |
+| Ljud och musik | 3 | riddim, sång |
+| Kropp och sinnen | 1 | heart |
+| Tid och rörelse | 1 | time |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kärlek och ömhet | 1 | heart |
+| Sorg och förlust | 1 | pain |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **daddy-ferma**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.067 |
+| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.064 |
+| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.062 |
+| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.05 |
+| [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | 0.05 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Digital we digita a al - why you come fi tell mi seh we naah digital
+> Daddy Ferma - All good is digital – Payback riddim av Victorious
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

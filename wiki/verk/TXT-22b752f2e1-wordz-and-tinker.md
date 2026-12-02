@@ -1,0 +1,202 @@
+# Wordz and tinker
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wordz%20and%20tinker.doc)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-22b752f2e1 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
+| Artist-/röstmarkör | daddy-ferma |
+| Original | [originals/lyrics/Wordz and tinker.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wordz%20and%20tinker.doc) |
+| Läsbar text | [readable/lyrics/Wordz and tinker.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Wordz%20and%20tinker.doc.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+**Bevarade versioner/kopior** (ej dubbelräknade):
+
+- [originals/lyrics/_versions/Backup of Wordz and tinker.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/_versions/Backup%20of%20Wordz%20and%20tinker.doc) — near_identical_text, textlikhet 0.975.
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 367 / 226 |
+| MATTR (50 ord) | 0.862 |
+| Hapax – unika engångsformer | 169 |
+| Icke-tomma textrader | 52 |
+| Median ord per textrad | 7.0 |
+| Längsta textrad | 10 ord |
+| Frågetecken / utropstecken | 1 / 5 |
+| Upprepade textrader | 2 |
+| Liknande slutändelse på intilliggande rader | 10 / 29 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| back | 4 | 40 |
+| hear | 3 | 26 |
+| new | 3 | 16 |
+| run | 3 | 36 |
+| coz | 3 | 6 |
+| double | 3 | 2 |
+| xpekt | 2 | 1 |
+| blasting | 2 | 2 |
+| nuttin | 2 | 11 |
+| lyrics | 2 | 23 |
+| move | 2 | 13 |
+| freeze | 2 | 1 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| double | 3 | 2 |
+| xpekt | 2 | 1 |
+| blasting | 2 | 2 |
+| freeze | 2 | 1 |
+| paow | 2 | 1 |
+| debate | 2 | 2 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 30 | the, and, with, from, there, have |
+| Jamaicansk patois – markörer | 28 | di, mi, fi, yuh, dem, nuh, dat, inna, gwaan, wid |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| some dem xpekt to hear blasting new | 2 |
+| come off it, it will have yuhr drain | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: game / blame, there / atmotphere, atmotphere / here, vision / time-mission, anticipate / debate, brain / drain, drain / stain, stain / drain.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| some dem | 2 |
+| dem xpekt | 2 |
+| xpekt to | 2 |
+| to hear | 2 |
+| hear blasting | 2 |
+| blasting new | 2 |
+| i run | 2 |
+| in the | 2 |
+| is the | 2 |
+| come off | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Duposition – ordindikatorer | 12 | you, yuh, yuhr |
+| Jagposition – ordindikatorer | 11 | my, mi, i |
+| Viposition – ordindikatorer | 4 | we |
+| De-position – ordindikatorer | 4 | dem, them |
+
+
+Negationsmarkörer: **6**. Frågetecken: **1**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Musik, ljud och dans | 8 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Musik, scen och ljud | 6 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Tid och rörelse | 6 | past, run, move |
+| Ljud och musik | 4 | music, mic, lyrics |
+| Rymd och myt | 2 | star, stars |
+| Kropp och sinnen | 1 | brain |
+| Ekonomi och värde | 1 | stock |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Sorg och förlust | 1 | pain |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **daddy-ferma**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.207 |
+| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.101 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.097 |
+| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | 0.092 |
+| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.084 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> some dem xpekt to hear blasting new
+> Wordz and Tinker.doc – grime!
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

@@ -1,0 +1,177 @@
+# Ital dutty
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Ital%20dutty.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-4cb62b5152 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Inspelningslyrik (blandat) |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/recording/Ital dutty.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Ital%20dutty.rtf) |
+| Läsbar text | [readable/recording/Ital dutty.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Ital%20dutty.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 118 / 80 |
+| MATTR (50 ord) | 0.833 |
+| Hapax – unika engångsformer | 62 |
+| Icke-tomma textrader | 17 |
+| Median ord per textrad | 7 |
+| Längsta textrad | 10 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 2 / 12 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| dutty | 5 | 4 |
+| ital | 4 | 1 |
+| italy | 2 | 1 |
+| style | 2 | 17 |
+| born | 2 | 8 |
+| nah | 2 | 28 |
+| everybody | 1 | 14 |
+| buss | 1 | 4 |
+| called | 1 | 8 |
+| matta | 1 | 3 |
+| earth | 1 | 3 |
+| back | 1 | 40 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| ital | 4 | 1 |
+| italy | 2 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 23 | di, fi, yuh, dem, nuh, seh, inna, gwaan, wid, caw |
+| Engelska funktionsord | 2 | from |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: fruit / suit, yard / hard.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| ital dutty | 3 |
+| italy dutty | 2 |
+| it a | 2 |
+| dem deh | 2 |
+| seh dem | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| De-position – ordindikatorer | 5 | dem |
+| Duposition – ordindikatorer | 1 | yuh |
+
+
+Negationsmarkörer: **5**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Natur, väder och årstider | 2 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Natur och landskap | 2 | earth, tree |
+| Tid och rörelse | 2 | past, move |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Vrede och konflikt | 1 | fight |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Fruitmasta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) | 0.107 |
+| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | 0.07 |
+| [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | 0.067 |
+| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.066 |
+| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.062 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Ital dutty
+> Ital dutty, Italy dutty
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

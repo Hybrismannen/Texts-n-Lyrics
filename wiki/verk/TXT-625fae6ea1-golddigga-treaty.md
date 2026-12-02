@@ -1,0 +1,201 @@
+# Golddigga treaty
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-625fae6ea1 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/lyrics/Golddigga treaty.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf) |
+| Läsbar text | [readable/lyrics/Golddigga treaty.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Golddigga%20treaty.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 279 / 155 |
+| MATTR (50 ord) | 0.819 |
+| Hapax – unika engångsformer | 101 |
+| Icke-tomma textrader | 32 |
+| Median ord per textrad | 9.0 |
+| Längsta textrad | 12 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 4 |
+| Liknande slutändelse på intilliggande rader | 2 / 20 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| cyaan | 4 | 11 |
+| greedy | 2 | 2 |
+| pick | 2 | 13 |
+| off | 2 | 16 |
+| limb | 2 | 1 |
+| john | 2 | 1 |
+| crow | 2 | 3 |
+| live | 2 | 30 |
+| eat | 2 | 6 |
+| soo | 2 | 27 |
+| belive | 2 | 6 |
+| sell | 2 | 3 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| greedy | 2 | 2 |
+| limb | 2 | 1 |
+| john | 2 | 1 |
+| crow | 2 | 3 |
+| sell | 2 | 3 |
+| coffin | 2 | 1 |
+| condo | 2 | 1 |
+| garmend | 2 | 1 |
+| window | 2 | 3 |
+| satisfied | 2 | 2 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 60 | di, mi, fi, yuh, dem, nuh, seh, dat, inna, pon, wid, caw |
+| Engelska funktionsord | 11 | the, and, from, your |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| gal yuh to greedy, pick off mi limb like john crow | 2 |
+| how mi fi live, if mi nuh cyaan eat soo | 2 |
+| belive mi, cyaan sell a coffin for a condo | 2 |
+| tek yuh garmend and fly outta di window | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: table / spendable, standpoint / viewpoint.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| mi nuh | 5 |
+| is the | 4 |
+| how mi | 3 |
+| for a | 3 |
+| mi a | 3 |
+| gal yuh | 2 |
+| yuh to | 2 |
+| to greedy | 2 |
+| greedy pick | 2 |
+| pick off | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 19 | mi, i |
+| Duposition – ordindikatorer | 9 | your, yuh |
+| De-position – ordindikatorer | 1 | dem |
+
+
+Negationsmarkörer: **13**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Liv, existens och identitet | 4 |
+| Vardag, hem och arbete | 4 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Ekonomi, marknad och klass | 4 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Ekonomi och värde | 5 | money, market, price, rich |
+| Kropp och sinnen | 1 | hand, hand |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Hopp och tillförsikt | 1 | faith |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.098 |
+| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.091 |
+| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.081 |
+| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.078 |
+| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.078 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Gal yuh to greedy, pick off mi limb like john crow
+> How mi fi live, if mi nuh cyaan eat soo
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

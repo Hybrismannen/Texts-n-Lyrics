@@ -1,0 +1,197 @@
+# Parentalhood in the stars
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-3c7a54be89 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Fristående text |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/other/Parentalhood in the stars.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) |
+| Läsbar text | [originals/other/Parentalhood in the stars.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 473 / 266 |
+| MATTR (50 ord) | 0.849 |
+| Hapax – unika engångsformer | 202 |
+| Icke-tomma textrader | 51 |
+| Median ord per textrad | 9 |
+| Längsta textrad | 17 ord |
+| Frågetecken / utropstecken | 1 / 0 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 9 / 34 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| don’t | 4 | 7 |
+| mind | 4 | 17 |
+| stars | 3 | 4 |
+| same | 3 | 24 |
+| need | 3 | 33 |
+| parenting | 2 | 1 |
+| times | 2 | 5 |
+| goes | 2 | 10 |
+| years | 2 | 10 |
+| everyday | 2 | 9 |
+| i’m | 2 | 2 |
+| lost | 2 | 4 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| parenting | 2 | 1 |
+| parents | 2 | 1 |
+| parent | 2 | 2 |
+| fried | 2 | 2 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 40 | the, and, with, from, where, they, there, have, was, your, would |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: stardust / bust, same / blame, blame / game, year / tear, tricorder / order, order / border, behind / rewind, rewind / mind.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| in the | 5 |
+| to be | 4 |
+| the stars | 3 |
+| the same | 3 |
+| i need | 3 |
+| by the | 3 |
+| my mind | 3 |
+| i just | 2 |
+| on my | 2 |
+| my back | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jagposition – ordindikatorer | 29 | my, i |
+| Viposition – ordindikatorer | 11 | we, our |
+| Duposition – ordindikatorer | 5 | you, your |
+| De-position – ordindikatorer | 2 | they |
+
+
+Negationsmarkörer: **6**. Frågetecken: **1**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Tid, minne och förändring | 7 |
+| Liv, existens och identitet | 6 |
+| Natur, rum och kosmos | 4 |
+| Vardag, hem och arbete | 4 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Barn, familj och föräldraskap | 9 |
+| Kärlek och partnerskap | 2 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Tid och rörelse | 5 | years, year, history, run |
+| Kropp och sinnen | 4 | mind |
+| Rymd och myt | 4 | universe, stars |
+| Teknik och maskiner | 1 | system |
+| Makt och institutioner | 1 | border |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kärlek och ömhet | 2 | love, loving |
+| Sorg och förlust | 2 | lost |
+| Glädje och lek | 2 | happy, fun |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.085 |
+| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.08 |
+| [Blood first](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3980c3ffeb-blood-first.md) | 0.072 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.07 |
+| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.069 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> PARENTHOOD IN THE STARS
+> Parenting, times that goes down in history
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

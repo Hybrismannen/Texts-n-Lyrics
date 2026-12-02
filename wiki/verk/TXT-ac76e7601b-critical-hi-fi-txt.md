@@ -1,0 +1,207 @@
+# Critical Hi-Fi - TXT
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-ac76e7601b |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Dubplate |
+| Artist-/röstmarkör | daddy-ferma |
+| Original | [originals/dubplates/Critical Hi-Fi - TXT.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf) |
+| Läsbar text | [readable/dubplates/Critical Hi-Fi - TXT.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 435 / 162 |
+| MATTR (50 ord) | 0.754 |
+| Hapax – unika engångsformer | 93 |
+| Icke-tomma textrader | 51 |
+| Median ord per textrad | 9 |
+| Längsta textrad | 13 ord |
+| Frågetecken / utropstecken | 0 / 6 |
+| Upprepade textrader | 8 |
+| Liknande slutändelse på intilliggande rader | 8 / 29 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| waiting | 12 | 6 |
+| critical | 9 | 2 |
+| hi-fi | 9 | 6 |
+| time | 9 | 35 |
+| night | 9 | 16 |
+| moon | 6 | 4 |
+| dis | 5 | 52 |
+| tune | 4 | 11 |
+| tunes | 4 | 6 |
+| sound | 4 | 17 |
+| citical | 3 | 1 |
+| arrive | 3 | 3 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| critical | 9 | 2 |
+| citical | 3 | 1 |
+| arrive | 3 | 3 |
+| loyal | 2 | 1 |
+| royal | 2 | 3 |
+| dress | 2 | 3 |
+| casual | 2 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Jamaicansk patois – markörer | 87 | di, mi, fi, yuh, dem, nuh, seh, dat, inna, pon, gwaan, likkle, wid, caw |
+| Engelska funktionsord | 13 | the, and, from |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| waiting for the moon, yuh know its dat time of the night | 3 |
+| waiting for dis tune, a critical time of di night | 3 |
+| waiting for the moon, yuh know its dat time of di night | 3 |
+| waiting for dem tunes, when citical hi-fi arrive | 3 |
+| we love di people, caw dem really loyal | 2 |
+| we treat di massive betta, than if dem di royal | 2 |
+| you could a dress up, or come a likkle casual | 2 |
+| dis sound play fi everybody, on any level… | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: loyal / royal, choose / loose, accuse / refuse, disturbance / licence, licence / guidence, idrens / sirens, talk / walk, loyal / royal.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| waiting for | 12 |
+| time of | 9 |
+| yuh know | 7 |
+| critical hi-fi | 6 |
+| for the | 6 |
+| the moon | 6 |
+| moon yuh | 6 |
+| know its | 6 |
+| its dat | 6 |
+| dat time | 6 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| De-position – ordindikatorer | 24 | dem |
+| Duposition – ordindikatorer | 13 | you, yuh |
+| Viposition – ordindikatorer | 12 | we, us |
+| Jagposition – ordindikatorer | 2 | mi |
+
+
+Negationsmarkörer: **7**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+| Tema | Ordförekomster bakom träffen |
+| --- | --- |
+| Musik, ljud och dans | 16 |
+| Solidaritet och gemenskap | 4 |
+
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Musik, scen och ljud | 9 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Ljud och musik | 12 | sound, tune, music, dance |
+| Tid och rörelse | 11 | time, walk, run |
+| Natur och landskap | 6 | moon |
+| Kropp och sinnen | 1 | mind |
+| Makt och institutioner | 1 | police |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Glädje och lek | 3 | dance |
+| Kärlek och ömhet | 2 | love |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **daddy-ferma**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.13 |
+| [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | 0.122 |
+| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.107 |
+| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.106 |
+| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.106 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Daddy Ferma  - Wait for Critical Hi-Fi
+> Waiting for the moon, yuh know its dat time of the night
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

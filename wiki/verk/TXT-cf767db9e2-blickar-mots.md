@@ -1,0 +1,194 @@
+# Blickar möts
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Blickar%20m%C3%B6ts.txt)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-cf767db9e2 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Fristående text |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Original | [originals/other/Blickar möts.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Blickar%20m%C3%B6ts.txt) |
+| Läsbar text | [originals/other/Blickar möts.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Blickar%20m%C3%B6ts.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 259 / 135 |
+| MATTR (50 ord) | 0.733 |
+| Hapax – unika engångsformer | 96 |
+| Icke-tomma textrader | 38 |
+| Median ord per textrad | 7.0 |
+| Längsta textrad | 11 ord |
+| Frågetecken / utropstecken | 0 / 1 |
+| Upprepade textrader | 1 |
+| Liknande slutändelse på intilliggande rader | 7 / 22 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| min | 12 | 6 |
+| möter | 8 | 1 |
+| blick | 8 | 1 |
+| oss | 3 | 5 |
+| hur | 3 | 7 |
+| inte | 3 | 6 |
+| andra | 2 | 3 |
+| men | 2 | 10 |
+| helt | 2 | 1 |
+| allting | 2 | 2 |
+| känner | 2 | 1 |
+| mig | 2 | 5 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| möter | 8 | 1 |
+| blick | 8 | 1 |
+| andra | 2 | 3 |
+| helt | 2 | 1 |
+| allting | 2 | 2 |
+| känner | 2 | 1 |
+| runt | 2 | 2 |
+| kropp | 2 | 1 |
+| stanna | 2 | 2 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Svenska funktionsord | 56 | och, att, som, är, inte, jag, den, ett, för, det, på, med, vi |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| när - du - möter - min blick | 8 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: tänder / länder, länder / händer, blick / trick, trick / gick, gick / fick, kretsloppsbana / kana, göra / höra.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| när du | 8 |
+| du möter | 8 |
+| möter min | 8 |
+| min blick | 8 |
+| vi är | 5 |
+| du känner | 2 |
+| känner mig | 2 |
+| min kropp | 2 |
+| kropp den | 2 |
+| kommer aldrig | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Viposition – ordindikatorer | 18 | vi, oss, vår |
+| Duposition – ordindikatorer | 17 | du |
+| Jagposition – ordindikatorer | 16 | jag, mig, min, i |
+| De-position – ordindikatorer | 2 | de |
+
+
+Negationsmarkörer: **3**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+| Sakområde | Lexikala träffar |
+| --- | --- |
+| Kärlek och partnerskap | 2 |
+
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kropp och sinnen | 2 | kropp |
+| Tid och rörelse | 1 | springer |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kärlek och ömhet | 2 | kärlek, älskling |
+| Hopp och tillförsikt | 1 | tro |
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
+Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.131 |
+| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.107 |
+| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.106 |
+| [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d440497706-hostrost-hostrusk.md) | 0.074 |
+| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.066 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Till Klara!
+> När - du - möter - min blick
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
