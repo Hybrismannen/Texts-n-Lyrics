@@ -18,7 +18,7 @@
 
 [Hem](Home.md) · [Unika texter](Unika-texter.md) · [Verkindex](Verkindex.md) · [Genre och form](Genre-och-form.md) · [Teman](Teman-och-motiv.md) · [Ämnen och fokus](Amnen-och-fokus.md) · [Figurer](Figurer.md) · [Semantik](Semantik.md) · [Redaktionell analys](Redaktionell-analys.md) · [Metod](Korpus-och-metod.md)
 
-## Översikt
+> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Separata träffar på #poesi i Apple Anteckningar (72 poster i en skärmbild) och osäkrade chatt- och Drive-original ingår inte. [Källluckor](../catalog/COVERAGE_GAPS.md).\n\n## Översikt
 
 | Mått | Verdi |
 | --- | --- |
