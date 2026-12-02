@@ -1216,6 +1216,278 @@
         "terms_url": null
       },
       "last_reviewed": null
+    },
+    {
+      "id": "SRC-PILOT-PUB-000203",
+      "name": "ONE ART official guidelines",
+      "url": "https://oneartpoetry.com/submissions/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000204",
+      "name": "Ellipsis Zine official guidelines",
+      "url": "https://www.ellipsis-zine.com/submit",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "4 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000043",
+      "name": "Lyrikvännen official guidelines",
+      "url": "https://www.lyrikvannen.se/medverka",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000012",
+      "name": "The Drift official guidelines",
+      "url": "https://www.thedriftmag.com/about/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000057",
+      "name": "Rattle official guidelines",
+      "url": "https://rattle.submittable.com/submit",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "4 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000010",
+      "name": "Guernica official guidelines",
+      "url": "https://www.guernicamag.com/about/submissions/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000050",
+      "name": "Boston Review official guidelines",
+      "url": "https://www.bostonreview.net/about/submissions/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000058",
+      "name": "Poetry Ireland Review official guidelines",
+      "url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000065",
+      "name": "Asymptote official guidelines",
+      "url": "https://www.asymptotejournal.com/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000066",
+      "name": "Moko official guidelines",
+      "url": "https://mokomagazine.org/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "8 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000001",
+      "name": "Haven Speculative official guidelines",
+      "url": "https://havenspec.com/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000013",
+      "name": "Palette Poetry official guidelines",
+      "url": "https://www.palettepoetry.com/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000006",
+      "name": "Okay Donkey official guidelines",
+      "url": "https://okaydonkeymag.com/submissions/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000007",
+      "name": "Poet Lore official guidelines",
+      "url": "https://www.poetlore.com/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000003",
+      "name": "Foglifter Journal & Press official guidelines",
+      "url": "https://www.foglifterjournal.com/submit",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000011",
+      "name": "Poetry London official guidelines",
+      "url": "https://poetrylondon.co.uk/submissions/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-PILOT-PUB-000063",
+      "name": "Frontier Poetry official guidelines",
+      "url": "https://www.frontierpoetry.com/submit/",
+      "kind": "primary",
+      "scope": "Manual reading of official page via search cache",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
     }
   ],
   "publications": [
@@ -1228,10 +1500,11 @@
       "official_url": "https://havenspec.com/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
         "S01",
-        "P001"
+        "P001",
+        "SRC-PILOT-PUB-000001"
       ]
     },
     {
@@ -1254,12 +1527,13 @@
       "name": "Foglifter Journal & Press",
       "region": "US",
       "country_codes": [],
-      "official_url": null,
+      "official_url": "https://www.foglifterjournal.com/submit",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "S01"
+        "S01",
+        "SRC-PILOT-PUB-000003"
       ]
     },
     {
@@ -1296,12 +1570,13 @@
       "name": "Okay Donkey",
       "region": "US",
       "country_codes": [],
-      "official_url": null,
+      "official_url": "https://okaydonkeymag.com/submissions/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "S01"
+        "S01",
+        "SRC-PILOT-PUB-000006"
       ]
     },
     {
@@ -1310,13 +1585,14 @@
       "name": "Poet Lore",
       "region": "US",
       "country_codes": [],
-      "official_url": null,
+      "official_url": "https://www.poetlore.com/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
         "S01",
-        "S02"
+        "S02",
+        "SRC-PILOT-PUB-000007"
       ]
     },
     {
@@ -1356,10 +1632,11 @@
       "official_url": "https://www.guernicamag.com/about/submissions/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
         "S01",
-        "P002"
+        "P002",
+        "SRC-PILOT-PUB-000010"
       ]
     },
     {
@@ -1368,12 +1645,13 @@
       "name": "Poetry London",
       "region": "UK",
       "country_codes": [],
-      "official_url": null,
+      "official_url": "https://poetrylondon.co.uk/submissions/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "S01"
+        "S01",
+        "SRC-PILOT-PUB-000011"
       ]
     },
     {
@@ -1385,10 +1663,11 @@
       "official_url": "https://www.thedriftmag.com/about/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
         "S01",
-        "P003"
+        "P003",
+        "SRC-PILOT-PUB-000012"
       ]
     },
     {
@@ -1397,12 +1676,13 @@
       "name": "Palette Poetry",
       "region": "US",
       "country_codes": [],
-      "official_url": null,
+      "official_url": "https://www.palettepoetry.com/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "S01"
+        "S01",
+        "SRC-PILOT-PUB-000013"
       ]
     },
     {
@@ -1824,11 +2104,14 @@
       "region": "Sweden",
       "country_codes": [],
       "official_url": "https://www.lyrikvannen.se/medverka",
-      "issns": [],
+      "issns": [
+        "0460-0762"
+      ],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P010"
+        "P010",
+        "SRC-PILOT-PUB-000043"
       ]
     },
     {
@@ -1924,9 +2207,10 @@
       "official_url": "https://www.bostonreview.net/about/submissions/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P017"
+        "P017",
+        "SRC-PILOT-PUB-000050"
       ]
     },
     {
@@ -2022,9 +2306,10 @@
       "official_url": "https://rattle.submittable.com/submit",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P024"
+        "P024",
+        "SRC-PILOT-PUB-000057"
       ]
     },
     {
@@ -2036,9 +2321,10 @@
       "official_url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P025"
+        "P025",
+        "SRC-PILOT-PUB-000058"
       ]
     },
     {
@@ -2106,9 +2392,10 @@
       "official_url": "https://www.frontierpoetry.com/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P030"
+        "P030",
+        "SRC-PILOT-PUB-000063"
       ]
     },
     {
@@ -2134,9 +2421,10 @@
       "official_url": "https://www.asymptotejournal.com/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P032"
+        "P032",
+        "SRC-PILOT-PUB-000065"
       ]
     },
     {
@@ -2148,9 +2436,10 @@
       "official_url": "https://mokomagazine.org/submit/",
       "issns": [],
       "publisher_id": null,
-      "identity_status": "legacy_unverified",
+      "identity_status": "official_page_observed",
       "source_ids": [
-        "P033"
+        "P033",
+        "SRC-PILOT-PUB-000066"
       ]
     },
     {
@@ -4060,6 +4349,34 @@
       "source_ids": [
         "S19"
       ]
+    },
+    {
+      "id": "PUB-000203",
+      "legacy_id": null,
+      "name": "ONE ART",
+      "region": "US",
+      "country_codes": [],
+      "official_url": "https://oneartpoetry.com/submissions/",
+      "issns": [],
+      "publisher_id": null,
+      "identity_status": "official_page_observed",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ]
+    },
+    {
+      "id": "PUB-000204",
+      "legacy_id": null,
+      "name": "Ellipsis Zine",
+      "region": "UK",
+      "country_codes": [],
+      "official_url": "https://www.ellipsis-zine.com/submit",
+      "issns": [],
+      "publisher_id": null,
+      "identity_status": "official_page_observed",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ]
     }
   ],
   "publishers": [],
@@ -4067,18 +4384,23 @@
     {
       "id": "PROFILE-PUB-000001",
       "publication_id": "PUB-000001",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
-        "speculative_fiction"
+        "speculative_fiction",
+        "creative_nonfiction"
       ],
-      "focus": "Speculative fiction, poetry; some issues climate focused",
-      "tags": [],
+      "focus": "Speculative literature, wonder and climate-related experiences.",
+      "tags": [
+        "nature"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000001-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000002",
@@ -4102,20 +4424,25 @@
     {
       "id": "PROFILE-PUB-000003",
       "publication_id": "PUB-000003",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
         "fiction",
         "creative_nonfiction",
-        "hybrid"
+        "hybrid",
+        "drama"
       ],
-      "focus": "Queer literary expression",
-      "tags": [],
+      "focus": "Queer and trans writing; cross-genre and intersectional literary art.",
+      "tags": [
+        "experimental"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000003-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000004",
@@ -4155,34 +4482,42 @@
     {
       "id": "PROFILE-PUB-000006",
       "publication_id": "PUB-000006",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
-        "flash",
-        "hybrid"
+        "flash"
       ],
-      "focus": "Absurd, strange and experimental",
-      "tags": [],
+      "focus": "Weird, funny, sad, surreal, experimental and genre-bending literary forms.",
+      "tags": [
+        "experimental",
+        "surreal",
+        "absurd"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000006-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000007",
       "publication_id": "PUB-000007",
-      "version": 1,
+      "version": 2,
       "genres": [
-        "poetry"
+        "poetry",
+        "translation"
       ],
-      "focus": "Contemporary poetry",
+      "focus": "Contemporary poetry by both emerging and established authors.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000007-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000008",
@@ -4223,70 +4558,81 @@
     {
       "id": "PROFILE-PUB-000010",
       "publication_id": "PUB-000010",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
         "fiction",
-        "essay",
-        "journalism",
-        "criticism"
+        "essay"
       ],
-      "focus": "Art, politics, cultural and social issues",
+      "focus": "Literary fiction, essay and poetry; see category-specific guidelines.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000010-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000011",
       "publication_id": "PUB-000011",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
+        "translation",
         "criticism"
       ],
-      "focus": "Contemporary international poetry",
+      "focus": "International contemporary poetry, including translation.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000011-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000012",
       "publication_id": "PUB-000012",
-      "version": 1,
+      "version": 2,
       "genres": [
-        "poetry",
-        "fiction",
         "essay",
-        "criticism"
+        "criticism",
+        "poetry",
+        "fiction"
       ],
-      "focus": "Original cultural criticism, class-conscious political analysis, short reviews",
-      "tags": [],
+      "focus": "Original interventions in culture and politics; class-sensitive analysis; avoids predictable polemics and academic assignments.",
+      "tags": [
+        "power",
+        "argumentative",
+        "satirical"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000012-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000013",
       "publication_id": "PUB-000013",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry"
       ],
-      "focus": "Contemporary poetic craft",
+      "focus": "Online featured poetry from new and established writers.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000013-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000014",
@@ -4727,19 +5073,21 @@
     {
       "id": "PROFILE-PUB-000043",
       "publication_id": "PUB-000043",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
-        "essay",
         "translation"
       ],
-      "focus": "Swedish poetry and literary texts",
+      "focus": "Poetry and selected literary texts from new and established authors/translators.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000043-editorial_profile",
+        "E-PUB-000043-issn"
+      ]
     },
     {
       "id": "PROFILE-PUB-000044",
@@ -4850,19 +5198,25 @@
     {
       "id": "PROFILE-PUB-000050",
       "publication_id": "PUB-000050",
-      "version": 1,
+      "version": 2,
       "genres": [
         "essay",
         "criticism",
         "journalism"
       ],
-      "focus": "Democracy, inequality, politics and ideas",
-      "tags": [],
+      "focus": "Public-interest ideas, democracy, inequality and careful accessible argument.",
+      "tags": [
+        "power",
+        "argumentative",
+        "conflict"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000050-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000051",
@@ -4971,35 +5325,40 @@
     {
       "id": "PROFILE-PUB-000057",
       "publication_id": "PUB-000057",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
-        "translation"
+        "translation",
+        "criticism"
       ],
-      "focus": "Wide aesthetic range; topical poetry also has separate route",
+      "focus": "Unsolicited poetry and translations; poems of any length.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000057-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000058",
       "publication_id": "PUB-000058",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
         "essay",
         "criticism"
       ],
-      "focus": "Irish and international poetry; critical proposals",
+      "focus": "International poems and proposals for articles or interviews in Irish or English.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000058-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000059",
@@ -5070,17 +5429,19 @@
     {
       "id": "PROFILE-PUB-000063",
       "publication_id": "PUB-000063",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry"
       ],
-      "focus": "New and emerging poetry voices",
+      "focus": "Poetry; specific competition encourages innovative myth and fable work.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000063-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000064",
@@ -5100,40 +5461,45 @@
     {
       "id": "PROFILE-PUB-000065",
       "publication_id": "PUB-000065",
-      "version": 1,
+      "version": 2,
       "genres": [
         "translation",
         "poetry",
         "fiction",
         "essay",
-        "drama",
         "criticism"
       ],
-      "focus": "World literature, translation and cross-language criticism",
-      "tags": [],
+      "focus": "International translated literature; special features permit original English in some categories.",
+      "tags": [
+        "language"
+      ],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000065-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000066",
       "publication_id": "PUB-000066",
-      "version": 1,
+      "version": 2,
       "genres": [
         "poetry",
         "fiction",
         "essay",
         "criticism"
       ],
-      "focus": "Caribbean heritage, experience and diaspora",
+      "focus": "Caribbean and diaspora literary culture; not reference-heavy academic articles.",
       "tags": [],
       "aesthetic_tags": [],
       "audience": null,
       "negative_fit": [],
-      "level": "legacy_unverified",
-      "evidence_ids": []
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000066-editorial_profile"
+      ]
     },
     {
       "id": "PROFILE-PUB-000067",
@@ -7310,10 +7676,917 @@
       "negative_fit": [],
       "level": "legacy_unverified",
       "evidence_ids": []
+    },
+    {
+      "id": "PROFILE-PUB-000203",
+      "publication_id": "PUB-000203",
+      "version": 2,
+      "genres": [
+        "poetry",
+        "hybrid"
+      ],
+      "focus": "Concise free verse and hybrid poems; lasting resonance.",
+      "tags": [
+        "existence",
+        "reflective",
+        "free_verse"
+      ],
+      "aesthetic_tags": [],
+      "audience": null,
+      "negative_fit": [],
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000203-editorial_profile"
+      ]
+    },
+    {
+      "id": "PROFILE-PUB-000204",
+      "publication_id": "PUB-000204",
+      "version": 2,
+      "genres": [
+        "flash",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "focus": "Flash and micro prose, including historical fiction.",
+      "tags": [],
+      "aesthetic_tags": [],
+      "audience": null,
+      "negative_fit": [],
+      "level": "declared_primary",
+      "evidence_ids": [
+        "E-PROFILE-PUB-000204-editorial_profile"
+      ]
     }
   ],
-  "routes": [],
-  "calls": [],
+  "routes": [
+    {
+      "id": "ROUTE-PUB-000203-regular",
+      "publication_id": "PUB-000203",
+      "forms": [
+        "poetry",
+        "hybrid"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://oneartpoetry.com/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000203-regular-fee",
+        "E-ROUTE-PUB-000203-regular-max_poems",
+        "E-ROUTE-PUB-000203-regular-max_pages",
+        "E-ROUTE-PUB-000203-regular-prior_publication",
+        "E-ROUTE-PUB-000203-regular-ai_policy",
+        "E-ROUTE-PUB-000203-regular-simultaneous",
+        "E-ROUTE-PUB-000203-regular-rights",
+        "E-ROUTE-PUB-000203-regular-window",
+        "E-ROUTE-PUB-000203-regular-channel",
+        "E-ROUTE-PUB-000203-regular-payment"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_poems": 5,
+        "max_pages": 7,
+        "prior_publication": "self_sharing_allowed_not_curated",
+        "ai_policy": "light_assistance_disclose_no_generated",
+        "simultaneous": "discouraged_not_prohibited",
+        "rights": "Revert on publication; archival and some reprint rights reserved",
+        "window": "rolling",
+        "channel": "email",
+        "payment": null
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000204-flash",
+      "publication_id": "PUB-000204",
+      "forms": [
+        "flash",
+        "creative_nonfiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.ellipsis-zine.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000204-flash-max_words",
+        "E-ROUTE-PUB-000204-flash-max_pieces",
+        "E-ROUTE-PUB-000204-flash-prior_publication",
+        "E-ROUTE-PUB-000204-flash-ai_policy",
+        "E-ROUTE-PUB-000204-flash-simultaneous",
+        "E-ROUTE-PUB-000204-flash-rights",
+        "E-ROUTE-PUB-000204-flash-channel",
+        "E-ROUTE-PUB-000204-flash-window"
+      ],
+      "rules": {
+        "max_words": 1000,
+        "max_pieces": 1,
+        "prior_publication": "personal_blog_or_defunct_magazine_exception",
+        "ai_policy": "no_generated",
+        "simultaneous": "allowed_notify",
+        "rights": "Non-exclusive online publication; copyright retained",
+        "channel": "email",
+        "window": "reported_closed_at_cached_snapshot"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000043-poetry",
+      "publication_id": "PUB-000043",
+      "forms": [
+        "poetry",
+        "translation"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.lyrikvannen.se/medverka",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000043-poetry-preferred_pages",
+        "E-ROUTE-PUB-000043-poetry-prior_publication",
+        "E-ROUTE-PUB-000043-poetry-channel",
+        "E-ROUTE-PUB-000043-poetry-formats",
+        "E-ROUTE-PUB-000043-poetry-window"
+      ],
+      "rules": {
+        "preferred_pages": [
+          3,
+          8
+        ],
+        "prior_publication": "unpublished_required",
+        "channel": "email",
+        "formats": [
+          "doc",
+          "docx",
+          "pdf"
+        ],
+        "window": null
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000012-essay",
+      "publication_id": "PUB-000012",
+      "forms": [
+        "essay",
+        "criticism"
+      ],
+      "kind": "pitch",
+      "guidelines_url": "https://www.thedriftmag.com/about/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000012-essay-payment",
+        "E-ROUTE-PUB-000012-essay-pitch_paragraphs",
+        "E-ROUTE-PUB-000012-essay-ai_policy",
+        "E-ROUTE-PUB-000012-essay-channel",
+        "E-ROUTE-PUB-000012-essay-max_pieces"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 2000,
+          "currency": "USD",
+          "unit": "essay"
+        },
+        "pitch_paragraphs": [
+          2,
+          4
+        ],
+        "ai_policy": "no_ai_written",
+        "channel": "email",
+        "max_pieces": 1
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000012-poetry",
+      "publication_id": "PUB-000012",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.thedriftmag.com/about/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000012-poetry-payment",
+        "E-ROUTE-PUB-000012-poetry-max_poems",
+        "E-ROUTE-PUB-000012-poetry-ai_policy",
+        "E-ROUTE-PUB-000012-poetry-channel",
+        "E-ROUTE-PUB-000012-poetry-formats"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 150,
+          "currency": "USD",
+          "unit": "poem"
+        },
+        "max_poems": 6,
+        "ai_policy": "no_ai_written",
+        "channel": "email",
+        "formats": [
+          "doc",
+          "docx",
+          "pdf"
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000012-fiction",
+      "publication_id": "PUB-000012",
+      "forms": [
+        "fiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.thedriftmag.com/about/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000012-fiction-payment",
+        "E-ROUTE-PUB-000012-fiction-ai_policy",
+        "E-ROUTE-PUB-000012-fiction-channel"
+      ],
+      "rules": {
+        "payment": {
+          "min": 500,
+          "max": 1000,
+          "currency": "USD",
+          "unit": "story"
+        },
+        "ai_policy": "no_ai_written",
+        "channel": "email"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000012-mentions",
+      "publication_id": "PUB-000012",
+      "forms": [
+        "criticism"
+      ],
+      "kind": "pitch",
+      "guidelines_url": "https://www.thedriftmag.com/about/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000012-mentions-payment",
+        "E-ROUTE-PUB-000012-mentions-channel",
+        "E-ROUTE-PUB-000012-mentions-review_sentences"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 25,
+          "currency": "USD",
+          "unit": "mention"
+        },
+        "channel": "email",
+        "review_sentences": [
+          1,
+          4
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000057-general",
+      "publication_id": "PUB-000057",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://rattle.submittable.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000057-general-fee",
+        "E-ROUTE-PUB-000057-general-payment",
+        "E-ROUTE-PUB-000057-general-max_poems",
+        "E-ROUTE-PUB-000057-general-prior_publication",
+        "E-ROUTE-PUB-000057-general-ai_policy",
+        "E-ROUTE-PUB-000057-general-simultaneous",
+        "E-ROUTE-PUB-000057-general-window",
+        "E-ROUTE-PUB-000057-general-channel"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "payment": {
+          "amount": 200,
+          "currency": "USD",
+          "unit": "print_contribution"
+        },
+        "max_poems": 4,
+        "prior_publication": "self_sharing_allowed_not_curated",
+        "ai_policy": "assistance_disclose_no_generated",
+        "simultaneous": "encouraged",
+        "window": "rolling",
+        "channel": "submission_portal"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000010-completed",
+      "publication_id": "PUB-000010",
+      "forms": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.guernicamag.com/about/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000010-completed-channel",
+        "E-ROUTE-PUB-000010-completed-pitch_accepted"
+      ],
+      "rules": {
+        "channel": "submission_portal",
+        "pitch_accepted": false
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000050-essay",
+      "publication_id": "PUB-000050",
+      "forms": [
+        "essay",
+        "criticism",
+        "journalism"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.bostonreview.net/about/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000050-essay-typical_words",
+        "E-ROUTE-PUB-000050-essay-payment",
+        "E-ROUTE-PUB-000050-essay-channel",
+        "E-ROUTE-PUB-000050-essay-excluded"
+      ],
+      "rules": {
+        "typical_words": [
+          2500,
+          5000
+        ],
+        "payment": {
+          "min": 300,
+          "max": 500,
+          "currency": "USD",
+          "unit": "web_piece",
+          "condition": "Writers primarily earning from writing; other writers modest honorarium"
+        },
+        "channel": "submission_portal",
+        "excluded": [
+          "opinion",
+          "personal_essay_unsolicited",
+          "poetry",
+          "fiction"
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000058-poetry",
+      "publication_id": "PUB-000058",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000058-poetry-languages",
+        "E-ROUTE-PUB-000058-poetry-fee",
+        "E-ROUTE-PUB-000058-poetry-max_poems",
+        "E-ROUTE-PUB-000058-poetry-channel",
+        "E-ROUTE-PUB-000058-poetry-window"
+      ],
+      "rules": {
+        "languages": [
+          "ga",
+          "en"
+        ],
+        "fee": {
+          "amount": 0,
+          "currency": null
+        },
+        "max_poems": 4,
+        "channel": "portal_or_post",
+        "window": "periodic; issue 149 closed in retrieved snapshot"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000058-article",
+      "publication_id": "PUB-000058",
+      "forms": [
+        "essay",
+        "criticism"
+      ],
+      "kind": "pitch",
+      "guidelines_url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000058-article-languages"
+      ],
+      "rules": {
+        "languages": [
+          "ga",
+          "en"
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000065-climate",
+      "publication_id": "PUB-000065",
+      "forms": [
+        "fiction",
+        "poetry",
+        "creative_nonfiction"
+      ],
+      "kind": "themed_call",
+      "guidelines_url": "https://www.asymptotejournal.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000065-climate-languages",
+        "E-ROUTE-PUB-000065-climate-channel",
+        "E-ROUTE-PUB-000065-climate-theme",
+        "E-ROUTE-PUB-000065-climate-translation_accepted"
+      ],
+      "rules": {
+        "languages": [
+          "en"
+        ],
+        "channel": "submission_portal",
+        "theme": "climate crisis",
+        "translation_accepted": true
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000065-outsider",
+      "publication_id": "PUB-000065",
+      "forms": [
+        "fiction",
+        "poetry",
+        "creative_nonfiction"
+      ],
+      "kind": "themed_call",
+      "guidelines_url": "https://www.asymptotejournal.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000065-outsider-languages",
+        "E-ROUTE-PUB-000065-outsider-window",
+        "E-ROUTE-PUB-000065-outsider-theme",
+        "E-ROUTE-PUB-000065-outsider-translation_accepted"
+      ],
+      "rules": {
+        "languages": [
+          "en"
+        ],
+        "window": "rolling",
+        "theme": "migration, refugee and outsider experiences",
+        "translation_accepted": true
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000066-poetry",
+      "publication_id": "PUB-000066",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://mokomagazine.org/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000066-poetry-payment",
+        "E-ROUTE-PUB-000066-poetry-prior_publication",
+        "E-ROUTE-PUB-000066-poetry-rights",
+        "E-ROUTE-PUB-000066-poetry-simultaneous",
+        "E-ROUTE-PUB-000066-poetry-window",
+        "E-ROUTE-PUB-000066-poetry-channel",
+        "E-ROUTE-PUB-000066-poetry-max_poems"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 0,
+          "currency": null,
+          "unit": "contribution"
+        },
+        "prior_publication": "unpublished_unless_agreed",
+        "rights": "First 90 days retained; revert and archived",
+        "simultaneous": "allowed_notify",
+        "window": "rolling",
+        "channel": "online",
+        "max_poems": 6
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000066-prose",
+      "publication_id": "PUB-000066",
+      "forms": [
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://mokomagazine.org/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000066-prose-payment",
+        "E-ROUTE-PUB-000066-prose-prior_publication",
+        "E-ROUTE-PUB-000066-prose-rights",
+        "E-ROUTE-PUB-000066-prose-simultaneous",
+        "E-ROUTE-PUB-000066-prose-window",
+        "E-ROUTE-PUB-000066-prose-channel",
+        "E-ROUTE-PUB-000066-prose-max_words"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 0,
+          "currency": null,
+          "unit": "contribution"
+        },
+        "prior_publication": "unpublished_unless_agreed",
+        "rights": "First 90 days retained; revert and archived",
+        "simultaneous": "allowed_notify",
+        "window": "rolling",
+        "channel": "online",
+        "max_words": 5000
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000001-poetry",
+      "publication_id": "PUB-000001",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://havenspec.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000001-poetry-ai_policy",
+        "E-ROUTE-PUB-000001-poetry-window",
+        "E-ROUTE-PUB-000001-poetry-channel",
+        "E-ROUTE-PUB-000001-poetry-max_poems"
+      ],
+      "rules": {
+        "ai_policy": "no_generated_in_part_or_whole",
+        "window": "general Feb/May/Aug/Nov; restricted Jan/Apr/Jul/Oct; closed Mar/Jun/Sep/Dec",
+        "channel": "submission_portal",
+        "max_poems": 5
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000001-fiction",
+      "publication_id": "PUB-000001",
+      "forms": [
+        "speculative_fiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://havenspec.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000001-fiction-ai_policy",
+        "E-ROUTE-PUB-000001-fiction-window",
+        "E-ROUTE-PUB-000001-fiction-channel",
+        "E-ROUTE-PUB-000001-fiction-max_pieces"
+      ],
+      "rules": {
+        "ai_policy": "no_generated_in_part_or_whole",
+        "window": "general Feb/May/Aug/Nov; restricted Jan/Apr/Jul/Oct; closed Mar/Jun/Sep/Dec",
+        "channel": "submission_portal",
+        "max_pieces": 1
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000013-featured",
+      "publication_id": "PUB-000013",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.palettepoetry.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000013-featured-fee",
+        "E-ROUTE-PUB-000013-featured-payment",
+        "E-ROUTE-PUB-000013-featured-languages",
+        "E-ROUTE-PUB-000013-featured-max_poems",
+        "E-ROUTE-PUB-000013-featured-max_pages",
+        "E-ROUTE-PUB-000013-featured-prior_publication",
+        "E-ROUTE-PUB-000013-featured-ai_policy",
+        "E-ROUTE-PUB-000013-featured-simultaneous",
+        "E-ROUTE-PUB-000013-featured-window",
+        "E-ROUTE-PUB-000013-featured-channel"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "payment": {
+          "amount": 50,
+          "max_total": 150,
+          "currency": "USD",
+          "unit": "poem"
+        },
+        "languages": [
+          "en"
+        ],
+        "max_poems": 5,
+        "max_pages": 10,
+        "prior_publication": "unpublished_required",
+        "ai_policy": "no_ai_tools",
+        "simultaneous": "allowed_notify",
+        "window": "rolling",
+        "channel": "submission_portal"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000006-poetry-free",
+      "publication_id": "PUB-000006",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://okaydonkeymag.com/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000006-poetry-free-fee",
+        "E-ROUTE-PUB-000006-poetry-free-payment",
+        "E-ROUTE-PUB-000006-poetry-free-prior_publication",
+        "E-ROUTE-PUB-000006-poetry-free-simultaneous",
+        "E-ROUTE-PUB-000006-poetry-free-window",
+        "E-ROUTE-PUB-000006-poetry-free-max_poems",
+        "E-ROUTE-PUB-000006-poetry-free-preferred_pages"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "payment": {
+          "amount": 25,
+          "currency": "USD",
+          "unit": "piece"
+        },
+        "prior_publication": "unpublished_required",
+        "simultaneous": "allowed_notify",
+        "window": "monthly capped; no free December window",
+        "max_poems": 1,
+        "preferred_pages": [
+          1,
+          1
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000006-flash-free",
+      "publication_id": "PUB-000006",
+      "forms": [
+        "flash"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://okaydonkeymag.com/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000006-flash-free-fee",
+        "E-ROUTE-PUB-000006-flash-free-payment",
+        "E-ROUTE-PUB-000006-flash-free-prior_publication",
+        "E-ROUTE-PUB-000006-flash-free-simultaneous",
+        "E-ROUTE-PUB-000006-flash-free-window",
+        "E-ROUTE-PUB-000006-flash-free-max_words"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "payment": {
+          "amount": 25,
+          "currency": "USD",
+          "unit": "piece"
+        },
+        "prior_publication": "unpublished_required",
+        "simultaneous": "allowed_notify",
+        "window": "monthly capped; no free December window",
+        "max_words": 1200
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000007-general",
+      "publication_id": "PUB-000007",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.poetlore.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000007-general-payment",
+        "E-ROUTE-PUB-000007-general-window",
+        "E-ROUTE-PUB-000007-general-rights"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 50,
+          "currency": "USD",
+          "unit": "poem"
+        },
+        "window": "Apr 1–May 30; Oct 1–Nov 30 annually",
+        "rights": "First serial rights; remaining rights revert on publication"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000007-translation",
+      "publication_id": "PUB-000007",
+      "forms": [
+        "translation"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.poetlore.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000007-translation-window"
+      ],
+      "rules": {
+        "window": "Year-round except December and July"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000003-poetry",
+      "publication_id": "PUB-000003",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.foglifterjournal.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000003-poetry-eligibility",
+        "E-ROUTE-PUB-000003-poetry-prior_publication",
+        "E-ROUTE-PUB-000003-poetry-window",
+        "E-ROUTE-PUB-000003-poetry-simultaneous",
+        "E-ROUTE-PUB-000003-poetry-channel",
+        "E-ROUTE-PUB-000003-poetry-min_poems",
+        "E-ROUTE-PUB-000003-poetry-max_poems",
+        "E-ROUTE-PUB-000003-poetry-max_pages"
+      ],
+      "rules": {
+        "eligibility": "Queer and trans writers; author self-confirmation only",
+        "prior_publication": "unpublished_required",
+        "window": "Feb 1–Apr 1; Aug 1–Oct 1",
+        "simultaneous": "allowed_notify",
+        "channel": "submission_portal",
+        "min_poems": 3,
+        "max_poems": 5,
+        "max_pages": 5
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000003-prose",
+      "publication_id": "PUB-000003",
+      "forms": [
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.foglifterjournal.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000003-prose-eligibility",
+        "E-ROUTE-PUB-000003-prose-prior_publication",
+        "E-ROUTE-PUB-000003-prose-window",
+        "E-ROUTE-PUB-000003-prose-simultaneous",
+        "E-ROUTE-PUB-000003-prose-channel",
+        "E-ROUTE-PUB-000003-prose-max_words"
+      ],
+      "rules": {
+        "eligibility": "Queer and trans writers; author self-confirmation only",
+        "prior_publication": "unpublished_required",
+        "window": "Feb 1–Apr 1; Aug 1–Oct 1",
+        "simultaneous": "allowed_notify",
+        "channel": "submission_portal",
+        "max_words": 7500
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000003-hybrid",
+      "publication_id": "PUB-000003",
+      "forms": [
+        "hybrid",
+        "drama"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.foglifterjournal.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000003-hybrid-eligibility",
+        "E-ROUTE-PUB-000003-hybrid-prior_publication",
+        "E-ROUTE-PUB-000003-hybrid-window",
+        "E-ROUTE-PUB-000003-hybrid-simultaneous",
+        "E-ROUTE-PUB-000003-hybrid-channel",
+        "E-ROUTE-PUB-000003-hybrid-max_pages"
+      ],
+      "rules": {
+        "eligibility": "Queer and trans writers; author self-confirmation only",
+        "prior_publication": "unpublished_required",
+        "window": "Feb 1–Apr 1; Aug 1–Oct 1",
+        "simultaneous": "allowed_notify",
+        "channel": "submission_portal",
+        "max_pages": 20
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000011-poetry",
+      "publication_id": "PUB-000011",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://poetrylondon.co.uk/submissions/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000011-poetry-payment",
+        "E-ROUTE-PUB-000011-poetry-prior_publication",
+        "E-ROUTE-PUB-000011-poetry-simultaneous",
+        "E-ROUTE-PUB-000011-poetry-channel",
+        "E-ROUTE-PUB-000011-poetry-postal_max_poems"
+      ],
+      "rules": {
+        "payment": {
+          "amount": 35,
+          "currency": "GBP",
+          "unit": "poem"
+        },
+        "prior_publication": "unpublished_except_editor_approval",
+        "simultaneous": "allowed_online_only",
+        "channel": "portal_or_post",
+        "postal_max_poems": 6
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000063-myths-2026",
+      "publication_id": "PUB-000063",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "contest",
+      "guidelines_url": "https://www.frontierpoetry.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000063-myths-2026-theme",
+        "E-ROUTE-PUB-000063-myths-2026-prize"
+      ],
+      "rules": {
+        "theme": "myths and fables",
+        "prize": {
+          "first": 3000,
+          "second": 300,
+          "third": 200,
+          "currency": "USD"
+        }
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    }
+  ],
+  "calls": [
+    {
+      "id": "CALL-ROUTE-PUB-000065-climate-2026-09-20",
+      "route_id": "ROUTE-PUB-000065-climate",
+      "title": "The Weather Has Changed",
+      "closes_on": "2026-09-20",
+      "timezone": null,
+      "status": "expired_by_date",
+      "evidence_ids": [
+        "E-CALL-ROUTE-PUB-000065-climate-2026-09-20-deadline"
+      ]
+    },
+    {
+      "id": "CALL-ROUTE-PUB-000063-myths-2026-2026-09-13",
+      "route_id": "ROUTE-PUB-000063-myths-2026",
+      "title": "2026 Myths & Fables Prize",
+      "closes_on": "2026-09-13",
+      "timezone": null,
+      "status": "expired_by_date",
+      "evidence_ids": [
+        "E-CALL-ROUTE-PUB-000063-myths-2026-2026-09-13-deadline"
+      ]
+    }
+  ],
   "evidence": [
     {
       "id": "LEG-PUB-000001-region",
@@ -18177,6 +19450,2726 @@
       "valid_until": null,
       "load_bearing": false,
       "notes": "Migrated from v1; field-level support not re-established."
+    },
+    {
+      "id": "E-PROFILE-PUB-000203-editorial_profile",
+      "entity_id": "PROFILE-PUB-000203",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "hybrid"
+        ],
+        "focus": "Concise free verse and hybrid poems; lasting resonance.",
+        "tags": [
+          "existence",
+          "reflective",
+          "free_verse"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info, lines 19–22, 64–79",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-fee",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-max_poems",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-max_pages",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "max_pages",
+      "value": 7,
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-prior_publication",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "prior_publication",
+      "value": "self_sharing_allowed_not_curated",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-ai_policy",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "ai_policy",
+      "value": "light_assistance_disclose_no_generated",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-simultaneous",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "simultaneous",
+      "value": "discouraged_not_prohibited",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-rights",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "rights",
+      "value": "Revert on publication; archival and some reprint rights reserved",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-window",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-channel",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000203-regular-payment",
+      "entity_id": "ROUTE-PUB-000203-regular",
+      "field": "payment",
+      "value": null,
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "locator": "Regular Submissions; More info; Rights, lines 9–28, 64–83, 106–107",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000204-editorial_profile",
+      "entity_id": "PROFILE-PUB-000204",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "flash",
+          "fiction",
+          "creative_nonfiction"
+        ],
+        "focus": "Flash and micro prose, including historical fiction.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; category links, lines 4–10, 19–32",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-max_words",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "max_words",
+      "value": 1000,
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-max_pieces",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "max_pieces",
+      "value": 1,
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-prior_publication",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "prior_publication",
+      "value": "personal_blog_or_defunct_magazine_exception",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-ai_policy",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "ai_policy",
+      "value": "no_generated",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-simultaneous",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-rights",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "rights",
+      "value": "Non-exclusive online publication; copyright retained",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-channel",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000204-flash-window",
+      "entity_id": "ROUTE-PUB-000204-flash",
+      "field": "window",
+      "value": "reported_closed_at_cached_snapshot",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "locator": "What & How to Submit; Copyright, lines 12–32, 40–42",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000043-editorial_profile",
+      "entity_id": "PROFILE-PUB-000043",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "translation"
+        ],
+        "focus": "Poetry and selected literary texts from new and established authors/translators.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PUB-000043-issn",
+      "entity_id": "PUB-000043",
+      "field": "issn",
+      "value": "0460-0762",
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Footer, line 377",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000043-poetry-preferred_pages",
+      "entity_id": "ROUTE-PUB-000043-poetry",
+      "field": "preferred_pages",
+      "value": [
+        3,
+        8
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000043-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000043-poetry",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000043-poetry-channel",
+      "entity_id": "ROUTE-PUB-000043-poetry",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000043-poetry-formats",
+      "entity_id": "ROUTE-PUB-000043-poetry",
+      "field": "formats",
+      "value": [
+        "doc",
+        "docx",
+        "pdf"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000043-poetry-window",
+      "entity_id": "ROUTE-PUB-000043-poetry",
+      "field": "window",
+      "value": null,
+      "source_ids": [
+        "SRC-PILOT-PUB-000043"
+      ],
+      "locator": "Medverka, lines 351–354",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000012-editorial_profile",
+      "entity_id": "PROFILE-PUB-000012",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "essay",
+          "criticism",
+          "poetry",
+          "fiction"
+        ],
+        "focus": "Original interventions in culture and politics; class-sensitive analysis; avoids predictable polemics and academic assignments.",
+        "tags": [
+          "power",
+          "argumentative",
+          "satirical"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "Submit: We want / We don't want, lines 103–111",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-essay-payment",
+      "entity_id": "ROUTE-PUB-000012-essay",
+      "field": "payment",
+      "value": {
+        "amount": 2000,
+        "currency": "USD",
+        "unit": "essay"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Pitch us at, lines 108–122",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-essay-pitch_paragraphs",
+      "entity_id": "ROUTE-PUB-000012-essay",
+      "field": "pitch_paragraphs",
+      "value": [
+        2,
+        4
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Pitch us at, lines 108–122",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-essay-ai_policy",
+      "entity_id": "ROUTE-PUB-000012-essay",
+      "field": "ai_policy",
+      "value": "no_ai_written",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Pitch us at, lines 108–122",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-essay-channel",
+      "entity_id": "ROUTE-PUB-000012-essay",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Pitch us at, lines 108–122",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-essay-max_pieces",
+      "entity_id": "ROUTE-PUB-000012-essay",
+      "field": "max_pieces",
+      "value": 1,
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Pitch us at, lines 108–122",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-poetry-payment",
+      "entity_id": "ROUTE-PUB-000012-poetry",
+      "field": "payment",
+      "value": {
+        "amount": 150,
+        "currency": "USD",
+        "unit": "poem"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Send poetry to, lines 108–131",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000012-poetry",
+      "field": "max_poems",
+      "value": 6,
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Send poetry to, lines 108–131",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-poetry-ai_policy",
+      "entity_id": "ROUTE-PUB-000012-poetry",
+      "field": "ai_policy",
+      "value": "no_ai_written",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Send poetry to, lines 108–131",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-poetry-channel",
+      "entity_id": "ROUTE-PUB-000012-poetry",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Send poetry to, lines 108–131",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-poetry-formats",
+      "entity_id": "ROUTE-PUB-000012-poetry",
+      "field": "formats",
+      "value": [
+        "doc",
+        "docx",
+        "pdf"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Send poetry to, lines 108–131",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-fiction-payment",
+      "entity_id": "ROUTE-PUB-000012-fiction",
+      "field": "payment",
+      "value": {
+        "min": 500,
+        "max": 1000,
+        "currency": "USD",
+        "unit": "story"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Submit fiction to, lines 108–126",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-fiction-ai_policy",
+      "entity_id": "ROUTE-PUB-000012-fiction",
+      "field": "ai_policy",
+      "value": "no_ai_written",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Submit fiction to, lines 108–126",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-fiction-channel",
+      "entity_id": "ROUTE-PUB-000012-fiction",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Submit fiction to, lines 108–126",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-mentions-payment",
+      "entity_id": "ROUTE-PUB-000012-mentions",
+      "field": "payment",
+      "value": {
+        "amount": 25,
+        "currency": "USD",
+        "unit": "mention"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Propose Mentions, lines 118–135",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-mentions-channel",
+      "entity_id": "ROUTE-PUB-000012-mentions",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Propose Mentions, lines 118–135",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000012-mentions-review_sentences",
+      "entity_id": "ROUTE-PUB-000012-mentions",
+      "field": "review_sentences",
+      "value": [
+        1,
+        4
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000012"
+      ],
+      "locator": "We pay / Propose Mentions, lines 118–135",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000057-editorial_profile",
+      "entity_id": "PROFILE-PUB-000057",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "translation",
+          "criticism"
+        ],
+        "focus": "Unsolicited poetry and translations; poems of any length.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 6–15, 24–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-fee",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-payment",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "payment",
+      "value": {
+        "amount": 200,
+        "currency": "USD",
+        "unit": "print_contribution"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-max_poems",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "max_poems",
+      "value": 4,
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-prior_publication",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "prior_publication",
+      "value": "self_sharing_allowed_not_curated",
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-ai_policy",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "ai_policy",
+      "value": "assistance_disclose_no_generated",
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-simultaneous",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "simultaneous",
+      "value": "encouraged",
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-window",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000057-general-channel",
+      "entity_id": "ROUTE-PUB-000057-general",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000057"
+      ],
+      "locator": "Overview / General Poems, lines 8–15, 28–31",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 4 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000010-editorial_profile",
+      "entity_id": "PROFILE-PUB-000010",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "fiction",
+          "essay"
+        ],
+        "focus": "Literary fiction, essay and poetry; see category-specific guidelines.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000010"
+      ],
+      "locator": "Navigation / Submissions, lines 21, 27–38",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-completed-channel",
+      "entity_id": "ROUTE-PUB-000010-completed",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000010"
+      ],
+      "locator": "Submissions, line 38",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-completed-pitch_accepted",
+      "entity_id": "ROUTE-PUB-000010-completed",
+      "field": "pitch_accepted",
+      "value": false,
+      "source_ids": [
+        "SRC-PILOT-PUB-000010"
+      ],
+      "locator": "Submissions, line 38",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000050-editorial_profile",
+      "entity_id": "PROFILE-PUB-000050",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "essay",
+          "criticism",
+          "journalism"
+        ],
+        "focus": "Public-interest ideas, democracy, inequality and careful accessible argument.",
+        "tags": [
+          "power",
+          "argumentative",
+          "conflict"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000050"
+      ],
+      "locator": "Submissions, lines 61–69",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000050-essay-typical_words",
+      "entity_id": "ROUTE-PUB-000050-essay",
+      "field": "typical_words",
+      "value": [
+        2500,
+        5000
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000050"
+      ],
+      "locator": "Submissions, lines 63–69",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000050-essay-payment",
+      "entity_id": "ROUTE-PUB-000050-essay",
+      "field": "payment",
+      "value": {
+        "min": 300,
+        "max": 500,
+        "currency": "USD",
+        "unit": "web_piece",
+        "condition": "Writers primarily earning from writing; other writers modest honorarium"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000050"
+      ],
+      "locator": "Submissions, lines 63–69",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000050-essay-channel",
+      "entity_id": "ROUTE-PUB-000050-essay",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000050"
+      ],
+      "locator": "Submissions, lines 63–69",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000050-essay-excluded",
+      "entity_id": "ROUTE-PUB-000050-essay",
+      "field": "excluded",
+      "value": [
+        "opinion",
+        "personal_essay_unsolicited",
+        "poetry",
+        "fiction"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000050"
+      ],
+      "locator": "Submissions, lines 63–69",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000058-editorial_profile",
+      "entity_id": "PROFILE-PUB-000058",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "essay",
+          "criticism"
+        ],
+        "focus": "International poems and proposals for articles or interviews in Irish or English.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Introduction, lines 4–6",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-poetry-languages",
+      "entity_id": "ROUTE-PUB-000058-poetry",
+      "field": "languages",
+      "value": [
+        "ga",
+        "en"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Guidelines / FAQ, lines 16–38, 57–59",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-poetry-fee",
+      "entity_id": "ROUTE-PUB-000058-poetry",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": null
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Guidelines / FAQ, lines 16–38, 57–59",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000058-poetry",
+      "field": "max_poems",
+      "value": 4,
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Guidelines / FAQ, lines 16–38, 57–59",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-poetry-channel",
+      "entity_id": "ROUTE-PUB-000058-poetry",
+      "field": "channel",
+      "value": "portal_or_post",
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Guidelines / FAQ, lines 16–38, 57–59",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-poetry-window",
+      "entity_id": "ROUTE-PUB-000058-poetry",
+      "field": "window",
+      "value": "periodic; issue 149 closed in retrieved snapshot",
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Guidelines / FAQ, lines 16–38, 57–59",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000058-article-languages",
+      "entity_id": "ROUTE-PUB-000058-article",
+      "field": "languages",
+      "value": [
+        "ga",
+        "en"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000058"
+      ],
+      "locator": "Introduction, line 6",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000065-editorial_profile",
+      "entity_id": "PROFILE-PUB-000065",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "translation",
+          "poetry",
+          "fiction",
+          "essay",
+          "criticism"
+        ],
+        "focus": "International translated literature; special features permit original English in some categories.",
+        "tags": [
+          "language"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Special Features, lines 13–28",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-climate-languages",
+      "entity_id": "ROUTE-PUB-000065-climate",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "The Weather Has Changed, lines 15–19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-climate-channel",
+      "entity_id": "ROUTE-PUB-000065-climate",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "The Weather Has Changed, lines 15–19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-climate-theme",
+      "entity_id": "ROUTE-PUB-000065-climate",
+      "field": "theme",
+      "value": "climate crisis",
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "The Weather Has Changed, lines 15–19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-climate-translation_accepted",
+      "entity_id": "ROUTE-PUB-000065-climate",
+      "field": "translation_accepted",
+      "value": true,
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "The Weather Has Changed, lines 15–19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-CALL-ROUTE-PUB-000065-climate-2026-09-20-deadline",
+      "entity_id": "CALL-ROUTE-PUB-000065-climate-2026-09-20",
+      "field": "deadline",
+      "value": "2026-09-20",
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Special Feature, line 19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-outsider-languages",
+      "entity_id": "ROUTE-PUB-000065-outsider",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Other Special Feature, lines 20–22",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-outsider-window",
+      "entity_id": "ROUTE-PUB-000065-outsider",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Other Special Feature, lines 20–22",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-outsider-theme",
+      "entity_id": "ROUTE-PUB-000065-outsider",
+      "field": "theme",
+      "value": "migration, refugee and outsider experiences",
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Other Special Feature, lines 20–22",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-outsider-translation_accepted",
+      "entity_id": "ROUTE-PUB-000065-outsider",
+      "field": "translation_accepted",
+      "value": true,
+      "source_ids": [
+        "SRC-PILOT-PUB-000065"
+      ],
+      "locator": "Other Special Feature, lines 20–22",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000066-editorial_profile",
+      "entity_id": "PROFILE-PUB-000066",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "fiction",
+          "essay",
+          "criticism"
+        ],
+        "focus": "Caribbean and diaspora literary culture; not reference-heavy academic articles.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General Submission Guidelines, lines 13–26",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-payment",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "payment",
+      "value": {
+        "amount": 0,
+        "currency": null,
+        "unit": "contribution"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "prior_publication",
+      "value": "unpublished_unless_agreed",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-rights",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "rights",
+      "value": "First 90 days retained; revert and archived",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-window",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-channel",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "channel",
+      "value": "online",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000066-poetry",
+      "field": "max_poems",
+      "value": 6,
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-payment",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "payment",
+      "value": {
+        "amount": 0,
+        "currency": null,
+        "unit": "contribution"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-prior_publication",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "prior_publication",
+      "value": "unpublished_unless_agreed",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-rights",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "rights",
+      "value": "First 90 days retained; revert and archived",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-simultaneous",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-window",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-channel",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "channel",
+      "value": "online",
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000066-prose-max_words",
+      "entity_id": "ROUTE-PUB-000066-prose",
+      "field": "max_words",
+      "value": 5000,
+      "source_ids": [
+        "SRC-PILOT-PUB-000066"
+      ],
+      "locator": "General / Poetry, Fiction, Essays, lines 13–26, 36",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 8 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000001-editorial_profile",
+      "entity_id": "PROFILE-PUB-000001",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "speculative_fiction",
+          "creative_nonfiction"
+        ],
+        "focus": "Speculative literature, wonder and climate-related experiences.",
+        "tags": [
+          "nature"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Submissions schedule / Fiction Guidelines, lines 17–44, 55–57",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-poetry-ai_policy",
+      "entity_id": "ROUTE-PUB-000001-poetry",
+      "field": "ai_policy",
+      "value": "no_generated_in_part_or_whole",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-poetry-window",
+      "entity_id": "ROUTE-PUB-000001-poetry",
+      "field": "window",
+      "value": "general Feb/May/Aug/Nov; restricted Jan/Apr/Jul/Oct; closed Mar/Jun/Sep/Dec",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-poetry-channel",
+      "entity_id": "ROUTE-PUB-000001-poetry",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000001-poetry",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-fiction-ai_policy",
+      "entity_id": "ROUTE-PUB-000001-fiction",
+      "field": "ai_policy",
+      "value": "no_generated_in_part_or_whole",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-fiction-window",
+      "entity_id": "ROUTE-PUB-000001-fiction",
+      "field": "window",
+      "value": "general Feb/May/Aug/Nov; restricted Jan/Apr/Jul/Oct; closed Mar/Jun/Sep/Dec",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-fiction-channel",
+      "entity_id": "ROUTE-PUB-000001-fiction",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000001-fiction-max_pieces",
+      "entity_id": "ROUTE-PUB-000001-fiction",
+      "field": "max_pieces",
+      "value": 1,
+      "source_ids": [
+        "SRC-PILOT-PUB-000001"
+      ],
+      "locator": "Schedule and Acolyte, lines 17–44, 51–52",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000013-editorial_profile",
+      "entity_id": "PROFILE-PUB-000013",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry"
+        ],
+        "focus": "Online featured poetry from new and established writers.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–26",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-fee",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-payment",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "payment",
+      "value": {
+        "amount": 50,
+        "max_total": 150,
+        "currency": "USD",
+        "unit": "poem"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-languages",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-max_poems",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-max_pages",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "max_pages",
+      "value": 10,
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-prior_publication",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-ai_policy",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "ai_policy",
+      "value": "no_ai_tools",
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-simultaneous",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-window",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "window",
+      "value": "rolling",
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000013-featured-channel",
+      "entity_id": "ROUTE-PUB-000013-featured",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000013"
+      ],
+      "locator": "Featured Poetry, lines 20–45",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000006-editorial_profile",
+      "entity_id": "PROFILE-PUB-000006",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "flash"
+        ],
+        "focus": "Weird, funny, sad, surreal, experimental and genre-bending literary forms.",
+        "tags": [
+          "experimental",
+          "surreal",
+          "absurd"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine, lines 9–17",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-fee",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-payment",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "payment",
+      "value": {
+        "amount": 25,
+        "currency": "USD",
+        "unit": "piece"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-prior_publication",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-simultaneous",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-window",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "window",
+      "value": "monthly capped; no free December window",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-max_poems",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "max_poems",
+      "value": 1,
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-poetry-free-preferred_pages",
+      "entity_id": "ROUTE-PUB-000006-poetry-free",
+      "field": "preferred_pages",
+      "value": [
+        1,
+        1
+      ],
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Poetry / General, lines 14–25, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-fee",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-payment",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "payment",
+      "value": {
+        "amount": 25,
+        "currency": "USD",
+        "unit": "piece"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-prior_publication",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-simultaneous",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-window",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "window",
+      "value": "monthly capped; no free December window",
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000006-flash-free-max_words",
+      "entity_id": "ROUTE-PUB-000006-flash-free",
+      "field": "max_words",
+      "value": 1200,
+      "source_ids": [
+        "SRC-PILOT-PUB-000006"
+      ],
+      "locator": "The Magazine / Fiction / General, lines 14–17, 26–31, 35–43",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000007-editorial_profile",
+      "entity_id": "PROFILE-PUB-000007",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "translation"
+        ],
+        "focus": "Contemporary poetry by both emerging and established authors.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000007"
+      ],
+      "locator": "Mission, lines 4–10",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000007-general-payment",
+      "entity_id": "ROUTE-PUB-000007-general",
+      "field": "payment",
+      "value": {
+        "amount": 50,
+        "currency": "USD",
+        "unit": "poem"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000007"
+      ],
+      "locator": "General Submissions / Rights, lines 13–18, 33–35",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000007-general-window",
+      "entity_id": "ROUTE-PUB-000007-general",
+      "field": "window",
+      "value": "Apr 1–May 30; Oct 1–Nov 30 annually",
+      "source_ids": [
+        "SRC-PILOT-PUB-000007"
+      ],
+      "locator": "General Submissions / Rights, lines 13–18, 33–35",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000007-general-rights",
+      "entity_id": "ROUTE-PUB-000007-general",
+      "field": "rights",
+      "value": "First serial rights; remaining rights revert on publication",
+      "source_ids": [
+        "SRC-PILOT-PUB-000007"
+      ],
+      "locator": "General Submissions / Rights, lines 13–18, 33–35",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000007-translation-window",
+      "entity_id": "ROUTE-PUB-000007-translation",
+      "field": "window",
+      "value": "Year-round except December and July",
+      "source_ids": [
+        "SRC-PILOT-PUB-000007"
+      ],
+      "locator": "General Submissions and Translations, line 18",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000003-editorial_profile",
+      "entity_id": "PROFILE-PUB-000003",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "fiction",
+          "creative_nonfiction",
+          "hybrid",
+          "drama"
+        ],
+        "focus": "Queer and trans writing; cross-genre and intersectional literary art.",
+        "tags": [
+          "experimental"
+        ]
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Editorial Statement / Submission Guidelines, lines 7–19",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-eligibility",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "eligibility",
+      "value": "Queer and trans writers; author self-confirmation only",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-window",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "window",
+      "value": "Feb 1–Apr 1; Aug 1–Oct 1",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-channel",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-min_poems",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "min_poems",
+      "value": 3,
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-poetry-max_pages",
+      "entity_id": "ROUTE-PUB-000003-poetry",
+      "field": "max_pages",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-eligibility",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "eligibility",
+      "value": "Queer and trans writers; author self-confirmation only",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-prior_publication",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-window",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "window",
+      "value": "Feb 1–Apr 1; Aug 1–Oct 1",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-simultaneous",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-channel",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-prose-max_words",
+      "entity_id": "ROUTE-PUB-000003-prose",
+      "field": "max_words",
+      "value": 7500,
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-eligibility",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "eligibility",
+      "value": "Queer and trans writers; author self-confirmation only",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-prior_publication",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-window",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "window",
+      "value": "Feb 1–Apr 1; Aug 1–Oct 1",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-simultaneous",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-channel",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000003-hybrid-max_pages",
+      "entity_id": "ROUTE-PUB-000003-hybrid",
+      "field": "max_pages",
+      "value": 20,
+      "source_ids": [
+        "SRC-PILOT-PUB-000003"
+      ],
+      "locator": "Submission Guidelines, lines 13–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000011-editorial_profile",
+      "entity_id": "PROFILE-PUB-000011",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry",
+          "translation",
+          "criticism"
+        ],
+        "focus": "International contemporary poetry, including translation.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Submissions, lines 8–11, 23–29",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000011-poetry-payment",
+      "entity_id": "ROUTE-PUB-000011-poetry",
+      "field": "payment",
+      "value": {
+        "amount": 35,
+        "currency": "GBP",
+        "unit": "poem"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Costs & Fees / Submitting poems / Terms, lines 18–55",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000011-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000011-poetry",
+      "field": "prior_publication",
+      "value": "unpublished_except_editor_approval",
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Costs & Fees / Submitting poems / Terms, lines 18–55",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000011-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000011-poetry",
+      "field": "simultaneous",
+      "value": "allowed_online_only",
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Costs & Fees / Submitting poems / Terms, lines 18–55",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000011-poetry-channel",
+      "entity_id": "ROUTE-PUB-000011-poetry",
+      "field": "channel",
+      "value": "portal_or_post",
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Costs & Fees / Submitting poems / Terms, lines 18–55",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000011-poetry-postal_max_poems",
+      "entity_id": "ROUTE-PUB-000011-poetry",
+      "field": "postal_max_poems",
+      "value": 6,
+      "source_ids": [
+        "SRC-PILOT-PUB-000011"
+      ],
+      "locator": "Costs & Fees / Submitting poems / Terms, lines 18–55",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-PROFILE-PUB-000063-editorial_profile",
+      "entity_id": "PROFILE-PUB-000063",
+      "field": "editorial_profile",
+      "value": {
+        "forms": [
+          "poetry"
+        ],
+        "focus": "Poetry; specific competition encourages innovative myth and fable work.",
+        "tags": []
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "2026 Myths & Fables Prize, lines 28–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-myths-2026-theme",
+      "entity_id": "ROUTE-PUB-000063-myths-2026",
+      "field": "theme",
+      "value": "myths and fables",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "2026 Myths & Fables Prize, lines 28–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-myths-2026-prize",
+      "entity_id": "ROUTE-PUB-000063-myths-2026",
+      "field": "prize",
+      "value": {
+        "first": 3000,
+        "second": 300,
+        "third": 200,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "2026 Myths & Fables Prize, lines 28–40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
+    },
+    {
+      "id": "E-CALL-ROUTE-PUB-000063-myths-2026-2026-09-13-deadline",
+      "entity_id": "CALL-ROUTE-PUB-000063-myths-2026-2026-09-13",
+      "field": "deadline",
+      "value": "2026-09-13",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "Prize dates, line 40",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Official page observed via cached retrieval; source cache 3 months. Recheck applicable live rule before clearance."
     }
   ],
   "samples": [],
