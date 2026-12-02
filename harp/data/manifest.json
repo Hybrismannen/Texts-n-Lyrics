@@ -25,13 +25,17 @@
     "route_count": 28,
     "call_count": 2,
     "sample_count": 0,
-    "reference_records": 347,
+    "reference_records": 348,
     "broken_source_links": 0,
     "missing_original_paths": 0,
     "missing_readable_paths": 0,
     "missing_work_home_paths": 0,
     "refa_cleared": 0,
-    "context_checked_cached": 42
+    "context_checked_cached": 42,
+    "direct_text_file_retrievals": 2,
+    "direct_texts_equal_after_newline_trim": 2,
+    "intertextual_mention_candidates": 55,
+    "explicit_reference_pattern_candidates": 0
   },
   "source_inputs": [
     {

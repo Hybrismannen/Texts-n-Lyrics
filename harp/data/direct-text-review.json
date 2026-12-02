@@ -1,0 +1,60 @@
+[
+  {
+    "source_reference": "REF-TEXT-0001",
+    "original": "originals/chat-poetry/Höströst - Höstrusk.txt",
+    "path": "originals/chat-poetry/Höströst - Höstrusk.txt",
+    "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt",
+    "scope": "original_text_file",
+    "text_retrieved": true,
+    "normalized_newline_trim_comparison_to_atlas": "equal",
+    "anchor_checks": [
+      {
+        "anchor_index": 1,
+        "line_hits": [
+          {
+            "start_line": 14,
+            "end_line": 14
+          }
+        ],
+        "match": true
+      },
+      {
+        "anchor_index": 2,
+        "line_hits": [
+          {
+            "start_line": 22,
+            "end_line": 22
+          }
+        ],
+        "match": true
+      }
+    ],
+    "itr2": "direct_text_retrieval_and_machine_comparison",
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_reference": "REF-READABLE-0084",
+    "original": "originals/poetry/A mans life is woeful.rtf",
+    "path": "readable/poetry/A mans life is woeful.rtf.txt",
+    "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt",
+    "scope": "readable_derivative",
+    "text_retrieved": true,
+    "normalized_newline_trim_comparison_to_atlas": "equal",
+    "anchor_checks": [
+      {
+        "anchor_index": 1,
+        "line_hits": [
+          {
+            "start_line": 4,
+            "end_line": 4
+          }
+        ],
+        "match": true
+      }
+    ],
+    "itr2": "direct_text_retrieval_and_machine_comparison",
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  }
+]

@@ -1,9 +1,10 @@
 # References
 
-Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identify retrieval during this run, not original publication dates. Cached excerpts are limited-scope sources. Original files and unread third-party links are candidate bibliography, not validated references. Exact local authority attachment URLs remain unresolved. Bibliographic metadata is provisional; no date rather than invented year.
+Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identify retrieval during this run, not original publication dates. Cached excerpts are limited-scope sources. Original files and unread third-party links are candidate bibliography, not validated references. Exact local authority attachment URLs remain unresolved. Bibliographic metadata is provisional; no date rather than invented year. Title-first is used where individual or corporate authorship is unestablished. Distinguish source ID from final citation clearance.
 
 ## References — inspected, limited-scope sources
 
+- **REF-READABLE-0084** — *A mans life is woeful [readable derivative]* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt (Accessed: 2 December 2026). [full_readable_file_retrieved] Full readable derivative retrieved in audit; original binary file not compared.
 - **REF-EXT-SRC-PILOT-PUB-000065** — Asymptote (no date) *Submit*. Available at: https://www.asymptotejournal.com/submit/ (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-EXT-SRC-PILOT-PUB-000050** — Boston Review (no date) *Submissions*. Available at: https://www.bostonreview.net/about/submissions/ (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-EXT-SRC-PILOT-PUB-000204** — Ellipsis Zine (no date) *Submit*. Available at: https://www.ellipsis-zine.com/submit (Accessed: 2 December 2026). [cached_sections_read]
@@ -12,6 +13,7 @@ Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identif
 - **REF-EXT-SRC-PILOT-PUB-000010** — Guernica (no date) *Submissions*. Available at: https://www.guernicamag.com/about/submissions/ (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-GUIDE-HARVARD** — Harvard College Writing Program (no date) *Evaluating Sources*. Available at: https://usingsources.fas.harvard.edu/evaluating-sources-0 (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-EXT-SRC-PILOT-PUB-000001** — Haven Speculative (no date) *Submit*. Available at: https://havenspec.com/submit/ (Accessed: 2 December 2026). [cached_sections_read]
+- **REF-TEXT-0001** — *Höströst - Höstrusk* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt (Accessed: 2 December 2026). [original_text_file_retrieved] Full original text file retrieved in audit; independent attribution, creation date and rights remain unverified.
 - **REF-EXT-SRC-PILOT-PUB-000043** — Lyrikvännen (no date) *Medverka*. Available at: https://www.lyrikvannen.se/medverka (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-EXT-SRC-PILOT-PUB-000066** — Moko (no date) *Submit*. Available at: https://mokomagazine.org/submit/ (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-EXT-SRC-PILOT-PUB-000006** — Okay Donkey (no date) *Submissions*. Available at: https://okaydonkeymag.com/submissions/ (Accessed: 2 December 2026). [cached_sections_read]
@@ -27,6 +29,7 @@ Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identif
 - **REF-INDEX** — Texts-n-Lyrics (no date) *Unique text source index*. Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/analytics/unique_text_index.json (Accessed: 2 December 2026). [repository_dataset_read]
 - **REF-EDITORIAL** — Texts-n-Lyrics (no date) *Editorial validation register*. Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/catalog/editorial_validation.json (Accessed: 2 December 2026). [repository_dataset_read]
 - **REF-PUB-REGISTRY** — Texts-n-Lyrics (no date) *Publication Library canonical registry*. Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/publication-library/registry/registry.json (Accessed: 2 December 2026). [repository_dataset_read]
+- **REF-CORPUS-TAGS** — Texts-n-Lyrics (no date) *Document tags (lexical indicators)*. Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/analytics/document_tags.csv (Accessed: 2 December 2026). [repository_dataset_read] Existing figure tags are discovery signals; not verified external references.
 - **REF-EXT-SRC-PILOT-PUB-000012** — The Drift (no date) *About*. Available at: https://www.thedriftmag.com/about/ (Accessed: 2 December 2026). [cached_sections_read]
 - **REF-PIUS-WB** — *The Writer and the Beast – A Pius Editorial Protocol, version 2.0* (no date) (Accessed: 2 December 2026). Layer Zero 0A; Layer Three; REF–1–4. [local_attachment_read] Exact project DOCX inspected. Public URL not established.
 - **REF-GUIDE-SHEFFIELD** — University of Sheffield (no date) *Harvard referencing*. Available at: https://librarydevelopment.group.shef.ac.uk/referencing/harvard.html (Accessed: 2 December 2026). [cached_sections_read]
@@ -34,7 +37,6 @@ Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identif
 ## Candidate bibliography — not cleared for external citation
 
 - **REF-TEXT-0084** — *A mans life is woeful* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/poetry/A%20mans%20life%20is%20woeful.rtf [original_file_inventory_pointer] Path and Git blob confirmed in source snapshot; original bytes not retrieved in this audit.
-- **REF-READABLE-0084** — *A mans life is woeful [readable derivative]* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt [readable_file_inventory_pointer]
 - **REF-EXT-P018** — *Aeon* (no date). Available at: https://aeon.co/pitch [registered_not_reread]
 - **REF-EXT-P039** — *African Writer Magazine* (no date). Available at: https://www.africanwriter.com/submissions/ [registered_not_reread]
 - **REF-EXT-P022** — *AGNI* (no date). Available at: https://agnionline.bu.edu/submit/ [registered_not_reread]
@@ -164,7 +166,6 @@ Source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc. Accessed dates identif
 - **REF-READABLE-0035** — *Handbook for mercy [readable derivative]* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/lyrics/Handbook%20for%20mercy.rtf.txt [readable_file_inventory_pointer]
 - **REF-EXT-P001** — *Haven Speculative* (no date). Available at: https://havenspec.com/submit/ [registered_not_reread]
 - **REF-EXT-S22** — *Heavy Feather Review* (no date). Available at: https://heavyfeatherreview.org/calls/ [registered_not_reread]
-- **REF-TEXT-0001** — *Höströst - Höstrusk* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt [original_file_inventory_pointer] Path and Git blob confirmed in source snapshot; original bytes not retrieved in this audit.
 - **REF-TEXT-0036** — *I see lyrics seh anywhere* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/lyrics/I%20see%20lyrics%20seh%20anywhere.doc [original_file_inventory_pointer] Path and Git blob confirmed in source snapshot; original bytes not retrieved in this audit.
 - **REF-READABLE-0036** — *I see lyrics seh anywhere [readable derivative]* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/lyrics/I%20see%20lyrics%20seh%20anywhere.doc.txt [readable_file_inventory_pointer]
 - **REF-TEXT-0037** — *In the eyes of power* (no date). Available at: https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/lyrics/In%20the%20eyes%20of%20power.rtf [original_file_inventory_pointer] Path and Git blob confirmed in source snapshot; original bytes not retrieved in this audit.

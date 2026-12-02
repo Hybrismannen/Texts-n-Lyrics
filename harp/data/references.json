@@ -1431,13 +1431,13 @@
     "title": "Höströst - Höstrusk",
     "date": null,
     "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt",
-    "accessed_at": null,
-    "status": "original_file_inventory_pointer",
+    "accessed_at": "2026-12-02",
+    "status": "original_text_file_retrieved",
     "file_path": "originals/chat-poetry/Höströst - Höstrusk.txt",
     "blob_sha": "7643c5dc1cdb8548f15e167cfda14a64d6e2733c",
     "attribution": "linus-fast",
     "attribution_status": "not_independently_verified",
-    "note": "Path and Git blob confirmed in source snapshot; original bytes not retrieved in this audit."
+    "note": "Full original text file retrieved in audit; independent attribution, creation date and rights remain unverified."
   },
   {
     "id": "REF-TEXT-0002",
@@ -3519,11 +3519,12 @@
     "title": "A mans life is woeful [readable derivative]",
     "date": null,
     "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt",
-    "accessed_at": null,
-    "status": "readable_file_inventory_pointer",
+    "accessed_at": "2026-12-02",
+    "status": "full_readable_file_retrieved",
     "file_path": "readable/poetry/A mans life is woeful.rtf.txt",
     "blob_sha": "d7432881bee26f0399ea80474a51234e7f98fb10",
-    "derived_from": "REF-TEXT-0084"
+    "derived_from": "REF-TEXT-0084",
+    "note": "Full readable derivative retrieved in audit; original binary file not compared."
   },
   {
     "id": "REF-TEXT-0085",
@@ -4469,5 +4470,15 @@
     "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r!.txt",
     "accessed_at": null,
     "status": "editorial_only_pointer"
+  },
+  {
+    "id": "REF-CORPUS-TAGS",
+    "author": "Texts-n-Lyrics",
+    "title": "Document tags (lexical indicators)",
+    "date": null,
+    "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/analytics/document_tags.csv",
+    "accessed_at": "2026-12-02",
+    "status": "repository_dataset_read",
+    "note": "Existing figure tags are discovery signals; not verified external references."
   }
 ]

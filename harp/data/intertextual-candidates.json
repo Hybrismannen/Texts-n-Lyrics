@@ -1,0 +1,1383 @@
+[
+  {
+    "source_id": "source-002",
+    "original": "originals/dubplates/Critical Hi-Fi - TXT.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-003",
+    "original": "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 8,
+        "end_line": 8
+      },
+      {
+        "start_line": 63,
+        "end_line": 63
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-004",
+    "original": "originals/dubplates/Oversize selecta dubplate cut.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 82,
+        "end_line": 82
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-005",
+    "original": "originals/dubplates/Sir Maximus.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-007",
+    "original": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 9,
+        "end_line": 9
+      },
+      {
+        "start_line": 54,
+        "end_line": 54
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-011",
+    "original": "originals/lyrics/Aks mi bout lyrics.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 6,
+        "end_line": 6
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-012",
+    "original": "originals/lyrics/All good is digital.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-015",
+    "original": "originals/lyrics/Bad bwy.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 10,
+        "end_line": 10
+      },
+      {
+        "start_line": 18,
+        "end_line": 18
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-020",
+    "original": "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 52,
+        "end_line": 52
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-022",
+    "original": "originals/lyrics/Como Nation.rtf",
+    "term": "Jah Cure",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 37,
+        "end_line": 37
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-024",
+    "original": "originals/lyrics/Daddy Ferma - Endless story.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-025",
+    "original": "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 24,
+        "end_line": 24
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-026",
+    "original": "originals/lyrics/DnB Lyrics cuts each for .doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 62,
+        "end_line": 62
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-029",
+    "original": "originals/lyrics/Fast are my last name.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-031",
+    "original": "originals/lyrics/Ferma DJ - texter.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 302,
+        "end_line": 302
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-041",
+    "original": "originals/lyrics/Mr Dearhunter.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 54,
+        "end_line": 54
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-045",
+    "original": "originals/lyrics/Never never.rtf",
+    "term": "Klara",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 36,
+        "end_line": 36
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-048",
+    "original": "originals/lyrics/Ovasize selecta.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 75,
+        "end_line": 75
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-055",
+    "original": "originals/lyrics/Sound roam silence.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 6,
+        "end_line": 6
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-058",
+    "original": "originals/lyrics/Summer breeze.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 58,
+        "end_line": 58
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-059",
+    "original": "originals/lyrics/Sweet dreams.rtf",
+    "term": "Jah Cure",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-060",
+    "original": "originals/lyrics/The Hatter.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-060",
+    "original": "originals/lyrics/The Hatter.rtf",
+    "term": "The Hatter",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-061",
+    "original": "originals/lyrics/The shine is able, the loss is stable.rtf",
+    "term": "Santa",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 17,
+        "end_line": 17
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-062",
+    "original": "originals/lyrics/Three Citys.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 86,
+        "end_line": 86
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-065",
+    "original": "originals/lyrics/Two shoelace inna tangle.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 13,
+        "end_line": 13
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-068",
+    "original": "originals/lyrics/Wad is di meaning of lovin.doc",
+    "term": "Captain Kirk",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 55,
+        "end_line": 55
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-071",
+    "original": "originals/lyrics/Workmanlike.doc",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-075",
+    "original": "originals/misc/Do somthing.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 6,
+        "end_line": 6
+      },
+      {
+        "start_line": 47,
+        "end_line": 47
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-076",
+    "original": "originals/misc/Peter Pan-ta - Panta mera.rtf",
+    "term": "Peter Pan-ta",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 8,
+        "end_line": 8
+      },
+      {
+        "start_line": 12,
+        "end_line": 12
+      },
+      {
+        "start_line": 27,
+        "end_line": 27
+      },
+      {
+        "start_line": 33,
+        "end_line": 33
+      },
+      {
+        "start_line": 51,
+        "end_line": 51
+      },
+      {
+        "start_line": 75,
+        "end_line": 75
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-077",
+    "original": "originals/other/Blickar möts.txt",
+    "term": "Klara",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 1,
+        "end_line": 1
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-078",
+    "original": "originals/other/Parentalhood in the stars.txt",
+    "term": "Captain Picard",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [],
+    "term_status": "lexical_tag_not_exact_literal_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-081",
+    "original": "originals/other/We are the Fungi.txt",
+    "term": "Eek-A-Mouse",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 49,
+        "end_line": 49
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-083",
+    "original": "originals/poetry/Banal et tu i (etui).rtf",
+    "term": "Icarus",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 15,
+        "end_line": 15
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-090",
+    "original": "originals/poetry/Pikant är livet.rtf",
+    "term": "Klara",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-092",
+    "original": "originals/poetry/The Hy The Man the story.rtf",
+    "term": "The Hy The Man",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 6,
+        "end_line": 6
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-092",
+    "original": "originals/poetry/The Hy The Man the story.rtf",
+    "term": "Pegasus",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 5,
+        "end_line": 5
+      },
+      {
+        "start_line": 5,
+        "end_line": 5
+      },
+      {
+        "start_line": 5,
+        "end_line": 5
+      },
+      {
+        "start_line": 5,
+        "end_line": 5
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-094",
+    "original": "originals/poetry/You and Mr Pan.doc",
+    "term": "Mr Pan",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      },
+      {
+        "start_line": 8,
+        "end_line": 8
+      },
+      {
+        "start_line": 44,
+        "end_line": 44
+      },
+      {
+        "start_line": 90,
+        "end_line": 90
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-096",
+    "original": "originals/recording/Courtesy.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 8,
+        "end_line": 8
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-097",
+    "original": "originals/recording/Daddy Ferma  - From one to another.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-097",
+    "original": "originals/recording/Daddy Ferma  - From one to another.rtf",
+    "term": "Jim Crow",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 24,
+        "end_line": 24
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-098",
+    "original": "originals/recording/Daddy Ferma - Devotion.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 5,
+        "end_line": 5
+      },
+      {
+        "start_line": 9,
+        "end_line": 9
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-099",
+    "original": "originals/recording/Daddy Ferma - Future passion.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-100",
+    "original": "originals/recording/Daddy Ferma - Ice cold old friend.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 6,
+        "end_line": 6
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-101",
+    "original": "originals/recording/Daddy Ferma - Its all Santastic.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-101",
+    "original": "originals/recording/Daddy Ferma - Its all Santastic.rtf",
+    "term": "Santa",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      },
+      {
+        "start_line": 10,
+        "end_line": 10
+      },
+      {
+        "start_line": 15,
+        "end_line": 15
+      },
+      {
+        "start_line": 16,
+        "end_line": 16
+      },
+      {
+        "start_line": 17,
+        "end_line": 17
+      },
+      {
+        "start_line": 18,
+        "end_line": 18
+      },
+      {
+        "start_line": 22,
+        "end_line": 22
+      },
+      {
+        "start_line": 23,
+        "end_line": 23
+      },
+      {
+        "start_line": 24,
+        "end_line": 24
+      },
+      {
+        "start_line": 27,
+        "end_line": 27
+      },
+      {
+        "start_line": 28,
+        "end_line": 28
+      },
+      {
+        "start_line": 29,
+        "end_line": 29
+      },
+      {
+        "start_line": 33,
+        "end_line": 33
+      },
+      {
+        "start_line": 36,
+        "end_line": 36
+      },
+      {
+        "start_line": 39,
+        "end_line": 39
+      },
+      {
+        "start_line": 42,
+        "end_line": 42
+      },
+      {
+        "start_line": 51,
+        "end_line": 51
+      },
+      {
+        "start_line": 54,
+        "end_line": 54
+      },
+      {
+        "start_line": 58,
+        "end_line": 58
+      },
+      {
+        "start_line": 59,
+        "end_line": 59
+      },
+      {
+        "start_line": 60,
+        "end_line": 60
+      },
+      {
+        "start_line": 63,
+        "end_line": 63
+      },
+      {
+        "start_line": 64,
+        "end_line": 64
+      },
+      {
+        "start_line": 65,
+        "end_line": 65
+      },
+      {
+        "start_line": 68,
+        "end_line": 68
+      },
+      {
+        "start_line": 69,
+        "end_line": 69
+      },
+      {
+        "start_line": 70,
+        "end_line": 70
+      },
+      {
+        "start_line": 74,
+        "end_line": 74
+      },
+      {
+        "start_line": 77,
+        "end_line": 77
+      },
+      {
+        "start_line": 80,
+        "end_line": 80
+      },
+      {
+        "start_line": 82,
+        "end_line": 82
+      },
+      {
+        "start_line": 83,
+        "end_line": 83
+      },
+      {
+        "start_line": 87,
+        "end_line": 87
+      },
+      {
+        "start_line": 87,
+        "end_line": 87
+      },
+      {
+        "start_line": 93,
+        "end_line": 93
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-102",
+    "original": "originals/recording/Daddy Ferma - More than ever.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      },
+      {
+        "start_line": 69,
+        "end_line": 69
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-103",
+    "original": "originals/recording/Daddy Ferma - Social we Social.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      },
+      {
+        "start_line": 9,
+        "end_line": 9
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-105",
+    "original": "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 8,
+        "end_line": 8
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-110",
+    "original": "originals/recording/Only one I need.rtf",
+    "term": "Steve Urkel",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [],
+    "term_status": "lexical_tag_not_exact_literal_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-113",
+    "original": "originals/songs/Daddy Ferma  - Love is sky high.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      },
+      {
+        "start_line": 5,
+        "end_line": 5
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-114",
+    "original": "originals/songs/Daddy Ferma - Social Gravitation.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 6,
+        "end_line": 6
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-115",
+    "original": "originals/songs/Daddy Ferma - To narrow.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 2,
+        "end_line": 2
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-116",
+    "original": "originals/songs/Daddy Ferma - Watering my inner.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  },
+  {
+    "source_id": "source-117",
+    "original": "originals/songs/Daddy Ferma - What a ting.rtf",
+    "term": "Daddy Ferma",
+    "origin": "existing_lexical_figure_tag",
+    "source_reference": "REF-ATLAS",
+    "tag_reference": "REF-CORPUS-TAGS",
+    "line_locator": "atlas.documents[].full_text (derived text)",
+    "line_hits": [
+      {
+        "start_line": 4,
+        "end_line": 4
+      }
+    ],
+    "term_status": "literal_case_insensitive_hit",
+    "reference_type": "unresolved_mention_not_external_citation",
+    "function_code": null,
+    "external_reference_id": null,
+    "itr5": "human_context_review_pending",
+    "itr6": "HOLD"
+  }
+]
