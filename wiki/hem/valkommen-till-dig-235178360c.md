@@ -18,18 +18,20 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Titel i Anteckningar | Välkommen till dig |
+| Visade datum/tider per bild | notes-poesi-03: 2026-09-24 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
-| Bildreferens | notes-poesi-02 |
-| Datum såsom visat i appen | Ej synligt |
+| Bildreferens | notes-poesi-02, notes-poesi-03 |
+| Datum såsom visat i appen | 2026-09-24 |
 | Visat datum avser | Anteckningens visning, inte belagt skrivdatum |
-| Titeltexten i skärmbilden | Kan vara förkortad |
+| Titeltexten i skärmbilden | Fullständigt synlig |
 
 
 ## Om verket
 
 Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
 
-Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. De individuella taggarna är inte säkert läsbara. Skärmbilden räcker inte för en analys av textens innehåll.
+Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 
 ## Analys
 
@@ -37,7 +39,7 @@ _Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, 
 
 ## Taggar
 
-- **Sökresultat:** #poesi (taggen kan inte säkert avläsas individuellt).
+- **Direkt avlästa taggar:** #Poesi.
 
 ## Källor och versionsrelationer
 

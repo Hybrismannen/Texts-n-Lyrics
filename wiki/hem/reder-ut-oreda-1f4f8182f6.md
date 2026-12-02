@@ -18,6 +18,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Titel i Anteckningar | Reder ut oreda… |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-01, notes-poesi-02 |
 | Datum såsom visat i appen | onsdag |
