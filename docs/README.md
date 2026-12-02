@@ -1,0 +1,9 @@
+# Texts-n-Lyrics – webbdashboard
+
+`docs/index.html` är startsidan. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
+
+Sidorna läser källbundna data från `docs/data/atlas.json` och delar källregister med `wiki/Texts-Index.md`. En webbläsare behöver JavaScript och en HTTP-server; dubbelklick i filsystemet fungerar inte nödvändigtvis eftersom `fetch` läser lokal JSON. Lokalt: `cd docs && python3 -m http.server 8000`; öppna `http://localhost:8000/`.
+
+GitHub visar endast HTML som källkod på blob-sidor. För en publik dashboardsajt måste GitHub Pages vara påslaget för repo och dess deploy-flöde vara godkänt. Källfilerna finns oberoende av Pages.
+
+**Kontrollregler:** 117 kanoniska källtexter; delverk och registerreferenser räknas inte en andra gång. Artistprofiler använder bara källa/titel/rubrik som kreditering, medan osäkra omnämnanden redovisas separat. Kvalitetsregistret finns i [wiki/Quality-Overview.md](../wiki/Quality-Overview.md).
