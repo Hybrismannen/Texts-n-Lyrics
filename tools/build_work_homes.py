@@ -11,6 +11,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
+from rights_notice import notice
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"wiki"/"hem"
@@ -64,7 +65,7 @@ def page(h,coverage):
     queries=sorted({q for x in screens for q in x.get("search_queries",["#poesi"])})
     rows=[["Verks-ID",h["id"]],["Källstatus",labels[status]],
        ["Identitet","Titelbaserad katalogpost; inte verifierad självständig verkidentitet"],
-       ["Författarskap","Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat"],
+       ["Författarskap","Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat"],
        ["Skrivdatum","Ej fastställt"],["Genre och språk","Ej fastställt utan källbaserad textklassning"]]
     result=["# "+h["title"],"",
        "> Eget verkshem · "+h["id"]+" · **"+labels[status]+"**","",
@@ -121,6 +122,8 @@ def page(h,coverage):
         rows.append(["Källbärare","ChatGPT — författarskriven chatttext är primärkälla"])
         rows.append(["Register","Tidigare dokumenterad titel i chattverkregistret"])
     if editorial:rows.append(["Redaktionellt material","Tillgängligt, men ursprungskälla ej kontrollerad"])
+    scope = "editorial" if editorial and not (src or sec) else "text" if (src or sec) else "pending"
+    result += [notice(scope), ""]
     result+=["## Metadata","",tbl(["Fält","Uppgift"],rows),"","## Om verket",""]
     if src and src.get("editorial"):
         ed=src["editorial"]

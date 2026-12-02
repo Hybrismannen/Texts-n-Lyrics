@@ -52,13 +52,14 @@ pane("view",title("Ett författarskap.<br><span>Många litterära röster.</span
 +'<div class="grid2">'+box("Lexikala särdrag",chart(contentFreq(ds,14),"blue",14),"Ordformerna är inte lemmatiserade.")+
 box("Redaktionell täckning",stats([["AI-källkontrollerade",qa.source_checked_interpretations],["Återstår",qa.unreviewed],["Säkra artistkrediter Daddy Ferma",qa.artist_confirmed["daddy-ferma"]||0],["Osäkra omnämnanden Daddy Ferma",qa.artist_mentions_only["daddy-ferma"]||0]])+a(url("wiki/Quality-Overview.md"),"Öppna granskningsdashboarden →"))+"</div></div>");
 }
+function literaryRights(){return '<div class="notice literary-rights"><strong>'+esc("© Linus Fast. Alla rättigheter förbehållna / All rights reserved.")+'</strong><p>'+esc("Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.")+'</p>'+a("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md","Fullständig rättighetsdeklaration")+' · '+a("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json","HARP – författarintyg")+'</div>'}
 function details(d){
 if(!d)return '<div class="empty">Välj en textenhet.</div>';
 var a0=['<h3>'+esc(d.title)+'</h3>','<p class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord · '+esc(d.editorial_review_status)+'</p>',
 '<div class="button-row">'+a(sourcePage(d),"Öppna .md-analys")+a(d.original_url,"Originalfil")+'</div>',
 '<p>Artistkredit: <b>'+esc((d.performer_ids||[]).join(", ")||"Inte styrkt")+'</b>. Osäkra omnämnanden: '+esc((d.tentative_performer_ids||[]).join(", ")||"Inga")+'.</p>',tagList(Object.keys(d.auto_themes||{}))];
 if(d.editorial)a0.push('<div class="editorial"><strong>Källankrad tolkning (AI-granskad, ej mänskligt godkänd)</strong><p>'+esc(d.editorial.note||d.editorial.focus)+'</p></div>');
-a0.push('<details><summary>Läs tillgänglig text i arkivet</summary><div class="text-preview full">'+esc(d.full_text||"Läsversion saknas")+'</div></details>');
+a0.push('<details><summary>Läs tillgänglig text i arkivet</summary><div class="text-preview full">'+esc(d.full_text||"Läsversion saknas")+'</div>'+literaryRights()+'</details>');
 return a0.join("");
 }
 function works(){

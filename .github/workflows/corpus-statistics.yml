@@ -19,6 +19,9 @@ on:
       - 'tools/test_deep_wiki.py'
       - 'tools/build_work_homes.py'
       - 'tools/test_work_homes.py'
+      - 'tools/rights_notice.py'
+      - 'tools/test_rights_notice.py'
+      - 'COPYRIGHT.md'
       - 'catalog/apple_notes_screenshots.json'
       - 'catalog/public_works.json'
       - '.github/workflows/corpus-statistics.yml'
@@ -48,6 +51,11 @@ jobs:
         run: python3 tools/test_editorial_quality.py
       - name: Build all work homes, including title-only screenshots
         run: python3 tools/build_work_homes.py
+      - name: Apply per-work rights declarations
+        run: |
+          python3 tools/test_rights_notice.py
+          python3 tools/rights_notice.py
+          python3 tools/rights_notice.py --check
       - name: Validate work homes, text fidelity and screenshot title coverage
         run: python3 tools/test_work_homes.py
       - name: Find candidate versions and reused verses

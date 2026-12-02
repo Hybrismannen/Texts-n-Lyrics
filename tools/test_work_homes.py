@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 from build_work_homes import norm
+from rights_notice import outside_headings, MARKER
 
 ROOT=Path(__file__).resolve().parents[1]
 def data(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
@@ -29,6 +30,10 @@ for x in rows:
     raw=(ROOT/x["page"]).read_text(encoding="utf-8")
     for title in ("## Texten","## Metadata","## Om verket","## Analys","## Taggar","## Källor och versionsrelationer"):
         assert title in raw,(x["page"],title)
+    heads=[h for _,h in outside_headings(raw)]
+    assert heads.count("## Rättighetsdeklaration")==1,(x["page"],"rights notice")
+    assert heads.index("## Texten") < heads.index("## Rättighetsdeklaration") < heads.index("## Metadata"),x["page"]
+    assert MARKER in raw,x["page"]
     if x["chat_ref_indices"]:
         assert "ChatGPT — författarskriven chatttext är primärkälla" in raw
     if x["status"]=="awaiting_original":
