@@ -1359,6 +1359,500 @@
       "status": "ai_source_checked_interpretation",
       "reviewed_against": "readable_text",
       "human_approved": false
+    },
+    "originals/lyrics/Not a whisper.rtf": {
+      "evidence": [
+        "number one is tattoed pon mi chest like a scar"
+      ],
+      "interpretation": "Den konfrontativa scenrösten växlar mellan självpositionering och skepsis mot fåfänga. Stjärnambitionen fungerar både som skryt och självprövning.",
+      "themes": [
+        "Scenpersona",
+        "Fåfänga"
+      ],
+      "focus": "Uppmärksamhet och självprövning",
+      "figure_or_image": "Stjärnan och ärrtatueringen som statusbilder",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Oh Girl.rtf": {
+      "evidence": [
+        "Oh Girl, everytime you walk on by"
+      ],
+      "interpretation": "En uppvaktning där jaget först tolkar blickar som avvisande men får en annan förklaring. Dialogen omtolkar utgångsläget.",
+      "themes": [
+        "Uppvaktning",
+        "Missförstånd",
+        "Dialog"
+      ],
+      "focus": "En romantisk feltolkning",
+      "figure_or_image": "Den nedåtvända blicken",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Ovasize selecta.doc": {
+      "evidence": [
+        "If you loose weight maybe yuh select betta"
+      ],
+      "interpretation": "Soundclash-diss som gör kroppsstorlek till scenisk förolämpning. Texten delar material med en annan Oversize-version och kräver versionsgranskning.",
+      "themes": [
+        "Soundclash",
+        "Förlöjligande",
+        "Textvariant"
+      ],
+      "focus": "Rivalitet genom överdrift",
+      "figure_or_image": "Storlek som battle-metafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Ovastand.rtf": {
+      "evidence": [
+        "Could not care less bout reality"
+      ],
+      "interpretation": "En samhällskritisk text som kontrasterar likgiltighet inför verklighet med gemenskap och förståelse. Ovastand fungerar som ombildat begrepp.",
+      "themes": [
+        "Samhällskritik",
+        "Förståelse",
+        "Gemenskap"
+      ],
+      "focus": "Att förstå verkligheten",
+      "figure_or_image": "Ovastand som ordlek",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/People dance again.rtf": {
+      "evidence": [
+        "mi madda gwaan hold round mi daddy"
+      ],
+      "interpretation": "Föräldrarnas gemensamma dans används som motbild till avståndstagande på dansgolvet. Texten söker social och kroppslig närhet.",
+      "themes": [
+        "Dans",
+        "Gemenskap",
+        "Generationsminne"
+      ],
+      "focus": "Återupprätta dansgolvets förbindelser",
+      "figure_or_image": "Föräldrarnas dans som förebild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Picknick rende vouz.doc": {
+      "evidence": [
+        "Blossom in the morning"
+      ],
+      "interpretation": "Lekfullt vokaliserad kärlekslyrik med utflykts- och årstidsbilder. La-la-stavelserna markerar sångutkast.",
+      "themes": [
+        "Kärlek",
+        "Natur",
+        "Sångutkast"
+      ],
+      "focus": "Romantiska förväntningar",
+      "figure_or_image": "Morgonblomstring",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Shake dear.rtf": {
+      "evidence": [
+        "Love could be so hard"
+      ],
+      "interpretation": "Kontrasterar kärlekens brutalitet mot möjlig ro och harmoni. Korta rader konstrueras för ett intensivt rytmiskt framförande.",
+      "themes": [
+        "Kärlek",
+        "Kontrast",
+        "Rytm"
+      ],
+      "focus": "Kärlekens dubbla intensitet",
+      "figure_or_image": "Brutalitet kontra serenitet",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Solid Scary.doc": {
+      "evidence": [
+        "Solidary is sumting dat is so scary"
+      ],
+      "interpretation": "Antirasistisk lyrik där solidaritet beskrivs som skrämmande för dem som inte accepterar olikhet. Arbetsanteckning anger delvis lån från en annan artists refräng: rättighetsgranskning krävs.",
+      "themes": [
+        "Solidaritet",
+        "Antirasism",
+        "Rättigheter"
+      ],
+      "focus": "Motstånd mot rädsla för olikhet",
+      "figure_or_image": "Solidaritet som omvänd skräckbild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Sound roam silence.rtf": {
+      "evidence": [
+        "Gather crowd for Daddy Ferma faculty"
+      ],
+      "interpretation": "Scenrösten bjuder publiken att förflytta sig mellan uppmärksamhet, musik och reflektion. Arbetsanteckning om möjlig vidareutveckling kvarstår.",
+      "themes": [
+        "Publik",
+        "Musik",
+        "Utkast"
+      ],
+      "focus": "Deltagande i musikalisk erfarenhet",
+      "figure_or_image": "Ljudets rörelse",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Sudda bort.rtf": {
+      "evidence": [
+        "Sudda sudda sudda bort alla diskrimineringsgrunder nu"
+      ],
+      "interpretation": "Svenskspråkig refränglyrik med kritik av diskriminering och direkt jämlikhetsuppmaning. Humoristiskt förskjutna uttryck samspelar med politiskt budskap.",
+      "themes": [
+        "Antidiskriminering",
+        "Jämlikhet",
+        "Sång"
+      ],
+      "focus": "Avvisa sociala skillnadshierarkier",
+      "figure_or_image": "Att sudda bort diskriminering",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Summer breeze.doc": {
+      "evidence": [
+        "Summer breeze soo waaarm and freeee"
+      ],
+      "interpretation": "Sommaren blir frihetens gestalt i kontrast till vinterkyla. Sångrefrängen bygger förväntan på värme och återkomst.",
+      "themes": [
+        "Sommar",
+        "Årstider",
+        "Frihet"
+      ],
+      "focus": "Längtan efter sommar",
+      "figure_or_image": "Sommar och vinter som motpoler",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Sweet dreams.rtf": {
+      "evidence": [
+        "Sweets inna abundance"
+      ],
+      "interpretation": "Kort romantiskt ord- och smakspel där sötma och himmelsbilder anknyts till längtan. Fragmentet ger inget säkert helhetsförlopp.",
+      "themes": [
+        "Längtan",
+        "Smakmetafor",
+        "Fragment"
+      ],
+      "focus": "Romantisk önskan",
+      "figure_or_image": "Sötsaker som känslospråk",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/The shine is able, the loss is stable.rtf": {
+      "evidence": [
+        "Please wake me up, when the snow is falling"
+      ],
+      "interpretation": "Jul- och vintertext där ett gemensamt uppvaknande och snöfall står mot oro för förlust.",
+      "themes": [
+        "Jul",
+        "Närhet",
+        "Förgänglighet"
+      ],
+      "focus": "Dela vinterns högtid",
+      "figure_or_image": "Snöfallet som påminnelse",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Three Citys.doc": {
+      "evidence": [
+        "Mi travel di three big city inna di Sweden"
+      ],
+      "interpretation": "Reseskildring som binder svensk storstadsmiljö till kollektivtrafik och vardag. Arbetsnotering om att fortsätta Malmöavsnittet syns i originalet.",
+      "themes": [
+        "Resor",
+        "Stad",
+        "Vardag"
+      ],
+      "focus": "Upptäcka städer",
+      "figure_or_image": "Stadskartan som artistens scen",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Till studio session--.rtf": {
+      "evidence": [
+        "To lang we nuh cross path inna studio"
+      ],
+      "interpretation": "Kort text om att återuppta inspelning och samarbeta. Ödmjukhet möter energi och scendrift.",
+      "themes": [
+        "Studio",
+        "Samarbete",
+        "Musik"
+      ],
+      "focus": "Återförening kring musik",
+      "figure_or_image": "Studion som kreativ mötesplats",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Trains show us!.txt": {
+      "evidence": [
+        "Passing thru the country quiet souls comply"
+      ],
+      "interpretation": "En poetisk tågfärd genom landskap och årstidsskiften. Fragmenterade ordsammanställningar skapar rörelse snarare än en linjär reseberättelse.",
+      "themes": [
+        "Resa",
+        "Natur",
+        "Språkexperiment"
+      ],
+      "focus": "Rörelse genom landskap",
+      "figure_or_image": "Järnväg och årstid",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Two shoelace inna tangle.rtf": {
+      "evidence": [
+        "It's me Daddy Ferma mi come back wid di tide"
+      ],
+      "interpretation": "Artistens återkomst kombineras med förförelse och anspråk på musikalisk virtuositet. Skosnören i trassel blir en möjlig rörelsebild.",
+      "themes": [
+        "Scenpersona",
+        "Återkomst",
+        "Framträdande"
+      ],
+      "focus": "Artistens återkomst",
+      "figure_or_image": "Trasslade skosnören och tidvatten",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Untitled-archive-01.rtf": {
+      "evidence": [
+        "it is di system who try fi play god"
+      ],
+      "interpretation": "Namnlöst samhällsfragment där personligt tryck förläggs till system och världsomfattande processer. Kort form, inte komplett samhällsteori.",
+      "themes": [
+        "Systemkritik",
+        "Tryck",
+        "Fragment"
+      ],
+      "focus": "Relation till strukturell press",
+      "figure_or_image": "Systemet som maktgestalt",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/WC-WC 2010.rtf": {
+      "evidence": [
+        "Scoreboard tight but di game so lean"
+      ],
+      "interpretation": "Idrottsliga bilder av försvar, anfall, resultat och tävlan dominerar. Möjlig fotbollslyrik, men exakt kontext är inte belagd.",
+      "themes": [
+        "Fotboll",
+        "Tävling",
+        "Rytm"
+      ],
+      "focus": "Spelets dramatiska moment",
+      "figure_or_image": "Resultattavlan som spänningsbild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Wad is di meaning of lovin.doc": {
+      "evidence": [
+        "Wad is di meaning of Lovin lovin"
+      ],
+      "interpretation": "Relationell dialogtext som prövar kärlekens vardagspraktik snarare än stora gester. Frågande refräng och berättande verser samverkar.",
+      "themes": [
+        "Relation",
+        "Vardag",
+        "Dialog"
+      ],
+      "focus": "Kärlek i handling",
+      "figure_or_image": "Frågan som refräng",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/War end.rtf": {
+      "evidence": [
+        "War a feed war"
+      ],
+      "interpretation": "Fredsorienterad text som skildrar krig som självförstärkande process och ställer dialog mot våld.",
+      "themes": [
+        "Fred",
+        "Krig",
+        "Dialog"
+      ],
+      "focus": "Bryta våldets kretslopp",
+      "figure_or_image": "Kriget som självmatande kretslopp",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Wordz and tinker.doc": {
+      "evidence": [
+        "Wordz and Tinker.doc – grime!"
+      ],
+      "interpretation": "Grimepräglad självpositionering med korta, täta rader, scenisk dominans och lek med rytmiska förväntningar. Säkerhetskopian räknas inte separat.",
+      "themes": [
+        "Grime",
+        "Språk",
+        "Artistpersona"
+      ],
+      "focus": "Lyrisk konkurrens",
+      "figure_or_image": "Orden som verktyg",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Workmanlike.doc": {
+      "evidence": [
+        "Precious a di time to build a connection"
+      ],
+      "interpretation": "Publikadress om musik, öppenhet och nya möten. Arbetsamhet och relationell respekt framträder som del av scenpersonans uppdrag.",
+      "themes": [
+        "Musik",
+        "Gemenskap",
+        "Arbetsmoral"
+      ],
+      "focus": "Bygga relationer i musikrum",
+      "figure_or_image": "Arbetet som förtroendeskapande praktik",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/_unclassified/tyy.docx": {
+      "evidence": [
+        "Million Vibes dem come bun it dung"
+      ],
+      "interpretation": "Kort oklassificerat soundclashutkast med överlägsenhetsanspråk. Originaltitel och färdigställandestatus kräver bibliografisk granskning.",
+      "themes": [
+        "Utkast",
+        "Soundclash",
+        "Prestige"
+      ],
+      "focus": "Överdrivet soundanspråk",
+      "figure_or_image": "Huset som soundclashbild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/refräng.doc": {
+      "evidence": [
+        "Fast is my last name"
+      ],
+      "interpretation": "Isolerat refrängutkast om lyriskt tempo och scenens kollektiva underhållning, inte ett självständigt fullständigt verk utan källkontroll.",
+      "themes": [
+        "Refräng",
+        "Artistidentitet",
+        "Tempo"
+      ],
+      "focus": "Snabbt textframförande",
+      "figure_or_image": "Tågresan som scenisk samlingsbild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/slackness Lish.rtf": {
+      "evidence": [
+        "mi a woman, he desperately wanna please"
+      ],
+      "interpretation": "Sexuellt explicit text i kvinnligt kodad berättarröst. Rollen ger ingen säker upplysning om verkligt upphov eller medförfattarskap.",
+      "themes": [
+        "Erotik",
+        "Berättarröst",
+        "Dans"
+      ],
+      "focus": "Erotiskt självförtroende",
+      "figure_or_image": "Kropp och rytm",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/misc/Do somthing.rtf": {
+      "evidence": [
+        "Original Daddy Ferma come fi tell you soo"
+      ],
+      "interpretation": "Publikvänd uppmuntran till socialt deltagande och att stötta andra, med det egna kvarteret som hemhörighetsbild.",
+      "themes": [
+        "Gemenskap",
+        "Handlingskraft",
+        "Tillhörighet"
+      ],
+      "focus": "Hemstad som trygg gemenskap",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/misc/Peter Pan-ta - Panta mera.rtf": {
+      "evidence": [
+        "Om Peter Pan-ta Mera"
+      ],
+      "interpretation": "Svensk ordlekslyrik där Peter Pan-ta kopplas till pantning, återvinning och gemensamt ansvar.",
+      "themes": [
+        "Miljö",
+        "Återvinning",
+        "Ordlek"
+      ],
+      "focus": "Pantning som kollektiv omsorg",
+      "figure_or_image": "Peter Pan-ta som hjältefigur",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/songs/Daddy Ferma  - Love is sky high.rtf": {
+      "evidence": [
+        "Dedicated fi di ladies who wanna touch di sky"
+      ],
+      "interpretation": "Romantisk dancehalltext som förenar kärlekslöfte och rörelse uppåt genom trädkronor och himmel.",
+      "themes": [
+        "Kärlek",
+        "Höjd",
+        "Längtan"
+      ],
+      "focus": "Romantisk hängivenhet",
+      "figure_or_image": "Höjd som kärleksmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/songs/Daddy Ferma - Watering my inner.rtf": {
+      "evidence": [
+        "To choose di right words is to walk a fine line"
+      ],
+      "interpretation": "Bearbetad variant av Watering my inner där språklig otillräcklighet och väntan på svar driver uppvaktningen. Versionsrelationen är ännu inte kanoniserad.",
+      "themes": [
+        "Kärlek",
+        "Språk",
+        "Textvariant"
+      ],
+      "focus": "Uttrycka längtan med ord",
+      "figure_or_image": "Den fina linjen som beskrivningsproblem",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/songs/Daddy Ferma - What a ting.rtf": {
+      "evidence": [
+        "Lyrics provided"
+      ],
+      "interpretation": "En längre scenisk skryt- och förolämpningstext mellan berättelse, rytmiska listor och självreferens till textproduktion. Hot- och hånbilder är framträdandegrepp.",
+      "themes": [
+        "Scenpersona",
+        "Battle",
+        "Språk"
+      ],
+      "focus": "Den överbärande performancens logik",
+      "figure_or_image": "Lyrikens uppräknade beståndsdelar",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
     }
   },
   "segment_rules": {
