@@ -1,0 +1,87 @@
+# Places ought to parade
+
+> Eget verkshem · W-d9cad2ff3079 · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Places%20ought%20to%20parade.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf)
+
+````text
+
+Places ought to parade -The Ranccon
+
+Wind unravel draped mint squeeze
+Unfold personal rejections
+Professional sleeplessness, chamber in oak
+Figure out how to master hearing croak
+Penicillin does not do it in the latest
+
+Oath to a farewell
+Fragile as surplus figure
+Proclaim I need
+Refuse to harness those who does not crack from outside
+Install future in histories that ended last
+Tram rails circle flirts with stray of old
+Omen rain all over the amplified thoughts
+Nudge present as it reveal rip in time
+Flavor trapped in ink, serve when found a meaning streak
+Torn glaze polish cover citations of now
+How dormant creativity fail to address
+A net of gross netto deviations set in sprinkled tomato sauce
+The Raccon whisper Shakespears fallen guinea pig in the ear
+Meet me later
+Curb is not in mind where straight complete solvent
+Digitally heartbeat live longer but live less
+On that The Ranccon never failed to process clear cut stature
+Jitters swallow the fun from early sides of tempt
+Jitters does also prolong these grave-like drain
+Grate sorry murmur in hand, does yes become
+Orchestra fiddle lurk for more sweeping sharpness
+Tune-esia resemble odor from collective mint as early was told
+Yesterday is now, only a bit later we do that learning to cute
+The Ranccon sits still when the breeze filters.
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-d9cad2ff3079 |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Dikt och prosalyrik |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-790944307e-places-ought-to-parade.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Associativa kollisioner mellan natur, arbete och medicinska ord skapar en surrealistisk collageform.
+
+Tematiska förslag: Surrealism, Arbete.
+
+## Analys
+
+**221 ord**, **168 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-790944307e-places-ought-to-parade.md)
+
+## Taggar
+
+- **Automatiskt föreslagna temamarkörer:** Tid, minne och förändring, Liv, existens och identitet.
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/poetry/Places ought to parade.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

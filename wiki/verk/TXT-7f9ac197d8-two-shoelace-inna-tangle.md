@@ -203,7 +203,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Artistens återkomst.
+- Bild-/berättargrepp: Trasslade skosnören och tidvatten.
+- Föreslagna teman: Scenpersona, Återkomst, Framträdande.
+- Redaktionell kommentar: Artistens återkomst kombineras med förförelse och anspråk på musikalisk virtuositet. Skosnören i trassel blir en möjlig rörelsebild..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> It's me Daddy Ferma mi come back wid di tide
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

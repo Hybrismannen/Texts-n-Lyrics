@@ -195,7 +195,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Lyrisk konkurrens.
+- Bild-/berättargrepp: Orden som verktyg.
+- Föreslagna teman: Grime, Språk, Artistpersona.
+- Redaktionell kommentar: Grimepräglad självpositionering med korta, täta rader, scenisk dominans och lek med rytmiska förväntningar. Säkerhetskopian räknas inte separat..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Wordz and Tinker.doc – grime!
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

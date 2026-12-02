@@ -168,7 +168,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Erotiskt självförtroende.
+- Bild-/berättargrepp: Kropp och rytm.
+- Föreslagna teman: Erotik, Berättarröst, Dans.
+- Redaktionell kommentar: Sexuellt explicit text i kvinnligt kodad berättarröst. Rollen ger ingen säker upplysning om verkligt upphov eller medförfattarskap..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> mi a woman, he desperately wanna please
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

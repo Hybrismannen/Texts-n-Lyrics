@@ -1,5 +1,8 @@
 # Texts-n-Lyrics · Linus Fast
 
+- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+
+
 ## Fördjupad text-för-text-analys
 
 - [Alla 117 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)

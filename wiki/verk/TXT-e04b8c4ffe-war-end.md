@@ -183,7 +183,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Bryta våldets kretslopp.
+- Bild-/berättargrepp: Kriget som självmatande kretslopp.
+- Föreslagna teman: Fred, Krig, Dialog.
+- Redaktionell kommentar: Fredsorienterad text som skildrar krig som självförstärkande process och ställer dialog mot våld..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> War a feed war
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

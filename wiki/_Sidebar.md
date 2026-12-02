@@ -1,4 +1,7 @@
 # Texts-n-Lyrics
+
+- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+
 - [Hem](Home.md)
 - [Unika texter](Unika-texter.md)
 - [Verkindex](Verkindex.md)

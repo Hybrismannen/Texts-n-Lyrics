@@ -200,7 +200,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Den överbärande performancens logik.
+- Bild-/berättargrepp: Lyrikens uppräknade beståndsdelar.
+- Föreslagna teman: Scenpersona, Battle, Språk.
+- Redaktionell kommentar: En längre scenisk skryt- och förolämpningstext mellan berättelse, rytmiska listor och självreferens till textproduktion. Hot- och hånbilder är framträdandegrepp..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Lyrics provided
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -166,7 +166,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Snabbt textframförande.
+- Bild-/berättargrepp: Tågresan som scenisk samlingsbild.
+- Föreslagna teman: Refräng, Artistidentitet, Tempo.
+- Redaktionell kommentar: Isolerat refrängutkast om lyriskt tempo och scenens kollektiva underhållning, inte ett självständigt fullständigt verk utan källkontroll..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Fast is my last name
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

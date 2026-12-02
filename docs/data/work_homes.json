@@ -1,0 +1,2782 @@
+{
+  "schema_version": "1.0",
+  "homes": 199,
+  "status_counts": {
+    "awaiting_original": 69,
+    "source_available": 117,
+    "section_available": 11,
+    "editorial_only": 2
+  },
+  "source_count": 117,
+  "sections": 11,
+  "pending_chat_titles": 62,
+  "screenshot_titles": 12,
+  "distinct_screenshot_placed": 12,
+  "identity_warning": "homes are catalog identities, not verified unique literary works",
+  "works": [
+    {
+      "id": "W-ff8a8b730947",
+      "title": "[Pre-Sens]",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/pre-sens-ff8a8b7309.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        25
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-2c1dfb33f0ab",
+      "title": "A mans life is woeful",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md",
+      "original": "originals/poetry/A mans life is woeful.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-77847d83a044",
+      "title": "A unused gun wins the battle",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        3
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-c5f29532fccb",
+      "title": "A warriors interior",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/a-warriors-interior-c5f29532fc.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-warriors-interior-c5f29532fc.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        49
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-d75e8e348c7e",
+      "title": "Aks mi bout lyrics",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md",
+      "original": "originals/lyrics/Aks mi bout lyrics.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-125510cdf992",
+      "title": "All good is digital",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/all-good-is-digital-125510cdf9.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/all-good-is-digital-125510cdf9.md",
+      "original": "originals/lyrics/All good is digital.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-6b3bb4feeafb",
+      "title": "Alla sover sött",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/alla-sover-sott-6b3bb4feea.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/alla-sover-sott-6b3bb4feea.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        54
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-bcb65bdb0eab",
+      "title": "Angles of Licorice",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/angles-of-licorice-bcb65bdb0e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/angles-of-licorice-bcb65bdb0e.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        14
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-553c3da81ae7",
+      "title": "Any Kind of",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/any-kind-of-553c3da81a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-kind-of-553c3da81a.md",
+      "original": "originals/lyrics/Any Kind of.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-ecf752f25f22",
+      "title": "Any many wanna know how we complete",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        33
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-5093794dd06e",
+      "title": "Anywhere we go there is a story to be heard / Volver mere atoma",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        30
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-4104f6b12040",
+      "title": "Atlas to di wap",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/atlas-to-di-wap-4104f6b120.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/atlas-to-di-wap-4104f6b120.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        41
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-f00d4be3563b",
+      "title": "Backseat mind",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/backseat-mind-f00d4be356.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/backseat-mind-f00d4be356.md",
+      "original": "originals/lyrics/Backseat mind.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-16cea51db8b2",
+      "title": "Bad bwy",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/bad-bwy-16cea51db8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/bad-bwy-16cea51db8.md",
+      "original": "originals/lyrics/Bad bwy.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-a0065b80ba7c",
+      "title": "Banal et tu i (etui)",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/banal-et-tu-i-etui-a0065b80ba.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/banal-et-tu-i-etui-a0065b80ba.md",
+      "original": "originals/poetry/Banal et tu i (etui).rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c5052532c220",
+      "title": "Bed",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/bed-c5052532c2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/bed-c5052532c2.md",
+      "original": "originals/poetry/Bed.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d79c13b3f7e7",
+      "title": "Black belt ",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/black-belt-d79c13b3f7.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/black-belt-d79c13b3f7.md",
+      "original": "originals/recording/Black belt .rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-30655e41ea6c",
+      "title": "Blickar möts",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/blickar-mots-30655e41ea.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/blickar-mots-30655e41ea.md",
+      "original": "originals/other/Blickar möts.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-abaeee421df4",
+      "title": "Blood first",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/blood-first-abaeee421d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/blood-first-abaeee421d.md",
+      "original": "originals/lyrics/Blood first.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d75a29e4995e",
+      "title": "Burglary",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/burglary-d75a29e499.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/burglary-d75a29e499.md",
+      "original": "originals/lyrics/Burglary.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-5fbf26eaec99",
+      "title": "Bygg en bro till vår mentala Ö",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/bygg-en-bro-till-var-mentala-o-5fbf26eaec.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/bygg-en-bro-till-var-mentala-o-5fbf26eaec.md",
+      "original": null,
+      "screenshot_titles": [
+        "Bygg en bro till vår mentala Ö"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-9574bdf7783a",
+      "title": "Celebrating Bangaran & Club Killer",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/celebrating-bangaran-club-killer-9574bdf778.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/celebrating-bangaran-club-killer-9574bdf778.md",
+      "original": "originals/lyrics/Celebrating Bangaran & Club Killer.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-952366afa2e0",
+      "title": "ChorusChanging the way of my life my life my life",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md",
+      "original": "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c46e414339f2",
+      "title": "Cinemamurda",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/cinemamurda-c46e414339.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/cinemamurda-c46e414339.md",
+      "original": "originals/lyrics/Cinemamurda.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-816bb50f07c5",
+      "title": "Circles",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/circles-816bb50f07.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/circles-816bb50f07.md",
+      "original": null,
+      "screenshot_titles": [
+        "Circles"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-62a94194f300",
+      "title": "Como Nation",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/como-nation-62a94194f3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/como-nation-62a94194f3.md",
+      "original": "originals/lyrics/Como Nation.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-2701c37df46d",
+      "title": "Contemporary Killing Seasons",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/contemporary-killing-seasons-2701c37df4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/contemporary-killing-seasons-2701c37df4.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        1
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-8a4fe47a1fff",
+      "title": "Cosy worms strapped around an odour",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/cosy-worms-strapped-around-an-odour-8a4fe47a1f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/cosy-worms-strapped-around-an-odour-8a4fe47a1f.md",
+      "original": "originals/poetry/Cosy worms strapped around an odour.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-5f5a4dfb61df",
+      "title": "Counteract Zoro låt",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/counteract-zoro-lat-5f5a4dfb61.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/counteract-zoro-lat-5f5a4dfb61.md",
+      "original": "originals/lyrics/Counteract Zoro låt.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-eadc8039786c",
+      "title": "Coura est un vent qui fait respirer le cœur",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/coura-est-un-vent-qui-fait-respirer-le-c-ur-eadc803978.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/coura-est-un-vent-qui-fait-respirer-le-c-ur-eadc803978.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        16
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-ae8e0e940a94",
+      "title": "Courtesy",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/courtesy-ae8e0e940a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/courtesy-ae8e0e940a.md",
+      "original": "originals/recording/Courtesy.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-8726bca729a3",
+      "title": "Crea",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/crea-8726bca729.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/crea-8726bca729.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        11
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-2264247b886c",
+      "title": "Critical Hi-Fi - TXT",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/critical-hi-fi-txt-2264247b88.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/critical-hi-fi-txt-2264247b88.md",
+      "original": "originals/dubplates/Critical Hi-Fi - TXT.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-fb83d49ff4fc",
+      "title": "CSI-Murder Thee",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/csi-murder-thee-fb83d49ff4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/csi-murder-thee-fb83d49ff4.md",
+      "original": "originals/lyrics/CSI-Murder Thee.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c77174b4a1d2",
+      "title": "Daddy Ferma  - From one to another",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-from-one-to-another-c77174b4a1.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-from-one-to-another-c77174b4a1.md",
+      "original": "originals/recording/Daddy Ferma  - From one to another.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d16d39fcf3c1",
+      "title": "Daddy Ferma  - Love is sky high",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-love-is-sky-high-d16d39fcf3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-love-is-sky-high-d16d39fcf3.md",
+      "original": "originals/songs/Daddy Ferma  - Love is sky high.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-506c4dea7f05",
+      "title": "Daddy Ferma - Devotion",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-devotion-506c4dea7f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-devotion-506c4dea7f.md",
+      "original": "originals/recording/Daddy Ferma - Devotion.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-f4597c55d242",
+      "title": "Daddy Ferma - Endless story",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-endless-story-f4597c55d2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-endless-story-f4597c55d2.md",
+      "original": "originals/lyrics/Daddy Ferma - Endless story.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-69b8ba9fe993",
+      "title": "Daddy Ferma - Future passion",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-future-passion-69b8ba9fe9.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-future-passion-69b8ba9fe9.md",
+      "original": "originals/recording/Daddy Ferma - Future passion.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-883c4f2c117e",
+      "title": "Daddy Ferma - Ice cold old friend",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-ice-cold-old-friend-883c4f2c11.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-ice-cold-old-friend-883c4f2c11.md",
+      "original": "originals/recording/Daddy Ferma - Ice cold old friend.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-50ef94d25004",
+      "title": "Daddy Ferma - Its all Santastic",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-its-all-santastic-50ef94d250.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-its-all-santastic-50ef94d250.md",
+      "original": "originals/recording/Daddy Ferma - Its all Santastic.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-0951a0bd5907",
+      "title": "Daddy Ferma - More than ever",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-more-than-ever-0951a0bd59.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-more-than-ever-0951a0bd59.md",
+      "original": "originals/recording/Daddy Ferma - More than ever.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-f4ece4c68a03",
+      "title": "Daddy Ferma - Social Gravitation",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-social-gravitation-f4ece4c68a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-social-gravitation-f4ece4c68a.md",
+      "original": "originals/songs/Daddy Ferma - Social Gravitation.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-51f913102c49",
+      "title": "Daddy Ferma - Social we Social",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-social-we-social-51f913102c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-social-we-social-51f913102c.md",
+      "original": "originals/recording/Daddy Ferma - Social we Social.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-6bec49a18e8f",
+      "title": "Daddy Ferma - Terra Nova",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-terra-nova-6bec49a18e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-terra-nova-6bec49a18e.md",
+      "original": "originals/recording/Daddy Ferma - Terra Nova.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-74865d28f6d7",
+      "title": "Daddy Ferma - To narrow",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-to-narrow-74865d28f6.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-to-narrow-74865d28f6.md",
+      "original": "originals/songs/Daddy Ferma - To narrow.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c047a1df55f1",
+      "title": "Daddy Ferma - Tribute to di woman",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-tribute-to-di-woman-c047a1df55.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-tribute-to-di-woman-c047a1df55.md",
+      "original": "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-3812fff64f73",
+      "title": "Daddy Ferma - Watering my inner",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-watering-my-inner-3812fff64f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-watering-my-inner-3812fff64f.md",
+      "original": "originals/songs/Daddy Ferma - Watering my inner.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-6494670420fb",
+      "title": "Daddy Ferma - What a ting",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/daddy-ferma-what-a-ting-6494670420.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daddy-ferma-what-a-ting-6494670420.md",
+      "original": "originals/songs/Daddy Ferma - What a ting.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-45c1a9f337bb",
+      "title": "Dancehall hart – soundkilla tune (samlingsblock)",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+    },
+    {
+      "id": "W-e6aa61912b72",
+      "title": "Dead manners, Blood banners",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/dead-manners-blood-banners-e6aa61912b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dead-manners-blood-banners-e6aa61912b.md",
+      "original": "originals/grime/Dead manners, Blood banners.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-e42760c786a5",
+      "title": "Delicately addressing temptations",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/delicately-addressing-temptations-e42760c786.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/delicately-addressing-temptations-e42760c786.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        19
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-55be00a0e461",
+      "title": "Det bästa är / Blodigeln distanslöpning",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/det-basta-ar-blodigeln-distanslopning-55be00a0e4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/det-basta-ar-blodigeln-distanslopning-55be00a0e4.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        4
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-9806bede808c",
+      "title": "Diamonds & Fruit",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/diamonds-fruit-9806bede80.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/diamonds-fruit-9806bede80.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        21
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-77259096d365",
+      "title": "DnB Lyrics cuts each for ",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/dnb-lyrics-cuts-each-for-77259096d3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dnb-lyrics-cuts-each-for-77259096d3.md",
+      "original": "originals/lyrics/DnB Lyrics cuts each for .doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-091c2144aae2",
+      "title": "Do somthing",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/do-somthing-091c2144aa.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/do-somthing-091c2144aa.md",
+      "original": "originals/misc/Do somthing.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-81c84d459f61",
+      "title": "Dosh (tidigt utkast)",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/dosh-tidigt-utkast-81c84d459f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dosh-tidigt-utkast-81c84d459f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-beb14afe0056",
+      "title": "Draft by tenicious settings of raw ",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md",
+      "original": "originals/poetry/Draft by tenicious settings of raw .rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-b540ad0de3b4",
+      "title": "Draftlyrics",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/draftlyrics-b540ad0de3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draftlyrics-b540ad0de3.md",
+      "original": "originals/lyrics/Draftlyrics.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-7be63a36bbf8",
+      "title": "Dubplate 80s",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/dubplate-80s-7be63a36bb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dubplate-80s-7be63a36bb.md",
+      "original": "originals/lyrics/Dubplate 80s.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-dcbe23aa3fa6",
+      "title": "Dukat för längtan",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/dukat-for-langtan-dcbe23aa3f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dukat-for-langtan-dcbe23aa3f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        35
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-c8deb9d9aab6",
+      "title": "Däret Bort-anden",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/daret-bort-anden-c8deb9d9aa.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daret-bort-anden-c8deb9d9aa.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        46
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-a367cd6af9c1",
+      "title": "Däribland en smula stillhet",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/daribland-en-smula-stillhet-a367cd6af9.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daribland-en-smula-stillhet-a367cd6af9.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        50
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-33d4b6ef6e5a",
+      "title": "Emberance",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/emberance-33d4b6ef6e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/emberance-33d4b6ef6e.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        15
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-b3dba2772c71",
+      "title": "En tidafördriven lexikån",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/en-tidafordriven-lexikan-b3dba2772c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/en-tidafordriven-lexikan-b3dba2772c.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        26
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-ebb5d277260f",
+      "title": "Etiqutour and the Empriciation Manifesto",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/etiqutour-and-the-empriciation-manifesto-ebb5d27726.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/etiqutour-and-the-empriciation-manifesto-ebb5d27726.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        18
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-711ee3e76246",
+      "title": "Ett medikament för is",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/ett-medikament-for-is-711ee3e762.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ett-medikament-for-is-711ee3e762.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        58
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-c8bf82c2cbf5",
+      "title": "Eventually",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/eventually-c8bf82c2cb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/eventually-c8bf82c2cb.md",
+      "original": null,
+      "screenshot_titles": [
+        "Eventually"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [
+        34
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-0df4fcc411d5",
+      "title": "Fast are my last name",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/fast-are-my-last-name-0df4fcc411.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/fast-are-my-last-name-0df4fcc411.md",
+      "original": "originals/lyrics/Fast are my last name.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-cfbe992bb2a9",
+      "title": "Fast chat stylee live",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/fast-chat-stylee-live-cfbe992bb2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/fast-chat-stylee-live-cfbe992bb2.md",
+      "original": "originals/lyrics/Fast chat stylee live.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-1808bf7aaeaf",
+      "title": "Fast is my last name - Part 2 - The Seagull",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/fast-is-my-last-name-part-2-the-seagull-1808bf7aae.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/fast-is-my-last-name-part-2-the-seagull-1808bf7aae.md",
+      "original": "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d3ad7a88d084",
+      "title": "Ferma DJ - texter",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/ferma-dj-texter-d3ad7a88d0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ferma-dj-texter-d3ad7a88d0.md",
+      "original": "originals/lyrics/Ferma DJ - texter.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-125bdfbc6c65",
+      "title": "Folk-Mord-Slut",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/folk-mord-slut-125bdfbc6c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/folk-mord-slut-125bdfbc6c.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        22
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-955f2231acc8",
+      "title": "Front Row Hideout",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/front-row-hideout-955f2231ac.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/front-row-hideout-955f2231ac.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        56
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-a10bc2f4e4b1",
+      "title": "Fruitmasta",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/fruitmasta-a10bc2f4e4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/fruitmasta-a10bc2f4e4.md",
+      "original": "originals/lyrics/Fruitmasta.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-16c9a125cbce",
+      "title": "Gemener",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/gemener-16c9a125cb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/gemener-16c9a125cb.md",
+      "original": null,
+      "screenshot_titles": [
+        "Gemener"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-da12b55a8d23",
+      "title": "Generation fo´",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/generation-fo-da12b55a8d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/generation-fo-da12b55a8d.md",
+      "original": "originals/lyrics/Generation fo´.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-64aac4add68a",
+      "title": "Glitch",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/glitch-64aac4add6.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/glitch-64aac4add6.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        43
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-9115790de870",
+      "title": "Golddigga treaty",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/golddigga-treaty-9115790de8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/golddigga-treaty-9115790de8.md",
+      "original": "originals/lyrics/Golddigga treaty.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-2404c386d348",
+      "title": "Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md",
+      "original": "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-73cef0eb7840",
+      "title": "Handbook for mercery – utkastvariant",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Draftlyrics.rtf"
+    },
+    {
+      "id": "W-8494917160e4",
+      "title": "Handbook for mercy",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/handbook-for-mercy-8494917160.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercy-8494917160.md",
+      "original": "originals/lyrics/Handbook for mercy.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-b2fdfd1c5267",
+      "title": "Homo reggae (arbetsrubrik)",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-1399961b2670",
+      "title": "Hämden röda tråd",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/hamden-roda-trad-1399961b26.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hamden-roda-trad-1399961b26.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        5
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-50182f105a07",
+      "title": "Höströst - Höstrusk",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/hostrost-hostrusk-50182f105a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hostrost-hostrusk-50182f105a.md",
+      "original": "originals/chat-poetry/Höströst - Höstrusk.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        39
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-89c706418543",
+      "title": "I do think…",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/i-do-think-89c7064185.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-do-think-89c7064185.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        60
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-3b200005fa31",
+      "title": "I see lyrics seh anywhere",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md",
+      "original": "originals/lyrics/I see lyrics seh anywhere.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-7dcd350b1f85",
+      "title": "Illusionist varannan fredag",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/illusionist-varannan-fredag-7dcd350b1f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/illusionist-varannan-fredag-7dcd350b1f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        52
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-cc008c3bfc08",
+      "title": "In the eyes of power",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/in-the-eyes-of-power-cc008c3bfc.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/in-the-eyes-of-power-cc008c3bfc.md",
+      "original": "originals/lyrics/In the eyes of power.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-9a82f57d9bed",
+      "title": "Ingen blöt filt vid bästfronten",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/ingen-blot-filt-vid-bastfronten-9a82f57d9b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ingen-blot-filt-vid-bastfronten-9a82f57d9b.md",
+      "original": null,
+      "screenshot_titles": [
+        "Ingen blöt filt vid bästfronten"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-962b7b92c05b",
+      "title": "Interrogation X",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/interrogation-x-962b7b92c0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/interrogation-x-962b7b92c0.md",
+      "original": "originals/lyrics/Interrogation X.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-72d2a3225585",
+      "title": "It is such a bigga riddim",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/it-is-such-a-bigga-riddim-72d2a32255.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/it-is-such-a-bigga-riddim-72d2a32255.md",
+      "original": "originals/lyrics/It is such a bigga riddim.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-ae74d5ffa761",
+      "title": "It would actually have been resolved",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/it-would-actually-have-been-resolved-ae74d5ffa7.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/it-would-actually-have-been-resolved-ae74d5ffa7.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        61
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-810c678013b5",
+      "title": "Ital dutty",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/ital-dutty-810c678013.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ital-dutty-810c678013.md",
+      "original": "originals/recording/Ital dutty.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-015ba4c24b54",
+      "title": "Julen värmer vissa",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/julen-varmer-vissa-015ba4c24b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/julen-varmer-vissa-015ba4c24b.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        28
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-eef49c09e35d",
+      "title": "Jungelist massive - Live Lyrics bleeps",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/jungelist-massive-live-lyrics-bleeps-eef49c09e3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/jungelist-massive-live-lyrics-bleeps-eef49c09e3.md",
+      "original": "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d374dd725221",
+      "title": "Just a…",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/just-a-d374dd7252.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/just-a-d374dd7252.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        59
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-33c771ff13a6",
+      "title": "Love Algebra",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/love-algebra-33c771ff13.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/love-algebra-33c771ff13.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        23
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-b5c71890a84c",
+      "title": "Lyrical Bonde - Periodiska systemfel",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/lyrical-bonde-periodiska-systemfel-b5c71890a8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-periodiska-systemfel-b5c71890a8.md",
+      "original": "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-a6fcf3905b46",
+      "title": "Lyrical Bonde Rhymes",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/lyrical-bonde-rhymes-a6fcf3905b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-rhymes-a6fcf3905b.md",
+      "original": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-4f005a71d886",
+      "title": "Lyrical Bonde – Brand ny stil",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        42
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-9c3365c67ddc",
+      "title": "Lyrical Bonde – Bubble tribute",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-26efdadf33bf",
+      "title": "Lyrical Bonde – Första battlen",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-ab89913a7880",
+      "title": "Lyrical Bonde – Killa",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/lyrical-bonde-killa-ab89913a78.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-killa-ab89913a78.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-6fc450eff8ad",
+      "title": "Lyrical Bonde – Ta Ta",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    },
+    {
+      "id": "W-23556fe16c11",
+      "title": "Länge sen tre",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/lange-sen-tre-23556fe16c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lange-sen-tre-23556fe16c.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        9
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-2f891260b4ac",
+      "title": "Maka Löst dikt",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/maka-lost-dikt-2f891260b4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/maka-lost-dikt-2f891260b4.md",
+      "original": "originals/poetry/Maka Löst dikt.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-06e62edcfda3",
+      "title": "Million Vibes Story (samlingsblock)",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+    },
+    {
+      "id": "W-2954db1d1558",
+      "title": "Mr Dearhunter",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/mr-dearhunter-2954db1d15.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-dearhunter-2954db1d15.md",
+      "original": "originals/lyrics/Mr Dearhunter.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-447b89325f24",
+      "title": "Mr Gatcrasha",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/mr-gatcrasha-447b89325f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-gatcrasha-447b89325f.md",
+      "original": "originals/lyrics/Mr Gatcrasha.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-279325ce009f",
+      "title": "Music is life",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/music-is-life-279325ce00.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/music-is-life-279325ce00.md",
+      "original": "originals/recording/Music is life.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-bbc3624bcb56",
+      "title": "Nah idle",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/nah-idle-bbc3624bcb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nah-idle-bbc3624bcb.md",
+      "original": "originals/lyrics/Nah idle.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-9e3025647ae3",
+      "title": "Nah leave mi sound",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/nah-leave-mi-sound-9e3025647a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nah-leave-mi-sound-9e3025647a.md",
+      "original": "originals/recording/Nah leave mi sound.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-b38f89c5c907",
+      "title": "Namnlöst",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/namnlost-b38f89c5c9.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/namnlost-b38f89c5c9.md",
+      "original": "originals/lyrics/Namnlöst.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-97cb2bdc5319",
+      "title": "Natten",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/natten-97cb2bdc53.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/natten-97cb2bdc53.md",
+      "original": null,
+      "screenshot_titles": [
+        "Natten"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [
+        40
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-7b1c687e46f0",
+      "title": "Never never",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/never-never-7b1c687e46.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/never-never-7b1c687e46.md",
+      "original": "originals/lyrics/Never never.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-bc7d98064993",
+      "title": "No is no - permanently",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/no-is-no-permanently-bc7d980649.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/no-is-no-permanently-bc7d980649.md",
+      "original": "originals/recording/No is no - permanently.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-affce7da0afe",
+      "title": "Not a whisper",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/not-a-whisper-affce7da0a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/not-a-whisper-affce7da0a.md",
+      "original": "originals/lyrics/Not a whisper.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-a7e88c125dab",
+      "title": "Not so much of anything-moment is now ",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/not-so-much-of-anything-moment-is-now-a7e88c125d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/not-so-much-of-anything-moment-is-now-a7e88c125d.md",
+      "original": "originals/poetry/Not so much of anything-moment is now .rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c82a4475373b",
+      "title": "Nu är det så här!",
+      "kind": "chat_reference",
+      "status": "editorial_only",
+      "page": "wiki/hem/nu-ar-det-sa-har-c82a447537.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nu-ar-det-sa-har-c82a447537.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        38
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-0a3726d2db94",
+      "title": "Nya tider är alltid här",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md",
+      "original": null,
+      "screenshot_titles": [
+        "Nya tider är alltid här"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-a1cb80d2bd7c",
+      "title": "Oh Girl",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/oh-girl-a1cb80d2bd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oh-girl-a1cb80d2bd.md",
+      "original": "originals/lyrics/Oh Girl.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-9953295ec026",
+      "title": "On Gaza – In Gaza – Being Gaza",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        48
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-8b55b8adf317",
+      "title": "Only one I need",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/only-one-i-need-8b55b8adf3.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/only-one-i-need-8b55b8adf3.md",
+      "original": "originals/recording/Only one I need.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c62ebc1133a0",
+      "title": "Oral quest",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/oral-quest-c62ebc1133.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oral-quest-c62ebc1133.md",
+      "original": "originals/poetry/Oral quest.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-fe3dcdfc801a",
+      "title": "Ovasize selecta",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/ovasize-selecta-fe3dcdfc80.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ovasize-selecta-fe3dcdfc80.md",
+      "original": "originals/lyrics/Ovasize selecta.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-a13ea1a8b1a9",
+      "title": "Ovastand",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/ovastand-a13ea1a8b1.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ovastand-a13ea1a8b1.md",
+      "original": "originals/lyrics/Ovastand.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-927f33ba76ef",
+      "title": "Oversize selecta dubplate cut",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/oversize-selecta-dubplate-cut-927f33ba76.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oversize-selecta-dubplate-cut-927f33ba76.md",
+      "original": "originals/dubplates/Oversize selecta dubplate cut.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-48fe818a60bd",
+      "title": "Oversize selecta och scenfragment (textblock)",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+    },
+    {
+      "id": "W-0745c846ca44",
+      "title": "Parentalhood in the stars",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/parentalhood-in-the-stars-0745c846ca.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/parentalhood-in-the-stars-0745c846ca.md",
+      "original": "originals/other/Parentalhood in the stars.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-5da609a36b79",
+      "title": "People dance again",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/people-dance-again-5da609a36b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/people-dance-again-5da609a36b.md",
+      "original": "originals/lyrics/People dance again.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-65a416a0d752",
+      "title": "Peter Pan-ta - Panta mera",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/peter-pan-ta-panta-mera-65a416a0d7.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/peter-pan-ta-panta-mera-65a416a0d7.md",
+      "original": "originals/misc/Peter Pan-ta - Panta mera.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-0d172f15cdf9",
+      "title": "Picknick rende vouz",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/picknick-rende-vouz-0d172f15cd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/picknick-rende-vouz-0d172f15cd.md",
+      "original": "originals/lyrics/Picknick rende vouz.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-3bc979ebece1",
+      "title": "Pikant är livet",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/pikant-ar-livet-3bc979ebec.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pikant-ar-livet-3bc979ebec.md",
+      "original": "originals/poetry/Pikant är livet.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d9cad2ff3079",
+      "title": "Places ought to parade",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/places-ought-to-parade-d9cad2ff30.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/places-ought-to-parade-d9cad2ff30.md",
+      "original": "originals/poetry/Places ought to parade.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-1f4f8182f684",
+      "title": "Reder ut oreda…",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/reder-ut-oreda-1f4f8182f6.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/reder-ut-oreda-1f4f8182f6.md",
+      "original": null,
+      "screenshot_titles": [
+        "Reder ut oreda…"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-7daa717d238c",
+      "title": "refräng",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/refrang-7daa717d23.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/refrang-7daa717d23.md",
+      "original": "originals/lyrics/refräng.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-8e9307d815ee",
+      "title": "Rund smak & Tvärs kast",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/rund-smak-tvars-kast-8e9307d815.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/rund-smak-tvars-kast-8e9307d815.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        57
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-98670cfc447c",
+      "title": "Shake dear",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/shake-dear-98670cfc44.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/shake-dear-98670cfc44.md",
+      "original": "originals/lyrics/Shake dear.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-0f38952febd7",
+      "title": "She made it / A girl and a boy",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/she-made-it-a-girl-and-a-boy-0f38952feb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/she-made-it-a-girl-and-a-boy-0f38952feb.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        29
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-60c56179f086",
+      "title": "Sir Maximus",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/sir-maximus-60c56179f0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sir-maximus-60c56179f0.md",
+      "original": "originals/dubplates/Sir Maximus.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-6cb4dfe24feb",
+      "title": "Sit dun pon di riddm introduce dynamite",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/sit-dun-pon-di-riddm-introduce-dynamite-6cb4dfe24f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sit-dun-pon-di-riddm-introduce-dynamite-6cb4dfe24f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        53
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-b1a05bbff1ac",
+      "title": "Sjurätters matprosa",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/sjuratters-matprosa-b1a05bbff1.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sjuratters-matprosa-b1a05bbff1.md",
+      "original": null,
+      "screenshot_titles": [
+        "Sjurätters matprosa"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-6c5511de51a6",
+      "title": "Skrattkommitén",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/skrattkommiten-6c5511de51.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/skrattkommiten-6c5511de51.md",
+      "original": "originals/lyrics/Skrattkommitén.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-850d55bb8c5d",
+      "title": "slackness Lish",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/slackness-lish-850d55bb8c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/slackness-lish-850d55bb8c.md",
+      "original": "originals/lyrics/slackness Lish.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-3d7b89683382",
+      "title": "Slöseriet",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/sloseriet-3d7b896833.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sloseriet-3d7b896833.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        6
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-1cda94b15856",
+      "title": "So they say / I been around since early one day",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/so-they-say-i-been-around-since-early-one-day-1cda94b158.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/so-they-say-i-been-around-since-early-one-day-1cda94b158.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        62
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-fb3f69476d17",
+      "title": "Solid Scary",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/solid-scary-fb3f69476d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/solid-scary-fb3f69476d.md",
+      "original": "originals/lyrics/Solid Scary.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-0d6be17b0a55",
+      "title": "Sound roam silence",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/sound-roam-silence-0d6be17b0a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sound-roam-silence-0d6be17b0a.md",
+      "original": "originals/lyrics/Sound roam silence.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-22275945af23",
+      "title": "Stock Market",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/stock-market-22275945af.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/stock-market-22275945af.md",
+      "original": "originals/lyrics/Stock Market.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c11db6c43122",
+      "title": "Strength of a QCMBR / A poem about a Poem",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/strength-of-a-qcmbr-a-poem-about-a-poem-c11db6c431.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/strength-of-a-qcmbr-a-poem-about-a-poem-c11db6c431.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        51
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-1dab480adc07",
+      "title": "Sudda bort",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/sudda-bort-1dab480adc.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sudda-bort-1dab480adc.md",
+      "original": "originals/lyrics/Sudda bort.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-eea9a1cb46b1",
+      "title": "Summer breeze",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/summer-breeze-eea9a1cb46.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/summer-breeze-eea9a1cb46.md",
+      "original": "originals/lyrics/Summer breeze.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-eb8b34d30e2f",
+      "title": "Svensk text",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/svensk-text-eb8b34d30e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/svensk-text-eb8b34d30e.md",
+      "original": "originals/other/Svensk text.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-3a53b17acd60",
+      "title": "Sweet dreams",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/sweet-dreams-3a53b17acd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sweet-dreams-3a53b17acd.md",
+      "original": "originals/lyrics/Sweet dreams.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d752e9cb392c",
+      "title": "Tell soo",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/tell-soo-d752e9cb39.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tell-soo-d752e9cb39.md",
+      "original": "originals/recording/Tell soo.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-e3ee7735dc0a",
+      "title": "Tellus sound",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/tellus-sound-e3ee7735dc.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tellus-sound-e3ee7735dc.md",
+      "original": "originals/dubplates/Tellus sound.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-82caa08c4187",
+      "title": "Tellusen & Terrängen",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/tellusen-terrangen-82caa08c41.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tellusen-terrangen-82caa08c41.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        24
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-4eb8a7962e5d",
+      "title": "The Awakening",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-awakening-4eb8a7962e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-awakening-4eb8a7962e.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        2
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-0588eb0b6426",
+      "title": "The C that is me",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-c-that-is-me-0588eb0b64.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-c-that-is-me-0588eb0b64.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        45
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-27b6c00098d4",
+      "title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-death-of-the-golden-tooth-fairy-the-dental-plague-27b6c00098.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-death-of-the-golden-tooth-fairy-the-dental-plague-27b6c00098.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        12
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-a74f9acc9ecd",
+      "title": "The Grace of it all",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-grace-of-it-all-a74f9acc9e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-grace-of-it-all-a74f9acc9e.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        17
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-7cb84cb1dd6c",
+      "title": "The graunlarity of you",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-graunlarity-of-you-7cb84cb1dd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-graunlarity-of-you-7cb84cb1dd.md",
+      "original": null,
+      "screenshot_titles": [
+        "The graunlarity of you"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-03b0d191d0f2",
+      "title": "The Hatter",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/the-hatter-03b0d191d0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-hatter-03b0d191d0.md",
+      "original": "originals/lyrics/The Hatter.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-f0ef90b37141",
+      "title": "The Hy The Man the story",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/the-hy-the-man-the-story-f0ef90b371.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-hy-the-man-the-story-f0ef90b371.md",
+      "original": "originals/poetry/The Hy The Man the story.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-8393d06f2faa",
+      "title": "The lumnious haze is now upon",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-lumnious-haze-is-now-upon-8393d06f2f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-lumnious-haze-is-now-upon-8393d06f2f.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        27
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-cad428ac08a2",
+      "title": "The shine is able, the loss is stable",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md",
+      "original": "originals/lyrics/The shine is able, the loss is stable.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-b1eb42640b61",
+      "title": "There is no benevolent benefits",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/there-is-no-benevolent-benefits-b1eb42640b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/there-is-no-benevolent-benefits-b1eb42640b.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        44
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-c03498d37b02",
+      "title": "Three Citys",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/three-citys-c03498d37b.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/three-citys-c03498d37b.md",
+      "original": "originals/lyrics/Three Citys.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-0f91657395fa",
+      "title": "Till Salu",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/till-salu-0f91657395.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/till-salu-0f91657395.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        8
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-cc0a5d7eb62a",
+      "title": "Till studio session--",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/till-studio-session-cc0a5d7eb6.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/till-studio-session-cc0a5d7eb6.md",
+      "original": "originals/lyrics/Till studio session--.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-db20e2d7e7b8",
+      "title": "To a friend",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/to-a-friend-db20e2d7e7.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/to-a-friend-db20e2d7e7.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        10
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-bf6715093c14",
+      "title": "Ton Load",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/ton-load-bf6715093c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ton-load-bf6715093c.md",
+      "original": "originals/other/Ton Load.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-40b43820da63",
+      "title": "Trains show us!",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/trains-show-us-40b43820da.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trains-show-us-40b43820da.md",
+      "original": "originals/lyrics/Trains show us!.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c87dbe2c00da",
+      "title": "Trespassing my odds",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/trespassing-my-odds-c87dbe2c00.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trespassing-my-odds-c87dbe2c00.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        20
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-2ea7a0726ea2",
+      "title": "Triumf för é allt. - dikt-visa",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/triumf-for-e-allt-dikt-visa-2ea7a0726e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/triumf-for-e-allt-dikt-visa-2ea7a0726e.md",
+      "original": "originals/poetry/Triumf för é allt. - dikt-visa.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-e56397495026",
+      "title": "Trubadur O – En kastanj faller sällan ensam",
+      "kind": "chat_reference",
+      "status": "editorial_only",
+      "page": "wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        37
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-c3915884415c",
+      "title": "Two shoelace inna tangle",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/two-shoelace-inna-tangle-c391588441.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/two-shoelace-inna-tangle-c391588441.md",
+      "original": "originals/lyrics/Two shoelace inna tangle.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-774ea90095e4",
+      "title": "tyy",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/tyy-774ea90095.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tyy-774ea90095.md",
+      "original": "originals/lyrics/_unclassified/tyy.docx",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-1542bf9fa235",
+      "title": "Täljer & Yxar",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/taljer-yxar-1542bf9fa2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/taljer-yxar-1542bf9fa2.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        7
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-144aa22a0309",
+      "title": "Unboxing heist, a cypher wid a far out schematic",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/unboxing-heist-a-cypher-wid-a-far-out-schematic-144aa22a03.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/unboxing-heist-a-cypher-wid-a-far-out-schematic-144aa22a03.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        13
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-42cb86be3800",
+      "title": "Untitled-archive-01",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/untitled-archive-01-42cb86be38.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/untitled-archive-01-42cb86be38.md",
+      "original": "originals/lyrics/Untitled-archive-01.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-64c4b28481bb",
+      "title": "Utter disregard for petulant subtleties",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/utter-disregard-for-petulant-subtleties-64c4b28481.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/utter-disregard-for-petulant-subtleties-64c4b28481.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        55
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-96c5e6ff8abc",
+      "title": "Varför äter vi ofta oss själva",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/varfor-ater-vi-ofta-oss-sjalva-96c5e6ff8a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/varfor-ater-vi-ofta-oss-sjalva-96c5e6ff8a.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        32
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-235178360cc5",
+      "title": "Välkommen till dig",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/valkommen-till-dig-235178360c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/valkommen-till-dig-235178360c.md",
+      "original": null,
+      "screenshot_titles": [
+        "Välkommen till dig"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-261161f4a87b",
+      "title": "Vårsådd / Höstsådd",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/varsadd-hostsadd-261161f4a8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/varsadd-hostsadd-261161f4a8.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        31
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-12f342791da9",
+      "title": "Vårätt",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/varatt-12f342791d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/varatt-12f342791d.md",
+      "original": null,
+      "screenshot_titles": [
+        "Vårätt"
+      ],
+      "screenshot_source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-5be228ac0e7d",
+      "title": "Wad is di meaning of lovin",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/wad-is-di-meaning-of-lovin-5be228ac0e.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wad-is-di-meaning-of-lovin-5be228ac0e.md",
+      "original": "originals/lyrics/Wad is di meaning of lovin.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-56cba836ed73",
+      "title": "War end",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/war-end-56cba836ed.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/war-end-56cba836ed.md",
+      "original": "originals/lyrics/War end.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-533e96177dac",
+      "title": "Ward 21 – kort lyrikutkast",
+      "kind": "section",
+      "status": "section_available",
+      "page": "wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": "originals/lyrics/Draftlyrics.rtf"
+    },
+    {
+      "id": "W-ea9cffca4206",
+      "title": "Watering my inner",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/watering-my-inner-ea9cffca42.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/watering-my-inner-ea9cffca42.md",
+      "original": "originals/recording/Watering my inner.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c7cfbad81873",
+      "title": "WC-WC 2010",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/wc-wc-2010-c7cfbad818.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wc-wc-2010-c7cfbad818.md",
+      "original": "originals/lyrics/WC-WC 2010.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-fd064c6dc248",
+      "title": "We are the Fungi",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/we-are-the-fungi-fd064c6dc2.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/we-are-the-fungi-fd064c6dc2.md",
+      "original": "originals/other/We are the Fungi.txt",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-2f389b59c630",
+      "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/wolverine-hi-fi-oversize-selecta-vs-big-belly-2f389b59c6.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wolverine-hi-fi-oversize-selecta-vs-big-belly-2f389b59c6.md",
+      "original": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-85f6c659d0f7",
+      "title": "Wondering Heights",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/wondering-heights-85f6c659d0.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wondering-heights-85f6c659d0.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        36
+      ],
+      "segment_source": null
+    },
+    {
+      "id": "W-5a42cbbc2fd9",
+      "title": "Wordz and tinker",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/wordz-and-tinker-5a42cbbc2f.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wordz-and-tinker-5a42cbbc2f.md",
+      "original": "originals/lyrics/Wordz and tinker.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-2e395577ec02",
+      "title": "Workmanlike",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/workmanlike-2e395577ec.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/workmanlike-2e395577ec.md",
+      "original": "originals/lyrics/Workmanlike.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-c94e8af352bb",
+      "title": "You and Mr Pan",
+      "kind": "canonical_source",
+      "status": "source_available",
+      "page": "wiki/hem/you-and-mr-pan-c94e8af352.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/you-and-mr-pan-c94e8af352.md",
+      "original": "originals/poetry/You and Mr Pan.doc",
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-867f671fca8e",
+      "title": "Önskar vitt och brett",
+      "kind": "chat_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/onskar-vitt-och-brett-867f671fca.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/onskar-vitt-och-brett-867f671fca.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [
+        47
+      ],
+      "segment_source": null
+    }
+  ]
+}

@@ -191,7 +191,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Rivalitet genom överdrift.
+- Bild-/berättargrepp: Storlek som battle-metafor.
+- Föreslagna teman: Soundclash, Förlöjligande, Textvariant.
+- Redaktionell kommentar: Soundclash-diss som gör kroppsstorlek till scenisk förolämpning. Texten delar material med en annan Oversize-version och kräver versionsgranskning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> If you loose weight maybe yuh select betta
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -163,7 +163,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Relation till strukturell press.
+- Bild-/berättargrepp: Systemet som maktgestalt.
+- Föreslagna teman: Systemkritik, Tryck, Fragment.
+- Redaktionell kommentar: Namnlöst samhällsfragment där personligt tryck förläggs till system och världsomfattande processer. Kort form, inte komplett samhällsteori..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> it is di system who try fi play god
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

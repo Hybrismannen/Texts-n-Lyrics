@@ -1,0 +1,118 @@
+# Backseat mind
+
+> Eget verkshem · W-f00d4be3563b · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Backseat%20mind.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf)
+
+````text
+
+- dancehall - badda don riddim
+
+Backseat mind
+
+Chorus
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+
+vers 1
+All around di world a same same wall a tall
+Likkle yout hurt, suh progression a stall
+Big problem when grown men feel small
+Who yout a turn to, who answer him call
+
+Like Red Rat and Goofy tune it a say
+Big man, likkle yout caw him nah done play
+Blasting shame fi see such mindless clay
+foolishness a spread, a waah we fi say
+
+Chorus
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+
+vers2
+Some dem a say we need education
+Some say we need cut imigration
+Some say whole ting jus a speculation
+I wonder how evil claim justification
+
+vers 3
+Meet up at di front, naah tek di backseat
+Dweet weh it counts, nah back off di heat
+Everyday conundrum, do and repeat
+Culture fi live up and good tink a meet
+
+Chorus
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+
+Nuff man a tink seh dem a di shotta, and
+got di whole scene lock 24/7, then
+still feel nuh need fi cooperation, 
+Wat a ting dat, mi a aks di question
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-f00d4be3563b |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Berättarrösten ifrågasätter scenpersoner som påstår sig kontrollera allt men inte värdesätter samarbete.
+
+Tematiska förslag: Samarbete, Prestige, Dancehall.
+
+## Analys
+
+**316 ord**, **108 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md)
+
+## Taggar
+
+- **Automatiskt föreslagna temamarkörer:** Musik, ljud och dans, Språk, kunskap och tänkande.
+- **Automatiska sakområdesindikatorer:** Musik, scen och ljud.
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/lyrics/Backseat mind.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

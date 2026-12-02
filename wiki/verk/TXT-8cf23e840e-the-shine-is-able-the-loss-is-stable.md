@@ -190,7 +190,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Dela vinterns högtid.
+- Bild-/berättargrepp: Snöfallet som påminnelse.
+- Föreslagna teman: Jul, Närhet, Förgänglighet.
+- Redaktionell kommentar: Jul- och vintertext där ett gemensamt uppvaknande och snöfall står mot oro för förlust..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Please wake me up, when the snow is falling
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -199,7 +199,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kärlek i handling.
+- Bild-/berättargrepp: Frågan som refräng.
+- Föreslagna teman: Relation, Vardag, Dialog.
+- Redaktionell kommentar: Relationell dialogtext som prövar kärlekens vardagspraktik snarare än stora gester. Frågande refräng och berättande verser samverkar..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Wad is di meaning of Lovin lovin
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

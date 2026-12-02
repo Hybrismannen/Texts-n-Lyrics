@@ -177,7 +177,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: En romantisk feltolkning.
+- Bild-/berättargrepp: Den nedåtvända blicken.
+- Föreslagna teman: Uppvaktning, Missförstånd, Dialog.
+- Redaktionell kommentar: En uppvaktning där jaget först tolkar blickar som avvisande men får en annan förklaring. Dialogen omtolkar utgångsläget..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Oh Girl, everytime you walk on by
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

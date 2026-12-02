@@ -1,0 +1,66 @@
+# Untitled-archive-01
+
+> Eget verkshem · W-42cb86be3800 · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/----.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf)
+
+````text
+
+One man a aks me bout pressure, mi tell him seh life it is hard
+He aks who put on di pressure, it is di system who try fi play god
+
+Next ting agwaan everywhere ova di world, supposte to happen or fix up
+It is a global connection everywhere in this world, everyone  know when tings mix up.
+
+V1
+
+Well, suh it a go, nuh hold me back when mi  talk free to yuh, bwy
+Dun wid di show, a reason mi deal wid nuh armsling draw
+Caugh up word inna systematic flow, man a aks mi how world it a go
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-42cb86be3800 |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Namnlöst samhällsfragment där personligt tryck förläggs till system och världsomfattande processer. Kort form, inte komplett samhällsteori.
+
+Tematiska förslag: Systemkritik, Tryck, Fragment.
+
+## Analys
+
+**102 ord**, **69 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md)
+
+## Taggar
+
+- **Automatiskt föreslagna temamarkörer:** Språk, kunskap och tänkande.
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/lyrics/Untitled-archive-01.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

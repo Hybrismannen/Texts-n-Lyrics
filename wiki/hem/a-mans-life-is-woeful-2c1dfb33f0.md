@@ -1,0 +1,91 @@
+# A mans life is woeful
+
+> Eget verkshem · W-2c1dfb33f0ab · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf)
+
+````text
+
+A mans life is woeful
+
+Directed at mi inner values
+How come such action, no clues
+Does your plan involve to hurt as such
+Must be a pity I didn’t feel a clutch
+
+Completely relived from spinal stupidness
+Hopeful of a life until final breath
+Less is for some more than cash
+Lash out at that view again
+Sorely missed your fatal attempts
+Lost in transition from a-z
+Why generate the no-theme for so long
+Played with a broken violin
+Leafs blowing on the scene
+That was long abandoned by wilderness
+So keen
+Gentle strokes of mullard preen
+Was the riddle foreseen
+Destiny, the only hope
+Of or should it say released pressure of an cubic sort
+Latent cover of a used up fort
+Conclude this maestro slim and short
+May this be the call for a early post mort..hrm
+Laminate the picture on your lens
+How can you live with what you have seen and still claim sense
+Envy is further than far away
+Farther than fur so stray on the famous vegetable square
+Much is there to pock on ones timecare
+To be fair, what a job
+Well to be honest, I also retrieve actions of a sod
+Not in common fashion
+Only when stricken with less alternative
+And in a sudden mood of defence
+The closeness of a warriors mind does appeal, the chance…
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-2c1dfb33f0ab |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Dikt och prosalyrik |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Dikten rör sig mellan självrannsakan, förmodat lidande och möjligheten till hopp utan att sluta frågandet.
+
+Tematiska förslag: Existens, Självrannsakan.
+
+## Analys
+
+**228 ord**, **162 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md)
+
+## Taggar
+
+- **Automatiskt föreslagna temamarkörer:** Liv, existens och identitet.
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/poetry/A mans life is woeful.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -1,0 +1,75 @@
+# No is no - permanently
+
+> Eget verkshem · W-bc7d98064993 · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/No%20is%20no%20-%20permanently.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/No%20is%20no%20-%20permanently.rtf)
+
+````text
+
+Dancehall
+
+No is no - permanently
+
+
+A so uno people haffi nuh
+Mi neva cut mi afro
+Fi dat mi proud!!
+Still beard trim even thou
+Mi nah say mi betta than yuh
+
+Nuh see mi, recognize a who
+Tink evybody gwaan inna same sorrow
+Dem neva eva bodda fi know 
+Create image fi fit dem purpose of yuh
+
+A suh it a guh, ghost inna shadow
+Black nuh mix up wid dem daytime sun glow
+President nah change all but sum duh
+Expand power straight in dem owna neighbouh
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-bc7d98064993 |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Inspelningslyrik (blandat) |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/No%20is%20no%20-%20permanently.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42945f6717-no-is-no-permanently.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Texten markerar självbestämmande över utseende och uttryck med afro och skägg som synliga identitetsmarkörer.
+
+Tematiska förslag: Identitet, Kropp.
+
+## Analys
+
+**89 ord**, **69 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42945f6717-no-is-no-permanently.md)
+
+## Taggar
+
+_Inga verifierade innehållstaggar._
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/recording/No is no - permanently.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/No%20is%20no%20-%20permanently.rtf).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

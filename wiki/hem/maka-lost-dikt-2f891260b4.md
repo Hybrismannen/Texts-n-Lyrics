@@ -1,0 +1,99 @@
+# Maka Löst dikt
+
+> Eget verkshem · W-2f891260b4ac · **Verifierad kanonisk källtext**
+
+[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+
+## Texten
+
+**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Maka%20L%C3%B6st%20dikt.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Maka%20L%C3%B6st%20dikt.doc)
+
+````text
+
+Maka löst det på det heliga tär
+
+Maka Löst
+
+Maka löst det på det heliga tär
+
+Ej godtyckligt inom dess lära är
+
+Avstå uppmanas lika till att nyttja begär
+
+Så vad hända på tu man i hands
+
+Nya  vindar profetior rönja chans
+
+Ant-i-kt för likt har forsatt väggförskans
+
+Upphöjas i till sinnets goda lag sig bör
+
+Vad för bild personligt stort på det hela den gör skör
+
+Låst ej nuet kan stanna sakta maka ungt vill klandra
+
+Omvälvande kan sig förstås men ej hyckel ut från lära fås
+
+fler eller fler omsättas i mera närmast till varmast barm
+så hur kan det ej tyckas när sådan lycka ros i hamn
+
+fabel stinna runor lättat sin kos
+
+låt vi-ett två tre familjärt garnera
+
+världen och dess väg forcera
+
+pliktens riktighet står ej att förringa
+
+detta kan i andra lagars hus få spinna
+
+Maka löst har löst i makans ro och givits ros till slut
+
+Petitessernas kraft slog bakut
+
+Nästa hyvling bör så sig sno då fyra av ter sig mest akut
+
+Tillbaka jag kommer till dess så njut.
+````
+
+## Metadata
+
+| Fält | Uppgift |
+| --- | --- |
+| Verks-ID | W-2f891260b4ac |
+| Källstatus | Verifierad kanonisk källtext |
+| Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
+| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Skrivdatum | Ej fastställt |
+| Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Arkivgrupp | Dikt och prosalyrik |
+| Artistkreditering | Ingen fastställd |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Maka%20L%C3%B6st%20dikt.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f71ba7dec5-maka-lost-dikt.md) |
+
+
+## Om verket
+
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Svenskspråkig ord- och klanglek där maka, makans och löst förskjuts mellan betydelser. Ålderdomliga vändningar bär rytmen.
+
+Tematiska förslag: Språklek, Rim.
+
+## Analys
+
+**177 ord**, **126 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f71ba7dec5-maka-lost-dikt.md)
+
+## Taggar
+
+_Inga verifierade innehållstaggar._
+
+## Källor och versionsrelationer
+
+- Originalfil: [originals/poetry/Maka Löst dikt.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Maka%20L%C3%B6st%20dikt.doc).
+
+**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

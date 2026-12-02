@@ -1,6 +1,6 @@
 # Närläsningskö – redaktionell validering
 
-**Status:** 86 av 117 har fått källankrad AI-tolkning; 31 återstår. Alla 117 har redan kvantitativa analyssidor.
+**Status:** 117 av 117 har fått källankrad AI-tolkning; 0 återstår. Alla 117 har redan kvantitativa analyssidor.
 
 Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en rangordning av verkens litterära värde.
 
@@ -30,6 +30,7 @@ Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en ra
 | [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | Waiting for the moon | AI-källkontrollerad / mänskligt ej godkänd |
 | [CSI-Murder Thee](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aa0063352d-csi-murder-thee.md) | We stop vampire from commit murder | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | I did not see gunshot | AI-källkontrollerad / mänskligt ej godkänd |
+| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | Dedicated fi di ladies who wanna touch di sky | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | When we loose out, but the rules was fair | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma - Endless story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-726ada876e-daddy-ferma-endless-story.md) | veteran no feature | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | Future passion built on solid foundation | AI-källkontrollerad / mänskligt ej godkänd |
@@ -41,8 +42,11 @@ Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en ra
 | [Daddy Ferma - Terra Nova](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7cc4e49824-daddy-ferma-terra-nova.md) | Dem want di Daddy fi keep dem company | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | Now dis one directed to the leaders; Where we gonna live | AI-källkontrollerad / mänskligt ej godkänd |
 | [Daddy Ferma - Tribute to di woman](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-80a3695a43-daddy-ferma-tribute-to-di-woman.md) | Nothing excit-es me-e-e like a woma-aan | AI-källkontrollerad / mänskligt ej godkänd |
+| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | To choose di right words is to walk a fine line | AI-källkontrollerad / mänskligt ej godkänd |
+| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | Lyrics provided | AI-källkontrollerad / mänskligt ej godkänd |
 | [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | I do kill wid perspective | AI-källkontrollerad / mänskligt ej godkänd |
 | [DnB Lyrics cuts each for ](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | Mission is to get you into di trance | AI-källkontrollerad / mänskligt ej godkänd |
+| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | Original Daddy Ferma come fi tell you soo | AI-källkontrollerad / mänskligt ej godkänd |
 | [Draft by tenicious settings of raw ](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | I would not subdue to anger | AI-källkontrollerad / mänskligt ej godkänd |
 | [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | Namn: Handbook for mercery | AI-källkontrollerad / mänskligt ej godkänd |
 | [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5fed7d636c-dubplate-80s.md) | Million Vibes Sound, magnificent and supreme | AI-källkontrollerad / mänskligt ej godkänd |
@@ -73,62 +77,58 @@ Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en ra
 | [Namnlöst](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6a2d96bc1-namnlost.md) | How should we relate to the stock-market | AI-källkontrollerad / mänskligt ej godkänd |
 | [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | Love is all around you | AI-källkontrollerad / mänskligt ej godkänd |
 | [No is no - permanently](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42945f6717-no-is-no-permanently.md) | Mi neva cut mi afro | AI-källkontrollerad / mänskligt ej godkänd |
+| [Not a whisper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b9960eb2b2-not-a-whisper.md) | number one is tattoed pon mi chest like a scar | AI-källkontrollerad / mänskligt ej godkänd |
 | [Not so much of anything-moment is now ](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | I dig deep inside to survive | AI-källkontrollerad / mänskligt ej godkänd |
+| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | Oh Girl, everytime you walk on by | AI-källkontrollerad / mänskligt ej godkänd |
 | [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | dem waah nuff gal, need nuf gal | AI-källkontrollerad / mänskligt ej godkänd |
 | [Oral quest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-178a8ed89c-oral-quest.md) | I do ask questions; The oral ricochet does paint my map | AI-källkontrollerad / mänskligt ej godkänd |
+| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | If you loose weight maybe yuh select betta | AI-källkontrollerad / mänskligt ej godkänd |
+| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | Could not care less bout reality | AI-källkontrollerad / mänskligt ej godkänd |
 | [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | Million Vibes Sound come sort out di bizzniz | AI-källkontrollerad / mänskligt ej godkänd |
 | [Parentalhood in the stars](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) | Parenting, times that goes down in history | AI-källkontrollerad / mänskligt ej godkänd |
+| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | mi madda gwaan hold round mi daddy | AI-källkontrollerad / mänskligt ej godkänd |
+| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | Om Peter Pan-ta Mera | AI-källkontrollerad / mänskligt ej godkänd |
+| [Picknick rende vouz](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3e25471c6a-picknick-rende-vouz.md) | Blossom in the morning | AI-källkontrollerad / mänskligt ej godkänd |
 | [Pikant är livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-41fc4014eb-pikant-ar-livet.md) | Pikant är livet.; att jag har vunnit priset | AI-källkontrollerad / mänskligt ej godkänd |
 | [Places ought to parade](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-790944307e-places-ought-to-parade.md) | Professional sleeplessness | AI-källkontrollerad / mänskligt ej godkänd |
+| [refräng](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md) | Fast is my last name | AI-källkontrollerad / mänskligt ej godkänd |
+| [Shake dear](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-79c063d0d7-shake-dear.md) | Love could be so hard | AI-källkontrollerad / mänskligt ej godkänd |
 | [Sir Maximus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-66d9137804-sir-maximus.md) | Maximus, you a start as a junior | AI-källkontrollerad / mänskligt ej godkänd |
 | [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | lyssna på min skrattkommitté; smittan sprider sig | AI-källkontrollerad / mänskligt ej godkänd |
+| [slackness Lish](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9d06147e22-slackness-lish.md) | mi a woman, he desperately wanna please | AI-källkontrollerad / mänskligt ej godkänd |
+| [Solid Scary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e58245fcb-solid-scary.md) | Solidary is sumting dat is so scary | AI-källkontrollerad / mänskligt ej godkänd |
+| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | Gather crowd for Daddy Ferma faculty | AI-källkontrollerad / mänskligt ej godkänd |
 | [Stock Market](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c72deaa8f5-stock-market.md) | How should we relate to the stock-market; Should we rely upon the stock-market | AI-källkontrollerad / mänskligt ej godkänd |
+| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | Sudda sudda sudda bort alla diskrimineringsgrunder nu | AI-källkontrollerad / mänskligt ej godkänd |
+| [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | Summer breeze soo waaarm and freeee | AI-källkontrollerad / mänskligt ej godkänd |
 | [Svensk text](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-961cf9a9b1-svensk-text.md) | Gräver tunnel, Malmö Lund | AI-källkontrollerad / mänskligt ej godkänd |
+| [Sweet dreams](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-979566d0f7-sweet-dreams.md) | Sweets inna abundance | AI-källkontrollerad / mänskligt ej godkänd |
 | [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | Trickle down mek nuh effect | AI-källkontrollerad / mänskligt ej godkänd |
 | [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | everybody inna di dance get along | AI-källkontrollerad / mänskligt ej godkänd |
 | [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | Daddy Ferma a di hatter; Nationalist pride a we nuh deal wid | AI-källkontrollerad / mänskligt ej godkänd |
 | [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | I once outpaced a Pegasus; The Hy The Man | AI-källkontrollerad / mänskligt ej godkänd |
+| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | Please wake me up, when the snow is falling | AI-källkontrollerad / mänskligt ej godkänd |
+| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | Mi travel di three big city inna di Sweden | AI-källkontrollerad / mänskligt ej godkänd |
+| [Till studio session--](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f6db6fe4d8-till-studio-session.md) | To lang we nuh cross path inna studio | AI-källkontrollerad / mänskligt ej godkänd |
 | [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | Lyrics just happens for me | AI-källkontrollerad / mänskligt ej godkänd |
+| [Trains show us!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac5ca953ae-trains-show-us.md) | Passing thru the country quiet souls comply | AI-källkontrollerad / mänskligt ej godkänd |
 | [Triumf för é allt. - dikt-visa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-46d27d708d-triumf-for-e-allt-dikt-visa.md) | Bilden flagnar patriarken | AI-källkontrollerad / mänskligt ej godkänd |
+| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | It's me Daddy Ferma mi come back wid di tide | AI-källkontrollerad / mänskligt ej godkänd |
+| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | Million Vibes dem come bun it dung | AI-källkontrollerad / mänskligt ej godkänd |
+| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | it is di system who try fi play god | AI-källkontrollerad / mänskligt ej godkänd |
+| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | Wad is di meaning of Lovin lovin | AI-källkontrollerad / mänskligt ej godkänd |
+| [War end](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e04b8c4ffe-war-end.md) | War a feed war | AI-källkontrollerad / mänskligt ej godkänd |
 | [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | to choose di right words is to walk a fine line | AI-källkontrollerad / mänskligt ej godkänd |
+| [WC-WC 2010](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3450c5e8e0-wc-wc-2010.md) | Scoreboard tight but di game so lean | AI-källkontrollerad / mänskligt ej godkänd |
 | [We are the Fungi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-537480a410-we-are-the-fungi.md) | It’s an internet of funghi; An ISP for a tree | AI-källkontrollerad / mänskligt ej godkänd |
 | [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | Wolverine Hi-Fi gwaan style Big Belly | AI-källkontrollerad / mänskligt ej godkänd |
+| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | Wordz and Tinker.doc – grime! | AI-källkontrollerad / mänskligt ej godkänd |
+| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | Precious a di time to build a connection | AI-källkontrollerad / mänskligt ej godkänd |
 | [You and Mr Pan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d36c2d30e5-you-and-mr-pan.md) | Between you and Mr Pan | AI-källkontrollerad / mänskligt ej godkänd |
 
 ## Resterande textenheter
 
 | Text | Ord | Prioritet | Obekräftad artistidentitet |
 | --- | --- | --- | --- |
-| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | 518 | P1: verkgräns/attribution | daddy-ferma |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 491 | P1: verkgräns/attribution | daddy-ferma |
-| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | 489 | P1: verkgräns/attribution | daddy-ferma |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | 374 | P1: verkgräns/attribution | daddy-ferma |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | 367 | P1: verkgräns/attribution | daddy-ferma |
-| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | 297 | P1: verkgräns/attribution | daddy-ferma |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 640 | P2: längre text / blandad form | — |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 628 | P2: längre text / blandad form | — |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 580 | P2: längre text / blandad form | — |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 545 | P3: närläsning | — |
-| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 491 | P3: närläsning | — |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 398 | P3: närläsning | — |
-| [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | 374 | P3: närläsning | — |
-| [Not a whisper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b9960eb2b2-not-a-whisper.md) | 356 | P3: närläsning | — |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 349 | P3: närläsning | — |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 309 | P3: närläsning | — |
-| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 293 | P3: närläsning | — |
-| [Shake dear](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-79c063d0d7-shake-dear.md) | 287 | P3: närläsning | — |
-| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 255 | P3: närläsning | — |
-| [Picknick rende vouz](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3e25471c6a-picknick-rende-vouz.md) | 247 | P3: närläsning | — |
-| [WC-WC 2010](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3450c5e8e0-wc-wc-2010.md) | 213 | P3: närläsning | — |
-| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 206 | P3: närläsning | — |
-| [Solid Scary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e58245fcb-solid-scary.md) | 185 | P3: närläsning | — |
-| [War end](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e04b8c4ffe-war-end.md) | 142 | P3: närläsning | — |
-| [Till studio session--](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f6db6fe4d8-till-studio-session.md) | 139 | P3: närläsning | — |
-| [slackness Lish](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9d06147e22-slackness-lish.md) | 120 | P3: närläsning | — |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 102 | P3: närläsning | — |
-| [Trains show us!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac5ca953ae-trains-show-us.md) | 93 | P3: närläsning | — |
-| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 70 | P3: närläsning | — |
-| [refräng](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md) | 64 | P3: närläsning | — |
-| [Sweet dreams](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-979566d0f7-sweet-dreams.md) | 62 | P3: närläsning | — |
 
 Framtida granskning ska dokumentera faktisk rubrik, textrader som evidens, tolkningens status och redaktionell säkerhet. Ingen text bör förses med påhittad upphovsperson eller originaldatering.

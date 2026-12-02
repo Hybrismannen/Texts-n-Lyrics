@@ -1,5 +1,8 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
+- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+
+
 ## Redaktionell kvalitetsstatus
 
 - [Samlad kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)

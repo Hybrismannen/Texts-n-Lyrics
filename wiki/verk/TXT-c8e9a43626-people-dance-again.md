@@ -183,7 +183,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Återupprätta dansgolvets förbindelser.
+- Bild-/berättargrepp: Föräldrarnas dans som förebild.
+- Föreslagna teman: Dans, Gemenskap, Generationsminne.
+- Redaktionell kommentar: Föräldrarnas gemensamma dans används som motbild till avståndstagande på dansgolvet. Texten söker social och kroppslig närhet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> mi madda gwaan hold round mi daddy
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

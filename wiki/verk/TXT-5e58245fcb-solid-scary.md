@@ -183,7 +183,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Motstånd mot rädsla för olikhet.
+- Bild-/berättargrepp: Solidaritet som omvänd skräckbild.
+- Föreslagna teman: Solidaritet, Antirasism, Rättigheter.
+- Redaktionell kommentar: Antirasistisk lyrik där solidaritet beskrivs som skrämmande för dem som inte accepterar olikhet. Arbetsanteckning anger delvis lån från en annan artists refräng: rättighetsgranskning krävs..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Solidary is sumting dat is so scary
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

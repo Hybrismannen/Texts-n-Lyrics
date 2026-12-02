@@ -184,7 +184,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Avvisa sociala skillnadshierarkier.
+- Bild-/berättargrepp: Att sudda bort diskriminering.
+- Föreslagna teman: Antidiskriminering, Jämlikhet, Sång.
+- Redaktionell kommentar: Svenskspråkig refränglyrik med kritik av diskriminering och direkt jämlikhetsuppmaning. Humoristiskt förskjutna uttryck samspelar med politiskt budskap..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Sudda sudda sudda bort alla diskrimineringsgrunder nu
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -179,7 +179,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Romantiska förväntningar.
+- Bild-/berättargrepp: Morgonblomstring.
+- Föreslagna teman: Kärlek, Natur, Sångutkast.
+- Redaktionell kommentar: Lekfullt vokaliserad kärlekslyrik med utflykts- och årstidsbilder. La-la-stavelserna markerar sångutkast..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Blossom in the morning
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
