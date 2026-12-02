@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "audit_command": "RefA",
+  "audit_date": "2026-12-02",
+  "source_commit": "4f5915f685b423542d2ea9b935280df44f916cbc",
+  "source_tree": "aeb45af70dca3c6581dc4657bc0e5f277dec74db",
+  "authority": "SYSTEM.PROTOCOLS.APPENDIX.O",
+  "canonical_itr3": "undefined",
+  "status": "HOLD_INCOMPLETE_FULL_AUDIT",
+  "totals": {
+    "work_homes": 252,
+    "source_versions": 120,
+    "canonical_sources": 117,
+    "missing_original": 116,
+    "section_homes": 11,
+    "editorial_only": 2,
+    "full_atlas_derivatives_screened": 117,
+    "excerpt_anchors": 129,
+    "exact_excerpt_anchors": 129,
+    "publications": 204,
+    "external_source_records": 98,
+    "primary_pages_relocated": 17,
+    "publication_claims": 839,
+    "selected_cached_fields": 56,
+    "route_count": 28,
+    "call_count": 2,
+    "sample_count": 0,
+    "reference_records": 347,
+    "broken_source_links": 0,
+    "missing_original_paths": 0,
+    "missing_readable_paths": 0,
+    "missing_work_home_paths": 0,
+    "refa_cleared": 0
+  },
+  "source_inputs": [
+    {
+      "path": "docs/data/work_homes.json",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/docs/data/work_homes.json",
+      "blob_sha": "9bf286ef34424dd25c65f7df13f8db68b4363e7e"
+    },
+    {
+      "path": "docs/data/atlas.json",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/docs/data/atlas.json",
+      "blob_sha": "08df0f5911aacb698f99187aa5fa3489eb6b5a32"
+    },
+    {
+      "path": "analytics/unique_text_index.json",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/analytics/unique_text_index.json",
+      "blob_sha": "01620688a2cffd9a0512a7b1a894125366f04bf2"
+    },
+    {
+      "path": "catalog/editorial_validation.json",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/catalog/editorial_validation.json",
+      "blob_sha": "c7616166fb6d8c936404c82c5dba00025cdf46f1"
+    },
+    {
+      "path": "publication-library/registry/registry.json",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/4f5915f685b423542d2ea9b935280df44f916cbc/publication-library/registry/registry.json",
+      "blob_sha": "5dcd785c9053dfc7d92ede5197b93ca9ef220be7"
+    }
+  ],
+  "scope_note": "Complete registered inventory coverage, partial source review; not ITR6 clearance"
+}

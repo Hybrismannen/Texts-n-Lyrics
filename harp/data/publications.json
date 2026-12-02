@@ -1,0 +1,4156 @@
+[
+  {
+    "publication_id": "PUB-000001",
+    "name": "Haven Speculative",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-P001",
+      "REF-EXT-SRC-PILOT-PUB-000001"
+    ],
+    "official_url": "https://havenspec.com/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000001-poetry",
+      "ROUTE-PUB-000001-fiction"
+    ],
+    "claim_count": 16,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000002",
+    "name": "The Ex-Puritan",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000003",
+    "name": "Foglifter Journal & Press",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-SRC-PILOT-PUB-000003"
+    ],
+    "official_url": "https://www.foglifterjournal.com/submit",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000003-poetry",
+      "ROUTE-PUB-000003-prose",
+      "ROUTE-PUB-000003-hybrid"
+    ],
+    "claim_count": 25,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000004",
+    "name": "Consequence",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000005",
+    "name": "New England Review",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000006",
+    "name": "Okay Donkey",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-SRC-PILOT-PUB-000006"
+    ],
+    "official_url": "https://okaydonkeymag.com/submissions/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000006-poetry-free",
+      "ROUTE-PUB-000006-flash-free"
+    ],
+    "claim_count": 18,
+    "selected_fields_for_cached_recheck": 7,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000007",
+    "name": "Poet Lore",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-S02",
+      "REF-EXT-SRC-PILOT-PUB-000007"
+    ],
+    "official_url": "https://www.poetlore.com/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000007-general",
+      "ROUTE-PUB-000007-translation"
+    ],
+    "claim_count": 9,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000008",
+    "name": "Terrain.org",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000009",
+    "name": "MAYDAY",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000010",
+    "name": "Guernica",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-P002",
+      "REF-EXT-SRC-PILOT-PUB-000010"
+    ],
+    "official_url": "https://www.guernicamag.com/about/submissions/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000010-completed"
+    ],
+    "claim_count": 9,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000011",
+    "name": "Poetry London",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-SRC-PILOT-PUB-000011"
+    ],
+    "official_url": "https://poetrylondon.co.uk/submissions/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000011-poetry"
+    ],
+    "claim_count": 10,
+    "selected_fields_for_cached_recheck": 5,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000012",
+    "name": "The Drift",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-P003",
+      "REF-EXT-SRC-PILOT-PUB-000012"
+    ],
+    "official_url": "https://www.thedriftmag.com/about/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000012-essay",
+      "ROUTE-PUB-000012-poetry",
+      "ROUTE-PUB-000012-fiction",
+      "ROUTE-PUB-000012-mentions"
+    ],
+    "claim_count": 23,
+    "selected_fields_for_cached_recheck": 13,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000013",
+    "name": "Palette Poetry",
+    "reference_ids": [
+      "REF-EXT-S01",
+      "REF-EXT-SRC-PILOT-PUB-000013"
+    ],
+    "official_url": "https://www.palettepoetry.com/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000013-featured"
+    ],
+    "claim_count": 15,
+    "selected_fields_for_cached_recheck": 6,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000014",
+    "name": "Birdy Magazine",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000015",
+    "name": "Chestnut Review",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000016",
+    "name": "Room",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000017",
+    "name": "Trampset",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000018",
+    "name": "Cleveland Review of Books",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000019",
+    "name": "Paranoid Tree Press",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000020",
+    "name": "Josephine Quarterly",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000021",
+    "name": "Fantastic Other",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000022",
+    "name": "The School Magazine",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000023",
+    "name": "West Branch",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000024",
+    "name": "Southeast Review",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000025",
+    "name": "Dreams & Nightmares",
+    "reference_ids": [
+      "REF-EXT-S01"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000026",
+    "name": "One Story",
+    "reference_ids": [
+      "REF-EXT-S02",
+      "REF-EXT-P004"
+    ],
+    "official_url": "https://one-story.com/write/submit-a-story/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 8,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000027",
+    "name": "The Deadlands",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000028",
+    "name": "The Cincinnati Review",
+    "reference_ids": [
+      "REF-EXT-S02",
+      "REF-EXT-P005",
+      "REF-EXT-P-CIN-FEE"
+    ],
+    "official_url": "https://www.cincinnatireview.com/submission-guidelines-2021/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 10,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000029",
+    "name": "Flash Fiction Online",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000030",
+    "name": "Weird Lit Magazine",
+    "reference_ids": [
+      "REF-EXT-S02",
+      "REF-EXT-P007"
+    ],
+    "official_url": "https://www.weirdlitmag.com/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000031",
+    "name": "Sonder Magazine",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000032",
+    "name": "Strix",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000033",
+    "name": "Verandah",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000034",
+    "name": "Going Down Swinging",
+    "reference_ids": [
+      "REF-EXT-S02",
+      "REF-EXT-P008"
+    ],
+    "official_url": "https://goingdownswinging.submittable.com/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000035",
+    "name": "Fish Barrel Review",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000036",
+    "name": "A Velvet Giant",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000037",
+    "name": "The Pinch",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000038",
+    "name": "Wild Greens Magazine",
+    "reference_ids": [
+      "REF-EXT-S02",
+      "REF-EXT-P009"
+    ],
+    "official_url": "https://www.wildgreensmagazine.com/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 8,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000039",
+    "name": "The BeZine",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000040",
+    "name": "Nine Muses Review",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000041",
+    "name": "Discretionary Love",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000042",
+    "name": "Zero Readers",
+    "reference_ids": [
+      "REF-EXT-S02"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 1,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000043",
+    "name": "Lyrikvännen",
+    "reference_ids": [
+      "REF-EXT-P010",
+      "REF-EXT-SRC-PILOT-PUB-000043"
+    ],
+    "official_url": "https://www.lyrikvannen.se/medverka",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000043-poetry"
+    ],
+    "claim_count": 13,
+    "selected_fields_for_cached_recheck": 4,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000044",
+    "name": "Provins",
+    "reference_ids": [
+      "REF-EXT-P011"
+    ],
+    "official_url": "https://www.tidskriftenprovins.se/om-provins/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000045",
+    "name": "Ponton",
+    "reference_ids": [
+      "REF-EXT-P012"
+    ],
+    "official_url": "https://ponton.nu/skicka-in/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000046",
+    "name": "Textur",
+    "reference_ids": [
+      "REF-EXT-P013"
+    ],
+    "official_url": "https://jonkopingslitteraturhus.se/textur/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000047",
+    "name": "Libertas",
+    "reference_ids": [
+      "REF-EXT-P014"
+    ],
+    "official_url": "https://www.tidskriftenlibertas.se/skriv-in-till-libertas/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000048",
+    "name": "The Scandinavian Quarterly",
+    "reference_ids": [
+      "REF-EXT-P015"
+    ],
+    "official_url": "https://www.thescandinavianquarterly.com/submission-guidelines/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000049",
+    "name": "Polarlit",
+    "reference_ids": [
+      "REF-EXT-P016"
+    ],
+    "official_url": "https://www.polarlit.com/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 7,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000050",
+    "name": "Boston Review",
+    "reference_ids": [
+      "REF-EXT-P017",
+      "REF-EXT-SRC-PILOT-PUB-000050"
+    ],
+    "official_url": "https://www.bostonreview.net/about/submissions/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000050-essay"
+    ],
+    "claim_count": 10,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000051",
+    "name": "Aeon",
+    "reference_ids": [
+      "REF-EXT-P018"
+    ],
+    "official_url": "https://aeon.co/pitch",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000052",
+    "name": "The Yale Review",
+    "reference_ids": [
+      "REF-EXT-P019"
+    ],
+    "official_url": "https://yalereview.org/about/submissions",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 7,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000053",
+    "name": "The Los Angeles Review",
+    "reference_ids": [
+      "REF-EXT-P020"
+    ],
+    "official_url": "https://losangelesreview.org/submission/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000054",
+    "name": "The Sun",
+    "reference_ids": [
+      "REF-EXT-P021"
+    ],
+    "official_url": "https://www.thesunmagazine.org/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000055",
+    "name": "AGNI",
+    "reference_ids": [
+      "REF-EXT-P022"
+    ],
+    "official_url": "https://agnionline.bu.edu/submit/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 7,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000056",
+    "name": "Kenyon Review",
+    "reference_ids": [
+      "REF-EXT-P023"
+    ],
+    "official_url": "https://thekenyonreview.submittable.com/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000057",
+    "name": "Rattle",
+    "reference_ids": [
+      "REF-EXT-P024",
+      "REF-EXT-SRC-PILOT-PUB-000057"
+    ],
+    "official_url": "https://rattle.submittable.com/submit",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000057-general"
+    ],
+    "claim_count": 15,
+    "selected_fields_for_cached_recheck": 2,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000058",
+    "name": "Poetry Ireland Review",
+    "reference_ids": [
+      "REF-EXT-P025",
+      "REF-EXT-SRC-PILOT-PUB-000058"
+    ],
+    "official_url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000058-poetry",
+      "ROUTE-PUB-000058-article"
+    ],
+    "claim_count": 13,
+    "selected_fields_for_cached_recheck": 2,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000059",
+    "name": "The Stinging Fly",
+    "reference_ids": [
+      "REF-EXT-P026"
+    ],
+    "official_url": "https://stingingfly.org/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000060",
+    "name": "The London Magazine",
+    "reference_ids": [
+      "REF-EXT-P027"
+    ],
+    "official_url": "https://thelondonmagazine.org/submission-guidelines/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000061",
+    "name": "Granta",
+    "reference_ids": [
+      "REF-EXT-P028"
+    ],
+    "official_url": "https://granta.com/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000062",
+    "name": "Wasafiri",
+    "reference_ids": [
+      "REF-EXT-P029"
+    ],
+    "official_url": "https://wasafiri.org/submit/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000063",
+    "name": "Frontier Poetry",
+    "reference_ids": [
+      "REF-EXT-P030",
+      "REF-EXT-SRC-PILOT-PUB-000063"
+    ],
+    "official_url": "https://www.frontierpoetry.com/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000063-myths-2026"
+    ],
+    "claim_count": 10,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000064",
+    "name": "Poetry Magazine",
+    "reference_ids": [
+      "REF-EXT-P031"
+    ],
+    "official_url": "https://www.poetryfoundation.org/poetrymagazine/submit",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000065",
+    "name": "Asymptote",
+    "reference_ids": [
+      "REF-EXT-P032",
+      "REF-EXT-SRC-PILOT-PUB-000065"
+    ],
+    "official_url": "https://www.asymptotejournal.com/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000065-climate",
+      "ROUTE-PUB-000065-outsider"
+    ],
+    "claim_count": 16,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000066",
+    "name": "Moko",
+    "reference_ids": [
+      "REF-EXT-P033",
+      "REF-EXT-SRC-PILOT-PUB-000066"
+    ],
+    "official_url": "https://mokomagazine.org/submit/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000066-poetry",
+      "ROUTE-PUB-000066-prose"
+    ],
+    "claim_count": 23,
+    "selected_fields_for_cached_recheck": 6,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000067",
+    "name": "sx salon",
+    "reference_ids": [
+      "REF-EXT-P034"
+    ],
+    "official_url": "https://smallaxe.net/index.php/sxsalon/submissions",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000068",
+    "name": "The Caribbean Writer",
+    "reference_ids": [
+      "REF-EXT-P035"
+    ],
+    "official_url": "https://www.thecaribbeanwriter.org/online-submission/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000069",
+    "name": "Mekong Review",
+    "reference_ids": [
+      "REF-EXT-P036"
+    ],
+    "official_url": "https://mekongreview.com/mekong-review-pitch-guide/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000070",
+    "name": "Itanile",
+    "reference_ids": [
+      "REF-EXT-P037"
+    ],
+    "official_url": "https://itanile.org/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000071",
+    "name": "Lolwe",
+    "reference_ids": [
+      "REF-EXT-P038"
+    ],
+    "official_url": "https://lolwe.org/submit/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 4,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000072",
+    "name": "African Writer Magazine",
+    "reference_ids": [
+      "REF-EXT-P039"
+    ],
+    "official_url": "https://www.africanwriter.com/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000073",
+    "name": "The Iroko Circle",
+    "reference_ids": [
+      "REF-EXT-P040"
+    ],
+    "official_url": "https://theirokocircle.org/submissions/",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000074",
+    "name": "Literesque",
+    "reference_ids": [
+      "REF-EXT-P041"
+    ],
+    "official_url": "https://thepennacle.com/programs/literesque",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 5,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000075",
+    "name": "Caribbean Poetry Magazine",
+    "reference_ids": [
+      "REF-EXT-P042"
+    ],
+    "official_url": "https://waxpoetryart.com/caribbean/submissions.html",
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 6,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000076",
+    "name": "Ploughshares",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000077",
+    "name": "The Missouri Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000078",
+    "name": "Pleiades",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000079",
+    "name": "Baltimore Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000080",
+    "name": "Colorado Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000081",
+    "name": "Split Lip Magazine",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000082",
+    "name": "Copper Nickel",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000083",
+    "name": "Orion's Belt",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000084",
+    "name": "Broad Ripple Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000085",
+    "name": "The Adroit Journal",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000086",
+    "name": "swamp pink",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000087",
+    "name": "The Georgia Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000088",
+    "name": "Ninth Letter",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000089",
+    "name": "SmokeLong Quarterly",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000090",
+    "name": "Sixth Finch",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000091",
+    "name": "The Iowa Review",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000092",
+    "name": "Conjunctions",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000093",
+    "name": "Salt Hill Journal",
+    "reference_ids": [
+      "REF-EXT-S05"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000094",
+    "name": "Arc Poetry Magazine",
+    "reference_ids": [
+      "REF-EXT-S06"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000095",
+    "name": "Calyx",
+    "reference_ids": [
+      "REF-EXT-S06"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000096",
+    "name": "Carolina Muse Literary & Arts Magazine",
+    "reference_ids": [
+      "REF-EXT-S06"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000097",
+    "name": "Cholla Needles",
+    "reference_ids": [
+      "REF-EXT-S06"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000098",
+    "name": "2River View",
+    "reference_ids": [
+      "REF-EXT-S07"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000099",
+    "name": "45th Parallel",
+    "reference_ids": [
+      "REF-EXT-S07"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000100",
+    "name": "805 Lit + Art",
+    "reference_ids": [
+      "REF-EXT-S07"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000101",
+    "name": "53rd State Press",
+    "reference_ids": [
+      "REF-EXT-S07"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000102",
+    "name": "The Dawntreader",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000103",
+    "name": "Dream Catcher",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000104",
+    "name": "Mslexia",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000105",
+    "name": "PN Review",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000106",
+    "name": "Gutter",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000107",
+    "name": "The Honest Ulsterman",
+    "reference_ids": [
+      "REF-EXT-S10"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000108",
+    "name": "The Moth",
+    "reference_ids": [
+      "REF-EXT-S12"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000109",
+    "name": "Irish Pages",
+    "reference_ids": [
+      "REF-EXT-S12"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000110",
+    "name": "Channel",
+    "reference_ids": [
+      "REF-EXT-S12"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000111",
+    "name": "The Dublin Review",
+    "reference_ids": [
+      "REF-EXT-S13"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000112",
+    "name": "The Poetry Review",
+    "reference_ids": [
+      "REF-EXT-S13"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000113",
+    "name": "Starved",
+    "reference_ids": [
+      "REF-EXT-S12"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000114",
+    "name": "Australian Book Review",
+    "reference_ids": [
+      "REF-EXT-S15"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000115",
+    "name": "Debris",
+    "reference_ids": [
+      "REF-EXT-S15"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000116",
+    "name": "Island",
+    "reference_ids": [
+      "REF-EXT-S15"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000117",
+    "name": "Overland",
+    "reference_ids": [
+      "REF-EXT-S15"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000118",
+    "name": "Voiceworks",
+    "reference_ids": [
+      "REF-EXT-S15"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000119",
+    "name": "Landfall",
+    "reference_ids": [
+      "REF-EXT-S16"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000120",
+    "name": "Peril Magazine",
+    "reference_ids": [
+      "REF-EXT-S26"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000121",
+    "name": "Amaranth",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000122",
+    "name": "Amsterdam Quarterly",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000123",
+    "name": "The Berlin Literary Review",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000124",
+    "name": "The Bombay Literary Magazine",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000125",
+    "name": "Brittle Paper",
+    "reference_ids": [
+      "REF-EXT-S17",
+      "REF-EXT-S18"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000126",
+    "name": "Borderless",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000127",
+    "name": "Cordite Poetry Review",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000128",
+    "name": "EgoPHobia",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000129",
+    "name": "Eunoia Review",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000130",
+    "name": "Kitaab",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000131",
+    "name": "KUDU",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000132",
+    "name": "Kyoto Journal",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000133",
+    "name": "Literary Cocktail Magazine",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000134",
+    "name": "Lotus-Eater",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000135",
+    "name": "The Mamba",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000136",
+    "name": "Mediterranean Poetry",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000137",
+    "name": "New Contrast",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000138",
+    "name": "Poetry Salzburg Review",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000139",
+    "name": "Raising Mothers",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000140",
+    "name": "Samjoko Magazine",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000141",
+    "name": "SAND",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000142",
+    "name": "The Shallow Tales Review",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000143",
+    "name": "Small World City",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000144",
+    "name": "State of Matter",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000145",
+    "name": "Suburban Witchcraft",
+    "reference_ids": [
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000146",
+    "name": "Fresh Words",
+    "reference_ids": [
+      "REF-EXT-S04",
+      "REF-EXT-S17"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000147",
+    "name": "Jalada Africa",
+    "reference_ids": [
+      "REF-EXT-S18"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000148",
+    "name": "AFREADA",
+    "reference_ids": [
+      "REF-EXT-S18"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000149",
+    "name": "Glänta",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000150",
+    "name": "Ord & Bild",
+    "reference_ids": [
+      "REF-EXT-S20",
+      "REF-EXT-S30"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000151",
+    "name": "Karavan",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000152",
+    "name": "OEI",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000153",
+    "name": "Fronesis",
+    "reference_ids": [
+      "REF-EXT-S19",
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000154",
+    "name": "Med andra ord",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000155",
+    "name": "Aiolos",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000156",
+    "name": "Paletten",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000157",
+    "name": "Divan",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000158",
+    "name": "Arche",
+    "reference_ids": [
+      "REF-EXT-S20"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000159",
+    "name": "Paris Lit Up",
+    "reference_ids": [
+      "REF-EXT-S39"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000160",
+    "name": "The Black Herald",
+    "reference_ids": [
+      "REF-EXT-S39"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000161",
+    "name": "Write or Die",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000162",
+    "name": "American Literary Review",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000163",
+    "name": "The Shore Poetry",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000164",
+    "name": "diaCRITICS",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000165",
+    "name": "The Dodge Magazine",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000166",
+    "name": "Bellingham Review",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000167",
+    "name": "River Teeth",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000168",
+    "name": "Radar Poetry",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000169",
+    "name": "Roanoke Review",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000170",
+    "name": "Breakwater Review",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000171",
+    "name": "The Turning Leaf Journal",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000172",
+    "name": "ALOCASIA",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000173",
+    "name": "Blood Tree Literature",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000174",
+    "name": "Paper Dragon",
+    "reference_ids": [
+      "REF-EXT-S04"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000175",
+    "name": "La Piccioletta Barca",
+    "reference_ids": [
+      "REF-EXT-S23"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000176",
+    "name": "Lake Effect",
+    "reference_ids": [
+      "REF-EXT-S23"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000177",
+    "name": "The AutoEthnographer",
+    "reference_ids": [
+      "REF-EXT-S22"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000178",
+    "name": "AzonaL",
+    "reference_ids": [
+      "REF-EXT-S22"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000179",
+    "name": "The Forge Literary Magazine",
+    "reference_ids": [
+      "REF-EXT-S31"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000180",
+    "name": "Fahmidan Journal",
+    "reference_ids": [
+      "REF-EXT-S31"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000181",
+    "name": "Long River Review",
+    "reference_ids": [
+      "REF-EXT-S31"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000182",
+    "name": "Words Without Borders",
+    "reference_ids": [
+      "REF-EXT-S35"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 3,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000183",
+    "name": "Vagant",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000184",
+    "name": "Samtiden",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000185",
+    "name": "Ny Tid",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000186",
+    "name": "Soundings",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000187",
+    "name": "New Humanist",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000188",
+    "name": "Letras Libres",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000189",
+    "name": "Index on Censorship",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000190",
+    "name": "Krytyka Polityczna",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000191",
+    "name": "Esprit",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000192",
+    "name": "Merkur",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000193",
+    "name": "Mute",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000194",
+    "name": "New Eastern Europe",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000195",
+    "name": "Rigas Laiks",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000196",
+    "name": "Vikerkaar",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000197",
+    "name": "Wespennest",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000198",
+    "name": "Sodobnost",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000199",
+    "name": "Kultura Liberalna",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000200",
+    "name": "Le Monde diplomatique Oslo",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000201",
+    "name": "Passage",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000202",
+    "name": "Il Mulino",
+    "reference_ids": [
+      "REF-EXT-S19"
+    ],
+    "official_url": null,
+    "source_identity_status": "legacy_unverified",
+    "profile_level": "legacy_unverified",
+    "route_ids": [],
+    "claim_count": 2,
+    "selected_fields_for_cached_recheck": 0,
+    "itr1": "candidate_source_pointer",
+    "itr2": "not_reread",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000203",
+    "name": "ONE ART",
+    "reference_ids": [
+      "REF-EXT-SRC-PILOT-PUB-000203"
+    ],
+    "official_url": "https://oneartpoetry.com/submissions/",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000203-regular"
+    ],
+    "claim_count": 11,
+    "selected_fields_for_cached_recheck": 7,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  },
+  {
+    "publication_id": "PUB-000204",
+    "name": "Ellipsis Zine",
+    "reference_ids": [
+      "REF-EXT-SRC-PILOT-PUB-000204"
+    ],
+    "official_url": "https://www.ellipsis-zine.com/submit",
+    "source_identity_status": "official_page_observed",
+    "profile_level": "declared_primary",
+    "route_ids": [
+      "ROUTE-PUB-000204-flash"
+    ],
+    "claim_count": 9,
+    "selected_fields_for_cached_recheck": 4,
+    "itr1": "official_page_relocated",
+    "itr2": "selected_sections_read_cached",
+    "itr3": "undefined_in_canonical_appendix_o",
+    "itr4": "harvard_reference_draft",
+    "itr5": "human_review_pending",
+    "itr6": "HOLD",
+    "live_status": "unknown"
+  }
+]
