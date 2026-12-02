@@ -43,6 +43,9 @@
         "Hrämndeologi",
         "Hantverket: Nervlåtning",
         "Ashe: Hem"
+      ],
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
       ]
     },
     {
@@ -56,7 +59,10 @@
       "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
       "public_exposure": "potentially_public",
       "fulltext_read": true,
-      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+      "version_note": "Separat textversion samt individuell scenmanusversion finns.",
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
+      ]
     },
     {
       "title": "Ohm",
@@ -69,7 +75,10 @@
       "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
       "public_exposure": "potentially_public",
       "fulltext_read": true,
-      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+      "version_note": "Separat textversion samt individuell scenmanusversion finns.",
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
+      ]
     },
     {
       "title": "Hrämndeologi",
@@ -82,7 +91,10 @@
       "performance_evidence": "Ingår i femdelat koncept och separat manus; saknas i fyrdelat cue-manus. Offentligt framförande ej fastställt.",
       "public_exposure": "unknown",
       "fulltext_read": true,
-      "version_note": "Även den separata textversionen innehåller scenanvisningar och versmått; inget har redigerats."
+      "version_note": "Även den separata textversionen innehåller scenanvisningar och versmått; inget har redigerats.",
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
+      ]
     },
     {
       "title": "Hantverket: Nervlåtning",
@@ -95,7 +107,10 @@
       "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
       "public_exposure": "potentially_public",
       "fulltext_read": true,
-      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+      "version_note": "Separat textversion samt individuell scenmanusversion finns.",
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
+      ]
     },
     {
       "title": "Ashe: Hem",
@@ -108,7 +123,10 @@
       "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
       "public_exposure": "potentially_public",
       "fulltext_read": true,
-      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+      "version_note": "Separat textversion samt individuell scenmanusversion finns.",
+      "event_ids": [
+        "PUB-2024-12-BLACK-KHST-12320"
+      ]
     }
   ]
 }

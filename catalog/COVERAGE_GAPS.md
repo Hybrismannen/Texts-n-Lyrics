@@ -62,3 +62,7 @@ Håll följande separata i UI och API:
 - **Täckning per källsystem**: vilka mappar, konton, tidsperioder och taggar som faktiskt har inventerats.
 
 **Slutsats:** 117 är ett giltigt mått på det aktuella urvalet, men inte en nedre gräns för det slutliga antalet unika verk utan att samlingsfiler, överlapp och källpopulationer först avgränsas.
+
+## Drive: BLÄCK 2024 (2026-12-02)
+
+Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egna verkshem med extern källstatus. Det sammansatta verket samt den offentligt verifierade medverkan dokumenteras separat i [Publika verk och medverkanden](../wiki/Publika-verk.md). Ingen privat manusfulltext har återpublicerats eller räknats som importerad korpus. Fyra deltexter ingår i fyrdelat cue-manus, den femte (Hrämndeologi) ingår i konceptet men saknas där.

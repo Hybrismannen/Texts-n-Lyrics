@@ -15,7 +15,7 @@
 | Roll | Linus Fast, medverkande på scenen |
 | Konstnärlig ledare | Miriam Andersson Sise |
 
-## Eget verk: [Pre-Sens]
+## Eget verk: [\[Pre-Sens\]](hem/pre-sens-ff8a8b7309.md)
 
 Författarens konceptdokument beskriver ett verk i fem delar med polymorfiska förtecken, vars syfte är att skriva fram frihet för den svarta mannen. Officiella institutionsarkivet verifierar medverkan, inte verkets exakta titlar eller framförda versioner.
 
@@ -23,11 +23,11 @@ Författarens konceptdokument beskriver ett verk i fem delar med polymorfiska f�
 
 | Del | Titel | Belägg |
 | --- | --- | --- |
-| 1 | Drift | Femdelat koncept, separat text och fyrdelat cue-manus |
-| 2 | Ohm | Femdelat koncept, separat text och fyrdelat cue-manus |
-| 3 | Hrämndeologi | Femdelat koncept och separat text; saknas i fyrdelat cue-manus |
-| 4 | Hantverket: Nervlåtning | Femdelat koncept, separat text och fyrdelat cue-manus |
-| 5 | Ashe: Hem | Femdelat koncept, separat text och fyrdelat cue-manus |
+| 1 | [Drift](hem/drift-0b7a461fef.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
+| 2 | [Ohm](hem/ohm-a165701f70.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
+| 3 | [Hrämndeologi](hem/hramndeologi-b1c3fd7fab.md) | Femdelat koncept och separat text; saknas i fyrdelat cue-manus |
+| 4 | [Hantverket: Nervlåtning](hem/hantverket-nervlatning-95a7ebc2c4.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
+| 5 | [Ashe: Hem](hem/ashe-hem-8d201c88a9.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
 
 ## Versioner
 

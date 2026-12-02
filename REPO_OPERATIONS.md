@@ -13,17 +13,19 @@
 | Segmenterade deltextblock i tre källor | 11 | `docs/data/atlas.json` |
 | AI-källkontrollerade litterära närläsningar | 117 | `analytics/editorial_quality_audit.json` |
 | Mänskligt godkända litterära tolkningar | 0 | `analytics/editorial_quality_audit.json` |
-| Katalogposter med individuella verkshem | 247 | `docs/data/work_homes.json` |
+| Katalogposter med individuella verkshem | 252 | `docs/data/work_homes.json` |
 | Verkshem med original/fulltext | 117 | `docs/data/work_homes.json` |
 | Verkshem med provisoriska deltexter | 11 | `docs/data/work_homes.json` |
 | Verkshem med enbart redaktionell transkription | 2 | `docs/data/work_homes.json` |
-| Verkshem som väntar på inhämtning av fulltext | 117 | `docs/data/work_homes.json` |
+| Verkshem med extern läst fulltext (ej återpublicerad) | 5 | `docs/data/work_homes.json` |
+| Sammansatta verk | 1 | `docs/data/work_homes.json` |
+| Verkshem som väntar på inhämtning av fulltext | 116 | `docs/data/work_homes.json` |
 | Historiska chattitlar i register | 62 | `docs/data/atlas.json` |
 | Titelobservationer från Apple Anteckningar | 94 | `catalog/apple_notes_screenshots.json` |
 | Observerade träffar i appens sökning #poesi | 72 | Skärmbildsmetadata; EJ antal unika verk |
 | Synliga titlar i appens sökning #lyrics | 22 | 20 under Anteckningar och två överst; EJ antal unika verk |
 
-**OBS:** 117, 247, 94, 72, 22 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
+**OBS:** 117, 252, 94, 72, 22 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
 
 ## Kanonisk arkitektur
 
@@ -31,11 +33,13 @@
 2. `readable/` – extraktioner för läsning och mätning; inte nya källor.
 3. `catalog/` – bibliografiska belägg, granskningsankare, skärmbildsobservationer och olösta luckor.
 4. `analytics/` – primärstatistik och kontrollrapporter, baserade på en unik källa per text.
-5. `docs/data/` – data till webbdashboarden, inklusive 247 verkshem.
+5. `docs/data/` – data till webbdashboarden, inklusive 252 verkshem.
 6. `wiki/verk/` – källbaserad textanalys per kanonisk källa.
 7. `wiki/delverk/` – preliminära segment ur samlingsdokument; aldrig dubbelräknade.
 8. `wiki/referenser/`, `wiki/redaktionella/` – källkontroll för osäkrade original.
 9. `wiki/hem/` – textens centrala sida (fulltext där den finns, metadata, om verket, analys och taggar).
+
+10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Externa privata fulltexter läses utan att automatiskt publiceras i öppet repo.
 
 ## Webbgränssnitt
 

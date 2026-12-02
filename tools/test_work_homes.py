@@ -48,8 +48,9 @@ pub=data("catalog/public_works.json")
 for item in pub["works"]:
     matched=[r for r in rows if r["title"]==item["title"]]
     assert len(matched)==1,item["title"]
-    assert matched[0]["public_event"]==pub["events"][0]["page"]
-    assert (ROOT/matched[0]["public_event"]).exists()
+    event_pages=[e["page"] for e_id in item["event_ids"] for e in pub["events"] if e["id"]==e_id]
+    assert matched[0]["public_events"]==event_pages
+    assert all((ROOT/page).exists() for page in event_pages)
 assert (ROOT/"wiki"/"Verkshem.md").exists()
 assert len(set(norm(x["title"]) for x in screens["entries"]))==len(screens["entries"])
 print(json.dumps({"result":"PASS","verkshem":len(rows),"screenshot_titles":len(screens["entries"]),

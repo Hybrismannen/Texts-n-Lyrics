@@ -158,7 +158,8 @@ def page(h,coverage):
         result.append("_Inga verifierade innehållstaggar._")
     result+=["","## Källor och versionsrelationer",""]
     if public:
-        result.append("- Publik produktion: "+link(public["event_page"],"BLÄCK 2024")+".")
+        for event_page in public["event_pages"]:
+            result.append("- Publik produktion: "+link(event_page,Path(event_page).stem.replace("Publikt-",""))+".")
         if public.get("parent"):result.append("- Del av: "+link(public["parent_page"],public["parent"])+".")
         if public.get("children"):
             for title,p in zip(public["children"],public["child_pages"]):result.append("- Delverk: "+link(p,title)+".")
@@ -204,9 +205,11 @@ def main():
     public_register=load("catalog/public_works.json")
     def work_path(title):
         return "wiki/hem/"+slug(title)+"-"+hashlib.sha256(norm(title).encode()).hexdigest()[:10]+".md"
+    events={event["id"]:event for event in public_register["events"]}
     for item in public_register["works"]:
         h=existing(item["title"],"public_work")
-        item=dict(item,event_page=public_register["events"][0]["page"])
+        event_pages=[events[event_id]["page"] for event_id in item["event_ids"]]
+        item=dict(item,event_page=event_pages[0],event_pages=event_pages)
         if item.get("parent"):item["parent_page"]=work_path(item["parent"])
         if item.get("children"):item["child_pages"]=[work_path(x) for x in item["children"]]
         h["public_work"]=item
@@ -229,6 +232,7 @@ def main():
                      "chat_ref_indices":[x["index"] for x in h["references"]],
                      "segment_source":h["section"]["source"] if h["section"] else None,
                      "public_event":h.get("public_work",{}).get("event_page"),
+                     "public_events":h.get("public_work",{}).get("event_pages",[]),
                      "public_exposure":h.get("public_work",{}).get("public_exposure")})
     counts=Counter(x["status"] for x in rows)
     screenshot_rows=[]
