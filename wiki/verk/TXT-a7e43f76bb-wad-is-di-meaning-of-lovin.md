@@ -11,7 +11,9 @@
 | Enhet | TXT-a7e43f76bb |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Wad is di meaning of lovin.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wad%20is%20di%20meaning%20of%20lovin.doc) |
 | Läsbar text | [readable/lyrics/Wad is di meaning of lovin.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Wad%20is%20di%20meaning%20of%20lovin.doc.txt) |
 | Källtextstatus | full_text |
@@ -170,7 +172,11 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+_Ingen artistkredit återfanns i den definierade modellen._
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -204,6 +210,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

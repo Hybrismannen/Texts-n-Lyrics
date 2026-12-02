@@ -5,10 +5,15 @@
 ## Källbindning
 
 - Delverk-ID: SEG-5143440e3a
+- Avgränsningstyp: source_working_note
+- Säkerhet i avgränsningen: medium
+- Avgränsning i lästext (teckenpositioner): 190–1170
+- Individuellt unikt verk verifierat: **Nej**
 - Kanonisk källa: [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md)
 - Källdokument: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf)
 - Antal ord i deltext: 178
-- Artistindikation: 
+- Artistindikation: Ej belagd
+- Möjlig återanvändning: originals/lyrics/Handbook for mercy.rtf (123 gemensamma 4-gramsfraser)
 
 ## Individuell textprofil
 
@@ -20,7 +25,7 @@
 
 ## Separat analytisk status
 
-Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Den kan granskas och klassificeras separat när fullständig verksegmentering har validerats.
+Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Även en tydlig rubrik är inte säker fulltext- eller upphovsverifiering. Materialet behöver fortsatt redaktionell bedömning.
 
 ### Källutdrag
 

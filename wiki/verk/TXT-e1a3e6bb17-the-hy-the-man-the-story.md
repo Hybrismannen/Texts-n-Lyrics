@@ -11,7 +11,9 @@
 | Enhet | TXT-e1a3e6bb17 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör | hy-the-man |
+| Artist-/röstmarkör som får statistikpåverkan | hy-the-man |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/The Hy The Man the story.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20Hy%20The%20Man%20the%20story.rtf) |
 | Läsbar text | [readable/poetry/The Hy The Man the story.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/The%20Hy%20The%20Man%20the%20story.rtf.txt) |
 | Källtextstatus | full_text |
@@ -160,7 +162,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **hy-the-man**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **hy-the-man**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| hy-the-man | title_or_collection_credit | high | Ja |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -184,11 +193,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
 
 - Möjligt textfokus: Kampen om ett artistnamn.
 - Bild-/berättargrepp: Pegasus och självmytologisering.
 - Föreslagna teman: Myter, Identitet, Tävling.
+- Redaktionell kommentar: En kapplöpning med Pegasus fungerar som ursprungsmyt för berättarens namn. Den storslagna mytgestalten balanseras mot lekfull själviscensättning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I once outpaced a Pegasus
+> The Hy The Man
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
@@ -199,6 +215,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

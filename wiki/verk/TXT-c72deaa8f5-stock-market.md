@@ -11,7 +11,9 @@
 | Enhet | TXT-c72deaa8f5 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Stock Market.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Stock%20Market.rtf) |
 | Läsbar text | [readable/lyrics/Stock Market.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Stock%20Market.rtf.txt) |
 | Källtextstatus | full_text |
@@ -167,7 +169,11 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+_Ingen artistkredit återfanns i den definierade modellen._
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -187,11 +193,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
 
 - Möjligt textfokus: Vem får nytta av marknadens logik?.
 - Bild-/berättargrepp: Ekonomisystem genom vardagsnära kontraster.
 - Föreslagna teman: Ekonomi, Ojämlikhet, Kapital.
+- Redaktionell kommentar: Refrängens frågor om aktiemarknaden ställs mot risk, resurser och värdering. Texten formulerar problem snarare än en verifierbar ekonomisk tes..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> How should we relate to the stock-market
+> Should we rely upon the stock-market
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
@@ -202,6 +215,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

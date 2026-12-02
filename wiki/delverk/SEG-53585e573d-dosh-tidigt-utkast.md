@@ -5,10 +5,15 @@
 ## Källbindning
 
 - Delverk-ID: SEG-53585e573d
+- Avgränsningstyp: working_title_from_content
+- Säkerhet i avgränsningen: medium
+- Avgränsning i lästext (teckenpositioner): 1–1428
+- Individuellt unikt verk verifierat: **Nej**
 - Kanonisk källa: [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
 - Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
 - Antal ord i deltext: 309
 - Artistindikation: lyrical-bonde
+- Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil
 
@@ -20,7 +25,7 @@
 
 ## Separat analytisk status
 
-Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Den kan granskas och klassificeras separat när fullständig verksegmentering har validerats.
+Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Även en tydlig rubrik är inte säker fulltext- eller upphovsverifiering. Materialet behöver fortsatt redaktionell bedömning.
 
 ### Källutdrag
 

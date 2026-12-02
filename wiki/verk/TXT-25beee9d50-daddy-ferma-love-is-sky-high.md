@@ -11,7 +11,9 @@
 | Enhet | TXT-25beee9d50 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående låtprojekt |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/songs/Daddy Ferma  - Love is sky high.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20%20-%20Love%20is%20sky%20high.rtf) |
 | Läsbar text | [readable/songs/Daddy Ferma  - Love is sky high.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20%20-%20Love%20is%20sky%20high.rtf.txt) |
 | Källtextstatus | full_text |
@@ -164,7 +166,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | title_or_collection_credit | high | Ja |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -198,6 +207,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

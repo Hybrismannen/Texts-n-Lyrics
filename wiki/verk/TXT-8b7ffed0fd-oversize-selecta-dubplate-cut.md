@@ -11,7 +11,9 @@
 | Enhet | TXT-8b7ffed0fd |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/dubplates/Oversize selecta dubplate cut.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Oversize%20selecta%20dubplate%20cut.doc) |
 | Läsbar text | [readable/dubplates/Oversize selecta dubplate cut.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Oversize%20selecta%20dubplate%20cut.doc.txt) |
 | Källtextstatus | full_text |
@@ -162,7 +164,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
+
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | body_mention_only | low | Nej |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -196,6 +205,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

@@ -11,7 +11,9 @@
 | Enhet | TXT-dba64d64c9 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående låtprojekt |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/songs/Daddy Ferma - To narrow.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20To%20narrow.rtf) |
 | Läsbar text | [readable/songs/Daddy Ferma - To narrow.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20To%20narrow.rtf.txt) |
 | Källtextstatus | full_text |
@@ -159,7 +161,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | title_or_collection_credit | high | Ja |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -182,11 +191,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
 
 - Möjligt textfokus: Livsvillkor och politisk inkludering.
 - Bild-/berättargrepp: Frågan som refräng.
 - Föreslagna teman: Unga, Ojämlikhet, Delaktighet.
+- Redaktionell kommentar: Frågor om var människor ska leva och stå riktas till samhällsledare. Refrängen fungerar som ett krav på inkludering och lyssnande..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Now dis one directed to the leaders
+> Where we gonna live
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
@@ -197,6 +213,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

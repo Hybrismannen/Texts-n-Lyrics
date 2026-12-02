@@ -11,7 +11,9 @@
 | Enhet | TXT-16062f66b7 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Skrattkommitén.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Skrattkommit%C3%A9n.rtf) |
 | Läsbar text | [readable/lyrics/Skrattkommitén.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Skrattkommit%C3%A9n.rtf.txt) |
 | Källtextstatus | full_text |
@@ -141,7 +143,11 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+_Ingen artistkredit återfanns i den definierade modellen._
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -164,11 +170,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
 
 - Möjligt textfokus: Skrattets sociala funktion.
 - Bild-/berättargrepp: Kommittén som personifiering.
 - Föreslagna teman: Humor, Social gemenskap.
+- Redaktionell kommentar: Skrattet får ett institutionellt namn och behandlas som smittsamt och kollektivt. Det vardagliga tilltalet samspelar med kommitténs komiska personifikation..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> lyssna på min skrattkommitté
+> smittan sprider sig
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
@@ -179,6 +192,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 

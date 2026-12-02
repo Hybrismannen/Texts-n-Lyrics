@@ -5,10 +5,15 @@
 ## Källbindning
 
 - Delverk-ID: SEG-747cace0ee
+- Avgränsningstyp: explicit_heading
+- Säkerhet i avgränsningen: high
+- Avgränsning i lästext (teckenpositioner): 22–3361
+- Individuellt unikt verk verifierat: **Nej**
 - Kanonisk källa: [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md)
 - Källdokument: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc)
 - Antal ord i deltext: 689
 - Artistindikation: daddy-ferma
+- Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil
 
@@ -20,7 +25,7 @@
 
 ## Separat analytisk status
 
-Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Den kan granskas och klassificeras separat när fullständig verksegmentering har validerats.
+Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Även en tydlig rubrik är inte säker fulltext- eller upphovsverifiering. Materialet behöver fortsatt redaktionell bedömning.
 
 ### Källutdrag
 

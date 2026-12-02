@@ -11,7 +11,9 @@
 | Enhet | TXT-f50069ca87 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Svensk rap / visa |
-| Artist-/röstmarkör | lyrical-bonde |
+| Artist-/röstmarkör som får statistikpåverkan | lyrical-bonde |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf) |
 | Läsbar text | [readable/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf.txt) |
 | Källtextstatus | full_text |
@@ -157,7 +159,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **lyrical-bonde**.
+Artist-/röstmarkör med titel- eller rubrikbelägg: **lyrical-bonde**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| lyrical-bonde | title_or_collection_credit | high | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -177,11 +186,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
 
 - Möjligt textfokus: Sociala och strukturella maktfel.
 - Bild-/berättargrepp: Ordspel och vintermetaforer.
 - Föreslagna teman: Makt, Propaganda, Politik.
+- Redaktionell kommentar: Vinter och årstider ramar in textens kritik av upprepade mantran och maktspråk. Refrängen knyter systemfel till social förändring..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Propagandans föda äts
+> Maktens kalla kårar
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
@@ -192,6 +208,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 - Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
 - Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
 - Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
 - Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
 - Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
 
