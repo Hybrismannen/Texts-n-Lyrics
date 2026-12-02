@@ -93,6 +93,12 @@ def page(h,coverage):
     else:
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
     if screens:
+        rows.append(["Titel i Anteckningar",", ".join(x["title"] for x in screens)])
+        for item in screens:
+            if item.get("work_home_title"):
+                rows.append(["Titelkoppling",item["title"]+" — preliminär koppling; fulltextjämförelse återstår"])
+            if item.get("date_observations"):
+                rows.append(["Visade datum/tider per bild",", ".join(o["source_id"]+": "+o["label"] for o in item["date_observations"])])
         dates=[x.get("date_iso") or x.get("date_label") for x in screens if x.get("date_iso") or x.get("date_label")]
         rows += [["Titeln syns i","Apple Anteckningar — iCloud, användarens skärmbild"],
                  ["Bildreferens",", ".join(sorted({sid for x in screens for sid in x["source_ids"]}))],
@@ -167,7 +173,7 @@ def main():
         h["editorial"].append(item)
         if not h["source"]:h["status"]="editorial_only"
     for item in shots["entries"]:
-        h=existing(item["title"],"screenshot_reference")
+        h=existing(item.get("work_home_title",item["title"]),"screenshot_reference")
         h["screenshots"].append(item)
     for section in atlas["subworks"]:
         key=norm(section["title"])+"--segment--"+hashlib.sha256(section["source"].encode()).hexdigest()[:10]
@@ -194,9 +200,10 @@ def main():
     counts=Counter(x["status"] for x in rows)
     screenshot_rows=[]
     for item in shots["entries"]:
-        h=homes[norm(item["title"])]
+        h=homes[norm(item.get("work_home_title",item["title"]))]
         screenshot_rows.append(["["+item["title"]+"]("+h["url"]+")",
                 ", ".join(item["visible_tags"]) or "Ej synligt",
+                item.get("date_iso") or item.get("date_label") or "Ej synligt",
                 h["status"]])
     listing=[
        "# Varje verk har ett eget hem","",
@@ -210,7 +217,7 @@ def main():
            ["**Samtliga verkshem**",len(rows)]]),"",
        "**Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.","",
        "## Apple Anteckningar – skärmbildstitlar","",
-       tbl(["Titel","Synliga taggar","Fulltextstatus"],screenshot_rows),"",
+       tbl(["Titel","Synliga taggar","Visat datum","Fulltextstatus"],screenshot_rows),"",
        "## Hela registret","",
        tbl(["Verkshem","Textstatus","Källbärare"],[
            ["["+h["title"]+"]("+h["url"]+")",h["status"],h["original"] or h["segment_source"] or "Titel-/screenshotreferens"]

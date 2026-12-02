@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "purpose": "Apple Notes screenshot title evidence; title/visible tags only, no inferred original text or work count",
+  "purpose": "Apple Notes screenshot title evidence; titles, visible poetry/language tags and displayed dates only; no inferred fulltext or work count",
   "observation_date": "2026-12-02",
   "source_app": "Apple Anteckningar — iCloud",
   "search_query": "#poesi",
@@ -22,6 +22,54 @@
       "filename": "9156F9DF-C324-44BC-96D4-8A8A8B1F20DA.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
       "observation": "continuation list; titles and three dated entries"
+    },
+    {
+      "id": "notes-poesi-03",
+      "filename": "2867A4E8-39F2-468D-8292-01DAC3CDE7C2.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-04",
+      "filename": "56E8D09D-5A94-4557-A26B-19EA6E563761.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-05",
+      "filename": "2130E6D1-6F70-4FF2-8607-39F49542A424.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-06",
+      "filename": "A6F2B827-5A5B-40FA-AFEA-0CC6B8B28285.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-07",
+      "filename": "59F7E87E-DEBC-493E-A60E-21C389C9E467.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-08",
+      "filename": "A909CFA8-6458-4752-AF28-1BED911F934D.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-09",
+      "filename": "99D0A070-7652-4641-8AD1-BE98E17554E7.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+    },
+    {
+      "id": "notes-poesi-10",
+      "filename": "87F6F61F-C9CB-4345-8747-FC85331C44B5.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
     }
   ],
   "entries": [
@@ -173,15 +221,1177 @@
     {
       "title": "Välkommen till dig",
       "source_ids": [
-        "notes-poesi-02"
+        "notes-poesi-02",
+        "notes-poesi-03"
       ],
-      "visible_tags": [],
-      "date_label": null,
-      "date_iso": null,
-      "title_visibility": "visible_title_only",
-      "note": "Nedre delen av resultatet är täckt av sökfältet; tagg och datum syns inte i sin helhet."
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-09-24",
+      "date_iso": "2026-09-24",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-09-24"
+        }
+      ]
+    },
+    {
+      "title": "En typis obelisk i arslet",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-09-22",
+      "date_iso": "2026-09-22",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-09-22"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "I do think...",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-08-12",
+      "date_iso": "2026-08-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "title": "Rund smak & Tvärs kast",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-08-03",
+      "date_iso": "2026-08-03",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-08-03"
+        }
+      ]
+    },
+    {
+      "title": "AI models are less fun than models",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-06-09",
+      "date_iso": "2026-06-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-06-09"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Strength of a QCMBR - A poem abo...",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-06-04",
+      "date_iso": "2026-06-04",
+      "title_visibility": "truncated_in_interface",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-06-04"
+        }
+      ],
+      "work_home_title": "Strength of a QCMBR / A poem about a Poem",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "Däribland en smula stillhet",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-06-02",
+      "date_iso": "2026-06-02",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-06-02"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "A warriors interior",
+      "source_ids": [
+        "notes-poesi-03"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-06-01",
+      "date_iso": "2026-06-01",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-03",
+          "label": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "title": "On Gaza - In Gaza - Being Gaza",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-05-31",
+      "date_iso": "2026-05-31",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-05-31"
+        }
+      ]
+    },
+    {
+      "title": "Önskar vitt och brett",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-05-29",
+      "date_iso": "2026-05-29",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-05-29"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Däret Bort-anden",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-05-07",
+      "date_iso": "2026-05-07",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-05-07"
+        }
+      ]
+    },
+    {
+      "title": "Varför äter vi ofta oss själva",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-05-07",
+      "date_iso": "2026-05-07",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-05-07"
+        }
+      ]
+    },
+    {
+      "title": "Volver mere atoma",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-05-07",
+      "date_iso": "2026-05-07",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-05-07"
+        }
+      ],
+      "work_home_title": "Anywhere we go there is a story to be heard / Volver mere atoma",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "She made it",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-03-17",
+      "date_iso": "2026-03-17",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-03-17"
+        }
+      ],
+      "work_home_title": "She made it / A girl and a boy",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "Kärlekens plasticitet - i en tid av åderl...",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-03-17",
+      "date_iso": "2026-03-17",
+      "title_visibility": "truncated_in_interface",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-03-17"
+        }
+      ]
+    },
+    {
+      "title": "The C - that is me",
+      "source_ids": [
+        "notes-poesi-04"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-02-01",
+      "date_iso": "2026-02-01",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-02-01"
+        }
+      ]
+    },
+    {
+      "title": "There is no benevolent benefits",
+      "source_ids": [
+        "notes-poesi-04",
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-01-30",
+      "date_iso": "2026-01-30",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-04",
+          "label": "2026-01-30"
+        },
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2026-01-30"
+        }
+      ]
+    },
+    {
+      "title": "We love when we be dancing",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2026-01-17",
+      "date_iso": "2026-01-17",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2026-01-17"
+        }
+      ]
+    },
+    {
+      "title": "Angles of Licorice",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi",
+        "#Eng"
+      ],
+      "date_label": "2026-01-17",
+      "date_iso": "2026-01-17",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2026-01-17"
+        }
+      ]
+    },
+    {
+      "title": "Ett Julevademekum: Julen värmer vi...",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-12-24",
+      "date_iso": "2025-12-24",
+      "title_visibility": "truncated_in_interface",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-12-24"
+        }
+      ],
+      "display_quotation_marks": true,
+      "work_home_title": "Julen värmer vissa",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "En tidafördriven lexikån",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-10-09",
+      "date_iso": "2025-10-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-10-09"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Tellusen & Terrängen",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-09-30",
+      "date_iso": "2025-09-30",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-09-30"
+        }
+      ]
+    },
+    {
+      "title": "Folk-Mord-Slut",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-09-28",
+      "date_iso": "2025-09-28",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-09-28"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "A woman who feeds from the shadow",
+      "source_ids": [
+        "notes-poesi-05"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-09-12",
+      "date_iso": "2025-09-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-09-12"
+        }
+      ]
+    },
+    {
+      "title": "Pappa Panda Pilot",
+      "source_ids": [
+        "notes-poesi-05",
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-08-30",
+      "date_iso": "2025-08-30",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-05",
+          "label": "2025-08-30"
+        },
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-08-30"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "The Grace of it all",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-06-08",
+      "date_iso": "2025-06-08",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-06-08"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Täljer & Yxar",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Flätar och flätar",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Travers:",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Ironisk Yoga",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Ovanför kansliet",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Tema: Jag Vill Också Ha!",
+      "source_ids": [
+        "notes-poesi-06"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-06",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Till alla er som har grattt och kommer...",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "truncated_in_interface",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Talar tillbaka",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Emmalj: Så särsdeles",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Allt eller tinget",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Ett moment klockan 22",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Emberance",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Går på glas",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "Länge sen tre",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-09",
+      "date_iso": "2025-05-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-09"
+        }
+      ]
+    },
+    {
+      "title": "Blodigelns distanslöpning",
+      "source_ids": [
+        "notes-poesi-07"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-09",
+      "date_iso": "2025-05-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-07",
+          "label": "2025-05-09"
+        }
+      ],
+      "display_quotation_marks": true,
+      "work_home_title": "Det bästa är / Blodigeln distanslöpning",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "Tema: Till Salu",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-09",
+      "date_iso": "2025-05-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2025-05-09"
+        }
+      ],
+      "work_home_title": "Till Salu",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+    },
+    {
+      "title": "Slöseriet",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-05-09",
+      "date_iso": "2025-05-09",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2025-05-09"
+        }
+      ]
+    },
+    {
+      "title": "Ögon som fryser / Blickar som värmer",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2025-02-11",
+      "date_iso": "2025-02-11",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2025-02-11"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "A unused gun wins the battle",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-20",
+      "date_iso": "2024-12-20",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-20"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Vad betyder förlåt",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Bromsmedicinen som försvann",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-12"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Spirulina from the Ironclad city",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Trägen terräng",
+      "source_ids": [
+        "notes-poesi-08"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-12"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Den där",
+      "source_ids": [
+        "notes-poesi-08",
+        "notes-poesi-09"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-08",
+          "label": "2024-12-12"
+        },
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-12-12"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Undran om var gränsen går?",
+      "source_ids": [
+        "notes-poesi-09"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-12-12"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Spiller",
+      "source_ids": [
+        "notes-poesi-09"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "title": "The Tilt",
+      "source_ids": [
+        "notes-poesi-09"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Trance Europe Express",
+      "source_ids": [
+        "notes-poesi-09"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-12-11",
+      "date_iso": "2024-12-11",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-12-11"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "The Homo Sapian involuntarily Arsonist",
+      "source_ids": [
+        "notes-poesi-09",
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-11-29",
+      "date_iso": "2024-11-29",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-11-29"
+        },
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-11-29"
+        }
+      ]
+    },
+    {
+      "title": "Now",
+      "source_ids": [
+        "notes-poesi-09",
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-11-24",
+      "date_iso": "2024-11-24",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-11-24"
+        },
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-11-24"
+        }
+      ]
+    },
+    {
+      "title": "En mittfältare mitt i livet",
+      "source_ids": [
+        "notes-poesi-09",
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-10-08",
+      "date_iso": "2024-10-08",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-10-08"
+        },
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-10-08"
+        }
+      ]
+    },
+    {
+      "title": "To her - To hear - To here (to Jabou)",
+      "source_ids": [
+        "notes-poesi-09",
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-10-08",
+      "date_iso": "2024-10-08",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-09",
+          "label": "2024-10-08"
+        },
+        {
+          "source_id": "notes-poesi-10",
+          "label": "18:45"
+        }
+      ]
+    },
+    {
+      "title": "Att vara tjenixen med Fenixen",
+      "source_ids": [
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-09-13",
+      "date_iso": "2024-09-13",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-09-13"
+        }
+      ]
+    },
+    {
+      "title": "En text till en youghurt (blåbär).",
+      "source_ids": [
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-09-13",
+      "date_iso": "2024-09-13",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-09-13"
+        }
+      ]
+    },
+    {
+      "title": "Bakom orden intet nytt",
+      "source_ids": [
+        "notes-poesi-10"
+      ],
+      "visible_tags": [
+        "#Poesi"
+      ],
+      "date_label": "2024-08-12",
+      "date_iso": "2024-08-12",
+      "title_visibility": "complete",
+      "date_observations": [
+        {
+          "source_id": "notes-poesi-10",
+          "label": "2024-08-12"
+        }
+      ]
     }
   ],
-  "deduplication_policy": "Exact normalized title can add screenshot provenance to ONE existing work-home, but cannot by itself prove a second source is the same literary work.",
-  "future_import_instructions": "Append new screenshot titles in entries; preserve screenshot filename, observed tags and date labels; run build_work_homes.py. Do not invent text or semantic tags."
+  "deduplication_policy": "Exact normalized title, or an explicit provisional title alias, can add screenshot provenance to ONE existing work-home, but cannot by itself prove a second source is the same literary work.",
+  "future_import_instructions": "Append new screenshot titles in entries; preserve screenshot filename, observed tags and date labels; run build_work_homes.py. Do not invent text or semantic tags.",
+  "capture_scope_note": "Endast titlar, visade datum och #Poesi/#Eng (samt tidigare registrerade språk-/poesitaggar) överförs; inga privata förhandsvisningsfragment eller andra kontexttaggar. Datum är appens visade datum, inte säkert skrivdatum. För To her - To hear - To here (to Jabou) syns 2024-10-08 i bild 09 och 18:45 i bild 10; båda observationerna bevaras."
 }
