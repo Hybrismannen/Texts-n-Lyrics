@@ -11,6 +11,7 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"tools"))
 import analyze_archive as A
+from editorial_quality import reviewed_note, classify_identity, extract_units, validate_overlap
 from unique_texts import build as build_unique_index
 BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
 OUT=ROOT/"docs"/"data"
@@ -75,7 +76,7 @@ def profile_entry(key,records,wordcounts,source_registry):
         stated="Arkivets författar-/upphovsnivå; ingår samtliga textkällor med förbehåll för upphovsgranskning."
     else:
         active=[r for r in records if key in r["performer_ids"]]
-        stated="Endast uttryckligen källbelagda namn i titel/text/arkivnamn. Detta är inte en bedömning av juridiskt upphov."
+        stated="Endast titelkreditering, samlingsnamn eller tidig källrubrik/personadeklaration räknas. Namn i löptext registreras separat som osäkra omnämnanden; detta är inte juridisk upphovsattribuering."
     counter=Counter(); theme=Counter();subject=Counter(); genres=Counter()
     for r in active:
         counter.update(wordcounts.get(r["id"],{}))
@@ -129,18 +130,26 @@ def main():
         analytic_text="\n".join(line.strip() for line in text.splitlines() if line.strip() and not A.META.fullmatch(line.strip()))
         x=tokens(analytic_text);count=Counter(x)
         lineage="variant" if "/_versions/" in raw else "unclassified" if "/_unclassified/" in raw else "source"
-        ids,literary=artist_routing(title,text,raw)
-        structure=extract_segments(text,raw)
+        attribution=classify_identity(raw,title,text)
+        ids=attribution["performer_ids"]
+        literary="linus-fast" if raw.startswith(("originals/poetry/","originals/other/","originals/chat-poetry/")) and not ids else None
+        structure,segment_audit=extract_units(raw,text)
         genre=A.FAMILY.get(p.relative_to(ROOT/"originals").parts[0],p.parent.name)
         auto_themes=A.tags(text,A.THEMES) if text else {}
         auto_subjects=A.tags(text,A.SUBJECTS,2,2) if text else {}
-        editorial_note=editorial(raw,title,text)
+        editorial_note=reviewed_note(raw,text)
         document={
           "id":f"source-{index:03d}","title":title,"original":raw,"readable":rpath,
           "original_url":link(raw),"text_url":link(rpath or raw),
           "genre":genre,"source_group":p.relative_to(ROOT/"originals").parts[0],
           "role":lineage,"text_status":"full_text" if ok else "unparsed_binary",
           "performer_ids":ids,"literary_voice":literary,
+          "tentative_performer_ids":attribution["tentative_performer_ids"],
+          "attribution_evidence":attribution["attribution_evidence"],
+          "archival_author":attribution["archival_author"],
+          "author_verification":attribution["author_verification"],
+          "segment_audit":segment_audit,
+          "editorial_review_status":"source_checked_ai_interpretation" if editorial_note else "requires_editorial_review",
           "tokens":len(x),"types":len(count),"lexical_diversity":round(len(count)/max(1,len(x)),4),
           "hapax":sum(1 for n in count.values() if n==1),
           "lines":sum(bool(s.strip()) for s in text.splitlines()),
@@ -152,12 +161,18 @@ def main():
         documents.append(document);wordcounts[document["id"]]=count
         mappings.append({"source":raw,"readable":rpath,"status":document["text_status"],"segments_detected":len(structure)})
         for i,segment in enumerate(structure,1):
-            subtokens=tokens(segment["text"]);subworks.append({
+            subtokens=tokens(segment["text"])
+            overlap=validate_overlap(segment,text)
+            subworks.append({
               "id":f"fragment-{index:03d}-{i:02d}","title":segment["title"],"source_id":document["id"],
               "source":raw,"text_url":link(rpath or raw),"text_status":"extracted_section",
-              "editorial_status":"inferred_heading_requires_review","tokens":len(subtokens),
-              "performer_ids":["lyrical-bonde"],"full_text":segment["text"],
-              "genre":"Svensk rap / visa (samlingsdokument)"})
+              "editorial_status":segment["segment_status"],"boundary_type":segment["boundary"],
+              "boundary_confidence":segment["confidence"],
+              "independent_work_verified":segment["independent_work_verified"],
+              "start_char":segment["start"],"end_char":segment["end"],
+              "tokens":len(subtokens),"overlap_evidence":overlap,
+              "performer_ids":segment.get("performer_ids",[]),"full_text":segment["text"],
+              "genre":genre+" (samlingsdokument)"})
     # Figures in separately editorial-transcribed texts may be visible but are not counted as source.
     editorial_entries=[]
     for p in sorted((ROOT/"readable"/"chat-poetry"/"_editorial").glob("*.txt")):
@@ -214,11 +229,15 @@ def main():
       "source_genres":dict(genre),"theme_document_frequency":dict(themes),"subject_document_frequency":dict(subjects),
       "top_words":lexical.most_common(100),
       "top_content_words":[[w,n] for w,n in lexical.most_common() if w not in A.STOP and len(w)>2][:100],
-      "inventory_filenames":len(inventory)}
+      "inventory_filenames":len(inventory),
+      "editorial_source_checked":sum(d["editorial_review_status"]=="source_checked_ai_interpretation" for d in documents),
+      "editorial_unreviewed":sum(d["editorial_review_status"]=="requires_editorial_review" for d in documents),
+      "provisional_artist_mentions":sum(bool(d["tentative_performer_ids"]) for d in documents),
+      "segment_review_sources":sum(d["segment_audit"]["rule_applied"] for d in documents)}
     corpus={
-      "schema_version":"2.1","definitions":{"count_unit":"canonical unique source text, not physical file","aliases":"explicit name detection; archive author separate",
+      "schema_version":"2.2","definitions":{"count_unit":"canonical unique source text, not physical file","aliases":"source title or header credits; body mentions separately; author identity still subject to confirmation",
       "automatic_themes":"2 distinct keyword markers and 3 hits","wordforms":"casefold exact tokens; no lemmatization",
-      "subworks":"collection-title-bounded extracts, provisional until editorial check"},
+      "subworks":"source-bounded text blocks with explicit confidence/status; not independent unique work count"},
       "summary":summary,"documents":documents,"subworks":subworks,
       "pending_chat_titles":pending,"editorial_transcriptions":editorial_entries,
       "artists":artists,"artist_metadata":alias_info,"inventory":inventory,
