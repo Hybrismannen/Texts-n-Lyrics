@@ -44,6 +44,12 @@ for source in screens["entries"]:
         assert source["date_iso"] in page,(source["title"],source["date_iso"])
 assert len([x for x in rows if "Eventually" in x["screenshot_titles"]])==1
 assert len([x for x in rows if "Natten" in x["screenshot_titles"]])==1
+pub=data("catalog/public_works.json")
+for item in pub["works"]:
+    matched=[r for r in rows if r["title"]==item["title"]]
+    assert len(matched)==1,item["title"]
+    assert matched[0]["public_event"]==pub["events"][0]["page"]
+    assert (ROOT/matched[0]["public_event"]).exists()
 assert (ROOT/"wiki"/"Verkshem.md").exists()
 assert len(set(norm(x["title"]) for x in screens["entries"]))==len(screens["entries"])
 print(json.dumps({"result":"PASS","verkshem":len(rows),"screenshot_titles":len(screens["entries"]),

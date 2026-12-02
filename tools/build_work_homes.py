@@ -53,10 +53,13 @@ def fence(body):
 def page(h,coverage):
     src=h["source"];sec=h["section"];editorial=h["editorial"];screens=h["screenshots"]
     status=h["status"]
+    public=h.get("public_work")
     labels={"source_available":"Verifierad kanonisk källtext",
       "section_available":"Deltext i samlingsdokument; avgränsning preliminär",
       "editorial_only":"Redaktionell transkription; författartext ännu ej inhämtad",
-      "awaiting_original":"Titeln belagd; fulltext ännu ej inhämtad"}
+      "awaiting_original":"Titeln belagd; fulltext ännu ej inhämtad",
+      "external_text_read":"Fulltext läst i extern källbärare; ej publicerad här",
+      "composite_work":"Sammansatt verk; individuella deltexter"}
     tagset=sorted({t for x in screens for t in x.get("visible_tags",[])})
     queries=sorted({q for x in screens for q in x.get("search_queries",["#poesi"])})
     rows=[["Verks-ID",h["id"]],["Källstatus",labels[status]],
@@ -91,6 +94,10 @@ def page(h,coverage):
             transcript=ROOT/item["path"]
             if transcript.is_file():
                 result += ["**Redaktionell transkription (ej verifierad författartext):**","",fence(transcript.read_text(encoding="utf-8")),""]
+    elif public:
+        result += ["_Separat författartext har lästs i Google Drive men återpubliceras inte automatiskt i det öppna repot._" if public["kind"]=="part" else "_Sammanhållet verk i fem delar; deltexterna har egna verkshem._",""]
+        rows += [["Källbärare",public["source_form"]],["Källtitel",public["source_title"]],["Källstatus","Författarens källa genomgången 2026-12-02"],["Scenbelägg",public["performance_evidence"]]]
+        if public.get("version_note"):rows.append(["Version",public["version_note"]])
     else:
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
     if screens:
@@ -120,6 +127,8 @@ def page(h,coverage):
         result += ["**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**","",
             ed.get("note",ed.get("focus","")),"",
             "Tematiska förslag: "+", ".join(ed.get("themes",[]))+".",""]
+    elif public:
+        result += [public["about"],"", "Beskrivning grundad i författarens koncept; ingen författargodkänd litterär närläsning ännu.",""]
     elif src or sec:
         result += ["_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._",""]
     else:
@@ -136,6 +145,7 @@ def page(h,coverage):
     elif sec:
         result+=["**"+str(sec["tokens"])+" ord** i det källavgränsade textblocket.","",
                  link(coverage["section_pages"][sec["id"]],"Öppna delverksanalys"),""]
+    elif public:result+=["_Ingen korpusstatistik: extern fulltext har lästs men inte importerats till det öppna repot. Tolvdimensionell närläsning återstår._",""]
     else:result+=["_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._",""]
     result+=["## Taggar",""]
     if tagset:result.append("- **Direkt avlästa taggar:** "+", ".join(tagset)+".")
@@ -147,6 +157,11 @@ def page(h,coverage):
     if not tagset and not screens and not (src and (src.get("auto_themes") or src.get("auto_subjects"))):
         result.append("_Inga verifierade innehållstaggar._")
     result+=["","## Källor och versionsrelationer",""]
+    if public:
+        result.append("- Publik produktion: "+link(public["event_page"],"BLÄCK 2024")+".")
+        if public.get("parent"):result.append("- Del av: "+link(public["parent_page"],public["parent"])+".")
+        if public.get("children"):
+            for title,p in zip(public["children"],public["child_pages"]):result.append("- Delverk: "+link(p,title)+".")
     if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
     if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
     if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])
@@ -186,6 +201,17 @@ def main():
         h=home(section["title"],key,"section")
         h["section"]=section;h["status"]="section_available"
         homes[key]=h
+    public_register=load("catalog/public_works.json")
+    def work_path(title):
+        return "wiki/hem/"+slug(title)+"-"+hashlib.sha256(norm(title).encode()).hexdigest()[:10]+".md"
+    for item in public_register["works"]:
+        h=existing(item["title"],"public_work")
+        item=dict(item,event_page=public_register["events"][0]["page"])
+        if item.get("parent"):item["parent_page"]=work_path(item["parent"])
+        if item.get("children"):item["child_pages"]=[work_path(x) for x in item["children"]]
+        h["public_work"]=item
+        if not (h["source"] or h["section"] or h["editorial"]):
+            h["status"]="composite_work" if item["kind"]=="composite" else "external_text_read"
     rows=[];names=set()
     for key,h in sorted(homes.items(),key=lambda x:x[1]["title"].casefold()):
         filename=slug(h["title"])+"-"+hashlib.sha256(key.encode()).hexdigest()[:10]+".md"
@@ -201,7 +227,9 @@ def main():
                      "screenshot_titles":[x["title"] for x in h["screenshots"]],
                      "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
                      "chat_ref_indices":[x["index"] for x in h["references"]],
-                     "segment_source":h["section"]["source"] if h["section"] else None})
+                     "segment_source":h["section"]["source"] if h["section"] else None,
+                     "public_event":h.get("public_work",{}).get("event_page"),
+                     "public_exposure":h.get("public_work",{}).get("public_exposure")})
     counts=Counter(x["status"] for x in rows)
     screenshot_rows=[]
     for item in shots["entries"]:
@@ -219,13 +247,16 @@ def main():
            ["Deltexter i samlingsfiler",counts["section_available"]],
            ["Endast redaktionell transkription",counts["editorial_only"]],
            ["Titel belagd, fulltext saknas",counts["awaiting_original"]],
+           ["Fulltext läst i extern källa",counts["external_text_read"]],
+           ["Sammansatta verk",counts["composite_work"]],
            ["**Samtliga verkshem**",len(rows)]]),"",
        "**Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.","",
+       "[Publika verk och medverkanden]("+BASE+"wiki/Publika-verk.md)","",
        "## Apple Anteckningar – skärmbildstitlar","",
        tbl(["Titel","Synliga taggar","Visat datum","Fulltextstatus"],screenshot_rows),"",
        "## Hela registret","",
        tbl(["Verkshem","Textstatus","Källbärare"],[
-           ["["+h["title"]+"]("+h["url"]+")",h["status"],h["original"] or h["segment_source"] or "Titel-/screenshotreferens"]
+           ["["+h["title"]+"]("+h["url"]+")",h["status"],h["original"] or h["segment_source"] or ("Google Drive / publik produktion" if h.get("public_event") else "Titel-/screenshotreferens")]
            for h in rows]),"",
        "## Import av kommande bilder","",
        "Lägg till nya skärmbildsposter i "+link("catalog/apple_notes_screenshots.json","titelmanifestet")+

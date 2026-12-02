@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-02",
+  "policy": "Skilj verk, publikt tillfälle, roll, utgåva och faktiskt framförd version. Officiell medverkan bevisar inte att varje deltext framförts eller publicerats. Fulltext i privat källbärare publiceras inte automatiskt i öppet repository.",
+  "events": [
+    {
+      "id": "PUB-2024-12-BLACK-KHST-12320",
+      "title": "BLÄCK – Berättarglädje med blick på framtidens folk!",
+      "page": "wiki/Publikt-BLACK-2024.md",
+      "kind": "scenmedverkan",
+      "venue": "Kilen, Kulturhuset Stadsteatern",
+      "date_from": "2024-12-06",
+      "date_to": "2024-12-08",
+      "performances": 3,
+      "visitors": 227,
+      "role": "Medverkande (på scenen)",
+      "artistic_director": "Miriam Andersson Sise",
+      "public_source": "https://arkiv.kulturhusetstadsteatern.se/khst_produktion/12320",
+      "official_verified": [
+        "medverkan",
+        "spelperiod",
+        "plats",
+        "antal evenemang",
+        "besökare",
+        "konstnärlig ledare"
+      ],
+      "work": "[Pre-Sens]",
+      "evidence_note": "Institutionens arkiv anger inte titlarna. Författarens koncept beskriver fem delar; cue-manus och sammansatt manus anger fyra. Exakt framförd text och eventuell variation mellan föreställningarna är inte verifierad."
+    }
+  ],
+  "works": [
+    {
+      "title": "[Pre-Sens]",
+      "kind": "composite",
+      "source_title": "0. Övergripande Koncept - Linus fem texter till Bläck",
+      "source_form": "Författarens konceptdokument",
+      "about": "Författarens beteckning för ett polymorfiskt verk i fem delar med avsikten att skriva fram frihet för den svarta mannen.",
+      "performance_evidence": "Kompositionens koppling till BLÄCK är belagd i författarens manus; offentlig arkivpost verifierar medverkan, inte titel eller framförd text.",
+      "public_exposure": "potentially_public",
+      "children": [
+        "Drift",
+        "Ohm",
+        "Hrämndeologi",
+        "Hantverket: Nervlåtning",
+        "Ashe: Hem"
+      ]
+    },
+    {
+      "title": "Drift",
+      "kind": "part",
+      "source_title": "1. Drift",
+      "source_form": "Google Drive: BLÄCK 2024 – Texterna utan - manus text",
+      "about": "Historiskt arv, kättingen och frigörelse.",
+      "position": 1,
+      "parent": "[Pre-Sens]",
+      "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
+      "public_exposure": "potentially_public",
+      "fulltext_read": true,
+      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+    },
+    {
+      "title": "Ohm",
+      "kind": "part",
+      "source_title": "2. Ohm",
+      "source_form": "Google Drive: BLÄCK 2024 – Texterna utan - manus text",
+      "about": "Maktrelationer, motstånd och frågans möjlighet.",
+      "position": 2,
+      "parent": "[Pre-Sens]",
+      "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
+      "public_exposure": "potentially_public",
+      "fulltext_read": true,
+      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+    },
+    {
+      "title": "Hrämndeologi",
+      "kind": "part",
+      "source_title": "3. Hrämndeologi",
+      "source_form": "Google Drive: BLÄCK 2024 – Texterna utan - manus text",
+      "about": "Emotionell metabolism och omvandling av motstånd till medgång.",
+      "position": 3,
+      "parent": "[Pre-Sens]",
+      "performance_evidence": "Ingår i femdelat koncept och separat manus; saknas i fyrdelat cue-manus. Offentligt framförande ej fastställt.",
+      "public_exposure": "unknown",
+      "fulltext_read": true,
+      "version_note": "Även den separata textversionen innehåller scenanvisningar och versmått; inget har redigerats."
+    },
+    {
+      "title": "Hantverket: Nervlåtning",
+      "kind": "part",
+      "source_title": "4. Hantverket: Nervlåtning",
+      "source_form": "Google Drive: BLÄCK 2024 – Texterna utan - manus text",
+      "about": "Det individuella hantverket att förändra och återskapa sig själv.",
+      "position": 4,
+      "parent": "[Pre-Sens]",
+      "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
+      "public_exposure": "potentially_public",
+      "fulltext_read": true,
+      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+    },
+    {
+      "title": "Ashe: Hem",
+      "kind": "part",
+      "source_title": "5. Ashe: Hem",
+      "source_form": "Google Drive: BLÄCK 2024 – Texterna utan - manus text",
+      "about": "Existentiell frihet och tillhörighet.",
+      "position": 5,
+      "parent": "[Pre-Sens]",
+      "performance_evidence": "Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat.",
+      "public_exposure": "potentially_public",
+      "fulltext_read": true,
+      "version_note": "Separat textversion samt individuell scenmanusversion finns."
+    }
+  ]
+}
