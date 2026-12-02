@@ -1,0 +1,77 @@
+# Publication Library 2.0 — architecture decision proposal
+
+Date: 2026-12-02 | Status: PROPOSED — no migration or runtime activation | Scope: Texts-n-Lyrics
+
+## Decision summary
+Build a durable, independent publishing-intelligence layer for multiple authors, not a replica of external market databases. Reuse the existing work homes and atlas. Separate long-lived publication identity, editorial profile, genre-specific route, dated call, rule observations and private author/submission state. Prioritise usable and verified opportunities over nominal count. Keep originals unchanged; no submission, external sharing or scraping is authorised by this proposal.
+
+## Baseline audit
+Read back publications.json, SCHEMA.md, MATCHMAKING.md, tools/match_publications.py, analytics/document_tags.csv, docs/data/work_homes.json and a representative work home. 202 publications; 41 official guidelines links; 161 discovery candidates; 157 nonempty genre arrays (one array contains an empty tag); 190 focus descriptions; 183 known region; 11 eligibility; 10 limits; 7 language; 7 submission route; 6 fee and 6 payment descriptions (one is not a confirmed payment); 5 prior publication; 3 rights; 3 AI policies; 4 window; 0 known live status. 15 of 41 primary_profile entries lack recorded fee/payment/eligibility/limits/prior-publication/AI rule fields. Field presence is not evidence completeness. 199 work homes: 117 source_available, 11 section_available, 2 editorial_only, 69 awaiting_original. Work home identity is provisional; source count is not work count. Existing search is exact genre and term search, no full matchmaking. Tests not executed in this audit.
+
+## ADR-01 — storage and visibility
+Maintain Git as versioned source of truth for permitted public publication metadata; choose structured JSONL or normalized JSON, one canonical representation, generate CSV/JSON/index and static dashboard from it. Build a disposable SQLite/FTS index locally or in CI as needed; no new hosted database, vector service, graph server or separate repo required for initial scale. Keep actual manuscripts, author eligibility, submission history, private correspondence and contract records in a separate private workspace. Public Git history cannot be made unpublished merely by deleting a file. No public private-author linkages. Do not copy articles, editor personal data or proprietary databases. No workflow enabled until source use rights checked.
+
+## ADR-02 — data entities
+- Source: source_id, URL, provider, source_type, scope, permitted_access, permitted_storage, permitted_redistribution, terms_url, checked_at, rate limit, review status. Restricted/unknown => no automated ingestion or public reproduction.
+- Publication: stable opaque pub_id (preserve legacy PUB slug as alias), name, aliases, official domain, ISSN/eISSN where applicable, publisher_id, country code(s), regions served, languages, format, activity status, predecessor/successor. ISSN not mandatory; print and digital variants can have different ISSNs.
+- Editorial profile: publication_id, profile_version, self-description vs editorial inference, language, forms, subgenres, topics, aesthetic tags, audience, negative fit, evidence IDs, reviewer and observation date.
+- Editorial route: route_id, pub_id, form(s), category, open unsolicited / pitch / invited / contest / anthology / book / reprint / translation / audio-performance, submission URL, defaults. Route-specific rules not inherited across genres without evidence.
+- Call: call_id, route_id, title/theme, issue, opening and closing timestamps/timezone, capped/rolling flags, status observed vs inferred, last_checked, next_check, supersedes, evidence. Never fabricate missing year or time.
+- Rule observation: evidence_id, target entity and field, raw category or normalized value, unit/currency, source_id + exact URL/section, brief paraphrase, observed_at, valid_from/to if stated, observed vs inferred, reviewer, evidence level, expiry, conflict status. Preserve historical observations; most specific applicable primary rule wins only when genuinely superseding; conflict -> HOLD.
+- Published sample: sample_id, pub_id/route_id, title, contributor, date/issue, URL, observed features, analyst, access status; no copied full text. Sample 3–5 varied pieces initially; label as small and possibly biased sample, distinguish stated vs observed preference.
+- Controlled vocabulary: concept ID, labels sv/en (other languages if useful), synonyms, broader/narrower/related, mapping to corpus tags, source, version. SKOS-inspired, not full RDF infrastructure required.
+- Work bridge: existing W-ID plus version or segment ID and text digest, author-confirmed genre, language, lengths and register, themes, style, editorial status. Private rights/provenance events (web publication, print, audio, live performance, translation, AI use). Missing original or unresolved segmentation -> no manuscript-ready match.
+- Match: work version + route/call IDs, relevant evidence IDs, gate results per field, fit dimensions, confidence, rationale, next action, calculated date, review state. Private if linked to manuscripts/author.
+- Submission: private only; submission ID, manuscript version, call, sent date, status, response, withdrawal, acceptance, contract, payment, outcome. Human approval required for any sending.
+
+## ADR-03 — classification and matching
+Do not use one genre field for language, themes, aesthetics or eligibility. Use independent facets:
+1. Form: poem, prose poem, verse, lyric essay, essay, review, short story, flash, script, song lyric, spoken word, translation, hybrid.
+2. Subject and thematic motifs (hierarchical).
+3. Aesthetic/rhetorical mode: absurdist, experimental, surreal, reflective, satirical, argumentative, narrative, formal/rhymed, free verse, oral/performative.
+4. Context: geography/cultural setting, language variety and multilingual status (sv, en, Jamaican Creole e.g. jam where confirmed, unknown), audience.
+5. Practical route: eligibility, genre, language, quantitative limits, rights, prior publication, AI, live availability, fee/payment, simultaneous submissions.
+Keep corpus lexical tags and author-confirmed reading separate. Avoid inferring protected identities from the manuscript. A match can be high-fit yet ineligible; a closed call is unavailable, not a poor fit.
+Candidate retrieval: normalized tags + aliases + local lexical search; expand only using versioned taxonomy. Optional embeddings later only when demonstrated improvement, lawful processing and explicit manuscript consent. Do not send private text to external services by default.
+Editorial fit proposed four equally weighted dimensions (0–3 each: form, theme, style, audience) with reasons. Unknown is not zero; report evidence coverage, do not rank incomplete profiles as if comparable. Use two levels of confidence (stated guidelines vs actual publication examples). Distinguish score from acceptance probability. Operational readiness is a separate tri-state gate per applicable rule: pass / fail / unknown; conflict => unknown/HOLD; expired/closed => not available; missing material evidence => HOLD; fail => INELIGIBLE for that call. READY only after live primary rule check, work/version facts and human clearance. Preference (no fee, paid, prestige, reach, response time) separate from hard eligibility. No claim that an acceptance rate applies to a particular author's work.
+
+## ADR-04 — sourcing and HARP
+Use approved sources per access and reuse rules. Chill Subs and Duotrope are reference/discovery services, not bulk-copy sources: their terms explicitly restrict automated access/database compilation. Recheck prior candidate provenance and independently re-source affected entries; do not claim infringement has been established. Seek written permission before any systematic integration. Submission Grinder, CLMP, Poets & Writers, Submittable and other platforms require individual terms assessment before automated harvest. Open bibliographic data (e.g. KB/Libris) and funding/association lists can establish identity or existence but not unsolicited submission or activity. Review actual publisher guidelines, FAQ, call portal, and sample archive. Prefer official public links, declared metadata, RSS or licensed APIs; no bypass of paywalls, login, CAPTCHA, rate limits or restrictions.
+Pipeline: discover -> check permissions -> canonicalize and deduplicate -> verify official identity -> read applicable rules -> normalize field observations -> editorial sample -> QA -> publish allowed metadata -> schedule refresh. Evidence grade: publisher's specific applicable call > official route guidelines > official identity/profile > third party discovery. Evidence quality, recency and applicability are separate.
+Source catalog stores exact source URL and checked_at; each load-bearing field links a source locator. Recheck rules before recommendation and submission. Example schedules (proposed): active near deadline daily where allowed; shortlist weekly; regular rules 30–90 days; identity 180–365 days; inactive historical only. Conditional requests/hash changes where allowed; if blocked, manual queue; use backoff. No background job currently created.
+Priority queue: expected usefulness (corpus alignment + new discovery + live window urgency) / verification effort, subject to source permission, coverage diversity and mandatory evidence. Prioritise Swedish/Nordic, English poetry and essay, experimental hybrid, translation, reprints and spoken word/music opportunities, without restricting catalog to those genres. Use stratified discovery by region/language/genre and report source biases. Do not use database size as main KPI.
+
+## ADR-05 — UI and QA
+Extend current static atlas only after normalized model. Views: searchable publication cards, editorial routes, calendar by verified call, paid/free filters (unknown not free), rights and AI filters, work-to-publication and publication-to-work, discovery backlog, sources/coverage/freshness, private submission tracker separate. Public views must never include unpublished manuscripts or personal submission data.
+Quality: unique IDs, FK integrity, dedup review, empty tag rejection, source permission and field evidence, currency/unit, date/timezone and expiry validation, no unverified status leakage, unknown not zero, no private paths/fields in public output, no auto submissions. Measure % primary-verified identity, % applicable rules verified, current opportunities, stale facts, balanced coverage, actionable matches, precision@k via human ratings; separate discovery recall (unknown universe) and outcomes. Compare baseline tag search against new system on 15–25 human-selected work samples covering forms and languages, evaluate top 5/10 relevance and gate false-positive rate; never use acceptance alone as fit metric. Count usable verified matches per work rather than raw publications.
+
+## Implementation work packages (proposal)
+WP01 governance and data audit: rights/use matrix, existing 202 candidates reconciliation, backup baseline, data-quality report, no ingestion enabled. Acceptance: provenance/access state for every source; restricted/unknown blocks harvest.
+WP02 normalized schema and migration: versioned IDs, aliases, entity schemas, field evidence, calls, taxonomy, fixtures and migration tests. Acceptance: all 202 entries preserved or explicitly quarantined with reason, no fabricated data, legacy views generated and reproducible.
+WP03 pilot primary sourcing: 40–60 high-use publications across 6 tracks; 10 reprint routes target where available; route and call rules per actual evidence; sample archive. Acceptance: all mandatory applicable fields supported or HOLD, actual open windows checked, no duplicate records.
+WP04 work bridge and match engine: 15–25 human-approved work profiles, both retrieval directions, separate fit/eligibility/preference, explanations, tests. Acceptance: no false READY on fixtures (closed, fee unknown, public prior work, unknown eligibility, AI conflict, missing work, concurrent submissions); human relevance baseline comparison.
+WP05 dashboard: public discover and data quality; private author workflow isolated. Acceptance: verified data only in live filters, clear as-of date, no private manuscript leakage.
+WP06 operational harvest: source-specific permission-aware adapters, staged changes, incremental refresh and review queue; manual trigger first then approved schedule. Acceptance: idempotency, rate-limit/backoff, failure isolation, no auto send, observable freshness, logged diffs.
+WP07 scale after pilot: 200 verified relevant profiles then expand candidate universe without arbitrary 5k quota; demonstrate marginal value and sustainable maintenance. Review cost model: 5000 monthly at 2 min each = 167 h/month, versus prioritised tiers; illustrative not measured.
+WP01/02 prerequisite; WP03 and taxonomy design may run in parallel after WP01; WP04 depends on schema and representative data; WP05 and WP06 after validated data contracts. Human approval before migration or schedule.
+
+## References — official / methodological, observed 2026-12-02
+- Chill Subs (n.d.), Terms of Service, prohibited activities; search-index extract, direct page inaccessible at audit: https://support.chillsubs.com/terms-of-service
+- Chill Subs (n.d.), How to Navigate Our Listing Pages: https://support.chillsubs.com/how-tos/how-to-navigate-our-listing-pages
+- Duotrope (2020), Terms of Use, 'Your Duotrope Account' and 'About the Data Available on this Site': https://duotrope.com/about/terms-of-use.aspx
+- Duotrope (n.d.), FAQ, listing maintenance and response reporting: https://duotrope.com/about/faq.aspx
+- Duotrope (n.d.), About our Statistics: https://duotrope.com/about/statistics.aspx
+- The Submission Grinder (n.d.), homepage, piece/market search: https://thegrinder.diabolicalplots.com/
+- Poets & Writers (n.d.), Literary Magazines: https://www.pw.org/literary_magazines/all
+- CLMP (n.d.), Calls for Submissions: https://www.clmp.org/programs-opportunities/calls-for-submissions/
+- Submittable (n.d.), How can I find and follow opportunities: https://submittable.help/en/articles/904853-how-can-i-find-and-follow-opportunities-on-submittable
+- KB (2026), Libris sök-API får godkänt av Magnus och Mikael, 18 May: https://www.kb.se/for-bibliotekssektorn/nytt-fran-kb/nyheter-for-bibliotekssektorn/2026-05-18-libris-sok-api-far-godkant-av-magnus-och--mikael.html
+- KB (n.d.), Formatet i Libris: https://metadatabyran.kb.se/format-och-standarder/libris-format-och-metadataflode/formatet-i-libris
+- Kulturrådet (n.d.), Produktionsstöd till kulturtidskrifter: https://kulturradet.se/sok-bidrag/produktionsstod-till-kulturtidskrifter/
+- W3C (2009), SKOS Simple Knowledge Organization System Reference, 18 August: https://www.w3.org/TR/skos-reference/
+- W3C (2013), Dublin Core to PROV Mapping, 30 April: https://www.w3.org/TR/prov-dc/
+- Crossref (n.d.), ISSNs and ISBNs: https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/issn-isbn
+- ONE ART (n.d.), Submission Guidelines, prior self-publication and AI: https://oneartpoetry.com/submissions/
+- Ellipsis Zine (n.d.), Submission Guidelines, prior publication exceptions: https://www.ellipsis-zine.com/submit
+
+Status: analysis and architecture only. Not a complete HARP audit of 202 publications, not a source license certification, not a running harvesting engine or migration. No existing records or manuscripts changed.
