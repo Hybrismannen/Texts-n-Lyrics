@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify author lock before dashboard publication
+        run: python3 tools/author_lock.py
       - name: Validate HTML entrypoints
         run: python3 tools/test_site.py
       - name: Check JavaScript syntax

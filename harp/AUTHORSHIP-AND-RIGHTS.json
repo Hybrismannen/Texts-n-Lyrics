@@ -19,5 +19,13 @@
   "publication_licences": "per_work_contract_review_required",
   "tdm_reservation": "express_reservation_to_extent_permitted_by_law",
   "harp_itr6": "HOLD_individual_source_and_rights_review",
-  "notice": "Author declaration supplements historic audits; does not overwrite individual evidence, certify version provenance or grant submission clearance."
+  "notice": "Author declaration supplements historic audits; does not overwrite individual evidence, certify version provenance or grant submission clearance.",
+  "author_lock": {
+    "policy": "AUTHOR-LOCK.md",
+    "authority": "Linus Fast only",
+    "approval": "explicit_per_revision",
+    "manifest": "harp/AUTHOR-LOCK-MANIFEST.json",
+    "enforcement": "repository_controls_configured_native_branch_protection_unverified",
+    "status": "HOLD_native_activation"
+  }
 }

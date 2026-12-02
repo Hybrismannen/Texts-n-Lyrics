@@ -13,6 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Verify author lock before Wiki publication
+        run: |
+          python3 tools/author_lock.py
+          python3 tools/rights_notice.py --check
       - name: Check whether the native Wiki has been initialized
         id: check
         env:

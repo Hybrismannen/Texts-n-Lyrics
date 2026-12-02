@@ -49,3 +49,11 @@ Författardeklarationen är registrerad i [harp/AUTHORSHIP-AND-RIGHTS.json](harp
 - Fast, L. (2026). Författardeklaration till Texts-n-Lyrics, 2 december. Privat användarmeddelande, återgivet i sak ovan; ingen offentlig original-URL.
 
 Källstatus: lagrum 1–3, 15 a–c, 27–29 och 43 kontrollerade i officiell lagtext; övriga vägledningskällor och GitHub-villkor via tillgängliga utdrag. Individuella avtal och mänsklig slutgranskning återstår. Detta är en rättighetsdeklaration och praktisk policy, inte ett juridiskt utlåtande om varje verk.
+
+## Author Lock
+
+AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Ändringsprotokoll](AUTHOR-LOCK.md).

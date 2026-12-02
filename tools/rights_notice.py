@@ -6,6 +6,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 MARKER="<!-- rights-notice:v1 -->"
 END="<!-- /rights-notice -->"
+STAMP="AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST"
+LOCK_TEXT="Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection."
+LOCK_LINK="[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)"
 HEAD="© Linus Fast. Alla rättigheter förbehållna / All rights reserved."
 BODY="Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte."
 LINKS="[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json)."
@@ -15,7 +18,7 @@ CAVEATS={
   "excerpt": "_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._"
 }
 def notice(scope="text"):
-    return "\n\n".join(["## Rättighetsdeklaration",MARKER+"\n**"+HEAD+"**",BODY,LINKS]+([CAVEATS[scope]] if scope in CAVEATS else []))+"\n"+END
+    return "\n\n".join(["## Rättighetsdeklaration",MARKER+"\n**"+HEAD+"**",BODY,"**"+STAMP+"**",LOCK_TEXT,LOCK_LINK,LINKS]+([CAVEATS[scope]] if scope in CAVEATS else []))+"\n"+END
 
 def outside_headings(raw):
     active=None
@@ -34,7 +37,13 @@ def outside_headings(raw):
 
 def apply(raw,family):
     hs=outside_headings(raw)
-    if any(h=="## Rättighetsdeklaration" for _,h in hs):return raw
+    existing=next((p for p,h in hs if h=="## Rättighetsdeklaration"),None)
+    if existing is not None:
+        end=raw.find(END,existing)
+        if end<0:raise ValueError("Unmanaged rights declaration")
+        old=raw[existing:end+len(END)]
+        scope=next((k for k,v in CAVEATS.items() if v in old),"text")
+        return raw[:existing]+notice(scope)+raw[end+len(END):]
     if family=="hem":
         end=next((p for p,h in hs if h=="## Metadata"),None)
         if end is None:raise ValueError("Missing metadata heading")
