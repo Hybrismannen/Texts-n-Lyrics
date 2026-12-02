@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "declaration_id": "AUTHOR-RIGHTS-2026-12-02",
+  "author": "Linus Fast",
+  "declared_at": "2026-12-02",
+  "scope": "all own literary texts in Texts-n-Lyrics, independent of source carrier",
+  "authorship": "author_declared",
+  "economic_rights": "full_ownership_author_declared",
+  "moral_rights": "author_declared",
+  "source": {
+    "type": "direct_author_statement_in_project_chat",
+    "public_url": null
+  },
+  "independent_legal_verification": false,
+  "public_repository_notice": "COPYRIGHT.md",
+  "third_party_material": "excluded",
+  "ai_provenance": "per_work_unconfirmed",
+  "prior_publication": "per_work_unconfirmed",
+  "publication_licences": "per_work_contract_review_required",
+  "tdm_reservation": "express_reservation_to_extent_permitted_by_law",
+  "harp_itr6": "HOLD_individual_source_and_rights_review",
+  "notice": "Author declaration supplements historic audits; does not overwrite individual evidence, certify version provenance or grant submission clearance."
+}

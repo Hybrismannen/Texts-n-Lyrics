@@ -1,5 +1,7 @@
 # HARP — Full Reference & Source Audit / RefA
 
+**Författardeklaration:** [Authorial rights record](AUTHORSHIP-AND-RIGHTS.json) · [Copyright och rättigheter](../COPYRIGHT.md). Samlingsnivå: författarbekräftat; individuella käll- och avtalsgrindar kvarstår.
+
 **Status: HOLD — comprehensive registered-inventory audit; full manual source verification incomplete.**
 
 Audit date: 2026-12-02. Immutable source snapshot: [4f5915f685b423542d2ea9b935280df44f916cbc](https://github.com/Hybrismannen/Texts-n-Lyrics/commit/4f5915f685b423542d2ea9b935280df44f916cbc). Authority: Pius System Codex 5.0, Appendix O, pp. 190–191; The Writer and the Beast v2.0, Layer III. ITR3 is absent from the canonical HARP table; not silently redefined.
