@@ -11,7 +11,7 @@
 | Enhet | TXT-8b7ffed0fd |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/dubplates/Oversize selecta dubplate cut.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Oversize%20selecta%20dubplate%20cut.doc) |
 | Läsbar text | [readable/dubplates/Oversize selecta dubplate cut.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Oversize%20selecta%20dubplate%20cut.doc.txt) |
 | Källtextstatus | full_text |
@@ -162,7 +162,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

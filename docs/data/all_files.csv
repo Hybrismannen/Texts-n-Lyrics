@@ -4,7 +4,7 @@ path,role,bytes,github_url
 .ff-brand/guard.mjs,site_or_code,7480,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.ff-brand/guard.mjs
 .github/workflows/bdh-guard.yml,site_or_code,938,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/bdh-guard.yml
 .github/workflows/cdx-anchor-audit.yml,site_or_code,3289,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/cdx-anchor-audit.yml
-.github/workflows/corpus-statistics.yml,site_or_code,3204,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
+.github/workflows/corpus-statistics.yml,site_or_code,3285,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2481,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
 README.md,site_or_code,5512,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
 analytics/bigrams.csv,analysis_data,265311,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv
@@ -30,6 +30,7 @@ analytics/words_by_genre.csv,analysis_data,440064,https://github.com/Hybrismanne
 catalog/INDEX.md,catalog_or_wiki,3063,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/INDEX.md
 catalog/SOURCE_MANIFEST.md,catalog_or_wiki,23708,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/SOURCE_MANIFEST.md
 catalog/chat-register-2024-2026.md,catalog_or_wiki,2670,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md
+catalog/editorial_validation.json,catalog_or_wiki,12467,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
 docs/assets/style.css,site_or_code,11430,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/style.css
 originals/chat-poetry/Höströst - Höstrusk.txt,source,2193,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt
 originals/dubplates/Critical Hi-Fi - TXT.rtf,source,2695,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf
@@ -268,14 +269,16 @@ readable/songs/Daddy Ferma - To narrow.rtf.txt,readable_copy,2230,https://github
 readable/songs/Daddy Ferma - Watering my inner.rtf.txt,readable_copy,2681,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf.txt
 readable/songs/Daddy Ferma - What a ting.rtf.txt,readable_copy,3169,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20What%20a%20ting.rtf.txt
 tools/__pycache__/analyze_archive.cpython-312.pyc,site_or_code,69128,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/analyze_archive.cpython-312.pyc
+tools/__pycache__/editorial_quality.cpython-312.pyc,site_or_code,9713,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/editorial_quality.cpython-312.pyc
 tools/__pycache__/unique_texts.cpython-312.pyc,site_or_code,15047,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/unique_texts.cpython-312.pyc
 tools/analyze_archive.py,site_or_code,40867,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py
-tools/build_library.py,site_or_code,16041,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
+tools/build_library.py,site_or_code,17696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
 tools/deep_analyze.py,site_or_code,38550,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
+tools/editorial_quality.py,site_or_code,6619,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
 tools/test_deep_wiki.py,site_or_code,2921,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_deep_wiki.py
 tools/unique_texts.py,site_or_code,8831,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/unique_texts.py
 wiki/Amnen-och-fokus.md,catalog_or_wiki,13137,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Amnen-och-fokus.md
-wiki/Deep-Artists.md,catalog_or_wiki,25384,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md
+wiki/Deep-Artists.md,catalog_or_wiki,24621,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md
 wiki/Deep-Genres.md,catalog_or_wiki,17382,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md
 wiki/Deep-Method.md,catalog_or_wiki,3889,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md
 wiki/Figurer.md,catalog_or_wiki,5022,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Figurer.md

@@ -11,7 +11,7 @@
 | Enhet | TXT-65d176ff7d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf) |
 | Läsbar text | [readable/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf.txt) |
 | Källtextstatus | full_text |
@@ -169,7 +169,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

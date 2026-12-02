@@ -11,7 +11,7 @@
 | Enhet | TXT-fe77c291ca |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/lyrics/Interrogation X.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Interrogation%20X.rtf) |
 | Läsbar text | [readable/lyrics/Interrogation X.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Interrogation%20X.rtf.txt) |
 | Källtextstatus | full_text |
@@ -156,7 +156,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.

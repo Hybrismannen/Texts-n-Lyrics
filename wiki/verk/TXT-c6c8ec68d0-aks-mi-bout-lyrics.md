@@ -11,7 +11,7 @@
 | Enhet | TXT-c6c8ec68d0 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/lyrics/Aks mi bout lyrics.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Aks%20mi%20bout%20lyrics.doc) |
 | Läsbar text | [readable/lyrics/Aks mi bout lyrics.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Aks%20mi%20bout%20lyrics.doc.txt) |
 | Källtextstatus | full_text |
@@ -151,7 +151,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

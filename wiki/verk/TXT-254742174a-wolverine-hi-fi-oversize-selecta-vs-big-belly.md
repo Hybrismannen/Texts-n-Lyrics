@@ -11,7 +11,7 @@
 | Enhet | TXT-254742174a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf) |
 | Läsbar text | [readable/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf.txt) |
 | Källtextstatus | full_text |
@@ -166,7 +166,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

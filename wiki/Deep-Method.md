@@ -46,7 +46,7 @@
 ## Dokumenterad kontroll
 
 - **117** kanoniska original → **117** analyssidor.
-- **6** upptäckta delverk → **6** egna sidor.
+- **11** upptäckta delverk → **11** egna sidor.
 - **62** registerreferenser → **62** metadata-only sidor.
 - **2** redaktionella transkriptioner → **2** status-/källsidor.
 

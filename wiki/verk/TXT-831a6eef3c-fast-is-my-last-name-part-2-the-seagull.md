@@ -11,7 +11,7 @@
 | Enhet | TXT-831a6eef3c |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Inspelningslyrik (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/recording/Fast is my last name - Part 2 - The Seagull.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf) |
 | Läsbar text | [readable/recording/Fast is my last name - Part 2 - The Seagull.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf.txt) |
 | Källtextstatus | full_text |
@@ -160,7 +160,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

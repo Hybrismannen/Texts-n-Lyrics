@@ -11,7 +11,7 @@
 | Enhet | TXT-22b752f2e1 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/lyrics/Wordz and tinker.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wordz%20and%20tinker.doc) |
 | Läsbar text | [readable/lyrics/Wordz and tinker.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Wordz%20and%20tinker.doc.txt) |
 | Källtextstatus | full_text |
@@ -166,7 +166,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.

@@ -11,7 +11,7 @@
 | Enhet | TXT-e43a1c5f19 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/lyrics/Three Citys.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Three%20Citys.doc) |
 | Läsbar text | [readable/lyrics/Three Citys.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Three%20Citys.doc.txt) |
 | Källtextstatus | full_text |
@@ -170,7 +170,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

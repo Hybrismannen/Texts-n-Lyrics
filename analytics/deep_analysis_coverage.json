@@ -1,10 +1,10 @@
 {
   "method_version": "2.0",
   "canonical": 117,
-  "sections": 6,
+  "sections": 11,
   "references_without_fulltext": 62,
   "editorial_only": 2,
-  "page_count": 187,
+  "page_count": 192,
   "files": [
     "wiki/verk/TXT-d440497706-hostrost-hostrusk.md",
     "wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md",
@@ -123,6 +123,11 @@
     "wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md",
     "wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md",
     "wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md",
+    "wiki/delverk/SEG-e95891f6c0-ward-21-kort-lyrikutkast.md",
+    "wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md",
+    "wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md",
+    "wiki/delverk/SEG-a8a0b733a2-dancehall-hart-soundkilla-tune-samlingsblock.md",
+    "wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md",
     "wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md",
     "wiki/delverk/SEG-c45f3d6ae9-lyrical-bonde-killa.md",
     "wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md",
@@ -314,6 +319,11 @@
     "originals/songs/Daddy Ferma - What a ting.rtf": "wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md"
   },
   "section_pages": {
+    "fragment-027-01": "wiki/delverk/SEG-e95891f6c0-ward-21-kort-lyrikutkast.md",
+    "fragment-027-02": "wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md",
+    "fragment-031-01": "wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md",
+    "fragment-031-02": "wiki/delverk/SEG-a8a0b733a2-dancehall-hart-soundkilla-tune-samlingsblock.md",
+    "fragment-031-03": "wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md",
     "fragment-040-01": "wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md",
     "fragment-040-02": "wiki/delverk/SEG-c45f3d6ae9-lyrical-bonde-killa.md",
     "fragment-040-03": "wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md",

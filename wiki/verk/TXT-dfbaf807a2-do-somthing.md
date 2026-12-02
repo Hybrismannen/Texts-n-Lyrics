@@ -11,7 +11,7 @@
 | Enhet | TXT-dfbaf807a2 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Övrig sångtext |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/misc/Do somthing.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Do%20somthing.rtf) |
 | Läsbar text | [readable/misc/Do somthing.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/misc/Do%20somthing.rtf.txt) |
 | Källtextstatus | full_text |
@@ -152,7 +152,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

@@ -11,7 +11,7 @@
 | Enhet | TXT-951f28e42a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör | daddy-ferma |
+| Artist-/röstmarkör | Ingen explicit artistidentitet hittad |
 | Original | [originals/lyrics/Fast are my last name.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20are%20my%20last%20name.doc) |
 | Läsbar text | [readable/lyrics/Fast are my last name.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Fast%20are%20my%20last%20name.doc.txt) |
 | Källtextstatus | full_text |
@@ -160,7 +160,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerad artist-/röstmarkör: **daddy-ferma**.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

@@ -7,7 +7,7 @@
 | Enhet | Antal | Betydelse |
 | --- | --- | --- |
 | Kanoniskt unika textkällor | 117 | Individuella analyssidor; totalstatistik bygger enbart på dessa |
-| Identifierade delverk | 6 | Separat analys men redan del av ett källdokument |
+| Identifierade delverk | 11 | Separat analys men redan del av ett källdokument |
 | Historiska chattreferenser | 62 | Bibliografi utan verifierad fulltext, ej nya korpusposter |
 | Redaktionella transkriptioner | 2 | Ej kanoniska original och ingår ej i totalsiffrorna |
 | Dubbelräknade originalversioner | 3 | Länkade till kanonisk analys; ingen fil raderad |
@@ -18,24 +18,24 @@
 | Verk/källa | Arkivfamilj | Ord | Artistindikation | Versioner |
 | --- | --- | --- | --- | --- |
 | [A mans life is woeful](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md) | Dikt och prosalyrik | 228 | Ingen explicit persona | 0 |
-| [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | Musiklyrik / dancehall-reggae (blandat) | 236 | daddy-ferma | 0 |
+| [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | Musiklyrik / dancehall-reggae (blandat) | 236 | Ingen explicit persona | 0 |
 | [All good is digital](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cc7bbbf1cf-all-good-is-digital.md) | Musiklyrik / dancehall-reggae (blandat) | 434 | daddy-ferma | 0 |
 | [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | Musiklyrik / dancehall-reggae (blandat) | 78 | Ingen explicit persona | 0 |
 | [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | Musiklyrik / dancehall-reggae (blandat) | 316 | Ingen explicit persona | 0 |
-| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | Musiklyrik / dancehall-reggae (blandat) | 246 | daddy-ferma | 0 |
+| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | Musiklyrik / dancehall-reggae (blandat) | 246 | Ingen explicit persona | 0 |
 | [Banal et tu i (etui)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3884cf8ceb-banal-et-tu-i-etui.md) | Dikt och prosalyrik | 212 | Ingen explicit persona | 0 |
 | [Bed](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58fde89082-bed.md) | Dikt och prosalyrik | 214 | Ingen explicit persona | 0 |
 | [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | Inspelningslyrik (blandat) | 244 | Ingen explicit persona | 0 |
 | [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | Fristående text | 259 | Ingen explicit persona | 0 |
 | [Blood first](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3980c3ffeb-blood-first.md) | Musiklyrik / dancehall-reggae (blandat) | 353 | Ingen explicit persona | 0 |
-| [Burglary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b73ef68d81-burglary.md) | Musiklyrik / dancehall-reggae (blandat) | 474 | daddy-ferma | 0 |
+| [Burglary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b73ef68d81-burglary.md) | Musiklyrik / dancehall-reggae (blandat) | 474 | Ingen explicit persona | 0 |
 | [Celebrating Bangaran & Club Killer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5ef22dbea2-celebrating-bangaran-club-killer.md) | Musiklyrik / dancehall-reggae (blandat) | 205 | Ingen explicit persona | 0 |
-| [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | Musiklyrik / dancehall-reggae (blandat) | 211 | daddy-ferma | 0 |
+| [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | Musiklyrik / dancehall-reggae (blandat) | 211 | Ingen explicit persona | 0 |
 | [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | Musiklyrik / dancehall-reggae (blandat) | 308 | Ingen explicit persona | 0 |
-| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | Musiklyrik / dancehall-reggae (blandat) | 330 | daddy-ferma | 0 |
+| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | Musiklyrik / dancehall-reggae (blandat) | 330 | Ingen explicit persona | 0 |
 | [Cosy worms strapped around an odour](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-890b4146e3-cosy-worms-strapped-around-an-odour.md) | Dikt och prosalyrik | 240 | Ingen explicit persona | 0 |
 | [Counteract Zoro låt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c1606a43e8-counteract-zoro-lat.md) | Musiklyrik / dancehall-reggae (blandat) | 277 | Ingen explicit persona | 0 |
-| [Courtesy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ff3c47611c-courtesy.md) | Inspelningslyrik (blandat) | 371 | daddy-ferma | 0 |
+| [Courtesy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ff3c47611c-courtesy.md) | Inspelningslyrik (blandat) | 371 | Ingen explicit persona | 0 |
 | [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | Dubplate | 435 | daddy-ferma | 0 |
 | [CSI-Murder Thee](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aa0063352d-csi-murder-thee.md) | Musiklyrik / dancehall-reggae (blandat) | 216 | Ingen explicit persona | 0 |
 | [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | Inspelningslyrik (blandat) | 298 | daddy-ferma | 0 |
@@ -54,31 +54,31 @@
 | [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | Fristående låtprojekt | 545 | daddy-ferma | 0 |
 | [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | Fristående låtprojekt | 640 | daddy-ferma | 0 |
 | [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | Grime / junglist | 187 | Ingen explicit persona | 0 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | Musiklyrik / dancehall-reggae (blandat) | 337 | daddy-ferma | 0 |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | Övrig sångtext | 374 | daddy-ferma | 0 |
+| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | Musiklyrik / dancehall-reggae (blandat) | 337 | Ingen explicit persona | 0 |
+| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | Övrig sångtext | 374 | Ingen explicit persona | 0 |
 | [Draft by tenicious settings of raw](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | Dikt och prosalyrik | 146 | Ingen explicit persona | 0 |
 | [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | Musiklyrik / dancehall-reggae (blandat) | 218 | Ingen explicit persona | 0 |
 | [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5fed7d636c-dubplate-80s.md) | Musiklyrik / dancehall-reggae (blandat) | 345 | Ingen explicit persona | 0 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | Musiklyrik / dancehall-reggae (blandat) | 478 | daddy-ferma | 0 |
+| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | Musiklyrik / dancehall-reggae (blandat) | 478 | Ingen explicit persona | 0 |
 | [Fast chat stylee live](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-49dce0ba37-fast-chat-stylee-live.md) | Musiklyrik / dancehall-reggae (blandat) | 148 | Ingen explicit persona | 0 |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | Inspelningslyrik (blandat) | 558 | daddy-ferma | 0 |
+| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | Inspelningslyrik (blandat) | 558 | Ingen explicit persona | 0 |
 | [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | Musiklyrik / dancehall-reggae (blandat) | 1343 | daddy-ferma | 0 |
 | [Fruitmasta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) | Musiklyrik / dancehall-reggae (blandat) | 162 | Ingen explicit persona | 0 |
 | [Generation fo´](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ccadd8e74e-generation-fo.md) | Musiklyrik / dancehall-reggae (blandat) | 155 | Ingen explicit persona | 0 |
 | [Golddigga treaty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-625fae6ea1-golddigga-treaty.md) | Musiklyrik / dancehall-reggae (blandat) | 279 | Ingen explicit persona | 0 |
-| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | Dubplate | 375 | daddy-ferma | 0 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | Dubplate | 375 | Ingen explicit persona | 0 |
 | [Handbook for mercy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9a36ab31b3-handbook-for-mercy.md) | Musiklyrik / dancehall-reggae (blandat) | 183 | Ingen explicit persona | 0 |
 | [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d440497706-hostrost-hostrusk.md) | Dikt i samtalsarkiv | 351 | Ingen explicit persona | 0 |
 | [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | Musiklyrik / dancehall-reggae (blandat) | 179 | Ingen explicit persona | 0 |
 | [In the eyes of power](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec6fb04b6e-in-the-eyes-of-power.md) | Musiklyrik / dancehall-reggae (blandat) | 66 | Ingen explicit persona | 0 |
-| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | Musiklyrik / dancehall-reggae (blandat) | 213 | daddy-ferma | 0 |
+| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | Musiklyrik / dancehall-reggae (blandat) | 213 | Ingen explicit persona | 0 |
 | [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | Musiklyrik / dancehall-reggae (blandat) | 232 | Ingen explicit persona | 0 |
 | [Ital dutty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4cb62b5152-ital-dutty.md) | Inspelningslyrik (blandat) | 118 | Ingen explicit persona | 0 |
 | [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | Grime / junglist | 228 | Ingen explicit persona | 0 |
 | [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | Svensk rap / visa | 424 | lyrical-bonde | 0 |
 | [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | Musiklyrik / dancehall-reggae (blandat) | 1374 | lyrical-bonde | 0 |
 | [Maka Löst dikt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f71ba7dec5-maka-lost-dikt.md) | Dikt och prosalyrik | 177 | Ingen explicit persona | 1 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | Musiklyrik / dancehall-reggae (blandat) | 521 | daddy-ferma | 0 |
+| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | Musiklyrik / dancehall-reggae (blandat) | 521 | Ingen explicit persona | 0 |
 | [Mr Gatcrasha](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c3b980f1e8-mr-gatcrasha.md) | Musiklyrik / dancehall-reggae (blandat) | 285 | Ingen explicit persona | 0 |
 | [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | Inspelningslyrik (blandat) | 269 | Ingen explicit persona | 0 |
 | [Nah idle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b000b7caed-nah-idle.md) | Musiklyrik / dancehall-reggae (blandat) | 311 | Ingen explicit persona | 0 |
@@ -91,9 +91,9 @@
 | [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | Musiklyrik / dancehall-reggae (blandat) | 255 | Ingen explicit persona | 0 |
 | [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | Inspelningslyrik (blandat) | 461 | Ingen explicit persona | 0 |
 | [Oral quest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-178a8ed89c-oral-quest.md) | Dikt och prosalyrik | 305 | Ingen explicit persona | 0 |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | Musiklyrik / dancehall-reggae (blandat) | 491 | daddy-ferma | 0 |
+| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | Musiklyrik / dancehall-reggae (blandat) | 491 | Ingen explicit persona | 0 |
 | [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | Musiklyrik / dancehall-reggae (blandat) | 349 | Ingen explicit persona | 0 |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | Dubplate | 529 | daddy-ferma | 0 |
+| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | Dubplate | 529 | Ingen explicit persona | 0 |
 | [Parentalhood in the stars](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) | Fristående text | 473 | Ingen explicit persona | 0 |
 | [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | Musiklyrik / dancehall-reggae (blandat) | 309 | Ingen explicit persona | 0 |
 | [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | Övrig sångtext | 398 | Ingen explicit persona | 0 |
@@ -106,7 +106,7 @@
 | [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | Musiklyrik / dancehall-reggae (blandat) | 227 | Ingen explicit persona | 0 |
 | [slackness Lish](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9d06147e22-slackness-lish.md) | Musiklyrik / dancehall-reggae (blandat) | 120 | Ingen explicit persona | 0 |
 | [Solid Scary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e58245fcb-solid-scary.md) | Musiklyrik / dancehall-reggae (blandat) | 185 | Ingen explicit persona | 0 |
-| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | Musiklyrik / dancehall-reggae (blandat) | 297 | daddy-ferma | 0 |
+| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | Musiklyrik / dancehall-reggae (blandat) | 297 | Ingen explicit persona | 0 |
 | [Stock Market](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c72deaa8f5-stock-market.md) | Musiklyrik / dancehall-reggae (blandat) | 416 | Ingen explicit persona | 0 |
 | [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | Musiklyrik / dancehall-reggae (blandat) | 206 | Ingen explicit persona | 0 |
 | [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | Musiklyrik / dancehall-reggae (blandat) | 374 | daddy-ferma | 1 |
@@ -117,12 +117,12 @@
 | [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | Musiklyrik / dancehall-reggae (blandat) | 174 | daddy-ferma | 0 |
 | [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | Dikt och prosalyrik | 556 | hy-the-man | 0 |
 | [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | Musiklyrik / dancehall-reggae (blandat) | 293 | Ingen explicit persona | 0 |
-| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | Musiklyrik / dancehall-reggae (blandat) | 489 | daddy-ferma | 0 |
+| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | Musiklyrik / dancehall-reggae (blandat) | 489 | Ingen explicit persona | 0 |
 | [Till studio session--](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f6db6fe4d8-till-studio-session.md) | Musiklyrik / dancehall-reggae (blandat) | 139 | Ingen explicit persona | 0 |
 | [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | Fristående text | 737 | Ingen explicit persona | 0 |
 | [Trains show us!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac5ca953ae-trains-show-us.md) | Musiklyrik / dancehall-reggae (blandat) | 93 | Ingen explicit persona | 0 |
 | [Triumf för é allt. - dikt-visa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-46d27d708d-triumf-for-e-allt-dikt-visa.md) | Dikt och prosalyrik | 180 | Ingen explicit persona | 0 |
-| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | Musiklyrik / dancehall-reggae (blandat) | 518 | daddy-ferma | 0 |
+| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | Musiklyrik / dancehall-reggae (blandat) | 518 | Ingen explicit persona | 0 |
 | [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | Musiklyrik / dancehall-reggae (blandat) | 70 | Ingen explicit persona | 0 |
 | [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | Musiklyrik / dancehall-reggae (blandat) | 102 | Ingen explicit persona | 0 |
 | [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | Musiklyrik / dancehall-reggae (blandat) | 491 | Ingen explicit persona | 0 |
@@ -130,8 +130,8 @@
 | [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | Inspelningslyrik (blandat) | 530 | Ingen explicit persona | 0 |
 | [WC-WC 2010](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3450c5e8e0-wc-wc-2010.md) | Musiklyrik / dancehall-reggae (blandat) | 213 | Ingen explicit persona | 0 |
 | [We are the Fungi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-537480a410-we-are-the-fungi.md) | Fristående text | 178 | Ingen explicit persona | 0 |
-| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | Dubplate | 543 | daddy-ferma | 0 |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | Musiklyrik / dancehall-reggae (blandat) | 367 | daddy-ferma | 1 |
+| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | Dubplate | 543 | Ingen explicit persona | 0 |
+| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | Musiklyrik / dancehall-reggae (blandat) | 367 | Ingen explicit persona | 1 |
 | [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | Musiklyrik / dancehall-reggae (blandat) | 580 | daddy-ferma | 0 |
 | [You and Mr Pan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d36c2d30e5-you-and-mr-pan.md) | Dikt och prosalyrik | 306 | Ingen explicit persona | 0 |
 
@@ -140,6 +140,11 @@
 
 | Identifierad deltext | Samlingsdokument | Ord |
 | --- | --- | --- |
+| [Ward 21 – kort lyrikutkast](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-e95891f6c0-ward-21-kort-lyrikutkast.md) | [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | 40 |
+| [Handbook for mercery – utkastvariant](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) | [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | 178 |
+| [Million Vibes Story (samlingsblock)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md) | [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 689 |
+| [Dancehall hart – soundkilla tune (samlingsblock)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-a8a0b733a2-dancehall-hart-soundkilla-tune-samlingsblock.md) | [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 178 |
+| [Oversize selecta och scenfragment (textblock)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) | [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 475 |
 | [Dosh (tidigt utkast)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md) | [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 309 |
 | [Lyrical Bonde – Killa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-c45f3d6ae9-lyrical-bonde-killa.md) | [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 237 |
 | [Lyrical Bonde – Ta Ta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) | [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 280 |
