@@ -30,7 +30,7 @@ def reviewed_note(original, text):
         "note":item["interpretation"],
         "themes":item["themes"],
         "focus":item["focus"],
-        "figure_or_image":item["figure_or_image"],
+        "figure_or_image":item.get("figure_or_image",""),
     }
 
 def classify_identity(original, title, text):
