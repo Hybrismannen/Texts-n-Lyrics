@@ -30,7 +30,8 @@
     "missing_original_paths": 0,
     "missing_readable_paths": 0,
     "missing_work_home_paths": 0,
-    "refa_cleared": 0
+    "refa_cleared": 0,
+    "context_checked_cached": 42
   },
   "source_inputs": [
     {
@@ -59,5 +60,5 @@
       "blob_sha": "5dcd785c9053dfc7d92ede5197b93ca9ef220be7"
     }
   ],
-  "scope_note": "Complete registered inventory coverage, partial source review; not ITR6 clearance"
+  "scope_note": "Complete registered inventory coverage, limited cached context checks and machine excerpt-location checks; not ITR6 clearance."
 }

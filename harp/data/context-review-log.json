@@ -1,0 +1,338 @@
+[
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-fee",
+    "name": "ONE ART",
+    "field": "fee",
+    "locator": "Regular Submissions / More info, lines 50–52",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "No mandatory submission fee; USD is normalized currency for zero amount, not a quoted charge."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-max_poems",
+    "name": "ONE ART",
+    "field": "max_poems",
+    "locator": "Regular Submissions / More info, line 64",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Up to five poems."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-max_pages",
+    "name": "ONE ART",
+    "field": "max_pages",
+    "locator": "Regular Submissions / More info, line 64",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Seven pages total."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-prior_publication",
+    "name": "ONE ART",
+    "field": "prior_publication",
+    "locator": "No previously curated work, lines 70–75",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Author self-sharing in specified channels may be considered; curated publication excluded. GitHub specifically not named; ask editor."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-simultaneous",
+    "name": "ONE ART",
+    "field": "simultaneous",
+    "locator": "More info, line 68",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Simultaneous submissions discouraged, not penalized."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-window",
+    "name": "ONE ART",
+    "field": "window",
+    "locator": "Regular Submissions / More info, lines 9 and 50",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Standing guidance reports rolling; live status not verified."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000203-regular-channel",
+    "name": "ONE ART",
+    "field": "channel",
+    "locator": "More info, lines 54–62",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Email accepted; other methods may also be available."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000057-general-max_poems",
+    "name": "Rattle",
+    "field": "max_poems",
+    "locator": "General Poems, line 29",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "At most four poems or pages of short poems per submission."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000057-general-fee",
+    "name": "Rattle",
+    "field": "fee",
+    "locator": "Overview, lines 8–9",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Regular submissions described as free; USD zero normalization."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-essay-payment",
+    "name": "The Drift",
+    "field": "payment",
+    "locator": "We pay, line 115",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Reported essay remuneration $2,000."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-essay-pitch_paragraphs",
+    "name": "The Drift",
+    "field": "pitch_paragraphs",
+    "locator": "Pitch us at, line 122",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Two to four paragraphs, not complete nonfiction drafts."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-essay-max_pieces",
+    "name": "The Drift",
+    "field": "max_pieces",
+    "locator": "Pitch us at, line 122",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "One pitch at a time."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-poetry-payment",
+    "name": "The Drift",
+    "field": "payment",
+    "locator": "We pay, line 117",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Reported poem remuneration $150."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-poetry-max_poems",
+    "name": "The Drift",
+    "field": "max_poems",
+    "locator": "Send poetry to, line 131",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Up to six poems in one document."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-fiction-payment",
+    "name": "The Drift",
+    "field": "payment",
+    "locator": "We pay, line 116",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Reported short story remuneration range $500–1,000."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-mentions-payment",
+    "name": "The Drift",
+    "field": "payment",
+    "locator": "We pay, line 118",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Reported Mentions remuneration $25."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000012-mentions-review_sentences",
+    "name": "The Drift",
+    "field": "review_sentences",
+    "locator": "Propose Mentions at, line 135",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Short review of one to four sentences."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000043-poetry-preferred_pages",
+    "name": "Lyrikvännen",
+    "field": "preferred_pages",
+    "locator": "Medverka, line 353",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Preferred length, not an absolute requirement."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000043-poetry-prior_publication",
+    "name": "Lyrikvännen",
+    "field": "prior_publication",
+    "locator": "Medverka, line 353",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Previously unpublished poems and texts requested."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000043-poetry-formats",
+    "name": "Lyrikvännen",
+    "field": "formats",
+    "locator": "Medverka, line 353",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Preferred file formats, not absolute exclusivity."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-languages",
+    "name": "Palette Poetry",
+    "field": "languages",
+    "locator": "Featured Poetry / Submission Guidelines, line 29",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "English predominantly; other languages may be included, translations restricted."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-max_poems",
+    "name": "Palette Poetry",
+    "field": "max_poems",
+    "locator": "Submission Guidelines, line 33",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Up to five poems."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-max_pages",
+    "name": "Palette Poetry",
+    "field": "max_pages",
+    "locator": "Submission Guidelines, line 33",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Ten pages in total."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-prior_publication",
+    "name": "Palette Poetry",
+    "field": "prior_publication",
+    "locator": "Submission Guidelines, line 30",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Earlier journal, blog or social-media publication excludes a poem."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-ai_policy",
+    "name": "Palette Poetry",
+    "field": "ai_policy",
+    "locator": "Submission Guidelines, line 41",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Submissions utilizing AI tools are declined."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000013-featured-simultaneous",
+    "name": "Palette Poetry",
+    "field": "simultaneous",
+    "locator": "Submission Guidelines, line 31",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Simultaneous submissions allowed; notify on acceptance elsewhere."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000066-poetry-payment",
+    "name": "Moko",
+    "field": "payment",
+    "locator": "General Submission Guidelines, line 21",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "No payment reported by volunteer organization."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000066-poetry-max_poems",
+    "name": "Moko",
+    "field": "max_poems",
+    "locator": "Poetry, Fiction, Essays, line 26",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Up to six poems."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000066-prose-payment",
+    "name": "Moko",
+    "field": "payment",
+    "locator": "General Submission Guidelines, line 21",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "No payment reported."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000066-prose-max_words",
+    "name": "Moko",
+    "field": "max_words",
+    "locator": "Poetry, Fiction, Essays, line 26",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Up to 5,000 words for other work."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000006-poetry-free-max_poems",
+    "name": "Okay Donkey",
+    "field": "max_poems",
+    "locator": "Poetry, line 21",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "One poem per author per submission period."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000006-poetry-free-prior_publication",
+    "name": "Okay Donkey",
+    "field": "prior_publication",
+    "locator": "General Guidelines, line 41",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Previously published work not accepted."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000006-flash-free-max_words",
+    "name": "Okay Donkey",
+    "field": "max_words",
+    "locator": "Fiction, line 28",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "1,200 words for flash or batch of micros."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000006-flash-free-prior_publication",
+    "name": "Okay Donkey",
+    "field": "prior_publication",
+    "locator": "General Guidelines, line 41",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Previously published work not accepted."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000011-poetry-payment",
+    "name": "Poetry London",
+    "field": "payment",
+    "locator": "Costs & Fees, line 22",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "£35 per poem; adjustments may apply to very long poems."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000011-poetry-prior_publication",
+    "name": "Poetry London",
+    "field": "prior_publication",
+    "locator": "Terms & Conditions, line 55",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Exceptional earlier publication requires poetry editor approval."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000011-poetry-simultaneous",
+    "name": "Poetry London",
+    "field": "simultaneous",
+    "locator": "Simultaneous submissions, line 53",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Allowed through online portal."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000011-poetry-postal_max_poems",
+    "name": "Poetry London",
+    "field": "postal_max_poems",
+    "locator": "Postal submissions, line 38",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Six poems via post."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000204-flash-max_words",
+    "name": "Ellipsis Zine",
+    "field": "max_words",
+    "locator": "What & How to Submit, line 22",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Maximum 1,000 words, title excluded."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000204-flash-max_pieces",
+    "name": "Ellipsis Zine",
+    "field": "max_pieces",
+    "locator": "What & How to Submit, line 24",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "One piece per submission."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000058-poetry-languages",
+    "name": "Poetry Ireland Review",
+    "field": "languages",
+    "locator": "Introduction, line 6",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Irish or English."
+  },
+  {
+    "claim_id": "E-ROUTE-PUB-000058-article-languages",
+    "name": "Poetry Ireland Review",
+    "field": "languages",
+    "locator": "Introduction, line 6",
+    "status": "consistent_with_cached_section_limited_scope",
+    "note": "Article/interview proposals in Irish or English."
+  }
+]
