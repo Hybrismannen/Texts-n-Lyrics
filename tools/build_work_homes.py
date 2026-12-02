@@ -230,12 +230,12 @@ def main():
             title,sep,rest=txt.partition("\n")
             write(p,title+"\n\n"+linkline+"\n\n"+rest if sep else txt+"\n"+linkline)
     operations_line="- [Drift, uppdatering och publiceringsstatus]("+BASE+"REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki."
-    for page in (ROOT/"README.md",ROOT/"wiki"/"Home.md",ROOT/"wiki"/"_Sidebar.md"):
-        if not page.exists():continue
-        txt=page.read_text(encoding="utf-8")
+    for target_path in (ROOT/"README.md",ROOT/"wiki"/"Home.md",ROOT/"wiki"/"_Sidebar.md"):
+        if not target_path.exists():continue
+        txt=target_path.read_text(encoding="utf-8")
         if "REPO_OPERATIONS.md" not in txt:
             title,sep,rest=txt.partition("\n")
-            write(page,title+"\n\n"+operations_line+"\n\n"+rest if sep else txt+"\n"+operations_line)
+            write(target_path,title+"\n\n"+operations_line+"\n\n"+rest if sep else txt+"\n"+operations_line)
     print(json.dumps({"homes":len(rows),"statuses":dict(counts),"screen_titles":len(shots["entries"]),
        "screen_title_matches_existing":sum(bool(h["screenshots"] and (h["references"] or h["source"] or h["editorial"])) for h in homes.values())},ensure_ascii=False))
 
