@@ -1,0 +1,61 @@
+# Källinventering – dokumenterade luckor och status
+
+**Status: ofullständig.** Detta är ett granskningsregister, inte en uppskattning av det totala antalet unika litterära verk.
+
+## Vad som har verifierats
+
+| Samling | Observerat antal | Vad antalet betyder | Ingår i nuvarande 117? |
+| --- | ---: | --- | --- |
+| `originals/` i GitHub | 120 | Fysiska originalfiler och källnära textfiler | 117 efter deduplicering av 3 versioner |
+| `readable/` i GitHub | 116 | Läsbara representationer, ofta av samma källfil | Nej, de räknas inte som nya verk |
+| Apple Anteckningar, sökning `#poesi` | 72 sökträffar | Skärmbild visar 2 ”Bästa sökträffar” och 70 under ”Anteckningar” i iCloud | Inte inventerade mot fulltext |
+| Historiskt chattregister | 62 titlar/arbetsrubriker | Bibliografiska referenser, ibland varianter eller fragment | Enbart verifierade importerade original räknas |
+| Identiferade delverk i samlingsfiler | Minst 11 textblock i 3 källfiler vid senaste segmenteringsgenomgång | Delavsnitt, ännu inte samtliga verifierade individuella verk | Ingår redan i respektive källfil |
+
+**Viktigt:** Raderna är inte additiva. Samma text kan finnas i Apple Anteckningar, Google Drive, äldre chattar och i samlingsdokumenten. Man måste först jämföra originalfulltexter och versionsrelationer för att fastställa antal verkligt unika verk.
+
+## Apple Anteckningar: konkret lucka
+
+En skärmbild från författaren visar sökning på `#poesi` med 72 träffar i iCloud-Anteckningar. Detta belägger en **separat källpopulation som inte har genomgått fullständig import och deduplicering**.
+
+Exempel på titlar som syns i skärmbilden:
+
+- Ingen blöt filt vid bästfronten
+- Gemener
+- Bygg en bro till vår mentala Ö
+- Vårätt
+- Nya tider är alltid här
+- Natten
+- Reder ut oreda…
+
+En filnamnsavstämning mot `originals/` har inte hittat exakta originalfilnamn för dessa sju. **Detta är inte en fulltextsökning**, så det bevisar inte att innehållet saknas inuti en annan fil.
+
+## Varför 117 inte är totalt antal verk
+
+1. Google Drive har hittills inventerats genom utvalda mappar och sökfrågor, inte en fullständig traversering av alla relevanta platser och format.
+2. Apple Anteckningar har inte ingått som fulltextkälla.
+3. All ChatGPT-historik har inte exporterats och genomsökts som originaldialoger.
+4. En del originalfiler är samlingsdokument som innehåller flera texter.
+5. Verser, arbetsversioner, sammanskrivna verk och alternativa titlar behöver separat verkgränskontroll.
+
+## Krävd process före ett definitivt verksantal
+
+1. Hämta varje anteckning som källfil (inklusive titel, datum, hela texten, ev. författarens egen `#poesi`-tagg och käll-URI).
+2. Inventera samtliga relevanta Drive-mappar med mapplistor och kontrollerbar täckning; inventera även oklassificerade filer.
+3. Bearbeta fullständig chatt-export så att användarens originaltext skiljs från assisterade revisioner och citerade tredjeparter.
+4. Segmentera individuella verk ur samlingsdokument med explicit källposition och revisionsstatus.
+5. Slå ihop identiska fulltexter och bekräftade versioner; osäkerhet ska visas i separata ärenden.
+6. Räkna unika verk först efter steg 1–5. Bygg därefter om dashboard och analysdata från detta verksregister.
+
+## Mätetal
+
+Håll följande separata i UI och API:
+
+- **Antal källobjekt**: fysiska filer, anteckningar eller chattmeddelanden.
+- **Antal unika källtexter**: textinnehåll från de hittills importerade objekten efter fördefinierad deduplicering.
+- **Antal identifierade verk**: självständiga, källbelagda texter efter segmentering.
+- **Antal verifierat unika verk**: identifierade verk utan överlapp efter versionsgranskning.
+- **Obearbetade källobjekt**: ännu inte hämtade, importerade eller genomgångna poster.
+- **Täckning per källsystem**: vilka mappar, konton, tidsperioder och taggar som faktiskt har inventerats.
+
+**Slutsats:** 117 är ett giltigt mått på det aktuella urvalet, men inte en nedre gräns för det slutliga antalet unika verk utan att samlingsfiler, överlapp och källpopulationer först avgränsas.

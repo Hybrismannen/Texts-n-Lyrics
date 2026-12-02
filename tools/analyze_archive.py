@@ -293,7 +293,8 @@ def main():
       ("Hem","Home"),("Unika texter","Unika-texter"),("Verkindex","Verkindex"),("Genre och form","Genre-och-form"),("Teman och motiv","Teman-och-motiv"),
       ("Ämnen och fokus","Amnen-och-fokus"),("Figurer","Figurer"),("Semantik","Semantik"),("Redaktionell analys","Redaktionell-analys"),("Korpus och metod","Korpus-och-metod")]]])+"\n")
 # source count on wiki: only canonical texts
-    write(WIKI/"Home.md", "# Texts-n-Lyrics – verk och språklig atlas\n\n"+nav+"\n\n"+
+    write(WIKI/"Home.md", "# Texts-n-Lyrics – verk och språklig atlas\n\n"+nav+"\n\n"+     "> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Separata träffar på #poesi i Apple Anteckningar (72 poster i en skärmbild) och osäkrade chatt- och Drive-original ingår inte. [Källluckor](../catalog/COVERAGE_GAPS.md).\\n\\n"+
+
      "## Översikt\n\n"+table([["Mått","Verdi"],["Unika källtexter",len(rows)],["Fysiska originalfiler",unique_index["source_files"]],["Dubbletter eller versioner (ej räknade)",unique_index["excluded_duplicate_or_version"]],["Läskopior (räknas ej separat)",unique_index["readable_files"]],
      ["Ordförekomster (inklusive upprepade refränger)",f"{occurrences:,}"],["Ordförekomster efter upprepade rader tagits bort",f"{nr_words:,}"],
      ["Distinkta ordformer",f"{len(allwords):,}"],["Sammanslagna textfamiljer",len(duplicates)]])+
@@ -417,6 +418,8 @@ def main():
       "[Ladda ned hela spårbarhetsregistret](../analytics/unique_text_index.csv) · [JSON med detaljer](../analytics/unique_text_index.json)\n")
     # Non-wiki GitHub README (generated)
     readme=("# Texts-n-Lyrics · Linus Fast\n\n"
+      "> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\\n\\n"
+
       "Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.\n\n"
       "## Arkivet i siffror – unika källtexter\n\n"+table([["Unika textkällor","Ordförekomster","Distinkta ordformer","Upprepade rader borttagna (ord)"],
       [str(len(rows)),f"{occurrences:,}",f"{len(allwords):,}",f"{nr_words:,}"]])+
