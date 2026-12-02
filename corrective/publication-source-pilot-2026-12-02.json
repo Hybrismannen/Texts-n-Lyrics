@@ -1,0 +1,61 @@
+{
+  "schema": "1.0",
+  "observed_on": "2026-12-02",
+  "mode": "manual official page cached context recheck; not live eligibility",
+  "records": [
+    {
+      "publication_id": "PUB-000203",
+      "name": "ONE ART",
+      "url": "https://oneartpoetry.com/submissions/",
+      "title": "Submission Guidelines",
+      "locator": "More info about Regular Submissions, fee, previously curated work, AI assistance, rights paragraphs",
+      "retrieval": "cached page (open: 3 months old)",
+      "findings": {
+        "fee": "none stated for regular submissions",
+        "prior_publication": "certain personal sharing is permitted; public curated publications excluded; GitHub not explicitly named",
+        "ai_policy": "human-created poetry only; light AI brainstorming/development may be considered with disclosure",
+        "rights": "rights return on publication; archival and reprint rights reserved",
+        "length": "1–5 poems; at most 7 pages"
+      },
+      "status": "HOLD",
+      "load_bearing": false
+    },
+    {
+      "publication_id": "PUB-000057",
+      "name": "Rattle",
+      "url": "https://rattle.submittable.com/submit",
+      "title": "Rattle Submission Manager",
+      "locator": "General poems and Poets Respond category guidelines",
+      "retrieval": "cached page (open: 4 months old)",
+      "findings": {
+        "form": "general category poetry",
+        "length": "up to four poems or pages of short poems per submission",
+        "prior_publication": "previously unpublished for general route; exact GitHub status needs query",
+        "route_specific": "Poets Respond requires poem written after news within preceding week; distinct from general route"
+      },
+      "status": "HOLD",
+      "load_bearing": false
+    },
+    {
+      "publication_id": "PUB-000043",
+      "name": "Lyrikvännen",
+      "url": "https://www.lyrikvannen.se/medverka",
+      "title": "Medverka",
+      "locator": "Medverka, first and second paragraphs",
+      "retrieval": "cached page (open: 3 months old)",
+      "findings": {
+        "prior_publication": "previously unpublished poems and texts",
+        "length": "preferred 3–8 pages",
+        "formats": [
+          ".doc",
+          ".docx",
+          ".pdf"
+        ],
+        "scope": "selection suitable for magazine; not full book manuscript",
+        "ai_policy": "not established in retrieved section"
+      },
+      "status": "HOLD",
+      "load_bearing": false
+    }
+  ]
+}
