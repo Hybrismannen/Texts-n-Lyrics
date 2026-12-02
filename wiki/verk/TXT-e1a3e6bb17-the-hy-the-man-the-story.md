@@ -160,8 +160,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerade artist-/figurrefernser: **hy-the-man**.
-Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+Uttryckligen registrerad artist-/röstmarkör: **hy-the-man**.
+
+| Namn i den fördefinierade figurordlistan | Klass | Nämningar |
+| --- | --- | --- |
+| The Hy The Man | artistpersona/figur | 2 |
+| Pegasus | mytologisk figur | 4 |
+
+Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
 
 ## 10. Samband med andra källtexter
 
@@ -183,6 +189,10 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 - Möjligt textfokus: Kampen om ett artistnamn.
 - Bild-/berättargrepp: Pegasus och självmytologisering.
 - Föreslagna teman: Myter, Identitet, Tävling.
+
+## 12. Kronologi och verkets dokumenterade utveckling
+
+Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.
 
 ### Källkontroll och begränsningar
 

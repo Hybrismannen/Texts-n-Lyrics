@@ -157,8 +157,10 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerade artist-/figurrefernser: **lyrical-bonde**.
-Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+Uttryckligen registrerad artist-/röstmarkör: **lyrical-bonde**.
+
+_Inga namn ur det begränsade referenslexikonet identifierades._
+Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
 
 ## 10. Samband med andra källtexter
 
@@ -180,6 +182,10 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 - Möjligt textfokus: Sociala och strukturella maktfel.
 - Bild-/berättargrepp: Ordspel och vintermetaforer.
 - Föreslagna teman: Makt, Propaganda, Politik.
+
+## 12. Kronologi och verkets dokumenterade utveckling
+
+Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.
 
 ### Källkontroll och begränsningar
 

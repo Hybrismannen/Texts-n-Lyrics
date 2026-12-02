@@ -141,8 +141,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Uttryckligen registrerade artist-/figurrefernser: **Ingen explicit artistidentitet hittad**.
-Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.
+Uttryckligen registrerad artist-/röstmarkör: **Ingen explicit artistidentitet hittad**.
+
+| Namn i den fördefinierade figurordlistan | Klass | Nämningar |
+| --- | --- | --- |
+| Klara | namngiven person i text | 2 |
+
+Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
 
 ## 10. Samband med andra källtexter
 
@@ -164,6 +169,10 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 - Möjligt textfokus: Skrattets sociala funktion.
 - Bild-/berättargrepp: Kommittén som personifiering.
 - Föreslagna teman: Humor, Social gemenskap.
+
+## 12. Kronologi och verkets dokumenterade utveckling
+
+Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.
 
 ### Källkontroll och begränsningar
 
