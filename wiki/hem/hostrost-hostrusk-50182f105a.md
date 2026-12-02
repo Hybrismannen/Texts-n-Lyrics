@@ -72,6 +72,7 @@ Det är att brygga för besvikelse ånyo.
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d440497706-hostrost-hostrusk.md) |
+| Källbärare | ChatGPT — författarskriven chatttext är primärkälla |
 | Register | Tidigare dokumenterad titel i chattverkregistret |
 
 
@@ -97,6 +98,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 ## Källor och versionsrelationer
 
 - Originalfil: [originals/chat-poetry/Höströst - Höstrusk.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt).
-- Tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

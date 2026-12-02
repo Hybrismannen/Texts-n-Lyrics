@@ -1,19 +1,19 @@
 # Circles
 
-> Eget verkshem · W-816bb50f07c5 · **Titeln belagd; originaltext saknas**
+> Eget verkshem · W-816bb50f07c5 · **Titeln belagd; fulltext ännu ej inhämtad**
 
 [Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
 
 ## Texten
 
-_Originaltext ännu inte tillgänglig. Titeln registreras utan att någon dikt, vers eller text rekonstrueras._
+_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._
 
 ## Metadata
 
 | Fält | Uppgift |
 | --- | --- |
 | Verks-ID | W-816bb50f07c5 |
-| Källstatus | Titeln belagd; originaltext saknas |
+| Källstatus | Titeln belagd; fulltext ännu ej inhämtad |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
 | Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
 | Skrivdatum | Ej fastställt |
@@ -27,13 +27,13 @@ _Originaltext ännu inte tillgänglig. Titeln registreras utan att någon dikt, 
 
 ## Om verket
 
-Verkets titel är belagd. Utan originaltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
+Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 
 ## Analys
 
-_Ej beräkningsbar utan verifierad originaltext: ordstatistik, berättarröst, rim, tematik och metaforik._
+_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._
 
 ## Taggar
 

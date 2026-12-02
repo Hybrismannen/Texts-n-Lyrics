@@ -1,36 +1,78 @@
 # Trubadur O – En kastanj faller sällan ensam
 
-> Eget verkshem · W-e56397495026 · **Redaktionell transkription; original saknas**
+> Eget verkshem · W-e56397495026 · **Redaktionell transkription; författartext ännu ej inhämtad**
 
 [Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
 
 ## Texten
 
-_Fullständig, verifierad originaltext saknas. En redaktionell transkription finns och ska inte förväxlas med originalet._
+_En redaktionell transkription finns. Författarens egen formulering i chatten har ännu inte kunnat kontrolleras; inget separat originaldokument krävs._
 
 Redaktionellt material: [Trubadur O - En kastanj faller sällan ensam](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Trubadur%20O%20-%20En%20kastanj%20faller%20s%C3%A4llan%20ensam.txt)
+
+**Redaktionell transkription (ej verifierad författartext):**
+
+````text
+REDAKTIONELL TRANSKRIPTION – ORIGINALCHAT ÅTERSTÅR ATT VERIFIERA
+Källa: Samlade verk – illustrerad tvåspaltsutgåva, Volym I (2026).
+Radbrytningar kan ha påverkats av Word-utgåvans layout.
+Denna fil är inte ett kanoniskt källoriginal.
+
+TRUBADUR O – EN KASTANJ FALLER SÄLLAN ENSAM
+
+Där natten erbjuder skanderar fullmånens kör
+Varje varulv ropar ut sin bekännelse som posör
+En ulv i fårakläder som arbetar statligt eller som kostymör
+Äter sig mätt på humana lämmar, ett odjurs primör
+
+Säsongskött ska ätas välskött
+Well done or very rare
+En nattlig skådespelare dansar som Fred Astair
+Varsko alla som ämnar vistas i skymningen
+Nu är det offertider
+
+Det är inte så noga räknat
+Hur många dör vid fullmåne
+En uppskattning ger utifrån upphittade fingrar från Kiruna till Skåne
+Men inte tror vi på demon, näh
+Hur många har de käkat?
+
+Jag, en skald i mina bästa år
+Ljuger aldrig för att blidka sår
+Sjunger året runt från sommar till vår
+Lokalpressen ombad mig utfästa en skål
+Hurra för det skanderade ordet
+Det som placeras nära förtroendet
+Precis där hjärtats kammare slår som ombett
+Varje strof biter sig fast som ett ormbett
+Trubaduren O’s är något av det bästa de sett
+Ingen förstår arbetet som föranlett
+Alla tårar och allt svett
+För att kunna leverera premium rätt och slätt
+````
 
 ## Metadata
 
 | Fält | Uppgift |
 | --- | --- |
 | Verks-ID | W-e56397495026 |
-| Källstatus | Redaktionell transkription; original saknas |
+| Källstatus | Redaktionell transkription; författartext ännu ej inhämtad |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
 | Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källbärare | ChatGPT — författarskriven chatttext är primärkälla |
 | Register | Tidigare dokumenterad titel i chattverkregistret |
 | Redaktionellt material | Tillgängligt, men ursprungskälla ej kontrollerad |
 
 
 ## Om verket
 
-Verkets titel är belagd. Utan originaltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
+Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
 
 ## Analys
 
-_Ej beräkningsbar utan verifierad originaltext: ordstatistik, berättarröst, rim, tematik och metaforik._
+_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._
 
 ## Taggar
 
@@ -39,6 +81,6 @@ _Inga verifierade innehållstaggar._
 ## Källor och versionsrelationer
 
 - Redaktionell transkription: [Trubadur O - En kastanj faller sällan ensam](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Trubadur%20O%20-%20En%20kastanj%20faller%20s%C3%A4llan%20ensam.txt).
-- Tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
