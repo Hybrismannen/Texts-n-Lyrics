@@ -7,6 +7,7 @@ on:
       - 'corrective/literary-review-queue.json'
       - 'corrective/drive-metadata-reconciliation.json'
       - 'corrective/drive-recursive-reconciliation-2026-12-02.json'
+      - 'corrective/private-source-provenance-round3.json'
       - 'tools/check_source_recovery.py'
       - 'docs/data/work_homes.json'
       - '.github/workflows/source-recovery-validation.yml'
