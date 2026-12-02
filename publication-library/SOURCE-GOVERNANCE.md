@@ -1,0 +1,5 @@
+# Source governance — WP01
+
+User mandate: 3 WP implementation, 2026-12-02. Existing CDX and FF-brand anchors unchanged; neither declared runtime state upgraded. No outbound submission or permission override. Existing v1 records retained, their facts treated as legacy non-load-bearing until independently verified. Third-party databases: automation blocked pending written permission or review; Chill Subs and Duotrope explicitly blocked. Manual observation of official pages only for pilot; record field, URL, section, date and uncertainty; no article reproduction. Source permission to automate/storage/redistribute is distinct from accessibility. No automated source harvest enabled. Public Git repo: no private manuscripts, author eligibility, submission history or contracts; use separate local/private storage. No automatic external submissions.
+
+HARP: field-level provenance, source location, applicability, expiry and conflict handling. Legacy evidence does not establish current rules. Author confirmation and current rule check are prerequisites for clearance.

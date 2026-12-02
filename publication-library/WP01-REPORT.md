@@ -1,0 +1,3 @@
+# WP01 — Foundation & Architecture
+
+Executed 2026-12-02. Baseline 202 publications, 81 sources; 676 legacy observations preserved (non-load-bearing); 199 work-home bridge rows. 1 empty genre artifact normalized. Stable numeric IDs allocated once, old slugs retained. No original text changed. Canonical registry: registry/registry.json; v1 files retained as legacy snapshot. Source-level permission gate fail closed. Schema and taxonomy present; operational validation and generated views delivered with WP03. Work-home identity is not verified work identity. Source permission reviews incomplete; no automated external collection. WP01 functional migration completed; full governance review remains pending.

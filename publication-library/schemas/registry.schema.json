@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "publications",
+    "sources",
+    "profiles",
+    "routes",
+    "calls",
+    "evidence",
+    "samples"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "publications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacy_id",
+          "name",
+          "identity_status",
+          "source_ids"
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "url",
+          "permission"
+        ]
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "publication_id",
+          "genres",
+          "level",
+          "evidence_ids"
+        ]
+      }
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "publication_id",
+          "forms",
+          "evidence_ids"
+        ]
+      }
+    },
+    "calls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "route_id",
+          "status",
+          "evidence_ids"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity_id",
+          "field",
+          "value",
+          "source_ids",
+          "quality",
+          "load_bearing"
+        ]
+      }
+    },
+    "samples": {
+      "type": "array"
+    }
+  }
+}

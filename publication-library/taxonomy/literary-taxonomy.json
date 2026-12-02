@@ -1,0 +1,229 @@
+{
+  "version": "1.0",
+  "forms": [
+    {
+      "id": "poetry",
+      "sv": "Poesi",
+      "en": "Poetry",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "verse",
+      "sv": "Vers",
+      "en": "Verse",
+      "broader": "poetry",
+      "related": []
+    },
+    {
+      "id": "prose_poem",
+      "sv": "Prosadikt",
+      "en": "Prose poem",
+      "broader": "poetry",
+      "related": [
+        "hybrid",
+        "flash"
+      ]
+    },
+    {
+      "id": "spoken_word",
+      "sv": "Spoken word",
+      "en": "Spoken word",
+      "broader": "poetry",
+      "related": []
+    },
+    {
+      "id": "song_lyric",
+      "sv": "Sångtext",
+      "en": "Song lyric",
+      "broader": null,
+      "related": [
+        "spoken_word",
+        "performance"
+      ]
+    },
+    {
+      "id": "fiction",
+      "sv": "Fiktion",
+      "en": "Fiction",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "flash",
+      "sv": "Kortkort prosa",
+      "en": "Flash fiction",
+      "broader": "fiction",
+      "related": []
+    },
+    {
+      "id": "speculative_fiction",
+      "sv": "Spekulativ fiktion",
+      "en": "Speculative fiction",
+      "broader": "fiction",
+      "related": []
+    },
+    {
+      "id": "essay",
+      "sv": "Essä",
+      "en": "Essay",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "creative_nonfiction",
+      "sv": "Litterär sakprosa",
+      "en": "Creative nonfiction",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "criticism",
+      "sv": "Kritik",
+      "en": "Criticism",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "journalism",
+      "sv": "Journalistik",
+      "en": "Journalism",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "opinion",
+      "sv": "Opinion",
+      "en": "Opinion",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "hybrid",
+      "sv": "Hybridtext",
+      "en": "Hybrid",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "satire",
+      "sv": "Satir",
+      "en": "Satire",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "translation",
+      "sv": "Översättning",
+      "en": "Translation",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "drama",
+      "sv": "Dramatik",
+      "en": "Drama",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "performance",
+      "sv": "Scenisk text",
+      "en": "Performance",
+      "broader": null,
+      "related": []
+    },
+    {
+      "id": "children",
+      "sv": "Barnlitteratur",
+      "en": "Children's literature",
+      "broader": null,
+      "related": []
+    }
+  ],
+  "themes": [
+    {
+      "id": "existence",
+      "sv": "Liv, existens och identitet"
+    },
+    {
+      "id": "time",
+      "sv": "Tid, minne och förändring"
+    },
+    {
+      "id": "language",
+      "sv": "Språk, kunskap och tänkande"
+    },
+    {
+      "id": "music",
+      "sv": "Musik, ljud och dans"
+    },
+    {
+      "id": "daily_life",
+      "sv": "Vardag, hem och arbete"
+    },
+    {
+      "id": "conflict",
+      "sv": "Konflikt, hot och våld"
+    },
+    {
+      "id": "nature",
+      "sv": "Natur, rum och kosmos"
+    },
+    {
+      "id": "relationships",
+      "sv": "Kärlek och relationer"
+    },
+    {
+      "id": "community",
+      "sv": "Solidaritet och gemenskap"
+    },
+    {
+      "id": "power",
+      "sv": "Politik, makt och ojämlikhet"
+    }
+  ],
+  "aesthetics": [
+    "experimental",
+    "surreal",
+    "absurd",
+    "reflective",
+    "satirical",
+    "argumentative",
+    "narrative",
+    "formal",
+    "free_verse",
+    "oral"
+  ],
+  "mapping_rules": {
+    "Dikt och prosalyrik": [
+      "poetry"
+    ],
+    "Dikt i samtalsarkiv": [
+      "poetry"
+    ],
+    "Musiklyrik / dancehall-reggae (blandat)": [
+      "song_lyric"
+    ],
+    "Inspelningslyrik (blandat)": [
+      "song_lyric"
+    ],
+    "Dubplate": [
+      "song_lyric",
+      "performance"
+    ],
+    "Grime / junglist": [
+      "song_lyric",
+      "performance"
+    ],
+    "Övrig sångtext": [
+      "song_lyric"
+    ],
+    "Svensk rap / visa": [
+      "song_lyric",
+      "performance"
+    ],
+    "Fristående text": []
+  },
+  "notes": "Mappings are discovery suggestions, not author-confirmed genre; related does not imply eligibility."
+}
