@@ -767,6 +767,598 @@
       "status": "ai_source_checked_interpretation",
       "reviewed_against": "readable_text",
       "human_approved": false
+    },
+    "originals/grime/Dead manners, Blood banners.rtf": {
+      "evidence": [
+        "I do kill wid perspective"
+      ],
+      "interpretation": "Ett kort grime-/dubsteptextutkast som bygger aggressivt självframställande genom våldsmetaforer och hårda slutrim. Battle-rösten är genrekodad, inte ett faktapåstående.",
+      "themes": [
+        "Grime",
+        "Battle",
+        "Våldsbildspråk"
+      ],
+      "focus": "Aggressiv scenposition",
+      "figure_or_image": "Blod och vapen som överdrivna battle-symboler",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf": {
+      "evidence": [
+        "Bassline a gwaan"
+      ],
+      "interpretation": "Junglistframträdandet binds till klubb, basgång och publik, medan lyrikjaget beskriver sitt eget snabba och levande flöde.",
+      "themes": [
+        "Jungle",
+        "Basgång",
+        "Klubb"
+      ],
+      "focus": "Liveframträdandets energi",
+      "figure_or_image": "Basgång som kroppslig rörelse",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Aks mi bout lyrics.doc": {
+      "evidence": [
+        "Mi come fi drop lyrics straight pon di spot"
+      ],
+      "interpretation": "Metatext om improvisationskapacitet och artistens lyriska anspråk, med soundclashliknande hotbilder som teatraliskt tävlingsspråk.",
+      "themes": [
+        "Musik",
+        "Artistpersona",
+        "Improvisation"
+      ],
+      "focus": "Att framträda som textskapare",
+      "figure_or_image": "Lyrikens överraskningsattack",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/All good is digital.doc": {
+      "evidence": [
+        "Computer science are my only refrence"
+      ],
+      "interpretation": "En teknologiskt färgad dancehalltext som provocerar kring analogt och digitalt, med datorvetenskap som en överdriven identitetsreferens. Texten är märkt som utkast med önskemål om fler verser.",
+      "themes": [
+        "Digitalisering",
+        "Teknik",
+        "Utkast"
+      ],
+      "focus": "Att pröva digital identitet",
+      "figure_or_image": "Teknikens logik som retorisk markör",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Any Kind of.rtf": {
+      "evidence": [
+        "any kind a people come a dance"
+      ],
+      "interpretation": "Ett kort dansgolvstilltal som öppnar för olika människor och ifrågasätter behovet av att betrakta varandra på avstånd.",
+      "themes": [
+        "Dans",
+        "Gemenskap",
+        "Öppenhet"
+      ],
+      "focus": "Tillhörighet på dansgolvet",
+      "figure_or_image": "Blicken som social distans",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Backseat mind.rtf": {
+      "evidence": [
+        "nuh need fi cooperation"
+      ],
+      "interpretation": "Berättarrösten ifrågasätter scenpersoner som påstår sig kontrollera allt men inte värdesätter samarbete.",
+      "themes": [
+        "Samarbete",
+        "Prestige",
+        "Dancehall"
+      ],
+      "focus": "Kritik av konkurrens utan samverkan",
+      "figure_or_image": "Baksätet som möjlig positionsmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Bad bwy.doc": {
+      "evidence": [
+        "Bad bwy, if yuh insist"
+      ],
+      "interpretation": "Upprepad utmaning mot en antagonistisk bad boy, där våldsamma överdrifter fungerar som konfrontativt battle-språk.",
+      "themes": [
+        "Battle",
+        "Konflikt",
+        "Överdrift"
+      ],
+      "focus": "Avskräckande scenpersona",
+      "figure_or_image": "Den upprepade provokationen",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Blood first.rtf": {
+      "evidence": [
+        "negativity you bring"
+      ],
+      "interpretation": "Texten kritiserar en person som sprider negativitet och dramatiserar motsättningen genom battle-estetik.",
+      "themes": [
+        "Negativitet",
+        "Motsättning",
+        "Gemenskap"
+      ],
+      "focus": "Motstånd mot destruktivt umgänge",
+      "figure_or_image": "Negativitet som antagonist",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Burglary.rtf": {
+      "evidence": [
+        "I come and steal your heart"
+      ],
+      "interpretation": "En humoristisk omvändning av inbrottsmotivet där jaget inte tar materiella ting utan söker vinna ett hjärta.",
+      "themes": [
+        "Kärlek",
+        "Humor",
+        "Språklek"
+      ],
+      "focus": "Romantisk erövring genom brottsmetafor",
+      "figure_or_image": "Inbrottet som kärlekstrope",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/CSI-Murder Thee.rtf": {
+      "evidence": [
+        "We stop vampire from commit murder"
+      ],
+      "interpretation": "Agenter, vampyrer och brottsutredning kombineras i en fiktiv deckar-/skräckram där publikens samlade kraft betonas.",
+      "themes": [
+        "Skräck",
+        "Fiktion",
+        "Samarbete"
+      ],
+      "focus": "Att stoppa ett fiktivt hot",
+      "figure_or_image": "Agent- och vampyrbilder",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Celebrating Bangaran & Club Killer.rtf": {
+      "evidence": [
+        "Bangarang Hi-Fi celebrating 6 years"
+      ],
+      "interpretation": "En uppdragspräglad hyllning till två musikarrangörer och deras publik. Källans inledande svenska anteckning beskriver två avsedda vokalversioner.",
+      "themes": [
+        "Hyllning",
+        "Musik",
+        "Gemenskap"
+      ],
+      "focus": "Firande av sound och klubbpublik",
+      "figure_or_image": "Födelsedags- eller jubileumstilltal",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/ChorusChanging the way of my life my life my life.doc": {
+      "evidence": [
+        "Rewrite the rules change some styles"
+      ],
+      "interpretation": "En repetitionsdriven text om förändrade livsregler och att lämna invanda mönster bakom sig. Frigörelse ställs mot känslan av en social bur.",
+      "themes": [
+        "Förändring",
+        "Frihet",
+        "Självbild"
+      ],
+      "focus": "Självförändring och gamla hinder",
+      "figure_or_image": "Buren som social barriär",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Cinemamurda.rtf": {
+      "evidence": [
+        "Sittin inna di cineman watch pon di big screen"
+      ],
+      "interpretation": "En narrativ dancehallhistoria som börjar i biografen och övergår i absurd konflikt om upprepade filmvisningar. En iscensatt berättelse, inte en biografisk händelse.",
+      "themes": [
+        "Berättande",
+        "Film",
+        "Absurdism"
+      ],
+      "focus": "En biografupplevelse som eskalerar",
+      "figure_or_image": "Filmen som utlösande incident",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Como Nation.rtf": {
+      "evidence": [
+        "Ferma and Carihbingi is here to play"
+      ],
+      "interpretation": "En musik- och klubbtext där en duo introduceras inför publiken, följd av referenser till lover's rock och dancehall.",
+      "themes": [
+        "Musik",
+        "Samarbete",
+        "Klubb"
+      ],
+      "focus": "Gemensamt scenframträdande",
+      "figure_or_image": "Måltiden som inbjudan till dans",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Counteract Zoro låt.doc": {
+      "evidence": [
+        "I've got 100 bags of weights"
+      ],
+      "interpretation": "Ett kort textutkast som bygger sin sceniska auktoritet genom upprepad hyperbol om stora mängder och vikt.",
+      "themes": [
+        "Scenpersona",
+        "Hyperbol",
+        "Riddim"
+      ],
+      "focus": "Överdrivet styrkebudskap",
+      "figure_or_image": "Hundratal och vikt som refräng",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Daddy Ferma - Endless story.rtf": {
+      "evidence": [
+        "veteran no feature"
+      ],
+      "interpretation": "Texten formulerar en kritik av att äldre scen- eller samhällsaktörer förbises; minnet av tidigare generationer blir grund för framtid.",
+      "themes": [
+        "Åldrande",
+        "Historia",
+        "Kontinuitet"
+      ],
+      "focus": "Äldres betydelse för fortsatt utveckling",
+      "figure_or_image": "Den ändlösa berättelsen",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf": {
+      "evidence": [
+        "Nothing excit-es me-e-e like a woma-aan"
+      ],
+      "interpretation": "Ett uttalat uppskattande kvinnotilltal, där sångrefrängen bär en romantisk hyllning och scenjagets begär uttrycks direkt.",
+      "themes": [
+        "Kärlek",
+        "Hyllning",
+        "Kvinnobild"
+      ],
+      "focus": "En hyllning i lovermanregister",
+      "figure_or_image": "Refrängens förlängda sångstavelser",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/DnB Lyrics cuts each for .doc": {
+      "evidence": [
+        "Mission is to get you into di trance"
+      ],
+      "interpretation": "Rytm- och performancetext som kopplar basens kraft till uppdraget att föra publiken in i trance.",
+      "themes": [
+        "Drum and bass",
+        "Rytm",
+        "Framträdande"
+      ],
+      "focus": "Basdriven kollektiv energi",
+      "figure_or_image": "Trance som effekt av rytm",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Draftlyrics.rtf": {
+      "evidence": [
+        "Namn: Handbook for mercery"
+      ],
+      "interpretation": "Ett arbetsdokument med en kort fristående öppning och en utkastversion av Handbook for mercy. Källöverlappet är dokumenterat separat och texten ska inte behandlas som en enda färdig komposition.",
+      "themes": [
+        "Utkast",
+        "Textåteranvändning",
+        "Riddim"
+      ],
+      "focus": "Två skilda arbetsblock inom samma fil",
+      "figure_or_image": "Redaktionell anteckning och variant",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Dubplate 80s.rtf": {
+      "evidence": [
+        "Million Vibes Sound, magnificent and supreme"
+      ],
+      "interpretation": "En soundclashhyllning till Million Vibes med högtidliga överlägsenhetsanspråk och dramatiska hotbilder som konventioner för tävlingsgenren.",
+      "themes": [
+        "Dubplate",
+        "Soundclash",
+        "Prestige"
+      ],
+      "focus": "Soundets självframställning",
+      "figure_or_image": "Ljudsystemet som övermänsklig maskin",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Fast are my last name.doc": {
+      "evidence": [
+        "Seh dis one a dedication fast chat style"
+      ],
+      "interpretation": "En metatext om att behärska snabb dancehall-toastning, med namnleken Fast/Ferma som artistens offentliga rollmarkör.",
+      "themes": [
+        "Hastighet",
+        "Artistpersona",
+        "Språk"
+      ],
+      "focus": "Den snabba toastingstilen",
+      "figure_or_image": "Namnet som rytmisk identitet",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Fast chat stylee live.rtf": {
+      "evidence": [
+        "Well everybody waah fi chat di fast stylee"
+      ],
+      "interpretation": "Fast-chattens virtuositet korsas med vardagliga motiv om pengar, hyra och ekonomisk press.",
+      "themes": [
+        "Fast chat",
+        "Ekonomi",
+        "Framträdande"
+      ],
+      "focus": "Snabb rytm och vardagliga kostnader",
+      "figure_or_image": "Pengabrist som tvär kontrast",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Ferma DJ - texter.doc": {
+      "evidence": [
+        "Million Vibes Story"
+      ],
+      "interpretation": "Ett källbevarande samlingsdokument med olika sound- och scenblock. Det går inte att läsa hela filen som ett enda konstnärligt sammanhängande verk; de tydliga gränserna är nu registrerade separat.",
+      "themes": [
+        "Samlingsfil",
+        "Soundclash",
+        "Scenidentitet"
+      ],
+      "focus": "Flera lyriska textblock under samma dokument",
+      "figure_or_image": "Million Vibes-berättelse och varierade scenverser",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Fruitmasta.rtf": {
+      "evidence": [
+        "Master of di ceremony"
+      ],
+      "interpretation": "En lekfull självmytologisering av artistfiguren Fruitmasta, där fruktmetaforer blandas med scenens mästarretorik.",
+      "themes": [
+        "Humor",
+        "Artistpersona",
+        "Mat"
+      ],
+      "focus": "Komisk ceremoniell roll",
+      "figure_or_image": "Frukt som scenisk titel",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Generation fo´.rtf": {
+      "evidence": [
+        "Fi live dem own a life inna peace"
+      ],
+      "interpretation": "Ungas rätt att leva i fred står i centrum. De upprepade raderna avvisar vilseledande vägledning och skadliga normer.",
+      "themes": [
+        "Ungdom",
+        "Fred",
+        "Delaktighet"
+      ],
+      "focus": "Ungas trygghet och framtid",
+      "figure_or_image": "Den upprepade fredsappellen",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Golddigga treaty.rtf": {
+      "evidence": [
+        "Gal yuh to greedy"
+      ],
+      "interpretation": "En konfliktdriven relationslyrik där jaget riktar anklagelser om girighet mot en partner. Den stereotypa rollen är lyrikens perspektiv, inte ett faktapåstående.",
+      "themes": [
+        "Relation",
+        "Konflikt",
+        "Ekonomi"
+      ],
+      "focus": "Girighet i relationer",
+      "figure_or_image": "Gold digger som antagonisttyp",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Handbook for mercy.rtf": {
+      "evidence": [
+        "Hard times are coming by the knock"
+      ],
+      "interpretation": "Texten skildrar press och motstånd genom överhängande svårigheter och ett återkommande slags varselsignal. Ett tidigare utkast finns också i Draftlyrics.",
+      "themes": [
+        "Motgång",
+        "Utkast",
+        "Moral"
+      ],
+      "focus": "Att möta kommande svårigheter",
+      "figure_or_image": "Knackningen som varning",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/I see lyrics seh anywhere.doc": {
+      "evidence": [
+        "Lyrics evywhere anyting a impression"
+      ],
+      "interpretation": "En metapoetisk text om att nästan allt i omgivningen kan bli lyrik. Världen blir ett råmaterial för ordflöde och spontan komposition.",
+      "themes": [
+        "Metapoesi",
+        "Kreativitet",
+        "Musik"
+      ],
+      "focus": "Omvärlden som lyriskt material",
+      "figure_or_image": "Lyriken växer från varje intryck",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/In the eyes of power.rtf": {
+      "evidence": [
+        "If nobody a poor, dem cant claim nuh welth"
+      ],
+      "interpretation": "Ett koncentrerat politiskt fragment som ställer rikedom mot fattigdom och hävdar att hierarkier upprätthålls genom skillnader i makt.",
+      "themes": [
+        "Makt",
+        "Fattigdom",
+        "Ojämlikhet"
+      ],
+      "focus": "Fattigdom som relation till rikedom",
+      "figure_or_image": "Kontrastpar rik/fattig",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Interrogation X.rtf": {
+      "evidence": [
+        "Interrogation X"
+      ],
+      "interpretation": "Dramatiserad förhörssituation som använder upprepade frågor och hotfullt tilltal. Lyriken iscensätter en maktrelation, inte ett faktiskt förhör.",
+      "themes": [
+        "Förhör",
+        "Makt",
+        "Fiktion"
+      ],
+      "focus": "Konfrontation under förhör",
+      "figure_or_image": "Den frågande rösten som dominansmarkör",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/It is such a bigga riddim.doc": {
+      "evidence": [
+        "It remindes me of what dancehall now a days lack"
+      ],
+      "interpretation": "En nostalgisk hyllning till äldre riddim och basens fysiska energi, som kontrasteras mot upplevda brister i samtida dancehall.",
+      "themes": [
+        "Musik",
+        "Nostalgi",
+        "Rytm"
+      ],
+      "focus": "Musiktradition och ljudkvalitet",
+      "figure_or_image": "Det återvändande riddimet",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc": {
+      "evidence": [
+        "mi have a new style mi tink fi call dosh"
+      ],
+      "interpretation": "Samlingsdokument med sex identifierade sektioner och flera berättarröster, från text om den egna stilen till battle och relation. De individuella deltextblocken analyseras separat.",
+      "themes": [
+        "Samlingsfil",
+        "Artistidentitet",
+        "Battle"
+      ],
+      "focus": "Flera arbeten under en Lyrical Bonde-samling",
+      "figure_or_image": "Dosh som självbenämnd stil",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Mr Dearhunter.rtf": {
+      "evidence": [
+        "Mi neat mi sweet mi know how fi dweet"
+      ],
+      "interpretation": "En lekfullt utmanande erotisk scenpersona som växlar mellan långsamt och snabbt framförande. Tempoväxlingarna anges även som arbetsnoteringar.",
+      "themes": [
+        "Erotik",
+        "Scenpersona",
+        "Tempo"
+      ],
+      "focus": "Förförarjag och framträdande",
+      "figure_or_image": "Hastighet som erotisk och musikalisk variation",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Mr Gatcrasha.rtf": {
+      "evidence": [
+        "Mr Gatecrasher"
+      ],
+      "interpretation": "Artistfiguren Mr Gatecrasher kopplar egen närvaro till en önskan om gemenskap och att människor har värde bortom förutbestämda roller.",
+      "themes": [
+        "Artistpersona",
+        "Gemenskap",
+        "Värde"
+      ],
+      "focus": "Att kliva in i ett rum och utmana sociala gränser",
+      "figure_or_image": "Gatecrasher som identitetsmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Nah idle.rtf": {
+      "evidence": [
+        "Walk on, head up, it all seem gloomy now"
+      ],
+      "interpretation": "Ett uppmuntrande tilltal som betonar fortsatt rörelse, kunskap och uthållighet under svåra förhållanden.",
+      "themes": [
+        "Motståndskraft",
+        "Kunskap",
+        "Hopp"
+      ],
+      "focus": "Att inte stanna upp inför motgång",
+      "figure_or_image": "Vandringen som uthållighetsmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Namnlöst.rtf": {
+      "evidence": [
+        "How should we relate to the stock-market"
+      ],
+      "interpretation": "Texten återanvänder ett centralt refrängmaterial som även finns i Stock Market. Den bör betraktas som möjlig alternativ version tills verkgräns och versionsföljd verifierats.",
+      "themes": [
+        "Ekonomi",
+        "Aktiemarknad",
+        "Version"
+      ],
+      "focus": "Kritisk relation till marknadsvärdering",
+      "figure_or_image": "Aktiemarknaden som instabil webb",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Never never.rtf": {
+      "evidence": [
+        "Love is all around you"
+      ],
+      "interpretation": "Kärlek framställs som något som kan komma oväntat och återkomma, med neva/never som sångrefrängens fördröjande rörelse.",
+      "themes": [
+        "Kärlek",
+        "Förändring",
+        "Tid"
+      ],
+      "focus": "Den oförutsedda kärleken",
+      "figure_or_image": "Never som återkomstmotiv",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
     }
   },
   "segment_rules": {
