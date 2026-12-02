@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Generate one persistent Markdown work home per catalog unit.
+Title-only screenshot references get their own pages without invented fulltext.
+Exact title matches attach provisional evidence, not proof of identical authorship.
+"""
+import hashlib
+import json
+import re
+import unicodedata
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/"wiki"/"hem"
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+
+def load(path):
+    return json.loads((ROOT/path).read_text(encoding="utf-8"))
+
+def norm(s):
+    s=unicodedata.normalize("NFKD",s.casefold())
+    s="".join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub("[^a-z0-9]+","",s)
+
+def slug(s):
+    s=unicodedata.normalize("NFKD",s)
+    s="".join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub("[^a-zA-Z0-9]+","-",s).strip("-").lower()[:62] or "untitled"
+
+def link(path,label):
+    return "["+str(label).replace("|","/")+"]("+BASE+quote(path,safe="/")+")"
+
+def write(path,content):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(content.rstrip()+"\n",encoding="utf-8")
+
+def tbl(columns,rows):
+    fmt=lambda vs:"| "+" | ".join(str(x).replace("|","/").replace("\n"," ") for x in vs)+" |"
+    return "\n".join([fmt(columns),fmt(["---"]*len(columns)),*[fmt(r) for r in rows]])+"\n"
+
+def home(title,key,kind):
+    return {"title":title,"key":key,"id":"W-"+hashlib.sha256(key.encode()).hexdigest()[:12],
+            "kind":kind,"source":None,"section":None,"references":[],
+            "editorial":[],"screenshots":[],"status":"awaiting_original"}
+
+def fence(body):
+    maxrun=max([len(m.group()) for m in re.finditer(r"\x60+",body)] or [0])
+    delim=chr(96)*max(4,maxrun+1)
+    return delim+"text\n"+body.rstrip()+"\n"+delim
+
+def page(h,coverage):
+    src=h["source"];sec=h["section"];editorial=h["editorial"];screens=h["screenshots"]
+    status=h["status"]
+    labels={"source_available":"Verifierad kanonisk källtext",
+      "section_available":"Deltext i samlingsdokument; avgränsning preliminär",
+      "editorial_only":"Redaktionell transkription; original saknas",
+      "awaiting_original":"Titeln belagd; originaltext saknas"}
+    tagset=sorted({t for x in screens for t in x.get("visible_tags",[])})
+    rows=[["Verks-ID",h["id"]],["Källstatus",labels[status]],
+       ["Identitet","Titelbaserad katalogpost; inte verifierad självständig verkidentitet"],
+       ["Författarskap","Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat"],
+       ["Skrivdatum","Ej fastställt"],["Genre och språk","Ej fastställt utan källbaserad textklassning"]]
+    result=["# "+h["title"],"",
+       "> Eget verkshem · "+h["id"]+" · **"+labels[status]+"**","",
+       "[Alla verkshem]("+BASE+"wiki/Verkshem.md) · [Atlas]("+BASE+"wiki/Home.md)","",
+       "## Texten",""]
+    if src:
+        p=src["readable"] or src["original"]
+        result+=["**Fulltext från:** "+link(p,"läskopia")+" · "+link(src["original"],"originalfil"),"",
+                 fence(src["full_text"]) if src.get("full_text","").strip() else "_Textfilen är tom._",""]
+        rows += [["Arkivgrupp",src["genre"]],
+                 ["Artistkreditering",", ".join(src.get("performer_ids",[])) or "Ingen fastställd"],
+                 ["Obestyrkta artistomnämnanden",", ".join(src.get("tentative_performer_ids",[])) or "Inga registrerade"],
+                 ["Källtext",link(src["original"],"Original")],
+                 ["Detaljerad analys",link(coverage["source_pages"][src["original"]],"Tolvdimensionell analys")]]
+    elif sec:
+        result+=["_Delverkets text återges från den angivna samlingsfilen. Texten dubbelräknas inte i hela korpusen._","",
+                 fence(sec["full_text"]),""]
+        rows += [["Samlingsfil",link(sec["source"],"Original")],
+                 ["Verkgräns",sec.get("boundary_type","Preliminär")],
+                 ["Avgränsningssäkerhet",sec.get("boundary_confidence","Ej bedömd")],
+                 ["Individuellt verk slutligt verifierat","Nej"],
+                 ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")]]
+    elif editorial:
+        result+=["_Fullständig, verifierad originaltext saknas. En redaktionell transkription finns och ska inte förväxlas med originalet._","",
+                 "Redaktionellt material: "+", ".join(link(x["path"],x["title"]) for x in editorial),""]
+    else:
+        result+=["_Originaltext ännu inte tillgänglig. Titeln registreras utan att någon dikt, vers eller text rekonstrueras._",""]
+    if screens:
+        dates=[x.get("date_iso") or x.get("date_label") for x in screens if x.get("date_iso") or x.get("date_label")]
+        rows += [["Titeln syns i","Apple Anteckningar — iCloud, användarens skärmbild"],
+                 ["Bildreferens",", ".join(sorted({sid for x in screens for sid in x["source_ids"]}))],
+                 ["Datum såsom visat i appen",", ".join(sorted(set(dates))) if dates else "Ej synligt"],
+                 ["Visat datum avser","Anteckningens visning, inte belagt skrivdatum"],
+                 ["Titeltexten i skärmbilden","Kan vara förkortad" if any(x["title_visibility"]!="complete" for x in screens) else "Fullständigt synlig"]]
+    if h["references"]:rows.append(["Register","Tidigare dokumenterad titel i chattverkregistret"])
+    if editorial:rows.append(["Redaktionellt material","Tillgängligt, men ursprungskälla ej kontrollerad"])
+    result+=["## Metadata","",tbl(["Fält","Uppgift"],rows),"","## Om verket",""]
+    if src and src.get("editorial"):
+        ed=src["editorial"]
+        result += ["**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**","",
+            ed.get("note",ed.get("focus","")),"",
+            "Tematiska förslag: "+", ".join(ed.get("themes",[]))+".",""]
+    elif src or sec:
+        result += ["_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._",""]
+    else:
+        result += ["Verkets titel är belagd. Utan originaltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.",""]
+    if screens:
+        result+=["Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. "+
+             ("Synliga taggar: "+", ".join(tagset)+"." if tagset else "De individuella taggarna är inte säkert läsbara.")+
+             " Skärmbilden räcker inte för en analys av textens innehåll.",""]
+    result+=["## Analys",""]
+    if src:
+        result+=["**"+str(src.get("tokens",0))+" ord**, **"+str(src.get("types",0))+" ordformer** i källtexten.",
+             "Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.","",
+             link(coverage["source_pages"][src["original"]],"Öppna fördjupad textanalys"),""]
+    elif sec:
+        result+=["**"+str(sec["tokens"])+" ord** i det källavgränsade textblocket.","",
+                 link(coverage["section_pages"][sec["id"]],"Öppna delverksanalys"),""]
+    else:result+=["_Ej beräkningsbar utan verifierad originaltext: ordstatistik, berättarröst, rim, tematik och metaforik._",""]
+    result+=["## Taggar",""]
+    if tagset:result.append("- **Direkt avlästa taggar:** "+", ".join(tagset)+".")
+    elif screens:result.append("- **Sökresultat:** #poesi (taggen kan inte säkert avläsas individuellt).")
+    if src and src.get("auto_themes"):
+        result.append("- **Automatiskt föreslagna temamarkörer:** "+", ".join(src["auto_themes"])+".")
+    if src and src.get("auto_subjects"):
+        result.append("- **Automatiska sakområdesindikatorer:** "+", ".join(src["auto_subjects"])+".")
+    if not tagset and not screens and not (src and (src.get("auto_themes") or src.get("auto_subjects"))):
+        result.append("_Inga verifierade innehållstaggar._")
+    result+=["","## Källor och versionsrelationer",""]
+    if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
+    if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
+    if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])
+    if h["references"]:result.append("- Tidigare inventerat chattverk: "+link("catalog/chat-register-2024-2026.md","källregister")+".")
+    if screens:result.append("- Skärmbildens metadata: "+link("catalog/apple_notes_screenshots.json","titelmanifest")+". Skärmbilderna har ännu inte arkiverats binärt i repot.")
+    result+=["","**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.",""]
+    return "\n".join(result)
+
+def main():
+    atlas=load("docs/data/atlas.json")
+    coverage=load("analytics/deep_analysis_coverage.json")
+    shots=load("catalog/apple_notes_screenshots.json")
+    homes={}
+    def existing(title,kind):
+        key=norm(title)
+        if key in homes:return homes[key]
+        h=home(title,key,kind);homes[key]=h;return h
+    for doc in atlas["documents"]:
+        key=norm(doc["title"])
+        if key in homes and homes[key]["source"]:
+            key=key+"--"+hashlib.sha256(doc["original"].encode()).hexdigest()[:10]
+        h=homes.setdefault(key,home(doc["title"],key,"canonical_source"))
+        h["source"]=doc;h["status"]="source_available"
+    for idx,ref in enumerate(atlas["pending_chat_titles"],1):
+        h=existing(ref["title"],"chat_reference")
+        h["references"].append({"index":idx,"title":ref["title"]})
+    for item in atlas["editorial_transcriptions"]:
+        h=existing(item["title"],"editorial_transcription")
+        h["editorial"].append(item)
+        if not h["source"]:h["status"]="editorial_only"
+    for item in shots["entries"]:
+        h=existing(item["title"],"screenshot_reference")
+        h["screenshots"].append(item)
+    for section in atlas["subworks"]:
+        key=norm(section["title"])+"--segment--"+hashlib.sha256(section["source"].encode()).hexdigest()[:10]
+        if key in homes:raise SystemExit("Duplicate segment key "+key)
+        h=home(section["title"],key,"section")
+        h["section"]=section;h["status"]="section_available"
+        homes[key]=h
+    rows=[];names=set()
+    for key,h in sorted(homes.items(),key=lambda x:x[1]["title"].casefold()):
+        filename=slug(h["title"])+"-"+hashlib.sha256(key.encode()).hexdigest()[:10]+".md"
+        if filename in names:raise SystemExit("Wiki filename collision "+filename)
+        names.add(filename)
+        p=OUT/filename
+        write(p,page(h,coverage))
+        h["path"]=p.relative_to(ROOT).as_posix()
+        h["url"]=BASE+quote(h["path"],safe="/")
+        rows.append({"id":h["id"],"title":h["title"],"kind":h["kind"],"status":h["status"],
+                     "page":h["path"],"url":h["url"],
+                     "original":h["source"]["original"] if h["source"] else None,
+                     "screenshot_titles":[x["title"] for x in h["screenshots"]],
+                     "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
+                     "chat_ref_indices":[x["index"] for x in h["references"]],
+                     "segment_source":h["section"]["source"] if h["section"] else None})
+    counts=Counter(x["status"] for x in rows)
+    screenshot_rows=[]
+    for item in shots["entries"]:
+        h=homes[norm(item["title"])]
+        screenshot_rows.append(["["+item["title"]+"]("+h["url"]+")",
+                ", ".join(item["visible_tags"]) or "Ej synligt",
+                h["status"]])
+    listing=[
+       "# Varje verk har ett eget hem","",
+       "> Även när fulltext saknas får en verifierad titel ett eget hem med textstatus, metadata, Om verket, analysläge och taggar. En sididentitet är inte ett bevis för att verket är unikt efter fulltextjämförelse.","",
+       "## Täckning","",
+       tbl(["Sidtyp","Antal"],[
+           ["Kanoniska källtexter med fulltext",counts["source_available"]],
+           ["Deltexter i samlingsfiler",counts["section_available"]],
+           ["Endast redaktionell transkription",counts["editorial_only"]],
+           ["Titel belagd, fulltext saknas",counts["awaiting_original"]],
+           ["**Samtliga verkshem**",len(rows)]]),"",
+       "**Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.","",
+       "## Apple Anteckningar – skärmbildstitlar","",
+       tbl(["Titel","Synliga taggar","Originalstatus"],screenshot_rows),"",
+       "## Hela registret","",
+       tbl(["Verkshem","Textstatus","Källbärare"],[
+           ["["+h["title"]+"]("+h["url"]+")",h["status"],h["original"] or h["segment_source"] or "Titel-/screenshotreferens"]
+           for h in rows]),"",
+       "## Import av kommande bilder","",
+       "Lägg till nya skärmbildsposter i "+link("catalog/apple_notes_screenshots.json","titelmanifestet")+
+       " och kör generatorn på nytt. Texten tas först in när originalet har kunnat läsas och källverifieras.","",
+       "Fullständigt maskinregister: "+link("docs/data/work_homes.json","JSON")+"."
+    ]
+    write(ROOT/"wiki"/"Verkshem.md","\n".join(listing))
+    result={"schema_version":"1.0","homes":len(rows),"status_counts":dict(counts),
+      "source_count":len(atlas["documents"]),"sections":len(atlas["subworks"]),
+      "pending_chat_titles":len(atlas["pending_chat_titles"]),
+      "screenshot_titles":len(shots["entries"]),
+      "distinct_screenshot_placed":len({norm(x["title"]) for x in shots["entries"]}),
+      "identity_warning":"homes are catalog identities, not verified unique literary works",
+      "works":rows}
+    write(ROOT/"docs"/"data"/"work_homes.json",json.dumps(result,ensure_ascii=False,indent=2))
+    linkline="- [Verkshem för varje textenhet]("+BASE+"wiki/Verkshem.md+") – text, metadata, om verket, analys och taggar."
+    for p in (ROOT/"README.md",ROOT/"wiki"/"Home.md",ROOT/"wiki"/"_Sidebar.md"):
+        if not p.exists():continue
+        txt=p.read_text(encoding="utf-8")
+        if "wiki/Verkshem.md" not in txt:
+            title,sep,rest=txt.partition("\n")
+            write(p,title+"\n\n"+linkline+"\n\n"+rest if sep else txt+"\n"+linkline)
+    print(json.dumps({"homes":len(rows),"statuses":dict(counts),"screen_titles":len(shots["entries"]),
+       "screen_title_matches_existing":sum(bool(h["screenshots"] and (h["references"] or h["source"] or h["editorial"])) for h in homes.values())},ensure_ascii=False))
+
+if __name__=="__main__":
+    main()
