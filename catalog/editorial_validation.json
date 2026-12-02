@@ -1788,7 +1788,8 @@
       "focus": "Hemstad som trygg gemenskap",
       "status": "ai_source_checked_interpretation",
       "reviewed_against": "readable_text",
-      "human_approved": false
+      "human_approved": false,
+      "figure_or_image": "Hemstaden som trygghetsbild och adress till gemenskap"
     },
     "originals/misc/Peter Pan-ta - Panta mera.rtf": {
       "evidence": [
