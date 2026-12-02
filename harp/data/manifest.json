@@ -25,7 +25,7 @@
     "route_count": 28,
     "call_count": 2,
     "sample_count": 0,
-    "reference_records": 348,
+    "reference_records": 355,
     "broken_source_links": 0,
     "missing_original_paths": 0,
     "missing_readable_paths": 0,
@@ -35,7 +35,10 @@
     "direct_text_file_retrievals": 2,
     "direct_texts_equal_after_newline_trim": 2,
     "intertextual_mention_candidates": 55,
-    "explicit_reference_pattern_candidates": 0
+    "explicit_reference_pattern_candidates": 0,
+    "private_author_document_retrievals": 6,
+    "private_external_texts_retrieved": 5,
+    "private_concept_documents_retrieved": 1
   },
   "source_inputs": [
     {

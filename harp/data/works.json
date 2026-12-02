@@ -18,17 +18,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-ff8a8b730947",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "composite_work",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-ff8a8b730947"
   },
   {
     "work_id": "W-4006c7d6b7ea",
@@ -502,17 +505,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-8d201c88a982",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "external_text_read",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-8d201c88a982"
   },
   {
     "work_id": "W-4104f6b12040",
@@ -2279,17 +2285,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-0b7a461fefbb",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "external_text_read",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-0b7a461fefbb"
   },
   {
     "work_id": "W-7be63a36bbf8",
@@ -3291,17 +3300,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-95a7ebc2c414",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "external_text_read",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-95a7ebc2c414"
   },
   {
     "work_id": "W-b2fdfd1c5267",
@@ -3390,17 +3402,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-b1c3fd7fab4e",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "external_text_read",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-b1c3fd7fab4e"
   },
   {
     "work_id": "W-1399961b2670",
@@ -4997,17 +5012,20 @@
       "screenshot_source_ids": []
     },
     "reference_ids": [
-      "REF-HOMES"
+      "REF-HOMES",
+      "REF-PRIVATE-W-a165701f7028",
+      "REF-BLACK-EVENT"
     ],
     "itr1": "partial_source_identity",
-    "itr2": "external_text_read",
+    "itr2": "private_author_document_retrieved_text_scope",
     "itr3": "undefined_in_canonical_appendix_o",
     "itr4": "harvard_reference_draft",
     "itr5": "human_review_pending",
     "itr6": "HOLD",
     "rights_status": "not_cleared",
     "ai_provenance": "not_confirmed",
-    "intertextual_scan_status": "pending_contextual_reading"
+    "intertextual_scan_status": "pending_contextual_reading",
+    "private_source_review_id": "REF-PRIVATE-W-a165701f7028"
   },
   {
     "work_id": "W-9953295ec026",
