@@ -12,6 +12,10 @@
 | [AI output archive](ai-output/README.md) | AI-series: records assistant-generated literary analysis, editorial proposals, metadata and implementation. Never treated as author prose. |
 | [Cross-reference ledger](cross-reference.tsv) | Chronological pairing and capture state. |
 
+## Current editorial artefact
+
+[Synopsis, v0.3](../synopsis.md) — AI013, deposited on author instruction A014. Full visible synopsis text is preserved separately from author-originated manuscript. Earlier drafts are indexed, not copied into this public repository.
+
 ## Storage and provenance rules
 
 This public repository holds the provenance index, already-disclosed canonical names and references to AI-created repository artefacts. A separate private downloadable text archive was prepared in the originating conversation: `an-aboundance-of-love-provenance-2026-12-02.zip`. It includes author message copies, a recovered opening, selected AI prose excerpts and a SHA-256 manifest. The ZIP is not stored here and is not an official chat export. No new unpublished manuscript or private conceptual notes have been exposed on GitHub.

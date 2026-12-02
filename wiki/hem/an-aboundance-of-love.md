@@ -2,7 +2,7 @@
 
 > Eget verkshem · litterärt utvecklingsprojekt · 2026-12-02
 
-[Alla verkshem](../Verkshem.md) · [Series architecture](an-aboundance-of-love/series-architecture.md) · [Production Home](../../production/an-aboundance-of-love/README.md) · [Provenance ledger](../../production/an-aboundance-of-love/ledger/README.md) · [Copyright](../../COPYRIGHT.md)
+[Alla verkshem](../Verkshem.md) · [Series architecture](an-aboundance-of-love/series-architecture.md) · [Production Home](../../production/an-aboundance-of-love/README.md) · [Provenance ledger](../../production/an-aboundance-of-love/ledger/README.md) · [Synopsis](../../production/an-aboundance-of-love/synopsis.md) · [Copyright](../../COPYRIGHT.md)
 
 ## Texten
 
@@ -37,12 +37,14 @@ _Deklarationen avser författarens eget verk; fulltext visas inte här och titel
 | Language | English |
 | Status | In development; incomplete opening |
 | Source | Author-written messages, current project conversation; accessed 2026-12-02 |
-| Publication status | Public development-home metadata only; full-text clearance unresolved |
+| Publication status | Public development-home metadata and authorised synopsis; original manuscript full-text clearance unresolved |
 | Editorial authority | Author Lock; no AI-authored text promoted to manuscript |
 
 ## Om verket
 
 Author-directed premise, summarised as metadata: humanity's restricted relational imagination is challenged by a fictional expansion of interspecies communication. The work explores the resulting possibilities for love and human self-understanding, with species-specific biological reproduction remaining intact. Its intended form is a miniseries of independent but interconnected short novels and essays, rather than one large book.
+
+The current reader-facing [synopsis](../../production/an-aboundance-of-love/synopsis.md) is an AI-generated editorial artefact (AI013), deposited on the author's instruction (A014); it is not original manuscript text.
 
 ## Analys
 

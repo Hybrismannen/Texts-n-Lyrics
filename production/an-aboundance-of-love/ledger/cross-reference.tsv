@@ -9,3 +9,7 @@ sequence	author_id	ai_id	author_class	author_capture	ai_capture
 8	A008	AI008	fictional_mechanism	visible_copy	selected_excerpts_and_commit
 9	A009	AI009	operations	visible_copy	commit_reference
 10	A010	AI010	provenance	visible_copy	ledger_implementation
+11	A011	AI011	editorial_request	conversation_source	superseded_not_deposited
+12	A012	AI012	publicist_instruction	conversation_source	superseded_not_deposited
+13	A013	AI013	stylistic_direction	conversation_source	full_synopsis_deposited
+14	A014	AI014	deposit_instruction	conversation_source	repository_implementation

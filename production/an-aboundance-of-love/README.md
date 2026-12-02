@@ -13,6 +13,7 @@
 
 | Workspace | Function |
 | --- | --- |
+| [Synopsis](synopsis.md) | Current reader-facing synopsis; AI editorial text, deposited on author instruction (AI013) |
 | [Development brief](development-brief.md) | Governing premise, fictional mechanism, boundaries and literary direction |
 | [Frame workbench](frame-workbench.md) | Separate development lanes for all parts and species works |
 | [Research register](research-register.md) | HARP research questions, evidence status and fiction/fact separation |
@@ -23,7 +24,7 @@
 
 Write and preserve the literary text in its own work/source layer. Use this parallel workspace to develop ideas, interrogate concepts, collect sources, propose structures and prepare editorial feedback without silently changing author text. Production notes are never themselves literary canon. Author decisions take precedence over editorial proposals. Research does not dictate the fictional world.
 
-The repository is public. This workspace contains public-safe development metadata only. Unpublished manuscript, detailed private notes, submissions and confidential material remain in their originating private sources unless explicitly cleared. Public accessibility is not a reuse licence.
+The repository is public. This workspace contains public-safe development metadata and explicitly authorised editorial artefacts, including the synopsis. Unpublished manuscript, detailed private notes, submissions and confidential material remain in their originating private sources unless explicitly cleared. Public accessibility is not a reuse licence.
 
 Follow [Author Lock](../../AUTHOR-LOCK.md), [Copyright](../../COPYRIGHT.md) and [repository operations](../../REPO_OPERATIONS.md). For external factual research, use HARP/RefA ([repository HARP home](../../harp/)). No automatic publication, deadline or background workflow has been activated.
 

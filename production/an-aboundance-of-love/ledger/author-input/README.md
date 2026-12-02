@@ -17,6 +17,11 @@ All entries refer to author messages in the originating private ChatGPT conversa
 | A009 | Production instruction | Establish parallel production home | Visible message copied |
 | A010 | Provenance instruction | Separate original author input from AI-generated text | Visible message copied |
 
+| A011 | Editorial request | Classic synopsis for private circulation | Conversation source; not included in initial snapshot |
+| A012 | Editorial instruction | Pius: Publicist | Conversation source; not included in initial snapshot |
+| A013 | Stylistic direction | Preserve the precise presentation style of the original text | Conversation source; not included in initial snapshot |
+| A014 | Deposit instruction | Add latest synopsis to repository | Conversation source; not included in initial snapshot |
+
 ## Authorial continuity
 
 A003 is extended by A005. A006 and A007 supersede earlier naming variants prospectively. A008 clarifies the fictional mechanism. The historical manuscript and directions are not overwritten. Current canonical architecture: [series architecture](../../../../wiki/hem/an-aboundance-of-love/series-architecture.md).
