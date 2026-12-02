@@ -7,7 +7,7 @@ path,role,bytes,github_url
 .github/workflows/corpus-statistics.yml,site_or_code,3582,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
 .github/workflows/deploy-dashboard.yml,site_or_code,1148,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/deploy-dashboard.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2481,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
-README.md,site_or_code,5906,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
+README.md,site_or_code,5904,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
 analytics/bigrams.csv,analysis_data,265311,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv
 analytics/charts/content_words.svg,analysis_data,5317,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/content_words.svg
 analytics/charts/source_families.svg,analysis_data,4086,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/source_families.svg
@@ -289,10 +289,10 @@ readable/songs/Daddy Ferma - Social Gravitation.rtf.txt,readable_copy,1980,https
 readable/songs/Daddy Ferma - To narrow.rtf.txt,readable_copy,2230,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20To%20narrow.rtf.txt
 readable/songs/Daddy Ferma - Watering my inner.rtf.txt,readable_copy,2681,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf.txt
 readable/songs/Daddy Ferma - What a ting.rtf.txt,readable_copy,3169,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20What%20a%20ting.rtf.txt
-tools/__pycache__/analyze_archive.cpython-312.pyc,site_or_code,69843,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/analyze_archive.cpython-312.pyc
+tools/__pycache__/analyze_archive.cpython-312.pyc,site_or_code,69839,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/analyze_archive.cpython-312.pyc
 tools/__pycache__/editorial_quality.cpython-312.pyc,site_or_code,9713,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/editorial_quality.cpython-312.pyc
 tools/__pycache__/unique_texts.cpython-312.pyc,site_or_code,15047,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/unique_texts.cpython-312.pyc
-tools/analyze_archive.py,site_or_code,41577,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py
+tools/analyze_archive.py,site_or_code,41573,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py
 tools/build_library.py,site_or_code,17696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
 tools/deep_analyze.py,site_or_code,40462,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
 tools/editorial_quality.py,site_or_code,6619,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
@@ -308,7 +308,7 @@ wiki/Deep-Genres.md,catalog_or_wiki,17382,https://github.com/Hybrismannen/Texts-
 wiki/Deep-Method.md,catalog_or_wiki,3891,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md
 wiki/Figurer.md,catalog_or_wiki,5022,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Figurer.md
 wiki/Genre-och-form.md,catalog_or_wiki,32679,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Genre-och-form.md
-wiki/Home.md,catalog_or_wiki,2989,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md
+wiki/Home.md,catalog_or_wiki,2987,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md
 wiki/Korpus-och-metod.md,catalog_or_wiki,3049,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Korpus-och-metod.md
 wiki/PUBLISHING.md,catalog_or_wiki,1564,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/PUBLISHING.md
 wiki/Quality-Overview.md,catalog_or_wiki,2314,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md

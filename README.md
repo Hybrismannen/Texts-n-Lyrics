@@ -8,7 +8,9 @@
 - [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
 
 
-> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\nEtt källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
+> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
+
+Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
 
 ## Arkivet i siffror – unika källtexter
 
