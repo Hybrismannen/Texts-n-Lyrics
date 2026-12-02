@@ -10,6 +10,8 @@ on:
       - 'tools/unique_texts.py'
       - 'tools/build_library.py'
       - 'tools/editorial_quality.py'
+      - 'tools/quality_report.py'
+      - 'tools/test_editorial_quality.py'
       - 'catalog/editorial_validation.json'
       - 'tools/deep_analyze.py'
       - 'tools/test_deep_wiki.py'
@@ -34,6 +36,10 @@ jobs:
         run: python3 tools/build_library.py
       - name: Build source-linked literary profiles and pages
         run: python3 tools/deep_analyze.py
+      - name: Generate editorial QA and provenance dashboards
+        run: python3 tools/quality_report.py
+      - name: Validate editorial quality and work boundaries
+        run: python3 tools/test_editorial_quality.py
       - name: Validate every individual wiki page and source link
         run: python3 tools/test_deep_wiki.py
       - name: Commit generated statistics and wiki source
