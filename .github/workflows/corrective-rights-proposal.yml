@@ -1,0 +1,56 @@
+name: Corrective rights reconciliation (proposal branch only)
+on:
+  push:
+    branches: [corrective/s01-integrity-runtime]
+    paths: ['.github/workflows/corrective-rights-proposal.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: corrective-rights-proposal
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/corrective/s01-integrity-runtime'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: corrective/s01-integrity-runtime
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Confirm baseline source and guard integrity
+        run: |
+          python3 tools/test_author_lock.py
+          python3 tools/test_rights_notice.py
+          python3 tools/author_lock.py
+      - name: Reconcile existing derived rights notices
+        run: |
+          python3 tools/rights_notice.py
+          python3 tools/rights_notice.py --check
+          python3 tools/test_work_homes.py
+          python3 tools/author_lock.py
+      - name: Restrict change set to rights metadata surfaces
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(["git","diff","--name-only","-z"]).decode().split("\0")
+          allowed=("wiki/hem/","wiki/verk/","wiki/delverk/","wiki/referenser/","wiki/redaktionella/")
+          assert all(p.startswith(allowed) and p.endswith(".md") for p in paths if p), "Unexpected file modification"
+          print("Changed derived pages:",sum(bool(p) for p in paths))
+          PY
+          git diff --exit-code -- originals readable harp/AUTHOR-LOCK-MANIFEST.json
+      - name: Commit only on corrective branch, never main
+        run: |
+          test "$(git branch --show-current)" = "corrective/s01-integrity-runtime"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wiki/hem wiki/verk wiki/delverk wiki/referenser wiki/redaktionella
+          if ! git diff --cached --quiet; then
+            git commit -m "proposal: reconcile rights notices across derived pages"
+            git push origin HEAD:refs/heads/corrective/s01-integrity-runtime
+          fi
+          echo "::notice::Proposal only; exact author approval and release gate still required."
