@@ -14,3 +14,8 @@
 - [Fördjupat analysramverk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
 - [Fördjupade genreprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
 - [Fördjupade artistprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+
+- [Kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)
+- [Verkgränser](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
+- [Artistattribuering](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
+- [Närläsningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)

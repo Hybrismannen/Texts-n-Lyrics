@@ -1,5 +1,13 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
+## Redaktionell kvalitetsstatus
+
+- [Samlad kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)
+- [Artistattribuering och osäkra omnämnanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
+- [Granskade textgränser](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
+- [Källkontrollerade och återstående närläsningar](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
+
+
 ## Fördjupad text-för-text-analys
 
 - [Alla 117 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
