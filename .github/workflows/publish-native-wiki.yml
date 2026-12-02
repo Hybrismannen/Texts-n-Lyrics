@@ -36,6 +36,11 @@ jobs:
           WIKI_REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git"
           git clone --quiet --depth 1 "$WIKI_REMOTE" /tmp/anthology-wiki
           cp wiki/*.md /tmp/anthology-wiki/
+          for directory in wiki/verk wiki/delverk wiki/referenser wiki/redaktionella; do
+            if [ -d "$directory" ]; then
+              cp "$directory"/*.md /tmp/anthology-wiki/
+            fi
+          done
           python3 - <<'PY'
           import re
           from pathlib import Path
