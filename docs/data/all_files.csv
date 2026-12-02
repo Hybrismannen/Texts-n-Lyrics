@@ -5,6 +5,7 @@ path,role,bytes,github_url
 .github/workflows/bdh-guard.yml,site_or_code,938,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/bdh-guard.yml
 .github/workflows/cdx-anchor-audit.yml,site_or_code,3289,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/cdx-anchor-audit.yml
 .github/workflows/corpus-statistics.yml,site_or_code,3582,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
+.github/workflows/deploy-dashboard.yml,site_or_code,1148,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/deploy-dashboard.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2481,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
 README.md,site_or_code,5512,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
 analytics/bigrams.csv,analysis_data,265311,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv
@@ -15,6 +16,7 @@ analytics/concordance.csv,analysis_data,44058,https://github.com/Hybrismannen/Te
 analytics/deep_analysis_coverage.json,analysis_data,28788,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/deep_analysis_coverage.json
 analytics/document_tags.csv,analysis_data,38554,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/document_tags.csv
 analytics/documents.csv,analysis_data,24507,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/documents.csv
+analytics/editorial_quality_audit.json,analysis_data,6534,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/editorial_quality_audit.json
 analytics/figures.csv,analysis_data,3314,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/figures.csv
 analytics/semantic_neighbors.csv,analysis_data,12082,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/semantic_neighbors.csv
 analytics/summary.json,analysis_data,12670,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/summary.json
@@ -31,7 +33,24 @@ catalog/INDEX.md,catalog_or_wiki,3063,https://github.com/Hybrismannen/Texts-n-Ly
 catalog/SOURCE_MANIFEST.md,catalog_or_wiki,23708,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/SOURCE_MANIFEST.md
 catalog/chat-register-2024-2026.md,catalog_or_wiki,2670,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md
 catalog/editorial_validation.json,catalog_or_wiki,12467,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
+docs/README.md,site_or_code,1095,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
+docs/artists/abnocal.html,site_or_code,954,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/abnocal.html
+docs/artists/daddy-ferma.html,site_or_code,966,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/daddy-ferma.html
+docs/artists/hy-the-man.html,site_or_code,971,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/hy-the-man.html
+docs/artists/linus-fast.html,site_or_code,963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/linus-fast.html
+docs/artists/lyrical-bonde.html,site_or_code,972,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/lyrical-bonde.html
+docs/artists/senor-dia-y-noche.html,site_or_code,988,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/senor-dia-y-noche.html
+docs/artists/sublime-groove.html,site_or_code,975,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/sublime-groove.html
+docs/artists/trubadur-o.html,site_or_code,963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/trubadur-o.html
+docs/artists.html,site_or_code,937,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists.html
 docs/assets/style.css,site_or_code,11430,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/style.css
+docs/figures.html,site_or_code,951,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/figures.html
+docs/genres.html,site_or_code,946,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/genres.html
+docs/index.html,site_or_code,924,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/index.html
+docs/quality.html,site_or_code,953,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/quality.html
+docs/themes.html,site_or_code,944,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/themes.html
+docs/words.html,site_or_code,943,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/words.html
+docs/works.html,site_or_code,925,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/works.html
 originals/chat-poetry/Höströst - Höstrusk.txt,source,2193,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt
 originals/dubplates/Critical Hi-Fi - TXT.rtf,source,2695,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf
 originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf,source,2707,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf
@@ -275,11 +294,13 @@ tools/analyze_archive.py,site_or_code,40867,https://github.com/Hybrismannen/Text
 tools/build_library.py,site_or_code,17696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
 tools/deep_analyze.py,site_or_code,40462,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
 tools/editorial_quality.py,site_or_code,6619,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
-tools/quality_report.py,site_or_code,12701,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/quality_report.py
+tools/quality_report.py,site_or_code,13147,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/quality_report.py
 tools/test_deep_wiki.py,site_or_code,2921,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_deep_wiki.py
 tools/test_editorial_quality.py,site_or_code,4201,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_editorial_quality.py
+tools/test_site.py,site_or_code,615,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_site.py
 tools/unique_texts.py,site_or_code,8831,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/unique_texts.py
 wiki/Amnen-och-fokus.md,catalog_or_wiki,13137,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Amnen-och-fokus.md
+wiki/Attribution-Review.md,catalog_or_wiki,9753,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md
 wiki/Deep-Artists.md,catalog_or_wiki,21935,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md
 wiki/Deep-Genres.md,catalog_or_wiki,17382,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md
 wiki/Deep-Method.md,catalog_or_wiki,3891,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md
@@ -288,7 +309,10 @@ wiki/Genre-och-form.md,catalog_or_wiki,32679,https://github.com/Hybrismannen/Tex
 wiki/Home.md,catalog_or_wiki,2696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md
 wiki/Korpus-och-metod.md,catalog_or_wiki,3049,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Korpus-och-metod.md
 wiki/PUBLISHING.md,catalog_or_wiki,1564,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/PUBLISHING.md
+wiki/Quality-Overview.md,catalog_or_wiki,2314,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md
 wiki/Redaktionell-analys.md,catalog_or_wiki,5242,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Redaktionell-analys.md
+wiki/Review-Queue.md,catalog_or_wiki,21107,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md
+wiki/Segmentation-Review.md,catalog_or_wiki,5602,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md
 wiki/Semantik.md,catalog_or_wiki,16202,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Semantik.md
 wiki/Teman-och-motiv.md,catalog_or_wiki,30728,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Teman-och-motiv.md
 wiki/Texts-Index.md,catalog_or_wiki,39340,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md
