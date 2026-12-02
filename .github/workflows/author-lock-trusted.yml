@@ -1,0 +1,32 @@
+name: Author Lock trusted review
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Pull request number personally reviewed by author
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+  statuses: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require author account and protected default branch
+        env:
+          AUTHOR_ID: '127762861'
+        run: |
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_ACTOR_ID" = "$AUTHOR_ID"
+          test "$GITHUB_REPOSITORY" = Hybrismannen/Texts-n-Lyrics
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify author review and candidate inventory from GitHub API
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr_number }}
+        run: python3 tools/author_lock_review.py --pr "$PR" --publish-status
