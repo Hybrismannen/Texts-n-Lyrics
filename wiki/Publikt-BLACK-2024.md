@@ -25,10 +25,10 @@ Författarens konceptdokument beskriver ett verk i fem delar med polymorfiska f�
 | --- | --- | --- |
 | 1 | [Drift](hem/drift-0b7a461fef.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
 | 2 | [Ohm](hem/ohm-a165701f70.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
-| 3 | [Hrämndeologi](hem/hramndeologi-b1c3fd7fab.md) | Femdelat koncept och separat text; saknas i fyrdelat cue-manus |
+| 3 | [Hrämndeologi](hem/hramndeologi-b1c3fd7fab.md) | **Ej framförd** – utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren |
 | 4 | [Hantverket: Nervlåtning](hem/hantverket-nervlatning-95a7ebc2c4.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
 | 5 | [Ashe: Hem](hem/ashe-hem-8d201c88a9.md) | Femdelat koncept, separat text och fyrdelat cue-manus |
 
 ## Versioner
 
-Fem individuella textversioner och scenmanus har lästs i Drive. Det sammansatta manuset och cue-manuset innehåller fyra delar, utan Hrämndeologi. Detta belägger en fyrdelad manusversion, inte exakt vad som faktiskt framfördes vid samtliga föreställningar. De privata manusfulltexterna återpubliceras inte automatiskt här.
+Fem individuella textversioner och scenmanus har lästs i Drive. Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter. Exakt framförd version av de övriga deltexterna har inte oberoende verifierats. De privata manusfulltexterna återpubliceras inte automatiskt här.

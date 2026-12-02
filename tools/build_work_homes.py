@@ -159,7 +159,7 @@ def page(h,coverage):
     result+=["","## Källor och versionsrelationer",""]
     if public:
         for event_page in public["event_pages"]:
-            result.append("- Publik produktion: "+link(event_page,Path(event_page).stem.replace("Publikt-",""))+".")
+            result.append(("- Produktionsanknytning (ej framförd): " if public.get("performance_status")=="not_performed" else "- Publik produktion: ")+link(event_page,Path(event_page).stem.replace("Publikt-",""))+".")
         if public.get("parent"):result.append("- Del av: "+link(public["parent_page"],public["parent"])+".")
         if public.get("children"):
             for title,p in zip(public["children"],public["child_pages"]):result.append("- Delverk: "+link(p,title)+".")
@@ -233,7 +233,8 @@ def main():
                      "segment_source":h["section"]["source"] if h["section"] else None,
                      "public_event":h.get("public_work",{}).get("event_page"),
                      "public_events":h.get("public_work",{}).get("event_pages",[]),
-                     "public_exposure":h.get("public_work",{}).get("public_exposure")})
+                     "public_exposure":h.get("public_work",{}).get("public_exposure"),
+                     **({"performance_status":h["public_work"]["performance_status"]} if h.get("public_work",{}).get("performance_status") else {})})
     counts=Counter(x["status"] for x in rows)
     screenshot_rows=[]
     for item in shots["entries"]:

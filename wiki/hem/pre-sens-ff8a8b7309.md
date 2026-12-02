@@ -21,7 +21,7 @@ _Sammanhållet verk i fem delar; deltexterna har egna verkshem._
 | Källbärare | Författarens konceptdokument |
 | Källtitel | 0. Övergripande Koncept - Linus fem texter till Bläck |
 | Källstatus | Författarens källa genomgången 2026-12-02 |
-| Scenbelägg | Kompositionens koppling till BLÄCK är belagd i författarens manus; offentlig arkivpost verifierar medverkan, inte titel eller framförd text. |
+| Scenbelägg | Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter. |
 | Källbärare | ChatGPT — författarskriven chatttext är primärkälla |
 | Register | Tidigare dokumenterad titel i chattverkregistret |
 

@@ -65,4 +65,4 @@ Håll följande separata i UI och API:
 
 ## Drive: BLÄCK 2024 (2026-12-02)
 
-Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egna verkshem med extern källstatus. Det sammansatta verket samt den offentligt verifierade medverkan dokumenteras separat i [Publika verk och medverkanden](../wiki/Publika-verk.md). Ingen privat manusfulltext har återpublicerats eller räknats som importerad korpus. Fyra deltexter ingår i fyrdelat cue-manus, den femte (Hrämndeologi) ingår i konceptet men saknas där.
+Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egna verkshem med extern källstatus. Det sammansatta verket samt den offentligt verifierade medverkan dokumenteras separat i [Publika verk och medverkanden](../wiki/Publika-verk.md). Ingen privat manusfulltext har återpublicerats eller räknats som importerad korpus. Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter.

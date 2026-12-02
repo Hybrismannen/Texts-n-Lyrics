@@ -25,7 +25,7 @@
         "konstnärlig ledare"
       ],
       "work": "[Pre-Sens]",
-      "evidence_note": "Institutionens arkiv anger inte titlarna. Författarens koncept beskriver fem delar; cue-manus och sammansatt manus anger fyra. Exakt framförd text och eventuell variation mellan föreställningarna är inte verifierad."
+      "evidence_note": "Institutionens arkiv anger inte deltexternas titlar. Författarens koncept beskriver fem delar och cue-manuset fyra. Författaren bekräftar 2026-12-02 att Hrämndeologi aldrig framfördes vid BLÄCK 2024, efter ett dramaturgiskt beslut av regissören och den konstnärliga ledaren. Exakt framförd version av övriga texter har inte oberoende verifierats."
     }
   ],
   "works": [
@@ -35,7 +35,7 @@
       "source_title": "0. Övergripande Koncept - Linus fem texter till Bläck",
       "source_form": "Författarens konceptdokument",
       "about": "Författarens beteckning för ett polymorfiskt verk i fem delar med avsikten att skriva fram frihet för den svarta mannen.",
-      "performance_evidence": "Kompositionens koppling till BLÄCK är belagd i författarens manus; offentlig arkivpost verifierar medverkan, inte titel eller framförd text.",
+      "performance_evidence": "Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter.",
       "public_exposure": "potentially_public",
       "children": [
         "Drift",
@@ -88,12 +88,23 @@
       "about": "Emotionell metabolism och omvandling av motstånd till medgång.",
       "position": 3,
       "parent": "[Pre-Sens]",
-      "performance_evidence": "Ingår i femdelat koncept och separat manus; saknas i fyrdelat cue-manus. Offentligt framförande ej fastställt.",
+      "performance_evidence": "Ingår i den ursprungliga femdelade kompositionen och har separat manus, men framfördes aldrig inom BLÄCK 2024. Texten utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren (författarens egen uppgift 2026-12-02).",
       "public_exposure": "unknown",
       "fulltext_read": true,
       "version_note": "Även den separata textversionen innehåller scenanvisningar och versmått; inget har redigerats.",
       "event_ids": [
         "PUB-2024-12-BLACK-KHST-12320"
+      ],
+      "performance_status": "not_performed",
+      "performance_status_source": {
+        "type": "author_statement",
+        "date": "2026-12-02",
+        "scope": "BLÄCK 2024"
+      },
+      "exclusion_reason": "dramaturgiska skäl",
+      "exclusion_decision_by": [
+        "regissören",
+        "den konstnärliga ledaren"
       ]
     },
     {

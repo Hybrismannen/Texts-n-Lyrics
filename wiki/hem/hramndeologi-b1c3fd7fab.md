@@ -21,7 +21,7 @@ _Separat författartext har lästs i Google Drive men återpubliceras inte autom
 | Källbärare | Google Drive: BLÄCK 2024 – Texterna utan - manus text |
 | Källtitel | 3. Hrämndeologi |
 | Källstatus | Författarens källa genomgången 2026-12-02 |
-| Scenbelägg | Ingår i femdelat koncept och separat manus; saknas i fyrdelat cue-manus. Offentligt framförande ej fastställt. |
+| Scenbelägg | Ingår i den ursprungliga femdelade kompositionen och har separat manus, men framfördes aldrig inom BLÄCK 2024. Texten utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren (författarens egen uppgift 2026-12-02). |
 | Version | Även den separata textversionen innehåller scenanvisningar och versmått; inget har redigerats. |
 
 
@@ -41,7 +41,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Publik produktion: [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
+- Produktionsanknytning (ej framförd): [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
 - Del av: [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
