@@ -1,6 +1,6 @@
 # Texts-n-Lyrics – webbdashboard
 
-`docs/index.html` är startsidan. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
+`docs/index.html` är startsidan. Hela registret med 199 verkshem och källstatus finns i `homes.html`. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
 
 **Verkshem:** [199 katalogposter inklusive titlar utan originalfulltext](../wiki/Verkshem.md). Varje hem visar textstatus, metadata, Om verket, analys och taggar. Verkshem är inte verifierat antal unika litterära verk.
 
@@ -9,3 +9,5 @@ Sidorna läser källbundna data från `docs/data/atlas.json` och delar källregi
 GitHub visar endast HTML som källkod på blob-sidor. För en publik dashboardsajt måste GitHub Pages vara påslaget för repo och dess deploy-flöde vara godkänt. Källfilerna finns oberoende av Pages.
 
 **Kontrollregler:** 117 kanoniska källtexter; delverk och registerreferenser räknas inte en andra gång. Artistprofiler använder bara källa/titel/rubrik som kreditering, medan osäkra omnämnanden redovisas separat. Kvalitetsregistret finns i [wiki/Quality-Overview.md](../wiki/Quality-Overview.md).
+
+**Drift och publicering:** [REPO_OPERATIONS.md](../REPO_OPERATIONS.md) ger verifierat basläge, CI-ordning, krav för att aktivera GitHub Pages och inbyggd GitHub Wiki samt kvarstående importluckor.
