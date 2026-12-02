@@ -27,5 +27,24 @@
     "manifest": "harp/AUTHOR-LOCK-MANIFEST.json",
     "enforcement": "repository_controls_configured_native_branch_protection_unverified",
     "status": "HOLD_native_activation"
+  },
+  "author_lock_v2": {
+    "status": "PROPOSED_HOLD",
+    "protected_inventory": "harp/AUTHOR-LOCK-PROTECTED.json",
+    "protected_files": 749,
+    "source_files": 236,
+    "owner_github_id": 127762861,
+    "authority": "Linus Fast only; personal approval, not AI",
+    "required_review_format": "AUTHOR-APPROVE <head SHA> BASE <base SHA>",
+    "separate_proposer_required": true,
+    "trusted_status": "author-lock/trusted-review-v2",
+    "native_ruleset_id": 28596888,
+    "activation_pending": [
+      "distinct proposer identity",
+      "personal approval of bootstrap PR",
+      "trusted workflow positive/negative runtime",
+      "required status activation",
+      "wiki access control"
+    ]
   }
 }

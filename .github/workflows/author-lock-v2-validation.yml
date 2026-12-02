@@ -1,0 +1,17 @@
+name: Author Lock V2 validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  integrity:
+    name: Author Lock V2 integrity tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/test_author_lock_v2.py
+      - run: python3 tools/author_lock_v2.py
