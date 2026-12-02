@@ -1,0 +1,329 @@
+{
+  "version": "1.0",
+  "notes": "Source-checked AI editorial judgement; not human approved. Does not create new canonical texts.",
+  "reviews": {
+    "originals/chat-poetry/Höströst - Höstrusk.txt": {
+      "evidence": [
+        "Plockar folket sin svamp",
+        "Det gula kan förväxlas med brun flugsvamp"
+      ],
+      "interpretation": "Skog och svampplockning får representera utbudet av politiska alternativ och väljarens återkommande besvikelse. En läsning av den allegoriska strukturen, inte bokstavlig svampkunskap.",
+      "themes": [
+        "Politisk allegori",
+        "Satir",
+        "Kollektivt val"
+      ],
+      "focus": "Väljarens relation till politiska alternativ",
+      "figure_or_image": "Skog och svampar som politisk allegori",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf": {
+      "evidence": [
+        "Propagandans föda äts",
+        "Maktens kalla kårar"
+      ],
+      "interpretation": "Vinter och årstider ramar in textens kritik av upprepade mantran och maktspråk. Refrängen knyter systemfel till social förändring.",
+      "themes": [
+        "Makt",
+        "Propaganda",
+        "Politik"
+      ],
+      "focus": "Sociala och strukturella maktfel",
+      "figure_or_image": "Ordspel och vintermetaforer",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Skrattkommitén.rtf": {
+      "evidence": [
+        "lyssna på min skrattkommitté",
+        "smittan sprider sig"
+      ],
+      "interpretation": "Skrattet får ett institutionellt namn och behandlas som smittsamt och kollektivt. Det vardagliga tilltalet samspelar med kommitténs komiska personifikation.",
+      "themes": [
+        "Humor",
+        "Social gemenskap"
+      ],
+      "focus": "Skrattets sociala funktion",
+      "figure_or_image": "Kommittén som personifiering",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/Stock Market.rtf": {
+      "evidence": [
+        "How should we relate to the stock-market",
+        "Should we rely upon the stock-market"
+      ],
+      "interpretation": "Refrängens frågor om aktiemarknaden ställs mot risk, resurser och värdering. Texten formulerar problem snarare än en verifierbar ekonomisk tes.",
+      "themes": [
+        "Ekonomi",
+        "Ojämlikhet",
+        "Kapital"
+      ],
+      "focus": "Vem får nytta av marknadens logik?",
+      "figure_or_image": "Ekonomisystem genom vardagsnära kontraster",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/lyrics/The Hatter.rtf": {
+      "evidence": [
+        "Daddy Ferma a di hatter",
+        "Nationalist pride a we nuh deal wid"
+      ],
+      "interpretation": "Artistjaget knyts till hatten och modet, samtidigt som texten explicit avvisar nationalistisk stolthet. Det är en scenröst, inte direkt självbiografi.",
+      "themes": [
+        "Artistidentitet",
+        "Tillhörighet",
+        "Nationalism"
+      ],
+      "focus": "Stil och motstånd mot snäv identitet",
+      "figure_or_image": "Hatten som identitetsmarkör",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/other/We are the Fungi.txt": {
+      "evidence": [
+        "It’s an internet of funghi",
+        "An ISP for a tree"
+      ],
+      "interpretation": "Svampars underjordiska nätverk liknas vid en internetleverantör för träd. Naturbilden fungerar som en lekfull överföring av kommunikationsbegrepp.",
+      "themes": [
+        "Natur",
+        "Gemenskap",
+        "Ekologi"
+      ],
+      "focus": "Ömsesidigt beroende",
+      "figure_or_image": "Mycel som nätverksbild",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Oral quest.rtf": {
+      "evidence": [
+        "I do ask questions",
+        "The oral ricochet does paint my map"
+      ],
+      "interpretation": "Återkommande påståenden om att ställa frågor organiserar en text om berättelser, förståelse och utforskning. Den upprepade frågegesten är strukturell.",
+      "themes": [
+        "Kunskap",
+        "Frågor",
+        "Existens"
+      ],
+      "focus": "Frågandet som livshållning",
+      "figure_or_image": "Repetition av en frågande röst",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Pikant är livet.rtf": {
+      "evidence": [
+        "Pikant är livet.",
+        "att jag har vunnit priset"
+      ],
+      "interpretation": "En kärleksrelaterad lyrisk text använder vinsten, tiden och omkastade vardagsbilder. Absurda sammanställningar stör en förutsägbar romantisk registerton.",
+      "themes": [
+        "Kärlek",
+        "Existens",
+        "Absurdism"
+      ],
+      "focus": "Kärlek i en absurd värld",
+      "figure_or_image": "Kontrast mellan högtid och vardag",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/The Hy The Man the story.rtf": {
+      "evidence": [
+        "I once outpaced a Pegasus",
+        "The Hy The Man"
+      ],
+      "interpretation": "En kapplöpning med Pegasus fungerar som ursprungsmyt för berättarens namn. Den storslagna mytgestalten balanseras mot lekfull själviscensättning.",
+      "themes": [
+        "Myter",
+        "Identitet",
+        "Tävling"
+      ],
+      "focus": "Kampen om ett artistnamn",
+      "figure_or_image": "Pegasus och självmytologisering",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - More than ever.rtf": {
+      "evidence": [
+        "Dem bad mind pon women",
+        "Climate change change di climate"
+      ],
+      "interpretation": "Scenrösten argumenterar mot fientlighet mot kvinnor och människor utifrån och kallar till kollektivt motstånd. Texten innehåller också klimat- och samhällsmotiv.",
+      "themes": [
+        "Rasism",
+        "Solidaritet",
+        "Jämlikhet"
+      ],
+      "focus": "Antirasistisk kollektiv mobilisering",
+      "figure_or_image": "Direkt moraliskt och politiskt tilltal",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/songs/Daddy Ferma - Social Gravitation.rtf": {
+      "evidence": [
+        "The social gravi-tation",
+        "This force is barrier free"
+      ],
+      "interpretation": "Social gravitation ges förmågan att förena människor över nationsgränser. Texten ställer detta mot exkludering och stängda gränser.",
+      "themes": [
+        "Migration",
+        "Gemenskap",
+        "Gränser"
+      ],
+      "focus": "Social sammanhållning och exkludering",
+      "figure_or_image": "Gravitation som social metafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/songs/Daddy Ferma - To narrow.rtf": {
+      "evidence": [
+        "Now dis one directed to the leaders",
+        "Where we gonna live"
+      ],
+      "interpretation": "Frågor om var människor ska leva och stå riktas till samhällsledare. Refrängen fungerar som ett krav på inkludering och lyssnande.",
+      "themes": [
+        "Unga",
+        "Ojämlikhet",
+        "Delaktighet"
+      ],
+      "focus": "Livsvillkor och politisk inkludering",
+      "figure_or_image": "Frågan som refräng",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    }
+  },
+  "segment_rules": {
+    "originals/lyrics/Lyrical Bonde Rhymes.doc": {
+      "description": "Sex källavgränsade rubrikblock; den första titeln är redaktionell.",
+      "markers": [
+        {
+          "title": "Dosh (tidigt utkast)",
+          "start_regex": "(?m)^intro\\s*$",
+          "boundary": "working_title_from_content",
+          "confidence": "medium",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        },
+        {
+          "title": "Lyrical Bonde – Killa",
+          "start_regex": "(?mi)^Lyrical Bonde\\s*-\\s*Killa!!",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        },
+        {
+          "title": "Lyrical Bonde – Ta Ta",
+          "start_regex": "(?mi)^Lyrical Bonde\\s*-\\s*Ta Ta",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        },
+        {
+          "title": "Homo reggae (arbetsrubrik)",
+          "start_regex": "(?mi)^Homo reggae!!!",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        },
+        {
+          "title": "Lyrical Bonde – Första battlen",
+          "start_regex": "(?mi)^Lyrical Bonde\\s*-\\s*första battlen ever",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        },
+        {
+          "title": "Lyrical Bonde – Bubble tribute",
+          "start_regex": "(?mi)^Lyrical Bonde\\s*[–-]\\s*Bubble tribute",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "lyrical-bonde"
+          ]
+        }
+      ]
+    },
+    "originals/lyrics/Ferma DJ - texter.doc": {
+      "description": "Arbetsdokument med en namngiven låt och ett soundclashblock; övriga rubrikfria avsnitt är fortfarande textblock och inte fastställda verk.",
+      "markers": [
+        {
+          "title": "Million Vibes Story (samlingsblock)",
+          "start_regex": "(?mi)^Million Vibes Story\\s*$",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "daddy-ferma"
+          ]
+        },
+        {
+          "title": "Dancehall hart – soundkilla tune (samlingsblock)",
+          "start_regex": "(?mi)^-dancehall hart\\s*[–-]\\s*soundkilla tune-",
+          "boundary": "explicit_heading",
+          "confidence": "high",
+          "performer_ids": [
+            "daddy-ferma"
+          ]
+        },
+        {
+          "title": "Oversize selecta och scenfragment (textblock)",
+          "start_regex": "(?mi)^Oversize oversize oversize selecta",
+          "boundary": "inferred_start_from_lyric",
+          "confidence": "low",
+          "performer_ids": [
+            "daddy-ferma"
+          ]
+        }
+      ],
+      "prelude_note": "En kort inledande vokalfras ligger före den första namngivna rubriken. Den behandlas inte som ett självständigt verk."
+    },
+    "originals/lyrics/Draftlyrics.rtf": {
+      "description": "Tidigt utkast som innehåller en kort fristående inledning och ett parti med textöverlapp mot Handbook for mercy.",
+      "markers": [
+        {
+          "title": "Ward 21 – kort lyrikutkast",
+          "start_regex": "(?mi)^Ward 21 hård mörk dancehall\\s*$",
+          "boundary": "source_working_note",
+          "confidence": "medium",
+          "performer_ids": []
+        },
+        {
+          "title": "Handbook for mercery – utkastvariant",
+          "start_regex": "(?mi)^Kaptenens Old time something riddim-be fixxa en längre",
+          "boundary": "source_working_note",
+          "confidence": "medium",
+          "performer_ids": [],
+          "related_source": "originals/lyrics/Handbook for mercy.rtf",
+          "relationship": "draft_variant_contains_reused_lines"
+        }
+      ]
+    }
+  },
+  "identity_rules": {
+    "author_default": "linus-fast (archive scope, subject to ownership review)",
+    "performer": "strong name-based byline/title only; body mentions separately",
+    "third_party_mentions": "not evidence of authorship"
+  }
+}
