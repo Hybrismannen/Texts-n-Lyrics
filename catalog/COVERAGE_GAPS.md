@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | `originals/` i GitHub | 120 | Fysiska originalfiler och källnära textfiler | 117 efter deduplicering av 3 versioner |
 | `readable/` i GitHub | 116 | Läsbara representationer, ofta av samma källfil | Nej, de räknas inte som nya verk |
-| Apple Anteckningar, sökning `#poesi` | 72 sökträffar | Skärmbild visar 2 ”Bästa sökträffar” och 70 under ”Anteckningar” i iCloud | Inte inventerade mot fulltext |
+| Apple Anteckningar, sökning `#poesi` | 72 sökträffar | Skärmbild visar 2 ”Bästa sökträffar” och 70 under ”Anteckningar” i iCloud | 72 titlar registrerade; fulltext ej inhämtad |
 | Historiskt chattregister | 62 titlar/arbetsrubriker | Bibliografiska referenser, ibland varianter eller fragment | Enbart verifierade importerade original räknas |
 | Identiferade delverk i samlingsfiler | Minst 11 textblock i 3 källfiler vid senaste segmenteringsgenomgång | Delavsnitt, ännu inte samtliga verifierade individuella verk | Ingår redan i respektive källfil |
 
@@ -16,7 +16,7 @@
 
 ## Apple Anteckningar: konkret lucka
 
-En skärmbild från författaren visar sökning på `#poesi` med 72 träffar i iCloud-Anteckningar. Detta belägger en **separat källpopulation som inte har genomgått fullständig import och deduplicering**.
+Tio skärmbilder från författaren dokumenterar sökningen `#poesi` i iCloud-Anteckningar. Alla 72 observerade titlar finns nu i [titelmanifestet](apple_notes_screenshots.json) och har kopplats till individuella [verkshem](../wiki/Verkshem.md). Åtta nya bilder gav 60 nya titelposter, 34 nya verkshem och uppdaterad metadata för 27 befintliga verkshem. Sex titelkopplingar är uttryckligen preliminära. Ingen fulltext har inhämtats genom dessa bilder; sökträffar och verkshem får inte likställas med verifierat unika verk.
 
 Exempel på titlar som syns i skärmbilden:
 
@@ -40,7 +40,7 @@ En filnamnsavstämning mot `originals/` har inte hittat exakta originalfilnamn f
 
 ## Krävd process före ett definitivt verksantal
 
-1. Hämta varje anteckning som källfil (inklusive titel, datum, hela texten, ev. författarens egen `#poesi`-tagg och käll-URI).
+1. Hämta varje antecknings fulltext direkt från källbäraren (inklusive titel, datum, hela texten, ev. författarens egen `#poesi`-tagg och käll-URI).
 2. Inventera samtliga relevanta Drive-mappar med mapplistor och kontrollerbar täckning; inventera även oklassificerade filer.
 3. Bearbeta fullständig chatt-export så att användarens originaltext skiljs från assisterade revisioner och citerade tredjeparter.
 4. Segmentera individuella verk ur samlingsdokument med explicit källposition och revisionsstatus.

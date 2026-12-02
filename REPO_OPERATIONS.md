@@ -13,16 +13,16 @@
 | Segmenterade deltextblock i tre källor | 11 | `docs/data/atlas.json` |
 | AI-källkontrollerade litterära närläsningar | 117 | `analytics/editorial_quality_audit.json` |
 | Mänskligt godkända litterära tolkningar | 0 | `analytics/editorial_quality_audit.json` |
-| Katalogposter med individuella verkshem | 199 | `docs/data/work_homes.json` |
+| Katalogposter med individuella verkshem | 233 | `docs/data/work_homes.json` |
 | Verkshem med original/fulltext | 117 | `docs/data/work_homes.json` |
 | Verkshem med provisoriska deltexter | 11 | `docs/data/work_homes.json` |
 | Verkshem med enbart redaktionell transkription | 2 | `docs/data/work_homes.json` |
-| Verkshem som väntar på inhämtning av fulltext | 69 | `docs/data/work_homes.json` |
+| Verkshem som väntar på inhämtning av fulltext | 103 | `docs/data/work_homes.json` |
 | Historiska chattitlar i register | 62 | `docs/data/atlas.json` |
-| Titelobservationer från Apple Anteckningar | 12 | `catalog/apple_notes_screenshots.json` |
+| Titelobservationer från Apple Anteckningar | 72 | `catalog/apple_notes_screenshots.json` |
 | Observerade träffar i appens sökning #poesi | 72 | Skärmbildsmetadata; EJ antal unika verk |
 
-**OBS:** 117, 199, 72 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
+**OBS:** 117, 233, 72 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
 
 ## Kanonisk arkitektur
 
@@ -30,7 +30,7 @@
 2. `readable/` – extraktioner för läsning och mätning; inte nya källor.
 3. `catalog/` – bibliografiska belägg, granskningsankare, skärmbildsobservationer och olösta luckor.
 4. `analytics/` – primärstatistik och kontrollrapporter, baserade på en unik källa per text.
-5. `docs/data/` – data till webbdashboarden, inklusive 199 verkshem.
+5. `docs/data/` – data till webbdashboarden, inklusive 233 verkshem.
 6. `wiki/verk/` – källbaserad textanalys per kanonisk källa.
 7. `wiki/delverk/` – preliminära segment ur samlingsdokument; aldrig dubbelräknade.
 8. `wiki/referenser/`, `wiki/redaktionella/` – källkontroll för osäkrade original.
@@ -72,7 +72,7 @@ GitHub Actions `corpus-statistics.yml` kör om motsvarande pipeline och skriver 
 
 ## Inhämtning som ännu återstår
 
-- Apple Anteckningar: 72 observerade `#poesi`-träffar har inte exporterats till källfiler. Tolv titlar finns dokumenterade från två skärmbilder i katalogen, inte 72 hela texter.
+- Apple Anteckningar: 72 observerade `#poesi`-träffar har inte exporterats till källfiler. Samtliga 72 observerade titlar finns dokumenterade från tio skärmbilder i katalogen och har individuella verkshem. Fulltext är ännu inte inhämtad från Anteckningar.
 - Tidigare ChatGPT-chattar: 62 bibliografiska titlar kräver originaltext och versionskontroll. De ska inte räknas in som 62 nya självständiga verk.
 - Ytterligare Drive-källor: ingen fullständig traversering verifierad.
 - Samlingsdokument: elva preliminära textblock har avgränsats; fullständig verifiering av individuella verk saknas.
