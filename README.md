@@ -1,5 +1,9 @@
 # Texts-n-Lyrics · Linus Fast
 
+## Publiceringsbibliotek
+
+[Publication Library – 202 publikationsprofiler och kandidater](publication-library/README.md) · [Sökindex](publication-library/INDEX.md) · [Matchmaking](publication-library/MATCHMAKING.md). Redaktionell upptäckt och källverifiering inför framtida inskick; inga manus har skickats.
+
 - [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
 
 

@@ -1,0 +1,5721 @@
+{
+  "version": "1.0",
+  "observed_date": "2026-12-02",
+  "counts": {
+    "total": 202,
+    "primary_profile": 41,
+    "discovered": 161
+  },
+  "publications": [
+    {
+      "id": "PUB-haven-speculative",
+      "name": "Haven Speculative",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "speculative_fiction"
+      ],
+      "editorial_focus": "Speculative fiction, poetry; some issues climate focused",
+      "source_ids": [
+        "S01",
+        "P001"
+      ],
+      "guidelines_url": "https://havenspec.com/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": "Human-created work only",
+      "eligibility": null,
+      "limits": null,
+      "window": "Rotating restricted/general/closed months; check current cycle",
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-the-ex-puritan",
+      "name": "The Ex-Puritan",
+      "region": "Canada",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism",
+        "hybrid"
+      ],
+      "editorial_focus": "Literary experimentation and criticism",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-foglifter-journal-press",
+      "name": "Foglifter Journal & Press",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Queer literary expression",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-consequence",
+      "name": "Consequence",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Human impact of geopolitical violence",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-new-england-review",
+      "name": "New England Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "translation"
+      ],
+      "editorial_focus": "Literary writing and criticism",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-okay-donkey",
+      "name": "Okay Donkey",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "flash",
+        "hybrid"
+      ],
+      "editorial_focus": "Absurd, strange and experimental",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-poet-lore",
+      "name": "Poet Lore",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Contemporary poetry",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-terrain-org",
+      "name": "Terrain.org",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Place, environment and ecology",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-mayday",
+      "name": "MAYDAY",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "translation",
+        "criticism"
+      ],
+      "editorial_focus": "Literary and cultural writing",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-guernica",
+      "name": "Guernica",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "journalism",
+        "criticism"
+      ],
+      "editorial_focus": "Art, politics, cultural and social issues",
+      "source_ids": [
+        "S01",
+        "P002"
+      ],
+      "guidelines_url": "https://www.guernicamag.com/about/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "Completed manuscripts via Submittable; no pitches",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-poetry-london",
+      "name": "Poetry London",
+      "region": "UK",
+      "genres": [
+        "poetry",
+        "criticism"
+      ],
+      "editorial_focus": "Contemporary international poetry",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-the-drift",
+      "name": "The Drift",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Original cultural criticism, class-conscious political analysis, short reviews",
+      "source_ids": [
+        "S01",
+        "P003"
+      ],
+      "guidelines_url": "https://www.thedriftmag.com/about/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "Nonfiction pitches rather than drafts; check genre instructions",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-palette-poetry",
+      "name": "Palette Poetry",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Contemporary poetic craft",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-birdy-magazine",
+      "name": "Birdy Magazine",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "satire",
+        "essay"
+      ],
+      "editorial_focus": "Alternative culture, comedy and arts",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-chestnut-review",
+      "name": "Chestnut Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Distinctive literary voices",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-room",
+      "name": "Room",
+      "region": "Canada",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Feminist literary journal; contributor eligibility requires verification",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-trampset",
+      "name": "Trampset",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Short literary forms",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-cleveland-review-of-books",
+      "name": "Cleveland Review of Books",
+      "region": "US",
+      "genres": [
+        "criticism",
+        "essay"
+      ],
+      "editorial_focus": "Literary and cultural criticism",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-paranoid-tree-press",
+      "name": "Paranoid Tree Press",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Literature and art zine",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-josephine-quarterly",
+      "name": "Josephine Quarterly",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Underrepresented poetic voices",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-fantastic-other",
+      "name": "Fantastic Other",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "speculative_fiction"
+      ],
+      "editorial_focus": "Dreams, fantasy and the unusual",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-the-school-magazine",
+      "name": "The School Magazine",
+      "region": "Australia",
+      "genres": [
+        "children",
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "Children's literature",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-west-branch",
+      "name": "West Branch",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "University literary journal",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-southeast-review",
+      "name": "Southeast Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "University literary journal",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-dreams-nightmares",
+      "name": "Dreams & Nightmares",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "speculative_fiction"
+      ],
+      "editorial_focus": "Speculative poetry; current activity not verified",
+      "source_ids": [
+        "S01"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied list; genres and focus provisional. Payment/free submission not confirmed."
+    },
+    {
+      "id": "PUB-one-story",
+      "name": "One Story",
+      "region": "US",
+      "genres": [
+        "fiction"
+      ],
+      "editorial_focus": "Single short story per issue",
+      "source_ids": [
+        "S02",
+        "P004"
+      ],
+      "guidelines_url": "https://one-story.com/write/submit-a-story/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "USD 500 + 25 contributor copies",
+      "rights": "First North American serial rights",
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": "Periodic submission windows",
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-the-deadlands",
+      "name": "The Deadlands",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-the-cincinnati-review",
+      "name": "The Cincinnati Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "drama"
+      ],
+      "editorial_focus": "University literary journal; print and short online forms",
+      "source_ids": [
+        "S02",
+        "P005",
+        "P-CIN-FEE"
+      ],
+      "guidelines_url": "https://www.cincinnatireview.com/submission-guidelines-2021/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "USD 1 per submission per latest announcement; check portal",
+      "payment": null,
+      "rights": "First North American serial and electronic rights; revert on publication",
+      "prior_publication": "Previously published work including online posts not accepted",
+      "ai_policy": "AI submissions prohibited; read complete policy",
+      "eligibility": null,
+      "limits": null,
+      "window": "Periodic; check live portal",
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-flash-fiction-online",
+      "name": "Flash Fiction Online",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-weird-lit-magazine",
+      "name": "Weird Lit Magazine",
+      "region": "unknown",
+      "genres": [
+        "fiction",
+        "flash"
+      ],
+      "editorial_focus": "Weird short fiction; check other media separately",
+      "source_ids": [
+        "S02",
+        "P007"
+      ],
+      "guidelines_url": "https://www.weirdlitmag.com/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "One story under 3000 words or up to three flash pieces under 1000 words each",
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-sonder-magazine",
+      "name": "Sonder Magazine",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-strix",
+      "name": "Strix",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-verandah",
+      "name": "Verandah",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-going-down-swinging",
+      "name": "Going Down Swinging",
+      "region": "Australia",
+      "genres": [
+        ""
+      ],
+      "editorial_focus": "Literary publication; genre-specific guidelines require further inspection",
+      "source_ids": [
+        "S02",
+        "P008"
+      ],
+      "guidelines_url": "https://goingdownswinging.submittable.com/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-fish-barrel-review",
+      "name": "Fish Barrel Review",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-a-velvet-giant",
+      "name": "A Velvet Giant",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-the-pinch",
+      "name": "The Pinch",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-wild-greens-magazine",
+      "name": "Wild Greens Magazine",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Theme-based writing and lively first-person essays",
+      "source_ids": [
+        "S02",
+        "P009"
+      ],
+      "guidelines_url": "https://www.wildgreensmagazine.com/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "Small contributor tip from donation pool",
+      "rights": "Author retains copyright; journal requests permission before republication",
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "One piece per month; see exceptions",
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-the-bezine",
+      "name": "The BeZine",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-nine-muses-review",
+      "name": "Nine Muses Review",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-discretionary-love",
+      "name": "Discretionary Love",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-zero-readers",
+      "name": "Zero Readers",
+      "region": "unknown",
+      "genres": [],
+      "editorial_focus": "",
+      "source_ids": [
+        "S02"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "User-supplied call screenshot; identity and current rules need checking; no current deadline inferred."
+    },
+    {
+      "id": "PUB-lyrikvannen",
+      "name": "Lyrikvännen",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "essay",
+        "translation"
+      ],
+      "editorial_focus": "Swedish poetry and literary texts",
+      "source_ids": [
+        "P010"
+      ],
+      "guidelines_url": "https://www.lyrikvannen.se/medverka",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": "Previously unpublished",
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "Selected texts, not full book manuscripts",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-provins",
+      "name": "Provins",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Northern region, periphery and cultural discourse",
+      "source_ids": [
+        "P011"
+      ],
+      "guidelines_url": "https://www.tidskriftenprovins.se/om-provins/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "PDF to manus@tidskriftenprovins.se",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-ponton",
+      "name": "Ponton",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Young creative writers",
+      "source_ids": [
+        "P012"
+      ],
+      "guidelines_url": "https://ponton.nu/skicka-in/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "sv"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Age 14–21",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-textur",
+      "name": "Textur",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid",
+        "criticism",
+        "journalism"
+      ],
+      "editorial_focus": "Literary forms, criticism and reportage",
+      "source_ids": [
+        "P013"
+      ],
+      "guidelines_url": "https://jonkopingslitteraturhus.se/textur/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-libertas",
+      "name": "Libertas",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "opinion"
+      ],
+      "editorial_focus": "Political and cultural writing",
+      "source_ids": [
+        "P014"
+      ],
+      "guidelines_url": "https://www.tidskriftenlibertas.se/skriv-in-till-libertas/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "Short texts 2500–4500 characters including spaces; other formats vary",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-scandinavian-quarterly",
+      "name": "The Scandinavian Quarterly",
+      "region": "Nordic",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "translation"
+      ],
+      "editorial_focus": "Nordic literary culture and cross-language exchange",
+      "source_ids": [
+        "P015"
+      ],
+      "guidelines_url": "https://www.thescandinavianquarterly.com/submission-guidelines/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "sv",
+        "da",
+        "no",
+        "fi",
+        "is",
+        "fo",
+        "se",
+        "kl",
+        "en"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Nordic-language work and/or substantive Nordic connection; verify genre-specific criteria",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-polarlit",
+      "name": "Polarlit",
+      "region": "Svalbard",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Polar regions, local creative community",
+      "source_ids": [
+        "P016"
+      ],
+      "guidelines_url": "https://www.polarlit.com/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "any"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Connection to polar regions; local community focus",
+      "limits": "1800 word limit; check genre",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-boston-review",
+      "name": "Boston Review",
+      "region": "US",
+      "genres": [
+        "essay",
+        "criticism",
+        "journalism"
+      ],
+      "editorial_focus": "Democracy, inequality, politics and ideas",
+      "source_ids": [
+        "P017"
+      ],
+      "guidelines_url": "https://www.bostonreview.net/about/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "Essays and book-review pitches or drafts via Submittable",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-aeon",
+      "name": "Aeon",
+      "region": "international",
+      "genres": [
+        "essay"
+      ],
+      "editorial_focus": "Long-form philosophy, science and human experience; enduring questions",
+      "source_ids": [
+        "P018"
+      ],
+      "guidelines_url": "https://aeon.co/pitch",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "Essay pitch",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "Not news commentary, rebuttals or book reviews"
+    },
+    {
+      "id": "PUB-the-yale-review",
+      "name": "The Yale Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Literature, ideas, politics and culture",
+      "source_ids": [
+        "P019"
+      ],
+      "guidelines_url": "https://yalereview.org/about/submissions",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "en"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "USD 150 poetry; USD 250–1000 prose depending on length",
+      "rights": null,
+      "prior_publication": "Previously unpublished including personal sites and newsletters",
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-los-angeles-review",
+      "name": "The Los Angeles Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "criticism"
+      ],
+      "editorial_focus": "Literary narrative and distinctive voices",
+      "source_ids": [
+        "P020"
+      ],
+      "guidelines_url": "https://losangelesreview.org/submission/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-sun",
+      "name": "The Sun",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Human experiences, personal narratives and intimate reflection",
+      "source_ids": [
+        "P021"
+      ],
+      "guidelines_url": "https://www.thesunmagazine.org/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-agni",
+      "name": "AGNI",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "hybrid",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary craft, personal essays and experimental forms",
+      "source_ids": [
+        "P022"
+      ],
+      "guidelines_url": "https://agnionline.bu.edu/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "USD 3 online for main genres; postal alternative",
+      "payment": null,
+      "rights": null,
+      "prior_publication": "No prior English publication including public web/social",
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "One story/essay or up to five poems",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-kenyon-review",
+      "name": "Kenyon Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "drama"
+      ],
+      "editorial_focus": "Literary forms and themed folios",
+      "source_ids": [
+        "P023"
+      ],
+      "guidelines_url": "https://thekenyonreview.submittable.com/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-rattle",
+      "name": "Rattle",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "translation"
+      ],
+      "editorial_focus": "Wide aesthetic range; topical poetry also has separate route",
+      "source_ids": [
+        "P024"
+      ],
+      "guidelines_url": "https://rattle.submittable.com/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "General and themed poetry free; contests separate fees",
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "Up to four poems for general submissions",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-poetry-ireland-review",
+      "name": "Poetry Ireland Review",
+      "region": "Ireland",
+      "genres": [
+        "poetry",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Irish and international poetry; critical proposals",
+      "source_ids": [
+        "P025"
+      ],
+      "guidelines_url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "en",
+        "ga"
+      ],
+      "submission_route": "Unsolicited poems; proposals for articles/interviews",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-stinging-fly",
+      "name": "The Stinging Fly",
+      "region": "Ireland",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "New Irish and international literary writing",
+      "source_ids": [
+        "P026"
+      ],
+      "guidelines_url": "https://stingingfly.org/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-london-magazine",
+      "name": "The London Magazine",
+      "region": "UK",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Literature, arts and cultural essays",
+      "source_ids": [
+        "P027"
+      ],
+      "guidelines_url": "https://thelondonmagazine.org/submission-guidelines/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": "Fiction up to 4000 words; other categories differ",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-granta",
+      "name": "Granta",
+      "region": "UK",
+      "genres": [],
+      "editorial_focus": "Literary magazine; verify category windows and fees",
+      "source_ids": [
+        "P028"
+      ],
+      "guidelines_url": "https://granta.com/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "Fees/low-income exemptions vary; check call",
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-wasafiri",
+      "name": "Wasafiri",
+      "region": "UK",
+      "genres": [
+        "fiction",
+        "creative_nonfiction",
+        "poetry",
+        "criticism"
+      ],
+      "editorial_focus": "International writing and critical perspectives",
+      "source_ids": [
+        "P029"
+      ],
+      "guidelines_url": "https://wasafiri.org/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "Pays for creative submissions and reviews",
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-frontier-poetry",
+      "name": "Frontier Poetry",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "New and emerging poetry voices",
+      "source_ids": [
+        "P030"
+      ],
+      "guidelines_url": "https://www.frontierpoetry.com/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "en"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Some calls limited to emerging poets; check category",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-poetry-magazine",
+      "name": "Poetry Magazine",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetic craft across forms",
+      "source_ids": [
+        "P031"
+      ],
+      "guidelines_url": "https://www.poetryfoundation.org/poetrymagazine/submit",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "USD 500 per text poem",
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": "Regular submissions Sep 15–Jun 15 per editorial policy",
+      "notes": null
+    },
+    {
+      "id": "PUB-asymptote",
+      "name": "Asymptote",
+      "region": "international",
+      "genres": [
+        "translation",
+        "poetry",
+        "fiction",
+        "essay",
+        "drama",
+        "criticism"
+      ],
+      "editorial_focus": "World literature, translation and cross-language criticism",
+      "source_ids": [
+        "P032"
+      ],
+      "guidelines_url": "https://www.asymptotejournal.com/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "Fees and regional exemptions vary",
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Most literary genres must be translations into English; selected original English criticism/nonfiction allowed",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-moko",
+      "name": "Moko",
+      "region": "Caribbean",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Caribbean heritage, experience and diaspora",
+      "source_ids": [
+        "P033"
+      ],
+      "guidelines_url": "https://mokomagazine.org/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": "No payment stated by editors",
+      "rights": null,
+      "prior_publication": "Generally unpublished including online",
+      "ai_policy": null,
+      "eligibility": "Work must engage Caribbean/diaspora",
+      "limits": "Up to six poems; prose up to 5000 words; category-specific rules",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-sx-salon",
+      "name": "sx salon",
+      "region": "Caribbean",
+      "genres": [
+        "poetry",
+        "fiction",
+        "criticism",
+        "essay"
+      ],
+      "editorial_focus": "Caribbean literature, interviews and reviews",
+      "source_ids": [
+        "P034"
+      ],
+      "guidelines_url": "https://smallaxe.net/index.php/sxsalon/submissions",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Creative writing by Caribbean writers; verify other categories",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-caribbean-writer",
+      "name": "The Caribbean Writer",
+      "region": "Caribbean",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Caribbean literary writing; confirm category and theme",
+      "source_ids": [
+        "P035"
+      ],
+      "guidelines_url": "https://www.thecaribbeanwriter.org/online-submission/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": "AI generation, translation or substantial revision requires express disclosure before publication; check full certification",
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-mekong-review",
+      "name": "Mekong Review",
+      "region": "Asia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Asian literature and diaspora",
+      "source_ids": [
+        "P036"
+      ],
+      "guidelines_url": "https://mekongreview.com/mekong-review-pitch-guide/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": "Poetry/fiction submissions; nonfiction pitch guide",
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-itanile",
+      "name": "Itanile",
+      "region": "Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "African and diasporic writers",
+      "source_ids": [
+        "P037"
+      ],
+      "guidelines_url": "https://itanile.org/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "African writers and diaspora; check call",
+      "limits": "One unpublished poem or up to 3000 words prose",
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-lolwe",
+      "name": "Lolwe",
+      "region": "Africa",
+      "genres": [
+        "fiction",
+        "poetry",
+        "creative_nonfiction",
+        "translation"
+      ],
+      "editorial_focus": "Experimental writing, Africa and Caribbean language translation",
+      "source_ids": [
+        "P038"
+      ],
+      "guidelines_url": "https://lolwe.org/submit/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-african-writer-magazine",
+      "name": "African Writer Magazine",
+      "region": "Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "African people, places, ideas and experiences",
+      "source_ids": [
+        "P039"
+      ],
+      "guidelines_url": "https://www.africanwriter.com/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Any writer; African focus",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-iroko-circle",
+      "name": "The Iroko Circle",
+      "region": "Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "criticism"
+      ],
+      "editorial_focus": "African literary writing and criticism",
+      "source_ids": [
+        "P040"
+      ],
+      "guidelines_url": "https://theirokocircle.org/submissions/",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": "No fee",
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Writers across Africa and diaspora",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-literesque",
+      "name": "Literesque",
+      "region": "Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "flash",
+        "essay"
+      ],
+      "editorial_focus": "African voices and themes",
+      "source_ids": [
+        "P041"
+      ],
+      "guidelines_url": "https://thepennacle.com/programs/literesque",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": "Writers across Africa; Africa-related subject",
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-caribbean-poetry-magazine",
+      "name": "Caribbean Poetry Magazine",
+      "region": "Caribbean",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Regional poetry and spoken-word-adjacent publishing",
+      "source_ids": [
+        "P042"
+      ],
+      "guidelines_url": "https://waxpoetryart.com/caribbean/submissions.html",
+      "evidence_level": "primary_profile",
+      "evidence_date": "2026-12-02",
+      "language": [
+        "en"
+      ],
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": "Check geographic eligibility; do not infer acceptance of song lyrics"
+    },
+    {
+      "id": "PUB-ploughshares",
+      "name": "Ploughshares",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-missouri-review",
+      "name": "The Missouri Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-pleiades",
+      "name": "Pleiades",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-baltimore-review",
+      "name": "Baltimore Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-colorado-review",
+      "name": "Colorado Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-split-lip-magazine",
+      "name": "Split Lip Magazine",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-copper-nickel",
+      "name": "Copper Nickel",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-orion-s-belt",
+      "name": "Orion's Belt",
+      "region": "US",
+      "genres": [
+        "speculative_fiction",
+        "poetry"
+      ],
+      "editorial_focus": "Speculative writing",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-broad-ripple-review",
+      "name": "Broad Ripple Review",
+      "region": "US",
+      "genres": [],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-adroit-journal",
+      "name": "The Adroit Journal",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-swamp-pink",
+      "name": "swamp pink",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-georgia-review",
+      "name": "The Georgia Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-ninth-letter",
+      "name": "Ninth Letter",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "hybrid"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-smokelong-quarterly",
+      "name": "SmokeLong Quarterly",
+      "region": "US",
+      "genres": [
+        "flash"
+      ],
+      "editorial_focus": "Very short prose",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-sixth-finch",
+      "name": "Sixth Finch",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetry",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-iowa-review",
+      "name": "The Iowa Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-conjunctions",
+      "name": "Conjunctions",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Experimental literature",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-salt-hill-journal",
+      "name": "Salt Hill Journal",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S05"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-arc-poetry-magazine",
+      "name": "Arc Poetry Magazine",
+      "region": "Canada",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetry",
+      "source_ids": [
+        "S06"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-calyx",
+      "name": "Calyx",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Women's literary voices; check eligibility",
+      "source_ids": [
+        "S06"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-carolina-muse-literary-arts-magazine",
+      "name": "Carolina Muse Literary & Arts Magazine",
+      "region": "US",
+      "genres": [],
+      "editorial_focus": "Literary and visual arts",
+      "source_ids": [
+        "S06"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-cholla-needles",
+      "name": "Cholla Needles",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Literary arts",
+      "source_ids": [
+        "S06"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-2river-view",
+      "name": "2River View",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetry and art",
+      "source_ids": [
+        "S07"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-45th-parallel",
+      "name": "45th Parallel",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literature and visual art",
+      "source_ids": [
+        "S07"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-805-lit-art",
+      "name": "805 Lit + Art",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Emerging writers and artists",
+      "source_ids": [
+        "S07"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-53rd-state-press",
+      "name": "53rd State Press",
+      "region": "US",
+      "genres": [
+        "drama",
+        "performance"
+      ],
+      "editorial_focus": "Writing for performance; press rather than journal",
+      "source_ids": [
+        "S07"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-dawntreader",
+      "name": "The Dawntreader",
+      "region": "UK",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Myth, landscape, nature and spirituality",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-dream-catcher",
+      "name": "Dream Catcher",
+      "region": "UK",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Independent literary journal",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-mslexia",
+      "name": "Mslexia",
+      "region": "UK",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Women writers; eligibility to verify",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-pn-review",
+      "name": "PN Review",
+      "region": "UK",
+      "genres": [
+        "poetry",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Poetry, criticism and debate",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-gutter",
+      "name": "Gutter",
+      "region": "Scotland",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Scottish and international writing",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-honest-ulsterman",
+      "name": "The Honest Ulsterman",
+      "region": "Northern Ireland",
+      "genres": [
+        "poetry",
+        "fiction",
+        "criticism"
+      ],
+      "editorial_focus": "Poetry, prose and criticism",
+      "source_ids": [
+        "S10"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-moth",
+      "name": "The Moth",
+      "region": "Ireland",
+      "genres": [
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "Literary writing and art; confirm activity",
+      "source_ids": [
+        "S12"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-irish-pages",
+      "name": "Irish Pages",
+      "region": "Ireland",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "journalism",
+        "translation"
+      ],
+      "editorial_focus": "Literature and intellectually ambitious nonfiction",
+      "source_ids": [
+        "S12"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-channel",
+      "name": "Channel",
+      "region": "Ireland",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Environmental literature",
+      "source_ids": [
+        "S12"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-dublin-review",
+      "name": "The Dublin Review",
+      "region": "Ireland",
+      "genres": [
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary prose",
+      "source_ids": [
+        "S13"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-poetry-review",
+      "name": "The Poetry Review",
+      "region": "UK",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Contemporary poetry",
+      "source_ids": [
+        "S13"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-starved",
+      "name": "Starved",
+      "region": "Ireland",
+      "genres": [],
+      "editorial_focus": "Writing about womanhood",
+      "source_ids": [
+        "S12"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-australian-book-review",
+      "name": "Australian Book Review",
+      "region": "Australia",
+      "genres": [
+        "criticism",
+        "essay",
+        "journalism"
+      ],
+      "editorial_focus": "Cultural and literary criticism",
+      "source_ids": [
+        "S15"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-debris",
+      "name": "Debris",
+      "region": "Australia",
+      "genres": [
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Story-driven literary magazine",
+      "source_ids": [
+        "S15"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-island",
+      "name": "Island",
+      "region": "Australia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Australia/NZ/Pacific focus; eligibility verify",
+      "source_ids": [
+        "S15"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-overland",
+      "name": "Overland",
+      "region": "Australia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Progressive writing and social criticism",
+      "source_ids": [
+        "S15"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-voiceworks",
+      "name": "Voiceworks",
+      "region": "Australia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Young Australian writers; age and residency check",
+      "source_ids": [
+        "S15"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-landfall",
+      "name": "Landfall",
+      "region": "New Zealand",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "New Zealand literary journal",
+      "source_ids": [
+        "S16"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-peril-magazine",
+      "name": "Peril Magazine",
+      "region": "Australia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism",
+        "drama"
+      ],
+      "editorial_focus": "Asian Australian arts and culture",
+      "source_ids": [
+        "S26"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-amaranth",
+      "name": "Amaranth",
+      "region": "India",
+      "genres": [
+        "poetry",
+        "flash",
+        "essay",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Multilingual creative writing",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-amsterdam-quarterly",
+      "name": "Amsterdam Quarterly",
+      "region": "Netherlands",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Themed literature",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-berlin-literary-review",
+      "name": "The Berlin Literary Review",
+      "region": "Germany",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary writing",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-bombay-literary-magazine",
+      "name": "The Bombay Literary Magazine",
+      "region": "India",
+      "genres": [
+        "poetry",
+        "translation",
+        "essay",
+        "hybrid"
+      ],
+      "editorial_focus": "Poetry, essays, translations and visual narrative",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-brittle-paper",
+      "name": "Brittle Paper",
+      "region": "Nigeria",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "African literature",
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-borderless",
+      "name": "Borderless",
+      "region": "Singapore",
+      "genres": [
+        "poetry",
+        "flash",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "International literature",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-cordite-poetry-review",
+      "name": "Cordite Poetry Review",
+      "region": "Australia",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetry; payment eligibility to check",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-egophobia",
+      "name": "EgoPHobia",
+      "region": "Romania",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-eunoia-review",
+      "name": "Eunoia Review",
+      "region": "Singapore",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary writing; historical reprint route to verify",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-kitaab",
+      "name": "Kitaab",
+      "region": "Singapore",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Asian literature and themes",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-kudu",
+      "name": "KUDU",
+      "region": "South Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "South African writers; eligibility to check",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-kyoto-journal",
+      "name": "Kyoto Journal",
+      "region": "Japan",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "journalism",
+        "translation"
+      ],
+      "editorial_focus": "Asian culture and perspectives",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-literary-cocktail-magazine",
+      "name": "Literary Cocktail Magazine",
+      "region": "India",
+      "genres": [
+        "poetry",
+        "flash",
+        "criticism"
+      ],
+      "editorial_focus": "Short literary forms",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-lotus-eater",
+      "name": "Lotus-Eater",
+      "region": "Italy",
+      "genres": [
+        "poetry",
+        "fiction",
+        "criticism"
+      ],
+      "editorial_focus": "Literature and photography",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-mamba",
+      "name": "The Mamba",
+      "region": "Ghana",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "African-themed haiku",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-mediterranean-poetry",
+      "name": "Mediterranean Poetry",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "flash"
+      ],
+      "editorial_focus": "Mediterranean inspiration",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-new-contrast",
+      "name": "New Contrast",
+      "region": "South Africa",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "South African literary writing",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-poetry-salzburg-review",
+      "name": "Poetry Salzburg Review",
+      "region": "Austria",
+      "genres": [
+        "poetry",
+        "translation",
+        "criticism",
+        "essay"
+      ],
+      "editorial_focus": "Poetry and critical writing",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-raising-mothers",
+      "name": "Raising Mothers",
+      "region": "Netherlands",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Parenthood and literary expression; eligibility verify",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-samjoko-magazine",
+      "name": "Samjoko Magazine",
+      "region": "South Korea",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary and visual art",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-sand",
+      "name": "SAND",
+      "region": "Germany",
+      "genres": [
+        "poetry",
+        "fiction",
+        "flash",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "International literary writing",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-shallow-tales-review",
+      "name": "The Shallow Tales Review",
+      "region": "Nigeria",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "criticism",
+        "translation"
+      ],
+      "editorial_focus": "African and Black cultural issues",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-small-world-city",
+      "name": "Small World City",
+      "region": "Bangladesh",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Contributor eligibility restrictions to verify",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-state-of-matter",
+      "name": "State of Matter",
+      "region": "India",
+      "genres": [
+        "poetry",
+        "speculative_fiction",
+        "translation"
+      ],
+      "editorial_focus": "Speculative South Asian experiences",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-suburban-witchcraft",
+      "name": "Suburban Witchcraft",
+      "region": "Serbia",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "hybrid"
+      ],
+      "editorial_focus": "Fantasy and experimental literature",
+      "source_ids": [
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-fresh-words",
+      "name": "Fresh Words",
+      "region": "international",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Contemporary literature",
+      "source_ids": [
+        "S04",
+        "S17"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-jalada-africa",
+      "name": "Jalada Africa",
+      "region": "Africa",
+      "genres": [],
+      "editorial_focus": "African literature",
+      "source_ids": [
+        "S18"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-afreada",
+      "name": "AFREADA",
+      "region": "Africa",
+      "genres": [
+        "fiction"
+      ],
+      "editorial_focus": "African and diasporic short stories",
+      "source_ids": [
+        "S18"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-glanta",
+      "name": "Glänta",
+      "region": "Sweden",
+      "genres": [
+        "essay",
+        "criticism"
+      ],
+      "editorial_focus": "Philosophy, art, politics and science; pitch route unverified",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-ord-bild",
+      "name": "Ord & Bild",
+      "region": "Sweden",
+      "genres": [
+        "poetry",
+        "essay",
+        "fiction",
+        "criticism",
+        "journalism"
+      ],
+      "editorial_focus": "Culture, literature and social debate",
+      "source_ids": [
+        "S20",
+        "S30"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-karavan",
+      "name": "Karavan",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "International literature",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-oei",
+      "name": "OEI",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Experimental literary arts",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-fronesis",
+      "name": "Fronesis",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Social theory and politics",
+      "source_ids": [
+        "S19",
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-med-andra-ord",
+      "name": "Med andra ord",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Translation",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-aiolos",
+      "name": "Aiolos",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Literary and cultural criticism",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-paletten",
+      "name": "Paletten",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Art criticism",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-divan",
+      "name": "Divan",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Psychoanalytic culture",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-arche",
+      "name": "Arche",
+      "region": "Sweden",
+      "genres": [],
+      "editorial_focus": "Culture and ideas",
+      "source_ids": [
+        "S20"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-paris-lit-up",
+      "name": "Paris Lit Up",
+      "region": "France",
+      "genres": [
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "English-language creative writing community",
+      "source_ids": [
+        "S39"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-black-herald",
+      "name": "The Black Herald",
+      "region": "France/UK",
+      "genres": [
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "French and English literary connections",
+      "source_ids": [
+        "S39"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-write-or-die",
+      "name": "Write or Die",
+      "region": "US",
+      "genres": [
+        "essay",
+        "fiction"
+      ],
+      "editorial_focus": "Writing and literary life",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-american-literary-review",
+      "name": "American Literary Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "University literary magazine",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-shore-poetry",
+      "name": "The Shore Poetry",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Daring poetic language",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-diacritics",
+      "name": "diaCRITICS",
+      "region": "US",
+      "genres": [
+        "essay",
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "Vietnamese and Southeast Asian diaspora",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-dodge-magazine",
+      "name": "The Dodge Magazine",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "translation"
+      ],
+      "editorial_focus": "Ecological and animal writing",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-bellingham-review",
+      "name": "Bellingham Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-river-teeth",
+      "name": "River Teeth",
+      "region": "US",
+      "genres": [
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Narrative nonfiction",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-radar-poetry",
+      "name": "Radar Poetry",
+      "region": "US",
+      "genres": [
+        "poetry"
+      ],
+      "editorial_focus": "Poetry and visual art",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-roanoke-review",
+      "name": "Roanoke Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-breakwater-review",
+      "name": "Breakwater Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-turning-leaf-journal",
+      "name": "The Turning Leaf Journal",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "essay"
+      ],
+      "editorial_focus": "Writing about change",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-alocasia",
+      "name": "ALOCASIA",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "fiction"
+      ],
+      "editorial_focus": "Queer plant-related writing",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-blood-tree-literature",
+      "name": "Blood Tree Literature",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "fiction",
+        "hybrid"
+      ],
+      "editorial_focus": "Lyrical linguistic experimentation",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-paper-dragon",
+      "name": "Paper Dragon",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "University literary journal",
+      "source_ids": [
+        "S04"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-la-piccioletta-barca",
+      "name": "La Piccioletta Barca",
+      "region": "international",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "translation"
+      ],
+      "editorial_focus": "Interdisciplinary literature",
+      "source_ids": [
+        "S23"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-lake-effect",
+      "name": "Lake Effect",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "translation"
+      ],
+      "editorial_focus": "Literary writing",
+      "source_ids": [
+        "S23"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-autoethnographer",
+      "name": "The AutoEthnographer",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay",
+        "hybrid",
+        "performance"
+      ],
+      "editorial_focus": "Autoethnographic literary and multimedia art",
+      "source_ids": [
+        "S22"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-azonal",
+      "name": "AzonaL",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "translation"
+      ],
+      "editorial_focus": "Translated poetry",
+      "source_ids": [
+        "S22"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-the-forge-literary-magazine",
+      "name": "The Forge Literary Magazine",
+      "region": "US",
+      "genres": [
+        "fiction",
+        "flash",
+        "creative_nonfiction"
+      ],
+      "editorial_focus": "Short literary prose",
+      "source_ids": [
+        "S31"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-fahmidan-journal",
+      "name": "Fahmidan Journal",
+      "region": "unknown",
+      "genres": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "editorial_focus": "Literary journal",
+      "source_ids": [
+        "S31"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-long-river-review",
+      "name": "Long River Review",
+      "region": "US",
+      "genres": [
+        "poetry",
+        "fiction",
+        "creative_nonfiction",
+        "translation",
+        "hybrid"
+      ],
+      "editorial_focus": "Student-run literary arts journal",
+      "source_ids": [
+        "S31"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-words-without-borders",
+      "name": "Words Without Borders",
+      "region": "US",
+      "genres": [
+        "translation"
+      ],
+      "editorial_focus": "World literature in English translation",
+      "source_ids": [
+        "S35"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-vagant",
+      "name": "Vagant",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-samtiden",
+      "name": "Samtiden",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-ny-tid",
+      "name": "Ny Tid",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-soundings",
+      "name": "Soundings",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-new-humanist",
+      "name": "New Humanist",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-letras-libres",
+      "name": "Letras Libres",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-index-on-censorship",
+      "name": "Index on Censorship",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-krytyka-polityczna",
+      "name": "Krytyka Polityczna",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-esprit",
+      "name": "Esprit",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-merkur",
+      "name": "Merkur",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-mute",
+      "name": "Mute",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-new-eastern-europe",
+      "name": "New Eastern Europe",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-rigas-laiks",
+      "name": "Rigas Laiks",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-vikerkaar",
+      "name": "Vikerkaar",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-wespennest",
+      "name": "Wespennest",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-sodobnost",
+      "name": "Sodobnost",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-kultura-liberalna",
+      "name": "Kultura Liberalna",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-le-monde-diplomatique-oslo",
+      "name": "Le Monde diplomatique Oslo",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-passage",
+      "name": "Passage",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    },
+    {
+      "id": "PUB-il-mulino",
+      "name": "Il Mulino",
+      "region": "Europe",
+      "genres": [],
+      "editorial_focus": "Cultural journal network candidate; submission route not established",
+      "source_ids": [
+        "S19"
+      ],
+      "guidelines_url": null,
+      "evidence_level": "discovered",
+      "evidence_date": "2026-12-02",
+      "language": null,
+      "submission_route": null,
+      "submission_status": "unknown",
+      "fee": null,
+      "payment": null,
+      "rights": null,
+      "prior_publication": null,
+      "ai_policy": null,
+      "eligibility": null,
+      "limits": null,
+      "window": null,
+      "notes": null
+    }
+  ]
+}
