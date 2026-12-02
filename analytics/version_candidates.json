@@ -1,0 +1,99 @@
+{
+  "schema": "1.0",
+  "canonical_sources": 117,
+  "pairs": [
+    {
+      "first": "originals/lyrics/Draftlyrics.rtf",
+      "second": "originals/lyrics/Handbook for mercy.rtf",
+      "title_first": "Draftlyrics",
+      "title_second": "Handbook for mercy",
+      "wiki_first": "wiki/verk/TXT-30afe4fd1d-draftlyrics.md",
+      "wiki_second": "wiki/verk/TXT-9a36ab31b3-handbook-for-mercy.md",
+      "shared_distinct_5grams": 113,
+      "shorter_text_coverage": 0.7584,
+      "jaccard": 0.5113,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/lyrics/Namnlöst.rtf",
+      "second": "originals/lyrics/Stock Market.rtf",
+      "title_first": "Namnlöst",
+      "title_second": "Stock Market",
+      "wiki_first": "wiki/verk/TXT-d6a2d96bc1-namnlost.md",
+      "wiki_second": "wiki/verk/TXT-c72deaa8f5-stock-market.md",
+      "shared_distinct_5grams": 168,
+      "shorter_text_coverage": 0.7467,
+      "jaccard": 0.4253,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "second": "originals/lyrics/Ovasize selecta.doc",
+      "title_first": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
+      "title_second": "Ovasize selecta",
+      "wiki_first": "wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md",
+      "wiki_second": "wiki/verk/TXT-37251a5a89-ovasize-selecta.md",
+      "shared_distinct_5grams": 175,
+      "shorter_text_coverage": 0.5178,
+      "jaccard": 0.3425,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/dubplates/Oversize selecta dubplate cut.doc",
+      "second": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "title_first": "Oversize selecta dubplate cut",
+      "title_second": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
+      "wiki_first": "wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md",
+      "wiki_second": "wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md",
+      "shared_distinct_5grams": 161,
+      "shorter_text_coverage": 0.4721,
+      "jaccard": 0.3049,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/lyrics/Ferma DJ - texter.doc",
+      "second": "originals/lyrics/Mr Dearhunter.rtf",
+      "title_first": "Ferma DJ - texter",
+      "title_second": "Mr Dearhunter",
+      "wiki_first": "wiki/verk/TXT-2e693e0716-ferma-dj-texter.md",
+      "wiki_second": "wiki/verk/TXT-42a169520a-mr-dearhunter.md",
+      "shared_distinct_5grams": 164,
+      "shorter_text_coverage": 0.4282,
+      "jaccard": 0.1186,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/recording/Watering my inner.rtf",
+      "second": "originals/songs/Daddy Ferma - Watering my inner.rtf",
+      "title_first": "Watering my inner",
+      "title_second": "Daddy Ferma - Watering my inner",
+      "wiki_first": "wiki/verk/TXT-a525a69118-watering-my-inner.md",
+      "wiki_second": "wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md",
+      "shared_distinct_5grams": 126,
+      "shorter_text_coverage": 0.3424,
+      "jaccard": 0.1957,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    },
+    {
+      "first": "originals/dubplates/Oversize selecta dubplate cut.doc",
+      "second": "originals/lyrics/Ovasize selecta.doc",
+      "title_first": "Oversize selecta dubplate cut",
+      "title_second": "Ovasize selecta",
+      "wiki_first": "wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md",
+      "wiki_second": "wiki/verk/TXT-37251a5a89-ovasize-selecta.md",
+      "shared_distinct_5grams": 99,
+      "shorter_text_coverage": 0.2929,
+      "jaccard": 0.1707,
+      "interpretation": "candidate_for_editorial_version_or_reuse_review",
+      "canonical_count_changed": false
+    }
+  ],
+  "method": "five-token shingle intersection, min 20 shared, min 22% coverage of shorter source, exact repeated lines counted once",
+  "warning": "Text overlap does not establish one unique literary composition; no original is removed or double-counted."
+}

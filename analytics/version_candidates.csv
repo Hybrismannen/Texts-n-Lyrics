@@ -1,0 +1,8 @@
+source_a,source_b,5grams_common,shorter_source_coverage,jaccard,status
+originals/lyrics/Draftlyrics.rtf,originals/lyrics/Handbook for mercy.rtf,113,0.7584,0.5113,candidate_for_editorial_version_or_reuse_review
+originals/lyrics/Namnlöst.rtf,originals/lyrics/Stock Market.rtf,168,0.7467,0.4253,candidate_for_editorial_version_or_reuse_review
+originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf,originals/lyrics/Ovasize selecta.doc,175,0.5178,0.3425,candidate_for_editorial_version_or_reuse_review
+originals/dubplates/Oversize selecta dubplate cut.doc,originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf,161,0.4721,0.3049,candidate_for_editorial_version_or_reuse_review
+originals/lyrics/Ferma DJ - texter.doc,originals/lyrics/Mr Dearhunter.rtf,164,0.4282,0.1186,candidate_for_editorial_version_or_reuse_review
+originals/recording/Watering my inner.rtf,originals/songs/Daddy Ferma - Watering my inner.rtf,126,0.3424,0.1957,candidate_for_editorial_version_or_reuse_review
+originals/dubplates/Oversize selecta dubplate cut.doc,originals/lyrics/Ovasize selecta.doc,99,0.2929,0.1707,candidate_for_editorial_version_or_reuse_review
