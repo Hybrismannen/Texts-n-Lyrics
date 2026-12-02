@@ -1,0 +1,180 @@
+/* Texts-n-Lyrics: source-linked, interactive literary atlas. No third-party JS. */
+(function(){
+"use strict";
+var ROOT=document.body.dataset.root||"";
+var PAGE=document.body.dataset.page||"home";
+var ARTIST=document.body.dataset.artist||"";
+var GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/";
+var state={atlas:null,qa:null,links:null,selected:null,filter:"",kind:"",label:"",limit:30};
+var names={home:"Helhetsdashboard",works:"Textarkiv",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll"};
+var nav=[["home","Helhet"],["works","Alla texter"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"]];
+var nf=new Intl.NumberFormat("sv-SE");
+var stop=new Set(("the and that this these those with from into than for are was were have has had could would should " +
+"you your they their them about such this just very some when where what why how all any not can don wont " +
+"its our out over under here there then just been more much i me my we us it is a an be to of on in at " +
+"en ett och att som det den där du jag vi ni han hon sin sina den inte för med av på eller om är har var " +
+"de dem dessa deras våra din kan ska skulle till från när vad vem hur vem ut men man sig sitt mig dig " +
+"di mi yuh dem fi seh inna pon nuh wid dat deh caw wah waah").split(/\s+/));
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function fmt(n){return nf.format(Number(n)||0)}
+function url(path){return GH+String(path).split("/").map(encodeURIComponent).join("/")}
+function a(u,s){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s)+'</a>'}
+function go(k){return ROOT+(k==="home"?"index.html":k+".html")}
+function box(title,inner,note){return '<section class="block"><h2>'+esc(title)+'</h2>'+(note?'<p class="block-note">'+esc(note)+'</p>':"")+inner+'</section>'}
+function num(label,value){return '<div class="metric"><strong>'+esc(fmt(value))+'</strong><small>'+esc(label)+'</small></div>'}
+function stats(data){return '<div class="metrics">'+data.map(function(x){return num(x[0],x[1])}).join("")+'</div>'}
+function rows(head,body){return '<div class="table-wrap"><table class="data-table"><thead><tr>'+head.map(function(x){return "<th>"+esc(x)+"</th>"}).join("")+'</tr></thead><tbody>'+body.map(function(row){return "<tr>"+row.map(function(val){return "<td>"+val+"</td>"}).join("")+"</tr>"}).join("")+'</tbody></table></div>'}
+function tally(items){var m=new Map();items.forEach(function(k){m.set(k,(m.get(k)||0)+1)});return [...m].sort(function(a,b){return b[1]-a[1]})}
+function fromObj(o){return Object.entries(o||{}).sort(function(a,b){return b[1]-a[1]})}
+function chart(data,style,maxItems){data=data.slice(0,maxItems||12);var m=Math.max(1,...data.map(function(d){return d[1]}));return '<div class="bars">'+data.map(function(d){return '<div class="bar-item"><div class="bar-label">'+esc(d[0])+'</div><div class="bar-track"><div class="bar-fill '+(style||"")+'" style="width:'+Math.max(1,d[1]/m*100).toFixed(2)+'%"></div></div><div class="bar-val">'+fmt(d[1])+'</div></div>'}).join("")+"</div>"}
+function tok(str){return (String(str||"").toLocaleLowerCase("sv-SE").match(/[\p{L}\p{M}]+(?:['’\-][\p{L}\p{M}]+)*/gu)||[])}
+function wordFreq(ds){var o=new Map();ds.forEach(function(d){tok(d.full_text).forEach(function(w){o.set(w,(o.get(w)||0)+1)})});return [...o].sort(function(a,b){return b[1]-a[1]})}
+function contentFreq(ds,limit){return wordFreq(ds).filter(function(x){return x[0].length>2&&!stop.has(x[0])}).slice(0,limit||25)}
+function groupThemes(ds){return tally(ds.flatMap(function(d){return Object.keys(d.auto_themes||{})}))}
+function groupSubjects(ds){return tally(ds.flatMap(function(d){return Object.keys(d.auto_subjects||{})}))}
+function groupGenres(ds){return tally(ds.map(function(d){return d.genre}))}
+function sourcePage(d){var path=state.links?.source_pages?.[d.original];return path?url(path):url(d.original)}
+function docRow(d){return [a(sourcePage(d),d.title),esc(d.genre),fmt(d.tokens),a(d.text_url||d.original_url,"Läs originalet")]}
+function mark(s){return '<span class="tag">'+esc(s)+'</span>'}
+function tagList(items){return '<div class="tags">'+(items||[]).map(mark).join("")+'</div>'}
+function pane(id,s){document.getElementById(id).innerHTML=s}
+function title(head,desc){return '<div class="hero"><div class="kicker">Texts-n-Lyrics / Litterär atlas</div><h1>'+head+'</h1><p>'+esc(desc)+'</p></div>'}
+function menu(){
+document.getElementById("app").innerHTML='<div class="site"><aside class="side"><a href="'+go("home")+'" class="logo">Texts<em>n</em>Lyrics.</a><div class="sub-logo">Litterärt källarkiv</div><nav class="nav" aria-label="Huvudmeny">'+nav.map(function(x){return '<a href="'+go(x[0])+'" class="'+(x[0]===PAGE?"active":"")+'">'+esc(x[1])+'</a>'}).join("")+'</nav><div class="side-label">Artistprofiler</div><nav class="nav">'+["daddy-ferma","linus-fast","lyrical-bonde"].map(function(id){return '<a href="'+ROOT+'artists/'+id+'.html">'+esc(id.replace(/-/g," "))+'</a>'}).join("")+'</nav><div class="side-foot">'+a("https://github.com/Hybrismannen/Texts-n-Lyrics","Källarkiv på GitHub")+'</div></aside><main class="main"><div class="topline"><span class="crumb">Arkiv / '+esc(names[PAGE]||"Översikt")+'</span><span class="status">Versionshanterat källunderlag</span></div><div id="view">Läser källregistret …</div><footer class="footer">Textkällor ≠ individuella verk. Artistomnämnanden ≠ upphovskreditering. '+a(url("wiki/Texts-Index.md"),"Individuella wiki-sidor")+'</footer></main></div>';
+}
+function linkGrid(){var pages=[["works","Alla källtexter"],["artists","Artistprofiler"],["genres","Form och genre"],["themes","Tematiska nivåer"],["words","Ord, fraser, kontexter"],["figures","Figurer"],["quality","Källkontroll"]];return '<div class="list-links">'+pages.map(function(x){return '<a href="'+go(x[0])+'">'+esc(x[1])+' →</a>'}).join("")+"</div>"}
+function home(){
+var a0=state.atlas,qa=state.qa,s=a0.summary,ds=a0.documents;
+pane("view",title("Ett författarskap.<br><span>Många litterära röster.</span>","Källtroget arkiv, språkliga mönster och analyser på författar-, artist-, genre- och textnivå.")
++stats([["Unika textkällor",s.canonical_unique_texts],["Ordförekomster",s.word_tokens],["Deltextblock",a0.subworks.length],["Källankrade närläsningar",qa.source_checked_interpretations]])
++'<div class="sections"><div class="grid2">'+box("Genre- och formgrupper",chart(groupGenres(ds),"",10),"Från arkivplacering; inte slutligt validerad genre.")+box("Tematiska signaler",chart(groupThemes(ds),"gold",10),"Flera motiv kan anges för en och samma text.")+"</div>"
++box("Utforska på flera nivåer",linkGrid(),"Varje mätvärde går att följa till en källfil eller ett textspecifikt analysschema.")
++'<div class="grid2">'+box("Lexikala särdrag",chart(contentFreq(ds,14),"blue",14),"Ordformerna är inte lemmatiserade.")+
+box("Redaktionell täckning",stats([["AI-källkontrollerade",qa.source_checked_interpretations],["Återstår",qa.unreviewed],["Säkra artistkrediter Daddy Ferma",qa.artist_confirmed["daddy-ferma"]||0],["Osäkra omnämnanden Daddy Ferma",qa.artist_mentions_only["daddy-ferma"]||0]])+a(url("wiki/Quality-Overview.md"),"Öppna granskningsdashboarden →"))+"</div></div>");
+}
+function details(d){
+if(!d)return '<div class="empty">Välj en textenhet.</div>';
+var a0=['<h3>'+esc(d.title)+'</h3>','<p class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord · '+esc(d.editorial_review_status)+'</p>',
+'<div class="button-row">'+a(sourcePage(d),"Öppna .md-analys")+a(d.original_url,"Originalfil")+'</div>',
+'<p>Artistkredit: <b>'+esc((d.performer_ids||[]).join(", ")||"Inte styrkt")+'</b>. Osäkra omnämnanden: '+esc((d.tentative_performer_ids||[]).join(", ")||"Inga")+'.</p>',tagList(Object.keys(d.auto_themes||{}))];
+if(d.editorial)a0.push('<div class="editorial"><strong>Källankrad tolkning (AI-granskad, ej mänskligt godkänd)</strong><p>'+esc(d.editorial.note||d.editorial.focus)+'</p></div>');
+a0.push('<details><summary>Läs tillgänglig text i arkivet</summary><div class="text-preview full">'+esc(d.full_text||"Läsversion saknas")+'</div></details>');
+return a0.join("");
+}
+function works(){
+var ds=state.atlas.documents,gen=[...new Set(ds.map(function(d){return d.genre}))].sort();
+var form='<div class="controls"><div class="control search"><label for="q">Sök i text och titel</label><input id="q" type="search" placeholder="Sök på ord, tema eller titel"></div><div class="control"><label for="genre">Form/källgrupp</label><select id="genre"><option value="">Alla</option>'+gen.map(function(g){return '<option>'+esc(g)+'</option>'}).join("")+'</select></div><div class="control"><label for="role">Artistkredit</label><select id="role"><option value="">Alla</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option><option value="hy-the-man">The Hy The Man</option><option value="none">Utan styrkt persona</option></select></div></div>';
+pane("view",title("Alla textkällor.<br><span>En spårbar katalog.</span>","Sök bland 117 deduplicerade originaltextkällor och gå ned till deras individuella Markdown-sidor.")
++stats([["Kanoniska källor",ds.length],["Deltextblock",state.atlas.subworks.length],["Chattreferenser",state.atlas.pending_chat_titles.length],["Samtliga wiki-textsidor",117+state.atlas.subworks.length+state.atlas.pending_chat_titles.length+state.atlas.editorial_transcriptions.length]])
++box("Sök och jämför",form+'<p class="tiny muted" id="work-count"></p><div class="split"><div id="work-list"></div><aside class="block work-detail" id="work-detail"></aside></div>')+
+box("Delverk och ännu osäkrade original",'<p>Deltextblock granskas separat och räknas inte igen i totalsumman. Historiska chattitlar är referenser, inte importerade original.</p>'+a(url("wiki/Texts-Index.md"),"Alla individuella textenheter och källkontrollsidor →")));
+function update(){
+var q=document.getElementById("q").value.toLocaleLowerCase("sv-SE"),g=document.getElementById("genre").value,role=document.getElementById("role").value;
+var selected=ds.filter(function(d){return (!q||(d.title+" "+d.full_text).toLocaleLowerCase("sv-SE").includes(q))&&(!g||d.genre===g)&&(!role||(role==="none"?!d.performer_ids?.length:d.performer_ids?.includes(role)))});
+document.getElementById("work-count").textContent=fmt(selected.length)+" textkällor matchar urvalet, visar högst 40.";
+pane("work-list",selected.slice(0,40).map(function(d){return '<button class="work-item" type="button" data-id="'+esc(d.id)+'"><strong>'+esc(d.title)+'</strong><span class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord</span></button>'}).join("")||'<p class="empty">Inga träffar.</p>');
+pane("work-detail",details(selected[0]));
+document.querySelectorAll(".work-item").forEach(function(el){el.onclick=function(){pane("work-detail",details(ds.find(function(d){return d.id===el.dataset.id})))}})
+}
+["q","genre","role"].forEach(function(id){var el=document.getElementById(id);el.addEventListener(id==="q"?"input":"change",update)});
+update();
+}
+function chooseDocs(){return state.atlas.documents.filter(function(d){return !ARTIST||ARTIST==="linus-fast"||d.performer_ids?.includes(ARTIST)})}
+function artist(){
+var a0=state.atlas,profiles=a0.artist_metadata, profile=profiles.find(function(p){return p.id===ARTIST})||profiles[0];
+var id=ARTIST||profile.id, ap=a0.artists[id], ds=(id==="linus-fast"?a0.documents:a0.documents.filter(function(d){return d.performer_ids?.includes(id)}));
+var mentions=a0.documents.filter(function(d){return d.tentative_performer_ids?.includes(id)});
+var links='<div class="subnav">'+profiles.map(function(p){return '<a class="'+(p.id===id?"active":"")+'" href="'+ROOT+'artists/'+p.id+'.html">'+esc(p.title)+'</a>'}).join("")+'</div>';
+pane("view",title(esc(profile.title)+".<br><span>Ord och uttryck.</span>",ap.description)
++links+stats([["Källor med accepterad attributering",ds.length],["Ordförekomster",ap.tokens],["Osäkra namnträffar",mentions.length],["Källfamiljer",Object.keys(ap.genre_distribution).length]])
++'<div class="sections"><div class="grid2">'+box("Genre-/formfördelning",chart(groupGenres(ds),"",12))+box("Tematisk profil",chart(groupThemes(ds),"gold",12))+'</div>'
++box("Artistens lexikon",chart(contentFreq(ds,20),"blue",20),"Mäter innehållsord i den för närvarande styrkta delkorpusen.")
++box("Källor med tydligare artistbelägg",rows(["Titel","Form","Ord","Läs"],ds.map(docRow)))+
+box("Osäkra omnämnanden i andra textkällor",mentions.length?rows(["Titel","Form","Källsida"],mentions.map(function(d){return [esc(d.title),esc(d.genre),a(sourcePage(d),"Öppna källanalysen")]})):'<p class="muted">Inga registrerade osäkra omnämnanden.</p>',"De osäkra namnträffarna ingår inte i statistiken ovan.")
++'</div>');
+}
+function genres(){
+var ds=state.atlas.documents,groups=groupGenres(ds);
+pane("view",title("Genrer och former.<br><span>Textens miljö.</span>","Välj en källfamilj och jämför språk, motiv, omfång och original.")
++stats([["Källfamiljer",groups.length],["Unika textkällor",ds.length]])+
+box("Arkivfamiljer",chart(groups,"",12))+
+box("Fördjupa en grupp",'<div class="controls"><div class="control"><label for="group">Källfamilj</label><select id="group">'+groups.map(function(x){return '<option>'+esc(x[0])+'</option>'}).join("")+'</select></div></div><div id="group-detail"></div>'));
+function update(){var group=document.getElementById("group").value,sub=ds.filter(function(d){return d.genre===group});
+pane("group-detail",stats([["Textkällor",sub.length],["Ordförekomster",sub.reduce(function(n,d){return n+d.tokens},0)],["Medianlängd (ord)",median(sub.map(function(d){return d.tokens}))]])+
+'<div class="grid2">'+box("Tematiska signaler",chart(groupThemes(sub),"gold",10))+box("Ordfrekvens",chart(contentFreq(sub,12),"blue",12))+'</div>'+box("Individuella textenheter",rows(["Titel","Form","Ord","Källa"],sub.map(docRow))))}
+document.getElementById("group").onchange=update;update();
+}
+function median(arr){if(!arr.length)return 0;arr=arr.slice().sort(function(a,b){return a-b});var i=Math.floor(arr.length/2);return arr.length%2?arr[i]:Math.round((arr[i-1]+arr[i])/2)}
+function themes(){
+var ds=state.atlas.documents,tem=groupThemes(ds),topic=groupSubjects(ds);
+pane("view",title("Teman och ämnen.<br><span>Betydelser i förändring.</span>","Automatiska temamarkörer skiljs från litterär närläsning och källbelagda tolkningar.")
++'<div class="grid2">'+box("Tematiska markörer",chart(tem,"gold",10))+box("Ämnen",chart(topic,"blue",10))+'</div>'
++box("Fördjupa motivet",'<div class="controls"><div class="control"><label for="theme">Tema</label><select id="theme">'+tem.map(function(x){return '<option>'+esc(x[0])+'</option>'}).join("")+'</select></div></div><div id="theme-detail"></div>')+
+'<div class="notice">Nyckelordsklassning fångar inte nödvändigtvis allegorier, metaforer eller indirekt samhällskritik. Tolkningar måste kontrolleras mot hela texten.</div>');
+function update(){var k=document.getElementById("theme").value,sub=ds.filter(function(d){return d.auto_themes&&Object.prototype.hasOwnProperty.call(d.auto_themes,k)});
+pane("theme-detail",stats([["Källtexter",sub.length],["Andel av korpusen",Math.round(100*sub.length/ds.length)]])+
+box("Gemensamma ämnesmarkörer",chart(groupSubjects(sub),"blue",12))+
+box("Texter där temat har ordträffar",rows(["Källa","Genre","Ord","Analys"],sub.map(docRow))))}
+document.getElementById("theme").onchange=update;update();
+}
+function words(){
+var ds=state.atlas.documents;
+pane("view",title("Semantisk ordatlas.<br><span>En lexikal karta.</span>","Analysera ordformernas förekomst och spridning, och öppna de textrader där de faktiskt används.")
++box("Filter och ordsökning",'<div class="controls"><div class="control"><label for="ww">Ordform</label><input id="ww" type="search" value="love"></div><div class="control"><label for="wg">Genre</label><select id="wg"><option value="">Alla</option>'+groupGenres(ds).map(function(x){return '<option>'+esc(x[0])+'</option>'}).join("")+'</select></div><div class="control"><label for="wa">Artist</label><select id="wa"><option value="">Alla</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option></select></div></div><div id="word-detail"></div>'));
+var params=new URLSearchParams(location.search);if(params.has("word"))document.getElementById("ww").value=params.get("word");if(params.has("artist"))document.getElementById("wa").value=params.get("artist");
+function update(){
+var w=document.getElementById("ww").value.trim().toLocaleLowerCase("sv-SE");
+var gen=document.getElementById("wg").value,artist=document.getElementById("wa").value;
+var sub=ds.filter(function(d){return (!gen||d.genre===gen)&&(!artist||d.performer_ids?.includes(artist))});
+var top=contentFreq(sub,30);
+var ln=[];var docs=0,occ=0;
+sub.forEach(function(d){var found=false;(d.full_text||"").split("\n").forEach(function(line){var ws=tok(line),n=ws.filter(function(x){return x===w}).length;if(n){occ+=n;found=true;if(ln.length<35)ln.push({text:line,doc:d})}});if(found)docs++});
+var lines=ln.map(function(x){return '<div class="context"><div>'+esc(x.text)+'</div><small>'+a(sourcePage(x.doc),x.doc.title)+'</small></div>'}).join("")||'<p class="empty">Inga belagda textrader i urvalet.</p>';
+pane("word-detail",stats([["Källfiler",sub.length],["Ordförekomster för valt ord",occ],["Antal filer med ordet",docs],["Ordförekomster i urval",sub.reduce(function(a,b){return a+b.tokens},0)]])+
+'<div class="grid2">'+box("Vanligaste innehållsord",chart(top,"blue",22))+box("Belagda kontextlinjer",lines,"Direkta utdrag, inte syntetiska exempel.")+'</div>'+
+a(url("wiki/Semantik.md"),"Metod och komplett språklig statistik →"));
+}
+["ww","wg","wa"].forEach(function(id){document.getElementById(id).addEventListener(id==="ww"?"input":"change",update)});update();
+}
+function figures(){
+var groups=[["Daddy Ferma","daddy ferma"],["Lyrical Bonde","lyrical bonde"],["Mr Pan","mr pan"],["Klara","klara"],["Pegasus","pegasus"],["Icarus","icarus"],["Santa","santa"],["Jah Cure","jah cure"],["The Hatter","the hatter"],["Jim Crow","jim crow"]];
+var ds=state.atlas.documents, found=groups.map(function(x){return [x[0],ds.filter(function(d){return d.full_text?.toLocaleLowerCase("sv-SE").includes(x[1])})]});
+pane("view",title("Figurer och röster.<br><span>Återkommande namn.</span>","Ett urval explicit namngivna personer, figurer och artistpersonae. Namnträffar är inte bevis för huvudperson eller upphov.")
++box("Källbelagd närvaro",chart(found.map(function(x){return [x[0],x[1].length]}),"",12))+
+box("Källa för varje figur",found.map(function(x){return '<details><summary>'+esc(x[0])+' ('+fmt(x[1].length)+' källfiler)</summary>'+rows(["Text","Arkivfamilj","Källanalys"],x[1].map(function(d){return [esc(d.title),esc(d.genre),a(sourcePage(d),"Öppna")]}))+'</details>'}).join("")) );
+}
+function quality(){
+var q=state.qa,s=state.atlas.summary;
+pane("view",title("Källor och kvalitet.<br><span>Varje påstående har en status.</span>","Redovisning av deduplicering, attribuering, redaktionell validering och återstående osäkerheter.")
++stats([["Unika källtexter",q.canonical_sources],["Källankrade tolkningar",q.source_checked_interpretations],["Återstår att närläsa",q.unreviewed],["Identifierade deltextblock",q.provisional_segments]])
++'<div class="sections"><div class="grid2">'+box("Artistkreditering – säkerställda textkopplingar",chart(fromObj(q.artist_confirmed),"",10),"Källans titel eller tidiga rubrik/personadeklaration.")+
+box("Omnämnanden utan attribuering",chart(fromObj(q.artist_mentions_only),"gold",10),"Förekomst i löptext räknas inte automatiskt till artiststatistiken.")+"</div>"+
+box("Arkivets räkneregler",rows(["Enhet","Antal","Innebörd"],[
+["Originalfiler",fmt(s.physical_original_files),"Fysiska filer i originals/"],
+["Kanoniska textkällor",fmt(q.canonical_sources),"Endast dessa räknas i ordstatistiken"],
+["Versioner och kopior",fmt(s.excluded_duplicate_or_version),"Bevaras men dubbelräknas inte"],
+["Deltextblock",fmt(q.provisional_segments),"Får sidor men ger inte ytterligare korpusord"],
+["Chattreferenser",fmt(s.register_references),"Fulltext ännu inte verifierad"],
+["Mänskligt godkända tolkningar",fmt(q.human_approved),"Inga godkännanden har antagits"]].map(function(x){return x.map(esc)})))+
+box("Spårbar kvalitetsrevision",'<div class="list-links">'+[
+["wiki/Quality-Overview.md","Samlad kvalitetsdashboard"],["wiki/Attribution-Review.md","Artistattribuering"],["wiki/Segmentation-Review.md","Verkgränser"],["wiki/Review-Queue.md","Redaktionell kö"],["wiki/Deep-Method.md","Analysramverk"],["analytics/unique_text_index.json","Originalregister"]
+].map(function(x){return a(url(x[0]),x[1])}).join("")+"</div>")+'</div>');
+}
+async function load(path){var r=await fetch(ROOT+"data/"+path,{cache:"no-cache"});if(!r.ok)throw Error(path+": HTTP "+r.status);return r.json()}
+async function boot(){
+menu();
+try{
+var result=await Promise.all([load("atlas.json"),load("editorial_quality_audit.json"),load("wiki_links.json")]);
+state.atlas=result[0];state.qa=result[1];state.links=result[2];
+if(PAGE==="works")works();
+else if(PAGE==="artists")artist();
+else if(PAGE==="genres")genres();
+else if(PAGE==="themes")themes();
+else if(PAGE==="words")words();
+else if(PAGE==="figures")figures();
+else if(PAGE==="quality")quality();
+else home();
+}catch(err){pane("view",title("Läsfel i analyssystemet.","Textarkivet finns fortfarande som källor på GitHub.")+'<div class="block"><p>'+esc(err.message)+'</p>'+a(url("wiki/Texts-Index.md"),"Öppna textregistret →")+'</div>')}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+})();
