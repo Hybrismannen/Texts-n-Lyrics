@@ -223,14 +223,17 @@ def tfidf_related(records,details):
 def source_page(doc,info,variants,similarities,lookups,df):
     title=doc["title"];origin=doc["original"];ident=doc["wiki_id"]
     words=info["words"];c=info["counts"];pairs=similarities.get(origin,[])
-    artist=", ".join(doc.get("performer_ids",[])) or "Ingen explicit artistidentitet hittad"
+    artist=", ".join(doc.get("performer_ids",[])) or "Ingen styrkt titel-/rubrikattribuering"
+    tentative=", ".join(doc.get("tentative_performer_ids",[])) or "Inga"
     theme=doc.get("auto_themes",{})
     subject=doc.get("auto_subjects",{})
     figures=doc.get("editorial",{})
     rows=[
       ["Enhet",ident],["Dokumenttyp","Kanonisk textkälla"],
       ["Arkivfamilj",plain(doc["genre"])],
-      ["Artist-/röstmarkör",plain(artist)],
+      ["Artist-/röstmarkör som får statistikpåverkan",plain(artist)],
+      ["Möjligt artistomnämnande utan upphovsattribuering",plain(tentative)],
+      ["Upphovsstatus",doc.get("author_verification","ej verifierat")],
       ["Original",markdown_link(origin,source_url(origin))],
       ["Läsbar text",markdown_link(doc["readable"] or origin,source_url(doc["readable"] or origin))],
       ["Källtextstatus",doc["text_status"]],
@@ -294,7 +297,12 @@ def source_page(doc,info,variants,similarities,lookups,df):
        stat_section("Känsloassocierade ordformer",info["emotive_markers"],"Inga av lexikonets ordformer identifierades."),
        "Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.","",
        "## 9. Figurer, röster och upphov","",
-       "Uttryckligen registrerad artist-/röstmarkör: **"+plain(artist)+"**.","",
+       "Artist-/röstmarkör med titel- eller rubrikbelägg: **"+plain(artist)+"**.","",
+       "Artistnamn som bara nämns eller vars koppling är osäker: **"+plain(tentative)+"**.","",
+       md_table(["Artist","Källkoppling","Säkerhetsnivå","Påverkar artiststatistiken"],
+           [[e["artist"],e["status"],e["confidence"],"Ja" if e["count_in_artist_profile"] else "Nej"]
+            for e in doc.get("attribution_evidence",[])])
+           if doc.get("attribution_evidence") else "_Ingen artistkredit återfanns i den definierade modellen._","",
        md_table(["Namn i den fördefinierade figurordlistan","Klass","Nämningar"],
          [[name,kind,number] for name,kind,number in info["named_figures"]])
          if info["named_figures"] else "_Inga namn ur det begränsade referenslexikonet identifierades._",
@@ -309,10 +317,14 @@ def source_page(doc,info,variants,similarities,lookups,df):
        "## 11. Redaktionell tolkning och osäkerhet",""])
     if doc.get("editorial"):
         ed=doc["editorial"]
-        section.extend(["**Källanknuten redaktionell läsning – tolkning, ej algoritmiskt faktum:**","",
+        section.extend(["**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**","",
             "- Möjligt textfokus: "+plain(ed.get("focus",""))+".",
             "- Bild-/berättargrepp: "+plain(ed.get("figure_or_image",""))+".",
-            "- Föreslagna teman: "+", ".join(map(plain,ed.get("themes",[])))+"."])
+            "- Föreslagna teman: "+", ".join(map(plain,ed.get("themes",[])))+".",
+            "- Redaktionell kommentar: "+plain(ed.get("note",""))+".",
+            "- Tolkningsstatus: "+plain(ed.get("status","ej kontrollerad"))+".",
+            "","**Kontrollerbara formuleringar i källan:**","",
+            *["> "+plain(anchor) for anchor in ed.get("source_evidence",[]) ]])
     else:section.append("_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._")
     section.extend(["","## 12. Kronologi och verkets dokumenterade utveckling","",
         "Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.","",
@@ -320,6 +332,7 @@ def source_page(doc,info,variants,similarities,lookups,df):
         "- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.",
         "- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.",
         "- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.",
+        "- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.",
         "- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.",
         "- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.",
         "","### Första textpositionen – kontrollutdrag","",
@@ -333,10 +346,18 @@ def section_page(item,source):
         "> **Status: Delverk från samlingsdokument.** Titeln och gränsen mellan delverk har härletts ur explicita rubriker i originalfilen. Fortfarande redaktionellt preliminär.","",
         "## Källbindning","",
         "- Delverk-ID: "+item["wiki_id"],
+        "- Avgränsningstyp: "+item.get("boundary_type","ej angiven"),
+        "- Säkerhet i avgränsningen: "+item.get("boundary_confidence","ej bedömd"),
+        "- Avgränsning i lästext (teckenpositioner): "+str(item.get("start_char","?"))+"–"+str(item.get("end_char","?")),
+        "- Individuellt unikt verk verifierat: **Nej**",
         "- Kanonisk källa: "+markdown_link(source["title"],parent),
         "- Källdokument: "+markdown_link(source["original"],source_url(source["original"])),
         "- Antal ord i deltext: "+str(len(A.tokens(item["full_text"]))),
-        "- Artistindikation: "+", ".join(item.get("performer_ids",[])),
+        "- Artistindikation: "+(", ".join(item.get("performer_ids",[])) or "Ej belagd"),
+        "- Möjlig återanvändning: "+(plain(item["overlap_evidence"]["related_original"])+
+             " ("+str(item["overlap_evidence"].get("shared_distinct_four_grams","?"))+
+             " gemensamma 4-gramsfraser)" if item.get("overlap_evidence") and item["overlap_evidence"].get("related_original")
+             else "Ingen belagd länk i underlaget"),
         "","## Individuell textprofil","",
         "**Innehållsord:** "+", ".join(f"{w} ({n})" for w,n in quick_words(A.tokens(item["full_text"]))[:12])+".",
         "","**Temaindikatorer, automatisk kodning:** "+
@@ -344,7 +365,7 @@ def section_page(item,source):
         "","**Frågetecken:** "+str(item["full_text"].count("?"))+
         ". **Utropstecken:** "+str(item["full_text"].count("!"))+".",
         "","## Separat analytisk status","",
-        "Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Den kan granskas och klassificeras separat när fullständig verksegmentering har validerats.","",
+        "Den här texten är **inte separat tillagd till korpusens totalordantal**, eftersom den redan ingår i samlingsdokumentet. Även en tydlig rubrik är inte säker fulltext- eller upphovsverifiering. Materialet behöver fortsatt redaktionell bedömning.","",
         "### Källutdrag","",
         *["> "+excerpt(line) for line in item["full_text"].splitlines() if line.strip()][:2],"",
         "[Till samlingsdokumentets analys]("+parent+") · [Analysmetod]("+source_url("wiki/Deep-Method.md")+")"])
