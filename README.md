@@ -144,3 +144,8 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 [Arkivets källstatus](catalog/INDEX.md) · [62 tidigare identifierade chattverk](catalog/chat-register-2024-2026.md) · [Källmanifest](catalog/SOURCE_MANIFEST.md)
 
 *Statistik genererad 2026-12-02 med tools/analyze_archive.py.*
+
+
+## Publication Intelligence 2.0
+
+[Publiceringsbiblioteket (204 poster)](publication-library/README.md) · [Användarguide](publication-library/USER-GUIDE.md) · [Kanoniskt register](publication-library/registry/registry.json). V1-poster är historiska; nya källor och matchningsförslag finns i V2. Inga manus har skickats.

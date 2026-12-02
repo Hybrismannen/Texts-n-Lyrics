@@ -1,5 +1,7 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
+- [Publication Intelligence – publiceringsbibliotek](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publication-Intelligence.md)
+
 - [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 

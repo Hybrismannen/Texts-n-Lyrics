@@ -11,3 +11,7 @@ GitHub visar endast HTML som källkod på blob-sidor. För en publik dashboardsa
 **Kontrollregler:** 117 kanoniska källtexter; delverk och registerreferenser räknas inte en andra gång. Artistprofiler använder bara källa/titel/rubrik som kreditering, medan osäkra omnämnanden redovisas separat. Kvalitetsregistret finns i [wiki/Quality-Overview.md](../wiki/Quality-Overview.md).
 
 **Drift och publicering:** [REPO_OPERATIONS.md](../REPO_OPERATIONS.md) ger verifierat basläge, CI-ordning, krav för att aktivera GitHub Pages och inbyggd GitHub Wiki samt kvarstående importluckor.
+
+## Publication Intelligence
+
+Se publications.html. Data byggs från det kanoniska registret med python3 tools/publication_intelligence.py build; inga live-statusar utan primärkällestyrkt kontroll.

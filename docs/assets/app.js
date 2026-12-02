@@ -6,8 +6,8 @@ var PAGE=document.body.dataset.page||"home";
 var ARTIST=document.body.dataset.artist||"";
 var GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/";
 var state={atlas:null,qa:null,links:null,homes:null,selected:null,filter:"",kind:"",label:"",limit:30};
-var names={home:"Helhetsdashboard",works:"Textarkiv",homes:"Verkshem och källstatus",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll"};
-var nav=[["home","Helhet"],["works","Källtexter"],["homes","Alla verkshem"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"]];
+var names={home:"Helhetsdashboard",works:"Textarkiv",homes:"Verkshem och källstatus",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll",publications:"Publiceringsbibliotek"};
+var nav=[["home","Helhet"],["works","Källtexter"],["homes","Alla verkshem"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"],["publications","Publiceringsbibliotek"]];
 var nf=new Intl.NumberFormat("sv-SE");
 var stop=new Set(("the and that this these those with from into than for are was were have has had could would should " +
 "you your they their them about such this just very some when where what why how all any not can don wont " +
@@ -201,9 +201,37 @@ box("Spårbar kvalitetsrevision",'<div class="list-links">'+[
 ].map(function(x){return a(url(x[0]),x[1])}).join("")+"</div>")+'</div>');
 }
 async function load(path){var r=await fetch(ROOT+"data/"+path,{cache:"no-cache"});if(!r.ok)throw Error(path+": HTTP "+r.status);return r.json()}
+async function publicationIntelligence(){
+var d=await load("publication_intelligence.json"), ps=d.publications, ws=d.works;
+function opts(values){return '<option value="">Alla</option>'+values.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("")}
+var regions=[...new Set(ps.map(p=>p.region).filter(Boolean))].sort(),forms=[...new Set(ps.flatMap(p=>p.genres))].sort();
+function matchForm(f,p){
+if(p.genres.includes(f))return true;
+if(["song_lyric","spoken_word","performance"].includes(f))return false;
+var seen=new Set();while(f&&!seen.has(f)){seen.add(f);f=d.taxonomy.forms.find(x=>x.id===f)?.broader;if(p.genres.includes(f))return true}return false;
+}
+pane("view",title("Publication Intelligence.<br><span>Publiceringsbibliotek.</span>","Redaktionell upptäckt och källbundna manusvägar. Ingen post är klar för inskick. Inga manus skickas från denna sida.")
++stats([["Publikationer",d.summary.publications],["Primärprofiler (cachade)",d.summary.declared_profiles],["Manusvägar",d.summary.routes],["Live-verifierade calls",d.summary.live_calls],["Verkshem",d.summary.work_homes]])
++box("Sök och filtrera",'<div class="controls"><div class="control"><label for="pq">Publikation eller fokus</label><input id="pq" type="search"></div><div class="control"><label for="pf">Form</label><select id="pf">'+opts(forms)+'</select></div><div class="control"><label for="pr">Region</label><select id="pr">'+opts(regions)+'</select></div><div class="control"><label for="pe">Evidens / typ</label><select id="pe"><option value="">Alla</option><option value="primary">Primärprofil</option><option value="paidfree">Rapporterat betald + avgiftsfri</option><option value="reprint">Undantag för tidigare delning</option></select></div></div><div class="control"><label for="pw">Matcha från verkshem (preliminär form)</label><select id="pw"><option value="">Inget valt</option>'+ws.filter(w=>w.form_suggestions.length&&w.source_status!=="awaiting_original").map(w=>'<option value="'+esc(w.work_id)+'">'+esc(w.title)+'</option>').join("")+'</select></div><div id="pub-results"></div><button id="pub-more" type="button">Visa fler</button>','Äldre data är endast upptäcktsdata. Primärprofiler från cachade officiella sidor måste kontrolleras på nytt.')
++box("Källor och drift",a(url("publication-library/registry/registry.json"),"Kanoniskt register och fältevidens")+" · "+a(url("publication-library/SOURCE-GOVERNANCE.md"),"Källgovernance")+" · "+a(url("publication-library/USER-GUIDE.md"),"Användarguide"))
++box("Historiska calls",rows(["Titel","Deadline","Status"],d.calls.map(c=>[esc(c.title),esc(c.closes_on),esc(c.status)])),"Daterade avslutade utlysningar; ingen aktuell öppettid påstås."));
+var limit=30;
+function update(){
+var q=document.getElementById("pq").value.toLowerCase(), f=document.getElementById("pf").value, reg=document.getElementById("pr").value, e=document.getElementById("pe").value,w=ws.find(x=>x.work_id===document.getElementById("pw").value);
+var filtered=ps.filter(p=>(!q||[p.name,p.focus,p.region,...p.genres].join(" ").toLowerCase().includes(q))&&(!f||p.genres.includes(f))&&(!reg||p.region===reg)&&(!w||w.form_suggestions.some(f=>matchForm(f,p)))&&(!e||e==="primary"&&p.level==="declared_primary"||e==="paidfree"&&p.routes.some(r=>r.rules.fee?.amount===0&&(r.rules.payment?.amount>0||r.rules.payment?.min>0))||e==="reprint"&&p.routes.some(r=>["self_sharing_allowed_not_curated","personal_blog_or_defunct_magazine_exception"].includes(r.rules.prior_publication))));
+function overlap(p){return w?w.theme_suggestions.filter(t=>p.tags.includes(t)).length:0}
+filtered.sort((a,b)=>(a.level==="declared_primary"?0:1)-(b.level==="declared_primary"?0:1)||overlap(b)-overlap(a)||a.name.localeCompare(b.name));
+pane("pub-results",'<p class="block-note">'+fmt(filtered.length)+' kandidater. '+(w?'Valt verk: '+esc(w.title)+' — formförslag, ej författargodkänt. ':'')+'Alla matchningar HOLD.</p>'+filtered.slice(0,limit).map(p=>'<details><summary>'+esc(p.name)+' · '+esc(p.region||"okänd")+' · '+esc(p.level)+'</summary>'+tagList(p.genres)+'<p>'+esc(p.focus||"Redaktionellt fokus måste verifieras oberoende.")+'</p>'+(p.url?a(p.url,"Officiell källsida"):"")+'<p><small>'+esc(p.id)+' · '+esc(p.evidence_ids.join(", "))+'</small></p>'+p.routes.map(r=>'<details><summary>'+esc(r.kind+" "+r.forms.join(", "))+' — HOLD</summary>'+rows(["Regel","Rapporterat värde"],Object.entries(r.rules).map(([k,v])=>[esc(k),esc(v===null?"okänt":typeof v==="object"?JSON.stringify(v):v)]))+'<small>'+esc(r.evidence_ids.join(", "))+'</small></details>').join("")+'<details><summary>Omvänd sökning: verkshem med motsvarande formförslag (max 20)</summary>'+ws.filter(w=>w.source_status!=="awaiting_original"&&w.form_suggestions.some(f=>matchForm(f,p))).slice(0,20).map(w=>'<p>'+a(url(w.source_page),w.title)+' · HOLD</p>').join("")+'</details></details>').join(""));
+document.getElementById("pub-more").hidden=filtered.length<=limit;
+}
+["pq","pf","pr","pe","pw"].forEach(id=>document.getElementById(id).addEventListener(id==="pq"?"input":"change",()=>{limit=30;update()}));
+document.getElementById("pub-more").onclick=()=>{limit+=30;update()};update();
+}
+
 async function boot(){
 menu();
 try{
+if(PAGE==="publications"){await publicationIntelligence();return;}
 var result=await Promise.all([load("atlas.json"),load("editorial_quality_audit.json"),load("wiki_links.json"),load("work_homes.json")]);
 state.atlas=result[0];state.qa=result[1];state.links=result[2];state.homes=result[3];
 if(PAGE==="works")works();
