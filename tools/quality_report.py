@@ -150,6 +150,16 @@ def main():
        "overlap_candidates":[{"source":x["source"],"segment":x["title"],"evidence":x["overlap_evidence"]}
                              for x in segments if x.get("overlap_evidence")]}
     write(OUT/"editorial_quality_audit.json",json.dumps(qa,ensure_ascii=False,indent=2))
+    write(ROOT/"docs"/"data"/"editorial_quality_audit.json",
+          json.dumps(qa,ensure_ascii=False,indent=2))
+    link_index={
+      "source_pages":coverage["source_pages"],
+      "section_pages":coverage["section_pages"],
+      "pending_pages":coverage["pending_pages"],
+      "editorial_pages":coverage["editorial_pages"],
+    }
+    write(ROOT/"docs"/"data"/"wiki_links.json",
+          json.dumps(link_index,ensure_ascii=False,indent=2))
     home=WIKI/"Home.md"
     if home.exists():
         content=home.read_text(encoding="utf-8")
