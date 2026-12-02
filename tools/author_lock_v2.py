@@ -92,9 +92,16 @@ def read_json(root,path):
 def main():
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument("--source-only",action="store_true")
+    a.add_argument("--propose-manifest",action="store_true",help="Print a candidate inventory to stdout only; never authorize or overwrite")
     a.add_argument("--against",help="Trusted base commit SHA (independent of candidate manifests)")
     a.add_argument("--report",action="store_true",help="Report baseline diff without exit failure; NOT authorization")
     args=a.parse_args()
+    if args.propose_manifest:
+        actual=worktree(ROOT)
+        proposed={"schema_version":"2.0","baseline_commit":git(ROOT,"rev-parse","HEAD").decode().strip(),"git_object_format":"sha1","status":"proposed_pending_author_approval","scope":"candidate byte inventory; no approval","entries":[[p,*v] for p,v in sorted(actual.items())]}
+        manifest_map(proposed)
+        print(json.dumps(proposed,ensure_ascii=False,indent=2))
+        return
     if args.against:
         delta=changes(git_tree(ROOT,args.against,controlled),worktree(ROOT,controlled))
         print(json.dumps({"status":"HOLD" if delta else "UNCHANGED","changes":delta},ensure_ascii=False,indent=2))

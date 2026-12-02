@@ -25,7 +25,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify author lock before dashboard publication
-        run: python3 tools/author_lock.py
+        run: |
+          python3 tools/author_lock_v2.py
+          python3 tools/rights_notice.py --check
       - name: Validate HTML entrypoints
         run: python3 tools/test_site.py
       - name: Check JavaScript syntax

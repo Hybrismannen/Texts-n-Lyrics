@@ -1,4 +1,4 @@
-name: Author Lock
+name: Author Lock PR diagnostics
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
@@ -8,39 +8,18 @@ permissions:
   contents: read
   pull-requests: read
 jobs:
-  author-approval:
-    name: Author-only approval
+  diagnostic:
+    name: Author-only approval diagnostic
     runs-on: ubuntu-latest
     steps:
-      - name: Require explicit approval of exact PR revision
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Review from trusted base script (read only)
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
-          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
-          AUTHOR_LOGIN: Hybrismannen
         run: |
-          python3 - <<'PY'
-          import json, os, subprocess, sys
-          repo=os.environ["GITHUB_REPOSITORY"]
-          pr=os.environ["PR"]
-          def api(path, paginate=False):
-              cmd=["gh","api",path]
-              if paginate:cmd+=["--paginate","--slurp"]
-              return json.loads(subprocess.check_output(cmd))
-          p=api(f"repos/{repo}/pulls/{pr}")
-          head=p["head"]["sha"]
-          if head!=os.environ["EXPECTED_HEAD"]:
-              sys.exit("HOLD: PR changed since event")
-          files=[x for page in api(f"repos/{repo}/pulls/{pr}/files?per_page=100",True) for x in page]
-          if len(files)!=p["changed_files"]:sys.exit("HOLD: incomplete file list")
-          # All repository changes require the author review while this guard is required.
-          reviews=[x for page in api(f"repos/{repo}/pulls/{pr}/reviews?per_page=100",True) for x in page]
-          author=os.environ["AUTHOR_LOGIN"].casefold()
-          decisive=[r for r in reviews if r["user"]["login"].casefold()==author and r["state"] in ("APPROVED","CHANGES_REQUESTED","DISMISSED")]
-          if not decisive:sys.exit("HOLD: author review missing")
-          latest=decisive[-1]
-          expected="AUTHOR-APPROVE "+head
-          if latest["state"]!="APPROVED" or latest["commit_id"]!=head or latest["body"].strip()!=expected:
-              sys.exit("HOLD: exact author approval required: "+expected)
-          print("PASS: matching GitHub owner account approval for this revision. Account identity and exclusive control must be confirmed by owner.")
-          PY
+          test -f tools/author_lock_review.py || { echo "HOLD: v2 trusted verifier not installed on base yet"; exit 1; }
+          python3 tools/author_lock_review.py --pr "$PR"
