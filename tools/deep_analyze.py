@@ -503,7 +503,7 @@ def main():
                " ordförekomster. Temamarkörer per fil: "+
                ", ".join(k+" ("+str(v)+")" for k,v in theme.most_common(7))+
                ".\n\n"+"Mest använda innehållsord: "+
-               ", ".join(w+" ("+str(n)+")" for w,n in c.most_common() if w not in A.STOP and len(w)>2)[:450]+".\n\n"+
+               ", ".join(w+" ("+str(n)+")" for w,n in [(w,n) for w,n in c.most_common() if w not in A.STOP and len(w)>2][:24])+".\n\n"+
                "Källor: "+canon_links(group))
         by_artist[key]="### "+artist["title"]+"\n\n"+s+"\n"
     write(WIKI/"Deep-Artists.md","# Artistidentiteter och författarnivå\n\n"+
