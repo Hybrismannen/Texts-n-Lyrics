@@ -58,6 +58,7 @@ def page(h,coverage):
       "editorial_only":"Redaktionell transkription; författartext ännu ej inhämtad",
       "awaiting_original":"Titeln belagd; fulltext ännu ej inhämtad"}
     tagset=sorted({t for x in screens for t in x.get("visible_tags",[])})
+    queries=sorted({q for x in screens for q in x.get("search_queries",["#poesi"])})
     rows=[["Verks-ID",h["id"]],["Källstatus",labels[status]],
        ["Identitet","Titelbaserad katalogpost; inte verifierad självständig verkidentitet"],
        ["Författarskap","Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat"],
@@ -94,6 +95,10 @@ def page(h,coverage):
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
     if screens:
         rows.append(["Titel i Anteckningar",", ".join(x["title"] for x in screens)])
+        rows.append(["Sökning i Anteckningar",", ".join(queries)])
+        for item in screens:
+            if item.get("visible_artist_credit"):
+                rows.append(["Artistnamn i anteckningstitel",item["visible_artist_credit"]])
         for item in screens:
             if item.get("work_home_title"):
                 rows.append(["Titelkoppling",item["title"]+" — preliminär koppling; fulltextjämförelse återstår"])
@@ -120,7 +125,7 @@ def page(h,coverage):
     else:
         result += ["Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.",""]
     if screens:
-        result+=["Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. "+
+        result+=["Skärmbildsbelägg: posten förekommer i sökresultatet för "+", ".join(queries)+" i Apple Anteckningar. "+
              ("Synliga taggar: "+", ".join(tagset)+"." if tagset else "De individuella taggarna är inte säkert läsbara.")+
              " Skärmbilden räcker inte för en analys av textens innehåll.",""]
     result+=["## Analys",""]
@@ -134,7 +139,7 @@ def page(h,coverage):
     else:result+=["_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._",""]
     result+=["## Taggar",""]
     if tagset:result.append("- **Direkt avlästa taggar:** "+", ".join(tagset)+".")
-    elif screens:result.append("- **Sökresultat:** #poesi (taggen kan inte säkert avläsas individuellt).")
+    elif screens:result.append("- **Sökresultat:** "+", ".join(queries)+" (taggen kan inte säkert avläsas individuellt).")
     if src and src.get("auto_themes"):
         result.append("- **Automatiskt föreslagna temamarkörer:** "+", ".join(src["auto_themes"])+".")
     if src and src.get("auto_subjects"):

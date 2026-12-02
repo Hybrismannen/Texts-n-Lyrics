@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "purpose": "Apple Notes screenshot title evidence; titles, visible poetry/language tags and displayed dates only; no inferred fulltext or work count",
+  "purpose": "Apple Notes screenshot title evidence; titles, visible poetry/lyrics/language tags and displayed dates/times only; no inferred fulltext or work count",
   "observation_date": "2026-12-02",
   "source_app": "Apple Anteckningar — iCloud",
   "search_query": "#poesi",
@@ -15,61 +15,92 @@
       "id": "notes-poesi-01",
       "filename": "F46A9613-0207-4B3A-9059-004E2153DF51.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "2 best matches and first five notes"
+      "observation": "2 best matches and first five notes",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-02",
       "filename": "9156F9DF-C324-44BC-96D4-8A8A8B1F20DA.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "continuation list; titles and three dated entries"
+      "observation": "continuation list; titles and three dated entries",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-03",
       "filename": "2867A4E8-39F2-468D-8292-01DAC3CDE7C2.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-04",
       "filename": "56E8D09D-5A94-4557-A26B-19EA6E563761.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-05",
       "filename": "2130E6D1-6F70-4FF2-8607-39F49542A424.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-06",
       "filename": "A6F2B827-5A5B-40FA-AFEA-0CC6B8B28285.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-07",
       "filename": "59F7E87E-DEBC-493E-A60E-21C389C9E467.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-08",
       "filename": "A909CFA8-6458-4752-AF28-1BED911F934D.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-09",
       "filename": "99D0A070-7652-4641-8AD1-BE98E17554E7.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
     },
     {
       "id": "notes-poesi-10",
       "filename": "87F6F61F-C9CB-4345-8747-FC85331C44B5.png",
       "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
-      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags"
+      "observation": "Continuation of #poesi search; displayed titles, dates and poetry/language tags",
+      "search_query": "#poesi"
+    },
+    {
+      "id": "notes-lyrics-01",
+      "filename": "938A50E1-26DA-4B6D-9519-DF4205EA1128.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "search_query": "#lyrics",
+      "observation": "Displayed titles, date/time labels and lyrics/language tags"
+    },
+    {
+      "id": "notes-lyrics-02",
+      "filename": "833DF0D2-7F92-4CEB-B879-76737E6E3DB8.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "search_query": "#lyrics",
+      "observation": "Displayed titles, date/time labels and lyrics/language tags"
+    },
+    {
+      "id": "notes-lyrics-03",
+      "filename": "DDC0EB77-8DD9-4C68-8D44-14D1E8D25A8A.png",
+      "source": "user-supplied chat screenshot; not yet archived as binary in GitHub",
+      "search_query": "#lyrics",
+      "observation": "Displayed titles, date/time labels and lyrics/language tags"
     }
   ],
   "entries": [
@@ -84,7 +115,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Gemener",
@@ -97,7 +131,10 @@
       "date_label": "onsdag",
       "date_iso": null,
       "title_visibility": "complete",
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Bygg en bro till vår mentala Ö",
@@ -110,7 +147,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Vårätt",
@@ -123,7 +163,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Nya tider är alltid här",
@@ -136,7 +179,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Natten",
@@ -150,7 +196,10 @@
       "date_label": "onsdag",
       "date_iso": null,
       "title_visibility": "complete",
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Reder ut oreda…",
@@ -163,7 +212,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "truncated_in_interface"
+      "title_visibility": "truncated_in_interface",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Sjurätters matprosa",
@@ -175,7 +227,10 @@
       ],
       "date_label": "onsdag",
       "date_iso": null,
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Eventually",
@@ -189,7 +244,10 @@
       "date_label": "2026-10-10",
       "date_iso": "2026-10-10",
       "title_visibility": "complete",
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Circles",
@@ -202,7 +260,10 @@
       ],
       "date_label": "2026-10-01",
       "date_iso": "2026-10-01",
-      "title_visibility": "complete"
+      "title_visibility": "complete",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "The graunlarity of you",
@@ -216,7 +277,10 @@
       "date_label": "2026-09-30",
       "date_iso": "2026-09-30",
       "title_visibility": "complete",
-      "spelling_note": "Stavning återges exakt som i skärmbilden, inte normaliserad till granularity."
+      "spelling_note": "Stavning återges exakt som i skärmbilden, inte normaliserad till granularity.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Välkommen till dig",
@@ -235,6 +299,9 @@
           "source_id": "notes-poesi-03",
           "label": "2026-09-24"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -254,7 +321,10 @@
           "label": "2026-09-22"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "I do think...",
@@ -273,6 +343,9 @@
           "source_id": "notes-poesi-03",
           "label": "2026-08-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -291,6 +364,9 @@
           "source_id": "notes-poesi-03",
           "label": "2026-08-03"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -311,7 +387,10 @@
           "label": "2026-06-09"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Strength of a QCMBR - A poem abo...",
@@ -332,7 +411,10 @@
         }
       ],
       "work_home_title": "Strength of a QCMBR / A poem about a Poem",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Däribland en smula stillhet",
@@ -351,7 +433,10 @@
           "label": "2026-06-02"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "A warriors interior",
@@ -370,6 +455,9 @@
           "source_id": "notes-poesi-03",
           "label": "2026-06-01"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -389,6 +477,9 @@
           "source_id": "notes-poesi-04",
           "label": "2026-05-31"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -408,7 +499,10 @@
           "label": "2026-05-29"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Däret Bort-anden",
@@ -426,6 +520,9 @@
           "source_id": "notes-poesi-04",
           "label": "2026-05-07"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -444,6 +541,9 @@
           "source_id": "notes-poesi-04",
           "label": "2026-05-07"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -464,7 +564,10 @@
         }
       ],
       "work_home_title": "Anywhere we go there is a story to be heard / Volver mere atoma",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "She made it",
@@ -484,7 +587,10 @@
         }
       ],
       "work_home_title": "She made it / A girl and a boy",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Kärlekens plasticitet - i en tid av åderl...",
@@ -502,6 +608,9 @@
           "source_id": "notes-poesi-04",
           "label": "2026-03-17"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -521,6 +630,9 @@
           "source_id": "notes-poesi-04",
           "label": "2026-02-01"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -545,6 +657,9 @@
           "source_id": "notes-poesi-05",
           "label": "2026-01-30"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -563,6 +678,9 @@
           "source_id": "notes-poesi-05",
           "label": "2026-01-17"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -582,6 +700,9 @@
           "source_id": "notes-poesi-05",
           "label": "2026-01-17"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -603,7 +724,10 @@
       ],
       "display_quotation_marks": true,
       "work_home_title": "Julen värmer vissa",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "En tidafördriven lexikån",
@@ -622,7 +746,10 @@
           "label": "2025-10-09"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Tellusen & Terrängen",
@@ -640,6 +767,9 @@
           "source_id": "notes-poesi-05",
           "label": "2025-09-30"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -659,7 +789,10 @@
           "label": "2025-09-28"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "A woman who feeds from the shadow",
@@ -677,6 +810,9 @@
           "source_id": "notes-poesi-05",
           "label": "2025-09-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -701,7 +837,10 @@
           "label": "2025-08-30"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "The Grace of it all",
@@ -720,7 +859,10 @@
           "label": "2025-06-08"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Täljer & Yxar",
@@ -738,6 +880,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -756,6 +901,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -774,6 +922,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -792,6 +943,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -810,6 +964,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -828,6 +985,9 @@
           "source_id": "notes-poesi-06",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -846,6 +1006,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -864,6 +1027,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -882,6 +1048,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -900,6 +1069,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -919,7 +1091,10 @@
           "label": "2025-05-10"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Emberance",
@@ -937,6 +1112,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -955,6 +1133,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-10"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -973,6 +1154,9 @@
           "source_id": "notes-poesi-07",
           "label": "2025-05-09"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -994,7 +1178,10 @@
       ],
       "display_quotation_marks": true,
       "work_home_title": "Det bästa är / Blodigeln distanslöpning",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Tema: Till Salu",
@@ -1014,7 +1201,10 @@
         }
       ],
       "work_home_title": "Till Salu",
-      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet."
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Slöseriet",
@@ -1032,6 +1222,9 @@
           "source_id": "notes-poesi-08",
           "label": "2025-05-09"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1051,7 +1244,10 @@
           "label": "2025-02-11"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "A unused gun wins the battle",
@@ -1070,7 +1266,10 @@
           "label": "2024-12-20"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Vad betyder förlåt",
@@ -1088,6 +1287,9 @@
           "source_id": "notes-poesi-08",
           "label": "2024-12-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1107,7 +1309,10 @@
           "label": "2024-12-12"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Spirulina from the Ironclad city",
@@ -1125,6 +1330,9 @@
           "source_id": "notes-poesi-08",
           "label": "2024-12-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1144,7 +1352,10 @@
           "label": "2024-12-12"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Den där",
@@ -1168,7 +1379,10 @@
           "label": "2024-12-12"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Undran om var gränsen går?",
@@ -1187,7 +1401,10 @@
           "label": "2024-12-12"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "Spiller",
@@ -1205,6 +1422,9 @@
           "source_id": "notes-poesi-09",
           "label": "2024-12-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1223,6 +1443,9 @@
           "source_id": "notes-poesi-09",
           "label": "2024-12-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1242,7 +1465,10 @@
           "label": "2024-12-11"
         }
       ],
-      "display_quotation_marks": true
+      "display_quotation_marks": true,
+      "search_queries": [
+        "#poesi"
+      ]
     },
     {
       "title": "The Homo Sapian involuntarily Arsonist",
@@ -1265,6 +1491,9 @@
           "source_id": "notes-poesi-10",
           "label": "2024-11-29"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1288,6 +1517,9 @@
           "source_id": "notes-poesi-10",
           "label": "2024-11-24"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1311,6 +1543,9 @@
           "source_id": "notes-poesi-10",
           "label": "2024-10-08"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1334,6 +1569,9 @@
           "source_id": "notes-poesi-10",
           "label": "18:45"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1352,6 +1590,9 @@
           "source_id": "notes-poesi-10",
           "label": "2024-09-13"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1370,6 +1611,9 @@
           "source_id": "notes-poesi-10",
           "label": "2024-09-13"
         }
+      ],
+      "search_queries": [
+        "#poesi"
       ]
     },
     {
@@ -1388,10 +1632,529 @@
           "source_id": "notes-poesi-10",
           "label": "2024-08-12"
         }
+      ],
+      "search_queries": [
+        "#poesi"
+      ]
+    },
+    {
+      "title": "Tremble",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics",
+        "#Eng"
+      ],
+      "date_label": "18:46",
+      "date_iso": null,
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "18:46"
+        }
+      ]
+    },
+    {
+      "title": "How aboy that",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics",
+        "#Eng"
+      ],
+      "date_label": "02:38",
+      "date_iso": null,
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "02:38"
+        }
+      ]
+    },
+    {
+      "title": "Min första punk-text (typ) om julen",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "onsdag",
+      "date_iso": null,
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "onsdag"
+        }
+      ]
+    },
+    {
+      "title": "Glitch",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "2026-01-26"
+        }
+      ]
+    },
+    {
+      "title": "Trespassing my odds",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "2026-01-26"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Atlas to di wap",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "2026-01-26"
+        }
+      ],
+      "display_quotation_marks": true
+    },
+    {
+      "title": "Diamonds & Fruit",
+      "source_ids": [
+        "notes-lyrics-01"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "2026-01-26"
+        }
+      ]
+    },
+    {
+      "title": "Daddy Ferma - “Love Algebra”",
+      "source_ids": [
+        "notes-lyrics-01",
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-01",
+          "label": "2026-01-26"
+        },
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2026-01-26"
+        }
+      ],
+      "display_quotation_marks": true,
+      "work_home_title": "Love Algebra",
+      "identity_note": "Preliminär titellänk till befintligt verkshem, inte verifierad textidentitet.",
+      "visible_artist_credit": "Daddy Ferma"
+    },
+    {
+      "title": "I am lyrically gifted",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2026-01-26",
+      "date_iso": "2026-01-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2026-01-26"
+        }
+      ]
+    },
+    {
+      "title": "Modern Angel",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-12-19",
+      "date_iso": "2025-12-19",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-12-19"
+        }
+      ]
+    },
+    {
+      "title": "Lyrical Bonde - Brand ny stil",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-09-10",
+      "date_iso": "2025-09-10",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-09-10"
+        }
+      ],
+      "visible_artist_credit": "Lyrical Bonde"
+    },
+    {
+      "title": "Mr Mayhem",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-07-03",
+      "date_iso": "2025-07-03",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-07-03"
+        }
+      ]
+    },
+    {
+      "title": "Wonder and get lost please",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-05-10",
+      "date_iso": "2025-05-10",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-05-10"
+        }
+      ]
+    },
+    {
+      "title": "The Awakening",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-05-09",
+      "date_iso": "2025-05-09",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-05-09"
+        }
+      ]
+    },
+    {
+      "title": "Crea",
+      "source_ids": [
+        "notes-lyrics-02"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-03-07",
+      "date_iso": "2025-03-07",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-03-07"
+        }
+      ]
+    },
+    {
+      "title": "A bit of a tragedy",
+      "source_ids": [
+        "notes-lyrics-02",
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2025-02-26",
+      "date_iso": "2025-02-26",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-02",
+          "label": "2025-02-26"
+        },
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2025-02-26"
+        }
+      ]
+    },
+    {
+      "title": "When inna di studio",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-12-12",
+      "date_iso": "2024-12-12",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "title": "Waking up to the sound of the ancient",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-10-22",
+      "date_iso": "2024-10-22",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-10-22"
+        }
+      ]
+    },
+    {
+      "title": "The Whisperer",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-09-18",
+      "date_iso": "2024-09-18",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-09-18"
+        }
+      ]
+    },
+    {
+      "title": "Whirlwind lovin",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-08-12",
+      "date_iso": "2024-08-12",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-08-12"
+        }
+      ]
+    },
+    {
+      "title": "Sippin on sin n juice",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-08-12",
+      "date_iso": "2024-08-12",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-08-12"
+        }
+      ]
+    },
+    {
+      "title": "Lyrics till Wolverine dans",
+      "source_ids": [
+        "notes-lyrics-03"
+      ],
+      "visible_tags": [
+        "#Lyrics"
+      ],
+      "date_label": "2024-08-12",
+      "date_iso": "2024-08-12",
+      "title_visibility": "complete",
+      "search_queries": [
+        "#lyrics"
+      ],
+      "date_observations": [
+        {
+          "source_id": "notes-lyrics-03",
+          "label": "2024-08-12"
+        }
       ]
     }
   ],
   "deduplication_policy": "Exact normalized title, or an explicit provisional title alias, can add screenshot provenance to ONE existing work-home, but cannot by itself prove a second source is the same literary work.",
   "future_import_instructions": "Append new screenshot titles in entries; preserve screenshot filename, observed tags and date labels; run build_work_homes.py. Do not invent text or semantic tags.",
-  "capture_scope_note": "Endast titlar, visade datum och #Poesi/#Eng (samt tidigare registrerade språk-/poesitaggar) överförs; inga privata förhandsvisningsfragment eller andra kontexttaggar. Datum är appens visade datum, inte säkert skrivdatum. För To her - To hear - To here (to Jabou) syns 2024-10-08 i bild 09 och 18:45 i bild 10; båda observationerna bevaras."
+  "capture_scope_note": "Endast titlar, visade datum och #Poesi/#Eng (samt tidigare registrerade språk-/poesitaggar) överförs; inga privata förhandsvisningsfragment eller andra kontexttaggar. Datum är appens visade datum, inte säkert skrivdatum. För To her - To hear - To here (to Jabou) syns 2024-10-08 i bild 09 och 18:45 i bild 10; båda observationerna bevaras. #Lyrics har också inventerats. Relativa datum/tider sparas ordagrant, inte som säkra skrivdatum.",
+  "searches": [
+    {
+      "query": "#poesi",
+      "best_matches": 2,
+      "other_notes": 70,
+      "total_displayed": 72,
+      "interpretation": "Sökträffar i appen, ej antal unika litterära verk",
+      "registered_title_count": 72,
+      "source_ids": [
+        "notes-poesi-01",
+        "notes-poesi-02",
+        "notes-poesi-03",
+        "notes-poesi-04",
+        "notes-poesi-05",
+        "notes-poesi-06",
+        "notes-poesi-07",
+        "notes-poesi-08",
+        "notes-poesi-09",
+        "notes-poesi-10"
+      ]
+    },
+    {
+      "query": "#lyrics",
+      "top_visible_entries": 2,
+      "other_notes": 20,
+      "total_visible_titles": 22,
+      "registered_title_count": 22,
+      "source_ids": [
+        "notes-lyrics-01",
+        "notes-lyrics-02",
+        "notes-lyrics-03"
+      ],
+      "interpretation": "20 träffar under Anteckningar och två överst i separat grupp; inte verifierat unika litterära verk."
+    }
+  ]
 }
