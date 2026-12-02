@@ -90,9 +90,10 @@ def main():
     overview+="3. **Provisorisk verksegmentering:** elva textblock ur tre källor; en angiven återanvändning av text.\n"
     overview+="4. **Författarens godkännande:** ännu inte registrerat, får aldrig antas.\n\n"
     overview+="## Granskningsvägar\n\n"
-    overview+="- "+link("wiki/Review-Queue.md","105 textenheter att närläsa")+"\n"
+    overview+="- "+link("wiki/Review-Queue.md",str(len(unchecked))+" textenheter att närläsa")+"\n"
     overview+="- "+link("wiki/Attribution-Review.md","Artistattribuering – belägg och osäkerhet")+"\n"
     overview+="- "+link("wiki/Segmentation-Review.md","Verkgränser och textåteranvändning")+"\n"
+    overview+="- "+link("wiki/Version-Candidates.md","Möjliga textvarianter och återbruk")+"\n"
     overview+="- "+link("wiki/Texts-Index.md","Alla individuella Markdown-sidor")+"\n"
     overview+="- "+link("wiki/Deep-Method.md","Analysramverk")+"\n\n"
     overview+="**Kvalitetsprincip:** artistnämning ≠ artistkredit, fil ≠ litterärt verk, dokumentversion ≠ nytt verk, ordträff ≠ bevisad tolkning.\n"
@@ -175,6 +176,7 @@ def main():
         content=sidebar.read_text(encoding="utf-8")
         if "Quality-Overview.md" not in content:
             content+="\n- [Kvalitetsdashboard]("+REPO+"wiki/Quality-Overview.md)\n"
+            content+="- [Verkfamiljer och textåterbruk]("+REPO+"wiki/Version-Candidates.md)\n"
             content+="- [Verkgränser]("+REPO+"wiki/Segmentation-Review.md)\n"
             content+="- [Artistattribuering]("+REPO+"wiki/Attribution-Review.md)\n"
             content+="- [Närläsningskö]("+REPO+"wiki/Review-Queue.md)\n"

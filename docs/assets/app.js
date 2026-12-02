@@ -157,7 +157,7 @@ box("Arkivets räkneregler",rows(["Enhet","Antal","Innebörd"],[
 ["Chattreferenser",fmt(s.register_references),"Fulltext ännu inte verifierad"],
 ["Mänskligt godkända tolkningar",fmt(q.human_approved),"Inga godkännanden har antagits"]].map(function(x){return x.map(esc)})))+
 box("Spårbar kvalitetsrevision",'<div class="list-links">'+[
-["wiki/Quality-Overview.md","Samlad kvalitetsdashboard"],["wiki/Attribution-Review.md","Artistattribuering"],["wiki/Segmentation-Review.md","Verkgränser"],["wiki/Review-Queue.md","Redaktionell kö"],["wiki/Deep-Method.md","Analysramverk"],["analytics/unique_text_index.json","Originalregister"]
+["wiki/Quality-Overview.md","Samlad kvalitetsdashboard"],["wiki/Attribution-Review.md","Artistattribuering"],["wiki/Segmentation-Review.md","Verkgränser"],["wiki/Version-Candidates.md","Textvarianter och återbruk"],["wiki/Review-Queue.md","Redaktionell kö"],["wiki/Deep-Method.md","Analysramverk"],["analytics/unique_text_index.json","Originalregister"]
 ].map(function(x){return a(url(x[0]),x[1])}).join("")+"</div>")+'</div>');
 }
 async function load(path){var r=await fetch(ROOT+"data/"+path,{cache:"no-cache"});if(!r.ok)throw Error(path+": HTTP "+r.status);return r.json()}
