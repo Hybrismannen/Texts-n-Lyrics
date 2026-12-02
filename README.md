@@ -12,7 +12,7 @@
 
 ## Litterära utvecklingsprojekt
 
-- [An aboundance of love – literary miniseries in development](wiki/hem/an-aboundance-of-love.md) – dedicated work home; manuscript publication clearance separate.
+- [An aboundance of love – literary miniseries in development](wiki/hem/an-aboundance-of-love.md) – dedicated work home; [parallel production home](production/an-aboundance-of-love/README.md); manuscript publication clearance separate.
 
 ## Fördjupad text-för-text-analys
 

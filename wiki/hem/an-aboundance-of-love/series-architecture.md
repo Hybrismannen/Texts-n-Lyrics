@@ -26,4 +26,4 @@ Each frame can contain independent short novels or essays within the same fictio
 
 The six frames and short epilogue are grounded in the author's current ChatGPT conversation (consulted 2 December 2026). Earlier assistant interpretations remain working suggestions rather than plot canon. Full text and detailed private manuscript notes are not copied to the public repository.
 
-[Return to work home](../an-aboundance-of-love.md).
+[Return to work home](../an-aboundance-of-love.md) · [Production Home](../../../production/an-aboundance-of-love/README.md).

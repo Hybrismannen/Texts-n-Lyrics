@@ -2,7 +2,7 @@
 
 > Eget verkshem · litterärt utvecklingsprojekt · 2026-12-02
 
-[Alla verkshem](../Verkshem.md) · [Series architecture](an-aboundance-of-love/series-architecture.md) · [Copyright](../../COPYRIGHT.md)
+[Alla verkshem](../Verkshem.md) · [Series architecture](an-aboundance-of-love/series-architecture.md) · [Production Home](../../production/an-aboundance-of-love/README.md) · [Copyright](../../COPYRIGHT.md)
 
 ## Texten
 

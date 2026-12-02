@@ -41,6 +41,8 @@
 
 10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Externa privata fulltexter läses utan att automatiskt publiceras i öppet repo.
 
+11. `production/` – separata produktionshem för pågående litterära projekt: utvecklingsplanering, forskningsfrågor, redaktionella förslag och beslut; inte originaltext eller korpusunderlag. [An aboundance of love – Production Home](production/an-aboundance-of-love/README.md).
+
 ## Webbgränssnitt
 
 Källkod: [webbdashboard](docs/index.html) · [alla verkshem i webbgränssnittet](docs/homes.html) · [artistprofiler](docs/artists.html) · [kvalitetsdashboard](docs/quality.html).
