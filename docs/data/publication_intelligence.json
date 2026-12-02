@@ -3960,19 +3960,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/pre-sens-ff8a8b7309.md"
+      "source_page": "wiki/hem/pre-sens-ff8a8b7309.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2c1dfb33f0ab",
       "title": "A mans life is woeful",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md"
+      "source_page": "wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md",
+      "classification_basis": {
+        "path": "readable/poetry/A mans life is woeful.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-77847d83a044",
@@ -3984,7 +3994,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md"
+      "source_page": "wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c5f29532fccb",
@@ -3996,7 +4007,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/a-warriors-interior-c5f29532fc.md"
+      "source_page": "wiki/hem/a-warriors-interior-c5f29532fc.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-8fe5df222e7a",
@@ -4008,7 +4020,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/a-woman-who-feeds-from-the-shadow-8fe5df222e.md"
+      "source_page": "wiki/hem/a-woman-who-feeds-from-the-shadow-8fe5df222e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-d0ab858a4eeb",
@@ -4020,31 +4033,52 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ai-models-are-less-fun-than-models-d0ab858a4e.md"
+      "source_page": "wiki/hem/ai-models-are-less-fun-than-models-d0ab858a4e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-d75e8e348c7e",
       "title": "Aks mi bout lyrics",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md"
+      "source_page": "wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Aks mi bout lyrics.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-125510cdf992",
       "title": "All good is digital",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/all-good-is-digital-125510cdf9.md"
+      "source_page": "wiki/hem/all-good-is-digital-125510cdf9.md",
+      "classification_basis": {
+        "path": "readable/lyrics/All good is digital.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-6b3bb4feeafb",
@@ -4056,7 +4090,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/alla-sover-sott-6b3bb4feea.md"
+      "source_page": "wiki/hem/alla-sover-sott-6b3bb4feea.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-f1042d188e81",
@@ -4068,7 +4103,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/allt-eller-tinget-f1042d188e.md"
+      "source_page": "wiki/hem/allt-eller-tinget-f1042d188e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-bcb65bdb0eab",
@@ -4080,19 +4116,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/angles-of-licorice-bcb65bdb0e.md"
+      "source_page": "wiki/hem/angles-of-licorice-bcb65bdb0e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-553c3da81ae7",
       "title": "Any Kind of",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/any-kind-of-553c3da81a.md"
+      "source_page": "wiki/hem/any-kind-of-553c3da81a.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Any Kind of.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-ecf752f25f22",
@@ -4104,7 +4148,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md"
+      "source_page": "wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-5093794dd06e",
@@ -4116,7 +4161,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md"
+      "source_page": "wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-4104f6b12040",
@@ -4128,7 +4174,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/atlas-to-di-wap-4104f6b120.md"
+      "source_page": "wiki/hem/atlas-to-di-wap-4104f6b120.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-71eb2c4cef1f",
@@ -4140,31 +4187,51 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md"
+      "source_page": "wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-f00d4be3563b",
       "title": "Backseat mind",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/backseat-mind-f00d4be356.md"
+      "source_page": "wiki/hem/backseat-mind-f00d4be356.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Backseat mind.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-16cea51db8b2",
       "title": "Bad bwy",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "conflict"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/bad-bwy-16cea51db8.md"
+      "source_page": "wiki/hem/bad-bwy-16cea51db8.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Bad bwy.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-173a46d93568",
@@ -4176,43 +4243,65 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/bakom-orden-intet-nytt-173a46d935.md"
+      "source_page": "wiki/hem/bakom-orden-intet-nytt-173a46d935.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a0065b80ba7c",
       "title": "Banal et tu i (etui)",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/banal-et-tu-i-etui-a0065b80ba.md"
+      "source_page": "wiki/hem/banal-et-tu-i-etui-a0065b80ba.md",
+      "classification_basis": {
+        "path": "readable/poetry/Banal et tu i (etui).rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c5052532c220",
       "title": "Bed",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/bed-c5052532c2.md"
+      "source_page": "wiki/hem/bed-c5052532c2.md",
+      "classification_basis": {
+        "path": "readable/poetry/Bed.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-d79c13b3f7e7",
       "title": "Black belt ",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/black-belt-d79c13b3f7.md"
+      "source_page": "wiki/hem/black-belt-d79c13b3f7.md",
+      "classification_basis": {
+        "path": "readable/recording/Black belt .rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-30655e41ea6c",
@@ -4224,19 +4313,31 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/blickar-mots-30655e41ea.md"
+      "source_page": "wiki/hem/blickar-mots-30655e41ea.md",
+      "classification_basis": {
+        "path": "originals/other/Blickar möts.txt",
+        "form_source": "Fristående text",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-abaeee421df4",
       "title": "Blood first",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/blood-first-abaeee421d.md"
+      "source_page": "wiki/hem/blood-first-abaeee421d.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Blood first.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-637c2a4a960e",
@@ -4248,19 +4349,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/bromsmedicinen-som-forsvann-637c2a4a96.md"
+      "source_page": "wiki/hem/bromsmedicinen-som-forsvann-637c2a4a96.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-d75a29e4995e",
       "title": "Burglary",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/burglary-d75a29e499.md"
+      "source_page": "wiki/hem/burglary-d75a29e499.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Burglary.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-5fbf26eaec99",
@@ -4272,43 +4383,73 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/bygg-en-bro-till-var-mentala-o-5fbf26eaec.md"
+      "source_page": "wiki/hem/bygg-en-bro-till-var-mentala-o-5fbf26eaec.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-9574bdf7783a",
       "title": "Celebrating Bangaran & Club Killer",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "community",
+        "time"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/celebrating-bangaran-club-killer-9574bdf778.md"
+      "source_page": "wiki/hem/celebrating-bangaran-club-killer-9574bdf778.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Celebrating Bangaran & Club Killer.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-952366afa2e0",
       "title": "ChorusChanging the way of my life my life my life",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md"
+      "source_page": "wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md",
+      "classification_basis": {
+        "path": "readable/lyrics/ChorusChanging the way of my life my life my life.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c46e414339f2",
       "title": "Cinemamurda",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/cinemamurda-c46e414339.md"
+      "source_page": "wiki/hem/cinemamurda-c46e414339.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Cinemamurda.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-816bb50f07c5",
@@ -4320,19 +4461,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/circles-816bb50f07.md"
+      "source_page": "wiki/hem/circles-816bb50f07.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-62a94194f300",
       "title": "Como Nation",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/como-nation-62a94194f3.md"
+      "source_page": "wiki/hem/como-nation-62a94194f3.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Como Nation.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-2701c37df46d",
@@ -4344,31 +4495,50 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/contemporary-killing-seasons-2701c37df4.md"
+      "source_page": "wiki/hem/contemporary-killing-seasons-2701c37df4.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-8a4fe47a1fff",
       "title": "Cosy worms strapped around an odour",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/cosy-worms-strapped-around-an-odour-8a4fe47a1f.md"
+      "source_page": "wiki/hem/cosy-worms-strapped-around-an-odour-8a4fe47a1f.md",
+      "classification_basis": {
+        "path": "readable/poetry/Cosy worms strapped around an odour.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-5f5a4dfb61df",
       "title": "Counteract Zoro låt",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "time"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/counteract-zoro-lat-5f5a4dfb61.md"
+      "source_page": "wiki/hem/counteract-zoro-lat-5f5a4dfb61.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Counteract Zoro låt.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-eadc8039786c",
@@ -4380,19 +4550,30 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/coura-est-un-vent-qui-fait-respirer-le-c-ur-eadc803978.md"
+      "source_page": "wiki/hem/coura-est-un-vent-qui-fait-respirer-le-c-ur-eadc803978.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-ae8e0e940a94",
       "title": "Courtesy",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "nature",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/courtesy-ae8e0e940a.md"
+      "source_page": "wiki/hem/courtesy-ae8e0e940a.md",
+      "classification_basis": {
+        "path": "readable/recording/Courtesy.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-8726bca729a3",
@@ -4404,211 +4585,397 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/crea-8726bca729.md"
+      "source_page": "wiki/hem/crea-8726bca729.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2264247b886c",
       "title": "Critical Hi-Fi - TXT",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "community"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/critical-hi-fi-txt-2264247b88.md"
+      "source_page": "wiki/hem/critical-hi-fi-txt-2264247b88.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Critical Hi-Fi - TXT.rtf.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-fb83d49ff4fc",
       "title": "CSI-Murder Thee",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/csi-murder-thee-fb83d49ff4.md"
+      "source_page": "wiki/hem/csi-murder-thee-fb83d49ff4.md",
+      "classification_basis": {
+        "path": "readable/lyrics/CSI-Murder Thee.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c77174b4a1d2",
       "title": "Daddy Ferma  - From one to another",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-from-one-to-another-c77174b4a1.md"
+      "source_page": "wiki/hem/daddy-ferma-from-one-to-another-c77174b4a1.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma  - From one to another.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-d16d39fcf3c1",
       "title": "Daddy Ferma  - Love is sky high",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "nature",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-love-is-sky-high-d16d39fcf3.md"
+      "source_page": "wiki/hem/daddy-ferma-love-is-sky-high-d16d39fcf3.md",
+      "classification_basis": {
+        "path": "readable/songs/Daddy Ferma  - Love is sky high.rtf.txt",
+        "form_source": "Fristående låtprojekt",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-506c4dea7f05",
       "title": "Daddy Ferma - Devotion",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "community",
+        "power",
+        "time",
+        "nature",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-devotion-506c4dea7f.md"
+      "source_page": "wiki/hem/daddy-ferma-devotion-506c4dea7f.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Devotion.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-f4597c55d242",
       "title": "Daddy Ferma - Endless story",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-endless-story-f4597c55d2.md"
+      "source_page": "wiki/hem/daddy-ferma-endless-story-f4597c55d2.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Daddy Ferma - Endless story.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-69b8ba9fe993",
       "title": "Daddy Ferma - Future passion",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "time"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-future-passion-69b8ba9fe9.md"
+      "source_page": "wiki/hem/daddy-ferma-future-passion-69b8ba9fe9.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Future passion.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-883c4f2c117e",
       "title": "Daddy Ferma - Ice cold old friend",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-ice-cold-old-friend-883c4f2c11.md"
+      "source_page": "wiki/hem/daddy-ferma-ice-cold-old-friend-883c4f2c11.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Ice cold old friend.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-50ef94d25004",
       "title": "Daddy Ferma - Its all Santastic",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "nature",
+        "existence",
+        "daily_life",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-its-all-santastic-50ef94d250.md"
+      "source_page": "wiki/hem/daddy-ferma-its-all-santastic-50ef94d250.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Its all Santastic.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-0951a0bd5907",
       "title": "Daddy Ferma - More than ever",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-more-than-ever-0951a0bd59.md"
+      "source_page": "wiki/hem/daddy-ferma-more-than-ever-0951a0bd59.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - More than ever.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-f4ece4c68a03",
       "title": "Daddy Ferma - Social Gravitation",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "community",
+        "conflict",
+        "time",
+        "nature",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-social-gravitation-f4ece4c68a.md"
+      "source_page": "wiki/hem/daddy-ferma-social-gravitation-f4ece4c68a.md",
+      "classification_basis": {
+        "path": "readable/songs/Daddy Ferma - Social Gravitation.rtf.txt",
+        "form_source": "Fristående låtprojekt",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-51f913102c49",
       "title": "Daddy Ferma - Social we Social",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-social-we-social-51f913102c.md"
+      "source_page": "wiki/hem/daddy-ferma-social-we-social-51f913102c.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Social we Social.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-6bec49a18e8f",
       "title": "Daddy Ferma - Terra Nova",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-terra-nova-6bec49a18e.md"
+      "source_page": "wiki/hem/daddy-ferma-terra-nova-6bec49a18e.md",
+      "classification_basis": {
+        "path": "readable/recording/Daddy Ferma - Terra Nova.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-74865d28f6d7",
       "title": "Daddy Ferma - To narrow",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "daily_life",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-to-narrow-74865d28f6.md"
+      "source_page": "wiki/hem/daddy-ferma-to-narrow-74865d28f6.md",
+      "classification_basis": {
+        "path": "readable/songs/Daddy Ferma - To narrow.rtf.txt",
+        "form_source": "Fristående låtprojekt",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c047a1df55f1",
       "title": "Daddy Ferma - Tribute to di woman",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-tribute-to-di-woman-c047a1df55.md"
+      "source_page": "wiki/hem/daddy-ferma-tribute-to-di-woman-c047a1df55.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Daddy Ferma - Tribute to di woman.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-3812fff64f73",
       "title": "Daddy Ferma - Watering my inner",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "nature",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-watering-my-inner-3812fff64f.md"
+      "source_page": "wiki/hem/daddy-ferma-watering-my-inner-3812fff64f.md",
+      "classification_basis": {
+        "path": "readable/songs/Daddy Ferma - Watering my inner.rtf.txt",
+        "form_source": "Fristående låtprojekt",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-6494670420fb",
       "title": "Daddy Ferma - What a ting",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "conflict",
+        "time",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/daddy-ferma-what-a-ting-6494670420.md"
+      "source_page": "wiki/hem/daddy-ferma-what-a-ting-6494670420.md",
+      "classification_basis": {
+        "path": "readable/songs/Daddy Ferma - What a ting.rtf.txt",
+        "form_source": "Fristående låtprojekt",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-45c1a9f337bb",
@@ -4620,19 +4987,30 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md"
+      "source_page": "wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-e6aa61912b72",
       "title": "Dead manners, Blood banners",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "conflict"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/dead-manners-blood-banners-e6aa61912b.md"
+      "source_page": "wiki/hem/dead-manners-blood-banners-e6aa61912b.md",
+      "classification_basis": {
+        "path": "readable/grime/Dead manners, Blood banners.rtf.txt",
+        "form_source": "Grime / junglist",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e42760c786a5",
@@ -4644,7 +5022,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/delicately-addressing-temptations-e42760c786.md"
+      "source_page": "wiki/hem/delicately-addressing-temptations-e42760c786.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-f7c419ba1f70",
@@ -4656,7 +5035,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/den-dar-f7c419ba1f.md"
+      "source_page": "wiki/hem/den-dar-f7c419ba1f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-55be00a0e461",
@@ -4668,7 +5048,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/det-basta-ar-blodigeln-distanslopning-55be00a0e4.md"
+      "source_page": "wiki/hem/det-basta-ar-blodigeln-distanslopning-55be00a0e4.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-9806bede808c",
@@ -4680,31 +5061,48 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/diamonds-fruit-9806bede80.md"
+      "source_page": "wiki/hem/diamonds-fruit-9806bede80.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-77259096d365",
       "title": "DnB Lyrics cuts each for ",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/dnb-lyrics-cuts-each-for-77259096d3.md"
+      "source_page": "wiki/hem/dnb-lyrics-cuts-each-for-77259096d3.md",
+      "classification_basis": {
+        "path": "readable/lyrics/DnB Lyrics cuts each for .doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-091c2144aae2",
       "title": "Do somthing",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/do-somthing-091c2144aa.md"
+      "source_page": "wiki/hem/do-somthing-091c2144aa.md",
+      "classification_basis": {
+        "path": "readable/misc/Do somthing.rtf.txt",
+        "form_source": "Övrig sångtext",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-81c84d459f61",
@@ -4716,43 +5114,75 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/dosh-tidigt-utkast-81c84d459f.md"
+      "source_page": "wiki/hem/dosh-tidigt-utkast-81c84d459f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-beb14afe0056",
       "title": "Draft by tenicious settings of raw ",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "time"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md"
+      "source_page": "wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md",
+      "classification_basis": {
+        "path": "readable/poetry/Draft by tenicious settings of raw .rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-b540ad0de3b4",
       "title": "Draftlyrics",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/draftlyrics-b540ad0de3.md"
+      "source_page": "wiki/hem/draftlyrics-b540ad0de3.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Draftlyrics.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-7be63a36bbf8",
       "title": "Dubplate 80s",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "conflict"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/dubplate-80s-7be63a36bb.md"
+      "source_page": "wiki/hem/dubplate-80s-7be63a36bb.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Dubplate 80s.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-dcbe23aa3fa6",
@@ -4764,7 +5194,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/dukat-for-langtan-dcbe23aa3f.md"
+      "source_page": "wiki/hem/dukat-for-langtan-dcbe23aa3f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c8deb9d9aab6",
@@ -4776,7 +5207,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/daret-bort-anden-c8deb9d9aa.md"
+      "source_page": "wiki/hem/daret-bort-anden-c8deb9d9aa.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a367cd6af9c1",
@@ -4788,7 +5220,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/daribland-en-smula-stillhet-a367cd6af9.md"
+      "source_page": "wiki/hem/daribland-en-smula-stillhet-a367cd6af9.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-33d4b6ef6e5a",
@@ -4800,7 +5233,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/emberance-33d4b6ef6e.md"
+      "source_page": "wiki/hem/emberance-33d4b6ef6e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-123245f286a6",
@@ -4812,7 +5246,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/emmalj-sa-sarsdeles-123245f286.md"
+      "source_page": "wiki/hem/emmalj-sa-sarsdeles-123245f286.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-08b489e6d0bc",
@@ -4824,7 +5259,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/en-mittfaltare-mitt-i-livet-08b489e6d0.md"
+      "source_page": "wiki/hem/en-mittfaltare-mitt-i-livet-08b489e6d0.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a7d8f8a8cf72",
@@ -4836,7 +5272,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/en-text-till-en-youghurt-blabar-a7d8f8a8cf.md"
+      "source_page": "wiki/hem/en-text-till-en-youghurt-blabar-a7d8f8a8cf.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-b3dba2772c71",
@@ -4848,7 +5285,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/en-tidafordriven-lexikan-b3dba2772c.md"
+      "source_page": "wiki/hem/en-tidafordriven-lexikan-b3dba2772c.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-580913a01f6e",
@@ -4860,7 +5298,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/en-typis-obelisk-i-arslet-580913a01f.md"
+      "source_page": "wiki/hem/en-typis-obelisk-i-arslet-580913a01f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-ebb5d277260f",
@@ -4872,7 +5311,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/etiqutour-and-the-empriciation-manifesto-ebb5d27726.md"
+      "source_page": "wiki/hem/etiqutour-and-the-empriciation-manifesto-ebb5d27726.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-711ee3e76246",
@@ -4884,7 +5324,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ett-medikament-for-is-711ee3e762.md"
+      "source_page": "wiki/hem/ett-medikament-for-is-711ee3e762.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-3561cb047607",
@@ -4896,7 +5337,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ett-moment-klockan-22-3561cb0476.md"
+      "source_page": "wiki/hem/ett-moment-klockan-22-3561cb0476.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c8bf82c2cbf5",
@@ -4908,55 +5350,101 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/eventually-c8bf82c2cb.md"
+      "source_page": "wiki/hem/eventually-c8bf82c2cb.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-0df4fcc411d5",
       "title": "Fast are my last name",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/fast-are-my-last-name-0df4fcc411.md"
+      "source_page": "wiki/hem/fast-are-my-last-name-0df4fcc411.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Fast are my last name.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-cfbe992bb2a9",
       "title": "Fast chat stylee live",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/fast-chat-stylee-live-cfbe992bb2.md"
+      "source_page": "wiki/hem/fast-chat-stylee-live-cfbe992bb2.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Fast chat stylee live.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-1808bf7aaeaf",
       "title": "Fast is my last name - Part 2 - The Seagull",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/fast-is-my-last-name-part-2-the-seagull-1808bf7aae.md"
+      "source_page": "wiki/hem/fast-is-my-last-name-part-2-the-seagull-1808bf7aae.md",
+      "classification_basis": {
+        "path": "readable/recording/Fast is my last name - Part 2 - The Seagull.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-d3ad7a88d084",
       "title": "Ferma DJ - texter",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "conflict",
+        "time",
+        "existence",
+        "daily_life",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ferma-dj-texter-d3ad7a88d0.md"
+      "source_page": "wiki/hem/ferma-dj-texter-d3ad7a88d0.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Ferma DJ - texter.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-6a4764a7f560",
@@ -4968,7 +5456,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/flatar-och-flatar-6a4764a7f5.md"
+      "source_page": "wiki/hem/flatar-och-flatar-6a4764a7f5.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-125bdfbc6c65",
@@ -4980,7 +5469,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/folk-mord-slut-125bdfbc6c.md"
+      "source_page": "wiki/hem/folk-mord-slut-125bdfbc6c.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-955f2231acc8",
@@ -4992,19 +5482,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/front-row-hideout-955f2231ac.md"
+      "source_page": "wiki/hem/front-row-hideout-955f2231ac.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a10bc2f4e4b1",
       "title": "Fruitmasta",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/fruitmasta-a10bc2f4e4.md"
+      "source_page": "wiki/hem/fruitmasta-a10bc2f4e4.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Fruitmasta.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-16c9a125cbce",
@@ -5016,19 +5514,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/gemener-16c9a125cb.md"
+      "source_page": "wiki/hem/gemener-16c9a125cb.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-da12b55a8d23",
       "title": "Generation fo´",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/generation-fo-da12b55a8d.md"
+      "source_page": "wiki/hem/generation-fo-da12b55a8d.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Generation fo´.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-64aac4add68a",
@@ -5040,31 +5548,54 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/glitch-64aac4add6.md"
+      "source_page": "wiki/hem/glitch-64aac4add6.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-9115790de870",
       "title": "Golddigga treaty",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/golddigga-treaty-9115790de8.md"
+      "source_page": "wiki/hem/golddigga-treaty-9115790de8.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Golddigga treaty.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-2404c386d348",
       "title": "Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "conflict",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md"
+      "source_page": "wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-9d5fb9cbc41a",
@@ -5076,7 +5607,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/gar-pa-glas-9d5fb9cbc4.md"
+      "source_page": "wiki/hem/gar-pa-glas-9d5fb9cbc4.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-73cef0eb7840",
@@ -5088,19 +5620,30 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md"
+      "source_page": "wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-8494917160e4",
       "title": "Handbook for mercy",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "time",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/handbook-for-mercy-8494917160.md"
+      "source_page": "wiki/hem/handbook-for-mercy-8494917160.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Handbook for mercy.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-b2fdfd1c5267",
@@ -5112,7 +5655,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md"
+      "source_page": "wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-1399961b2670",
@@ -5124,7 +5668,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/hamden-roda-trad-1399961b26.md"
+      "source_page": "wiki/hem/hamden-roda-trad-1399961b26.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-50182f105a07",
@@ -5140,7 +5685,12 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/hostrost-hostrusk-50182f105a.md"
+      "source_page": "wiki/hem/hostrost-hostrusk-50182f105a.md",
+      "classification_basis": {
+        "path": "originals/chat-poetry/Höströst - Höstrusk.txt",
+        "form_source": "Dikt i samtalsarkiv",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-89c706418543",
@@ -5152,19 +5702,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/i-do-think-89c7064185.md"
+      "source_page": "wiki/hem/i-do-think-89c7064185.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-3b200005fa31",
       "title": "I see lyrics seh anywhere",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md"
+      "source_page": "wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md",
+      "classification_basis": {
+        "path": "readable/lyrics/I see lyrics seh anywhere.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-7dcd350b1f85",
@@ -5176,19 +5736,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/illusionist-varannan-fredag-7dcd350b1f.md"
+      "source_page": "wiki/hem/illusionist-varannan-fredag-7dcd350b1f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-cc008c3bfc08",
       "title": "In the eyes of power",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "power"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/in-the-eyes-of-power-cc008c3bfc.md"
+      "source_page": "wiki/hem/in-the-eyes-of-power-cc008c3bfc.md",
+      "classification_basis": {
+        "path": "readable/lyrics/In the eyes of power.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-9a82f57d9bed",
@@ -5200,19 +5770,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ingen-blot-filt-vid-bastfronten-9a82f57d9b.md"
+      "source_page": "wiki/hem/ingen-blot-filt-vid-bastfronten-9a82f57d9b.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-962b7b92c05b",
       "title": "Interrogation X",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/interrogation-x-962b7b92c0.md"
+      "source_page": "wiki/hem/interrogation-x-962b7b92c0.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Interrogation X.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e3208bf6043d",
@@ -5224,19 +5804,30 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ironisk-yoga-e3208bf604.md"
+      "source_page": "wiki/hem/ironisk-yoga-e3208bf604.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-72d2a3225585",
       "title": "It is such a bigga riddim",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/it-is-such-a-bigga-riddim-72d2a32255.md"
+      "source_page": "wiki/hem/it-is-such-a-bigga-riddim-72d2a32255.md",
+      "classification_basis": {
+        "path": "readable/lyrics/It is such a bigga riddim.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-ae74d5ffa761",
@@ -5248,19 +5839,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/it-would-actually-have-been-resolved-ae74d5ffa7.md"
+      "source_page": "wiki/hem/it-would-actually-have-been-resolved-ae74d5ffa7.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-810c678013b5",
       "title": "Ital dutty",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ital-dutty-810c678013.md"
+      "source_page": "wiki/hem/ital-dutty-810c678013.md",
+      "classification_basis": {
+        "path": "readable/recording/Ital dutty.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-015ba4c24b54",
@@ -5272,19 +5871,30 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/julen-varmer-vissa-015ba4c24b.md"
+      "source_page": "wiki/hem/julen-varmer-vissa-015ba4c24b.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-eef49c09e35d",
       "title": "Jungelist massive - Live Lyrics bleeps",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/jungelist-massive-live-lyrics-bleeps-eef49c09e3.md"
+      "source_page": "wiki/hem/jungelist-massive-live-lyrics-bleeps-eef49c09e3.md",
+      "classification_basis": {
+        "path": "readable/grime/Jungelist massive - Live Lyrics bleeps.rtf.txt",
+        "form_source": "Grime / junglist",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-d374dd725221",
@@ -5296,7 +5906,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/just-a-d374dd7252.md"
+      "source_page": "wiki/hem/just-a-d374dd7252.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-62eb627f39eb",
@@ -5308,7 +5919,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/karlekens-plasticitet-i-en-tid-av-aderl-62eb627f39.md"
+      "source_page": "wiki/hem/karlekens-plasticitet-i-en-tid-av-aderl-62eb627f39.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-33c771ff13a6",
@@ -5320,31 +5932,52 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/love-algebra-33c771ff13.md"
+      "source_page": "wiki/hem/love-algebra-33c771ff13.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-b5c71890a84c",
       "title": "Lyrical Bonde - Periodiska systemfel",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-periodiska-systemfel-b5c71890a8.md"
+      "source_page": "wiki/hem/lyrical-bonde-periodiska-systemfel-b5c71890a8.md",
+      "classification_basis": {
+        "path": "readable/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf.txt",
+        "form_source": "Svensk rap / visa",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-a6fcf3905b46",
       "title": "Lyrical Bonde Rhymes",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "conflict",
+        "time",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-rhymes-a6fcf3905b.md"
+      "source_page": "wiki/hem/lyrical-bonde-rhymes-a6fcf3905b.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Lyrical Bonde Rhymes.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-4f005a71d886",
@@ -5356,7 +5989,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md"
+      "source_page": "wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-9c3365c67ddc",
@@ -5368,7 +6002,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md"
+      "source_page": "wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-26efdadf33bf",
@@ -5380,7 +6015,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md"
+      "source_page": "wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-ab89913a7880",
@@ -5392,7 +6028,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-killa-ab89913a78.md"
+      "source_page": "wiki/hem/lyrical-bonde-killa-ab89913a78.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-6fc450eff8ad",
@@ -5404,7 +6041,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md"
+      "source_page": "wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-23556fe16c11",
@@ -5416,19 +6054,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/lange-sen-tre-23556fe16c.md"
+      "source_page": "wiki/hem/lange-sen-tre-23556fe16c.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2f891260b4ac",
       "title": "Maka Löst dikt",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/maka-lost-dikt-2f891260b4.md"
+      "source_page": "wiki/hem/maka-lost-dikt-2f891260b4.md",
+      "classification_basis": {
+        "path": "readable/poetry/Maka Löst dikt.doc.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-06e62edcfda3",
@@ -5440,79 +6086,136 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md"
+      "source_page": "wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2954db1d1558",
       "title": "Mr Dearhunter",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/mr-dearhunter-2954db1d15.md"
+      "source_page": "wiki/hem/mr-dearhunter-2954db1d15.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Mr Dearhunter.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-447b89325f24",
       "title": "Mr Gatcrasha",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/mr-gatcrasha-447b89325f.md"
+      "source_page": "wiki/hem/mr-gatcrasha-447b89325f.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Mr Gatcrasha.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-279325ce009f",
       "title": "Music is life",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "community",
+        "conflict",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/music-is-life-279325ce00.md"
+      "source_page": "wiki/hem/music-is-life-279325ce00.md",
+      "classification_basis": {
+        "path": "readable/recording/Music is life.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-bbc3624bcb56",
       "title": "Nah idle",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/nah-idle-bbc3624bcb.md"
+      "source_page": "wiki/hem/nah-idle-bbc3624bcb.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Nah idle.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-9e3025647ae3",
       "title": "Nah leave mi sound",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/nah-leave-mi-sound-9e3025647a.md"
+      "source_page": "wiki/hem/nah-leave-mi-sound-9e3025647a.md",
+      "classification_basis": {
+        "path": "readable/recording/Nah leave mi sound.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-b38f89c5c907",
       "title": "Namnlöst",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "power",
+        "time",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/namnlost-b38f89c5c9.md"
+      "source_page": "wiki/hem/namnlost-b38f89c5c9.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Namnlöst.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-97cb2bdc5319",
@@ -5524,55 +6227,92 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/natten-97cb2bdc53.md"
+      "source_page": "wiki/hem/natten-97cb2bdc53.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-7b1c687e46f0",
       "title": "Never never",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "nature"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/never-never-7b1c687e46.md"
+      "source_page": "wiki/hem/never-never-7b1c687e46.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Never never.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-bc7d98064993",
       "title": "No is no - permanently",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/no-is-no-permanently-bc7d980649.md"
+      "source_page": "wiki/hem/no-is-no-permanently-bc7d980649.md",
+      "classification_basis": {
+        "path": "readable/recording/No is no - permanently.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-affce7da0afe",
       "title": "Not a whisper",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "time",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/not-a-whisper-affce7da0a.md"
+      "source_page": "wiki/hem/not-a-whisper-affce7da0a.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Not a whisper.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-a7e88c125dab",
       "title": "Not so much of anything-moment is now ",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "time",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/not-so-much-of-anything-moment-is-now-a7e88c125d.md"
+      "source_page": "wiki/hem/not-so-much-of-anything-moment-is-now-a7e88c125d.md",
+      "classification_basis": {
+        "path": "readable/poetry/Not so much of anything-moment is now .rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-ed5eb9a37e2d",
@@ -5584,7 +6324,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/now-ed5eb9a37e.md"
+      "source_page": "wiki/hem/now-ed5eb9a37e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c82a4475373b",
@@ -5596,7 +6337,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/nu-ar-det-sa-har-c82a447537.md"
+      "source_page": "wiki/hem/nu-ar-det-sa-har-c82a447537.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-0a3726d2db94",
@@ -5608,19 +6350,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md"
+      "source_page": "wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a1cb80d2bd7c",
       "title": "Oh Girl",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/oh-girl-a1cb80d2bd.md"
+      "source_page": "wiki/hem/oh-girl-a1cb80d2bd.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Oh Girl.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-9953295ec026",
@@ -5632,31 +6384,51 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md"
+      "source_page": "wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-8b55b8adf317",
       "title": "Only one I need",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/only-one-i-need-8b55b8adf3.md"
+      "source_page": "wiki/hem/only-one-i-need-8b55b8adf3.md",
+      "classification_basis": {
+        "path": "readable/recording/Only one I need.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c62ebc1133a0",
       "title": "Oral quest",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/oral-quest-c62ebc1133.md"
+      "source_page": "wiki/hem/oral-quest-c62ebc1133.md",
+      "classification_basis": {
+        "path": "readable/poetry/Oral quest.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-775b6bcb563e",
@@ -5668,43 +6440,75 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ovanfor-kansliet-775b6bcb56.md"
+      "source_page": "wiki/hem/ovanfor-kansliet-775b6bcb56.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-fe3dcdfc801a",
       "title": "Ovasize selecta",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ovasize-selecta-fe3dcdfc80.md"
+      "source_page": "wiki/hem/ovasize-selecta-fe3dcdfc80.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Ovasize selecta.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-a13ea1a8b1a9",
       "title": "Ovastand",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "community",
+        "time",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ovastand-a13ea1a8b1.md"
+      "source_page": "wiki/hem/ovastand-a13ea1a8b1.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Ovastand.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-927f33ba76ef",
       "title": "Oversize selecta dubplate cut",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "conflict"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/oversize-selecta-dubplate-cut-927f33ba76.md"
+      "source_page": "wiki/hem/oversize-selecta-dubplate-cut-927f33ba76.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Oversize selecta dubplate cut.doc.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-48fe818a60bd",
@@ -5716,7 +6520,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md"
+      "source_page": "wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-cd207eed9a4c",
@@ -5728,7 +6533,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/pappa-panda-pilot-cd207eed9a.md"
+      "source_page": "wiki/hem/pappa-panda-pilot-cd207eed9a.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-0745c846ca44",
@@ -5745,67 +6551,118 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/parentalhood-in-the-stars-0745c846ca.md"
+      "source_page": "wiki/hem/parentalhood-in-the-stars-0745c846ca.md",
+      "classification_basis": {
+        "path": "originals/other/Parentalhood in the stars.txt",
+        "form_source": "Fristående text",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-5da609a36b79",
       "title": "People dance again",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/people-dance-again-5da609a36b.md"
+      "source_page": "wiki/hem/people-dance-again-5da609a36b.md",
+      "classification_basis": {
+        "path": "readable/lyrics/People dance again.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-65a416a0d752",
       "title": "Peter Pan-ta - Panta mera",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/peter-pan-ta-panta-mera-65a416a0d7.md"
+      "source_page": "wiki/hem/peter-pan-ta-panta-mera-65a416a0d7.md",
+      "classification_basis": {
+        "path": "readable/misc/Peter Pan-ta - Panta mera.rtf.txt",
+        "form_source": "Övrig sångtext",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-0d172f15cdf9",
       "title": "Picknick rende vouz",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "time"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/picknick-rende-vouz-0d172f15cd.md"
+      "source_page": "wiki/hem/picknick-rende-vouz-0d172f15cd.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Picknick rende vouz.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-3bc979ebece1",
       "title": "Pikant är livet",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/pikant-ar-livet-3bc979ebec.md"
+      "source_page": "wiki/hem/pikant-ar-livet-3bc979ebec.md",
+      "classification_basis": {
+        "path": "readable/poetry/Pikant är livet.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-d9cad2ff3079",
       "title": "Places ought to parade",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "time",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/places-ought-to-parade-d9cad2ff30.md"
+      "source_page": "wiki/hem/places-ought-to-parade-d9cad2ff30.md",
+      "classification_basis": {
+        "path": "readable/poetry/Places ought to parade.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-1f4f8182f684",
@@ -5817,19 +6674,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/reder-ut-oreda-1f4f8182f6.md"
+      "source_page": "wiki/hem/reder-ut-oreda-1f4f8182f6.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-7daa717d238c",
       "title": "refräng",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/refrang-7daa717d23.md"
+      "source_page": "wiki/hem/refrang-7daa717d23.md",
+      "classification_basis": {
+        "path": "readable/lyrics/refräng.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-8e9307d815ee",
@@ -5841,19 +6706,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/rund-smak-tvars-kast-8e9307d815.md"
+      "source_page": "wiki/hem/rund-smak-tvars-kast-8e9307d815.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-98670cfc447c",
       "title": "Shake dear",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/shake-dear-98670cfc44.md"
+      "source_page": "wiki/hem/shake-dear-98670cfc44.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Shake dear.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-0f38952febd7",
@@ -5865,19 +6740,31 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/she-made-it-a-girl-and-a-boy-0f38952feb.md"
+      "source_page": "wiki/hem/she-made-it-a-girl-and-a-boy-0f38952feb.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-60c56179f086",
       "title": "Sir Maximus",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "nature"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/sir-maximus-60c56179f0.md"
+      "source_page": "wiki/hem/sir-maximus-60c56179f0.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Sir Maximus.rtf.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-6cb4dfe24feb",
@@ -5889,7 +6776,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/sit-dun-pon-di-riddm-introduce-dynamite-6cb4dfe24f.md"
+      "source_page": "wiki/hem/sit-dun-pon-di-riddm-introduce-dynamite-6cb4dfe24f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-b1a05bbff1ac",
@@ -5901,31 +6789,48 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/sjuratters-matprosa-b1a05bbff1.md"
+      "source_page": "wiki/hem/sjuratters-matprosa-b1a05bbff1.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-6c5511de51a6",
       "title": "Skrattkommitén",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/skrattkommiten-6c5511de51.md"
+      "source_page": "wiki/hem/skrattkommiten-6c5511de51.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Skrattkommitén.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-850d55bb8c5d",
       "title": "slackness Lish",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/slackness-lish-850d55bb8c.md"
+      "source_page": "wiki/hem/slackness-lish-850d55bb8c.md",
+      "classification_basis": {
+        "path": "readable/lyrics/slackness Lish.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-3d7b89683382",
@@ -5937,7 +6842,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/sloseriet-3d7b896833.md"
+      "source_page": "wiki/hem/sloseriet-3d7b896833.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-1cda94b15856",
@@ -5949,31 +6855,51 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/so-they-say-i-been-around-since-early-one-day-1cda94b158.md"
+      "source_page": "wiki/hem/so-they-say-i-been-around-since-early-one-day-1cda94b158.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-fb3f69476d17",
       "title": "Solid Scary",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "community"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/solid-scary-fb3f69476d.md"
+      "source_page": "wiki/hem/solid-scary-fb3f69476d.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Solid Scary.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-0d6be17b0a55",
       "title": "Sound roam silence",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/sound-roam-silence-0d6be17b0a.md"
+      "source_page": "wiki/hem/sound-roam-silence-0d6be17b0a.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Sound roam silence.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-20709ea2d510",
@@ -5985,7 +6911,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/spiller-20709ea2d5.md"
+      "source_page": "wiki/hem/spiller-20709ea2d5.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-e9951eacf7ae",
@@ -5997,19 +6924,31 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/spirulina-from-the-ironclad-city-e9951eacf7.md"
+      "source_page": "wiki/hem/spirulina-from-the-ironclad-city-e9951eacf7.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-22275945af23",
       "title": "Stock Market",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "power",
+        "time",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/stock-market-22275945af.md"
+      "source_page": "wiki/hem/stock-market-22275945af.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Stock Market.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c11db6c43122",
@@ -6021,31 +6960,51 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/strength-of-a-qcmbr-a-poem-about-a-poem-c11db6c431.md"
+      "source_page": "wiki/hem/strength-of-a-qcmbr-a-poem-about-a-poem-c11db6c431.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-1dab480adc07",
       "title": "Sudda bort",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/sudda-bort-1dab480adc.md"
+      "source_page": "wiki/hem/sudda-bort-1dab480adc.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Sudda bort.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-eea9a1cb46b1",
       "title": "Summer breeze",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "nature",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/summer-breeze-eea9a1cb46.md"
+      "source_page": "wiki/hem/summer-breeze-eea9a1cb46.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Summer breeze.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-eb8b34d30e2f",
@@ -6057,19 +7016,31 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/svensk-text-eb8b34d30e.md"
+      "source_page": "wiki/hem/svensk-text-eb8b34d30e.md",
+      "classification_basis": {
+        "path": "originals/other/Svensk text.txt",
+        "form_source": "Fristående text",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-3a53b17acd60",
       "title": "Sweet dreams",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/sweet-dreams-3a53b17acd.md"
+      "source_page": "wiki/hem/sweet-dreams-3a53b17acd.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Sweet dreams.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-1596a0ec41b3",
@@ -6081,31 +7052,52 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/talar-tillbaka-1596a0ec41.md"
+      "source_page": "wiki/hem/talar-tillbaka-1596a0ec41.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-d752e9cb392c",
       "title": "Tell soo",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "power"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/tell-soo-d752e9cb39.md"
+      "source_page": "wiki/hem/tell-soo-d752e9cb39.md",
+      "classification_basis": {
+        "path": "readable/recording/Tell soo.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e3ee7735dc0a",
       "title": "Tellus sound",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/tellus-sound-e3ee7735dc.md"
+      "source_page": "wiki/hem/tellus-sound-e3ee7735dc.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Tellus sound.rtf.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-82caa08c4187",
@@ -6117,7 +7109,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/tellusen-terrangen-82caa08c41.md"
+      "source_page": "wiki/hem/tellusen-terrangen-82caa08c41.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-964664d103b7",
@@ -6129,7 +7122,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/tema-jag-vill-ocksa-ha-964664d103.md"
+      "source_page": "wiki/hem/tema-jag-vill-ocksa-ha-964664d103.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-4eb8a7962e5d",
@@ -6141,7 +7135,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-awakening-4eb8a7962e.md"
+      "source_page": "wiki/hem/the-awakening-4eb8a7962e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-0588eb0b6426",
@@ -6153,7 +7148,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-c-that-is-me-0588eb0b64.md"
+      "source_page": "wiki/hem/the-c-that-is-me-0588eb0b64.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-27b6c00098d4",
@@ -6165,7 +7161,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-death-of-the-golden-tooth-fairy-the-dental-plague-27b6c00098.md"
+      "source_page": "wiki/hem/the-death-of-the-golden-tooth-fairy-the-dental-plague-27b6c00098.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-a74f9acc9ecd",
@@ -6177,7 +7174,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-grace-of-it-all-a74f9acc9e.md"
+      "source_page": "wiki/hem/the-grace-of-it-all-a74f9acc9e.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-7cb84cb1dd6c",
@@ -6189,19 +7187,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-graunlarity-of-you-7cb84cb1dd.md"
+      "source_page": "wiki/hem/the-graunlarity-of-you-7cb84cb1dd.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-03b0d191d0f2",
       "title": "The Hatter",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/the-hatter-03b0d191d0.md"
+      "source_page": "wiki/hem/the-hatter-03b0d191d0.md",
+      "classification_basis": {
+        "path": "readable/lyrics/The Hatter.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e80c89dfd5a6",
@@ -6213,19 +7221,33 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-homo-sapian-involuntarily-arsonist-e80c89dfd5.md"
+      "source_page": "wiki/hem/the-homo-sapian-involuntarily-arsonist-e80c89dfd5.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-f0ef90b37141",
       "title": "The Hy The Man the story",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "nature",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/the-hy-the-man-the-story-f0ef90b371.md"
+      "source_page": "wiki/hem/the-hy-the-man-the-story-f0ef90b371.md",
+      "classification_basis": {
+        "path": "readable/poetry/The Hy The Man the story.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-8393d06f2faa",
@@ -6237,19 +7259,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-lumnious-haze-is-now-upon-8393d06f2f.md"
+      "source_page": "wiki/hem/the-lumnious-haze-is-now-upon-8393d06f2f.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-cad428ac08a2",
       "title": "The shine is able, the loss is stable",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "community"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md"
+      "source_page": "wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md",
+      "classification_basis": {
+        "path": "readable/lyrics/The shine is able, the loss is stable.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e5bac0d50712",
@@ -6261,7 +7293,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/the-tilt-e5bac0d507.md"
+      "source_page": "wiki/hem/the-tilt-e5bac0d507.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-b1eb42640b61",
@@ -6273,19 +7306,31 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/there-is-no-benevolent-benefits-b1eb42640b.md"
+      "source_page": "wiki/hem/there-is-no-benevolent-benefits-b1eb42640b.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c03498d37b02",
       "title": "Three Citys",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "daily_life"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/three-citys-c03498d37b.md"
+      "source_page": "wiki/hem/three-citys-c03498d37b.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Three Citys.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-0aa816a85a3d",
@@ -6297,7 +7342,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/till-alla-er-som-har-grattt-och-kommer-0aa816a85a.md"
+      "source_page": "wiki/hem/till-alla-er-som-har-grattt-och-kommer-0aa816a85a.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-0f91657395fa",
@@ -6309,19 +7355,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/till-salu-0f91657395.md"
+      "source_page": "wiki/hem/till-salu-0f91657395.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-cc0a5d7eb62a",
       "title": "Till studio session--",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/till-studio-session-cc0a5d7eb6.md"
+      "source_page": "wiki/hem/till-studio-session-cc0a5d7eb6.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Till studio session--.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-db20e2d7e7b8",
@@ -6333,7 +7389,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/to-a-friend-db20e2d7e7.md"
+      "source_page": "wiki/hem/to-a-friend-db20e2d7e7.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-dd9ec8b225c4",
@@ -6345,7 +7402,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/to-her-to-hear-to-here-to-jabou-dd9ec8b225.md"
+      "source_page": "wiki/hem/to-her-to-hear-to-here-to-jabou-dd9ec8b225.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-bf6715093c14",
@@ -6362,7 +7420,12 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ton-load-bf6715093c.md"
+      "source_page": "wiki/hem/ton-load-bf6715093c.md",
+      "classification_basis": {
+        "path": "originals/other/Ton Load.txt",
+        "form_source": "Fristående text",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-40b43820da63",
@@ -6378,7 +7441,12 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/trains-show-us-40b43820da.md"
+      "source_page": "wiki/hem/trains-show-us-40b43820da.md",
+      "classification_basis": {
+        "path": "originals/lyrics/Trains show us!.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-f637f6dc5483",
@@ -6390,7 +7458,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/trance-europe-express-f637f6dc54.md"
+      "source_page": "wiki/hem/trance-europe-express-f637f6dc54.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-af23992f41c3",
@@ -6402,7 +7471,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/travers-af23992f41.md"
+      "source_page": "wiki/hem/travers-af23992f41.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c87dbe2c00da",
@@ -6414,19 +7484,27 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/trespassing-my-odds-c87dbe2c00.md"
+      "source_page": "wiki/hem/trespassing-my-odds-c87dbe2c00.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2ea7a0726ea2",
       "title": "Triumf för é allt. - dikt-visa",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/triumf-for-e-allt-dikt-visa-2ea7a0726e.md"
+      "source_page": "wiki/hem/triumf-for-e-allt-dikt-visa-2ea7a0726e.md",
+      "classification_basis": {
+        "path": "readable/poetry/Triumf för é allt. - dikt-visa.rtf.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-e56397495026",
@@ -6438,7 +7516,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md"
+      "source_page": "wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-5529da4daa70",
@@ -6450,31 +7529,53 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/tragen-terrang-5529da4daa.md"
+      "source_page": "wiki/hem/tragen-terrang-5529da4daa.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-c3915884415c",
       "title": "Two shoelace inna tangle",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "music",
+        "time",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/two-shoelace-inna-tangle-c391588441.md"
+      "source_page": "wiki/hem/two-shoelace-inna-tangle-c391588441.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Two shoelace inna tangle.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-774ea90095e4",
       "title": "tyy",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/tyy-774ea90095.md"
+      "source_page": "wiki/hem/tyy-774ea90095.md",
+      "classification_basis": {
+        "path": "readable/lyrics/tyy.docx.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-1542bf9fa235",
@@ -6486,7 +7587,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/taljer-yxar-1542bf9fa2.md"
+      "source_page": "wiki/hem/taljer-yxar-1542bf9fa2.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-144aa22a0309",
@@ -6498,7 +7600,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/unboxing-heist-a-cypher-wid-a-far-out-schematic-144aa22a03.md"
+      "source_page": "wiki/hem/unboxing-heist-a-cypher-wid-a-far-out-schematic-144aa22a03.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-df7198286473",
@@ -6510,19 +7613,29 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/undran-om-var-gransen-gar-df71982864.md"
+      "source_page": "wiki/hem/undran-om-var-gransen-gar-df71982864.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-42cb86be3800",
       "title": "Untitled-archive-01",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/untitled-archive-01-42cb86be38.md"
+      "source_page": "wiki/hem/untitled-archive-01-42cb86be38.md",
+      "classification_basis": {
+        "path": "readable/lyrics/----.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-64c4b28481bb",
@@ -6534,7 +7647,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/utter-disregard-for-petulant-subtleties-64c4b28481.md"
+      "source_page": "wiki/hem/utter-disregard-for-petulant-subtleties-64c4b28481.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-f78a6547ac8c",
@@ -6546,7 +7660,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/vad-betyder-forlat-f78a6547ac.md"
+      "source_page": "wiki/hem/vad-betyder-forlat-f78a6547ac.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-96c5e6ff8abc",
@@ -6558,7 +7673,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/varfor-ater-vi-ofta-oss-sjalva-96c5e6ff8a.md"
+      "source_page": "wiki/hem/varfor-ater-vi-ofta-oss-sjalva-96c5e6ff8a.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-235178360cc5",
@@ -6570,7 +7686,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/valkommen-till-dig-235178360c.md"
+      "source_page": "wiki/hem/valkommen-till-dig-235178360c.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-261161f4a87b",
@@ -6582,7 +7699,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/varsadd-hostsadd-261161f4a8.md"
+      "source_page": "wiki/hem/varsadd-hostsadd-261161f4a8.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-12f342791da9",
@@ -6594,31 +7712,54 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/varatt-12f342791d.md"
+      "source_page": "wiki/hem/varatt-12f342791d.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-5be228ac0e7d",
       "title": "Wad is di meaning of lovin",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "conflict",
+        "existence",
+        "daily_life",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/wad-is-di-meaning-of-lovin-5be228ac0e.md"
+      "source_page": "wiki/hem/wad-is-di-meaning-of-lovin-5be228ac0e.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Wad is di meaning of lovin.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-56cba836ed73",
       "title": "War end",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "conflict"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/war-end-56cba836ed.md"
+      "source_page": "wiki/hem/war-end-56cba836ed.md",
+      "classification_basis": {
+        "path": "readable/lyrics/War end.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-533e96177dac",
@@ -6630,31 +7771,51 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md"
+      "source_page": "wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-ea9cffca4206",
       "title": "Watering my inner",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "relationships",
+        "time",
+        "existence",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/watering-my-inner-ea9cffca42.md"
+      "source_page": "wiki/hem/watering-my-inner-ea9cffca42.md",
+      "classification_basis": {
+        "path": "readable/recording/Watering my inner.rtf.txt",
+        "form_source": "Inspelningslyrik (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c7cfbad81873",
       "title": "WC-WC 2010",
       "source_status": "source_available",
-      "form_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/wc-wc-2010-c7cfbad818.md"
+      "source_page": "wiki/hem/wc-wc-2010-c7cfbad818.md",
+      "classification_basis": {
+        "path": "readable/lyrics/WC-WC 2010.rtf.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-fd064c6dc248",
@@ -6669,7 +7830,12 @@
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/we-are-the-fungi-fd064c6dc2.md"
+      "source_page": "wiki/hem/we-are-the-fungi-fd064c6dc2.md",
+      "classification_basis": {
+        "path": "originals/other/We are the Fungi.txt",
+        "form_source": "Fristående text",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-28e519a847db",
@@ -6681,19 +7847,32 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/we-love-when-we-be-dancing-28e519a847.md"
+      "source_page": "wiki/hem/we-love-when-we-be-dancing-28e519a847.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-2f389b59c630",
       "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric",
+        "performance"
+      ],
+      "theme_suggestions": [
+        "music",
+        "conflict",
+        "existence"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/wolverine-hi-fi-oversize-selecta-vs-big-belly-2f389b59c6.md"
+      "source_page": "wiki/hem/wolverine-hi-fi-oversize-selecta-vs-big-belly-2f389b59c6.md",
+      "classification_basis": {
+        "path": "readable/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf.txt",
+        "form_source": "Dubplate",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-85f6c659d0f7",
@@ -6705,43 +7884,74 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/wondering-heights-85f6c659d0.md"
+      "source_page": "wiki/hem/wondering-heights-85f6c659d0.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-5a42cbbc2fd9",
       "title": "Wordz and tinker",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/wordz-and-tinker-5a42cbbc2f.md"
+      "source_page": "wiki/hem/wordz-and-tinker-5a42cbbc2f.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Wordz and tinker.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-2e395577ec02",
       "title": "Workmanlike",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "song_lyric"
+      ],
+      "theme_suggestions": [
+        "music",
+        "time",
+        "nature",
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/workmanlike-2e395577ec.md"
+      "source_page": "wiki/hem/workmanlike-2e395577ec.md",
+      "classification_basis": {
+        "path": "readable/lyrics/Workmanlike.doc.txt",
+        "form_source": "Musiklyrik / dancehall-reggae (blandat)",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-c94e8af352bb",
       "title": "You and Mr Pan",
       "source_status": "source_available",
-      "form_suggestions": [],
-      "theme_suggestions": [],
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [
+        "language"
+      ],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
       "public_exposure": "potentially_public",
-      "source_page": "wiki/hem/you-and-mr-pan-c94e8af352.md"
+      "source_page": "wiki/hem/you-and-mr-pan-c94e8af352.md",
+      "classification_basis": {
+        "path": "readable/poetry/You and Mr Pan.doc.txt",
+        "form_source": "Dikt och prosalyrik",
+        "scope": "source_file_not_work_confirmed"
+      }
     },
     {
       "work_id": "W-4a2224c3159c",
@@ -6753,7 +7963,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/ogon-som-fryser-blickar-som-varmer-4a2224c315.md"
+      "source_page": "wiki/hem/ogon-som-fryser-blickar-som-varmer-4a2224c315.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-867f671fca8e",
@@ -6765,7 +7976,8 @@
       "version_id": null,
       "language": null,
       "public_exposure": null,
-      "source_page": "wiki/hem/onskar-vitt-och-brett-867f671fca.md"
+      "source_page": "wiki/hem/onskar-vitt-och-brett-867f671fca.md",
+      "classification_basis": null
     }
   ],
   "taxonomy": {
@@ -6993,7 +8205,10 @@
         "song_lyric",
         "performance"
       ],
-      "Fristående text": []
+      "Fristående text": [],
+      "Fristående låtprojekt": [
+        "song_lyric"
+      ]
     },
     "notes": "Mappings are discovery suggestions, not author-confirmed genre; related does not imply eligibility."
   },

@@ -27,6 +27,11 @@ class LibraryTests(unittest.TestCase):
     def test_missing_original(self):
         work={"source_status":"awaiting_original","form_suggestions":["poetry"],"theme_suggestions":[]}
         self.assertEqual(suggestions(work,self.view["publications"],self.tax),[])
+    def test_canonical_join(self):
+        w=next(x for x in self.wb["works"] if x["work_id"]=="W-2c1dfb33f0ab")
+        self.assertIn("poetry",w["form_suggestions"])
+        self.assertTrue(w["classification_basis"]["path"].startswith("readable/"))
+        self.assertFalse(w["author_confirmed"])
     def test_discovery_only(self):
         results=[x for w in self.wb["works"] for x in suggestions(w,self.view["publications"],self.tax)]
         self.assertTrue(results)

@@ -223,7 +223,10 @@
       "song_lyric",
       "performance"
     ],
-    "Fristående text": []
+    "Fristående text": [],
+    "Fristående låtprojekt": [
+      "song_lyric"
+    ]
   },
   "notes": "Mappings are discovery suggestions, not author-confirmed genre; related does not imply eligibility."
 }
