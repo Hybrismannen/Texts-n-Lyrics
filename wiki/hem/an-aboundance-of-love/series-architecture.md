@@ -4,7 +4,7 @@
 
 | Frame | Work / sequence | Status |
 | --- | --- | --- |
-| I | Prologue + The Goggong | Unfinished opening exists |
+| I | Prologue + The Gonggong | Unfinished opening exists |
 | II | The Adjustment Period | Planned |
 | III | How different species conceive relations: A Dolphin, A Lion, An Ant, A Bird | Planned |
 | IV | We among others / We amongst our selfs | Planned |
@@ -12,7 +12,7 @@
 | VI | One Love as a lifeworld of pleasentries | Planned — concluding part |
 | — | Epilogue | Planned — short closing text |
 
-The fictional apparatus is named “Chromotional Gonggong” in the opening; “Goggong” appears in the author's later frame directive. Both are retained as source variants, pending the author's choice. The original source wording of the frame titles is preserved where quoted; the table uses the standard spelling of species as editorial metadata only.
+The fictional apparatus is named “Chromotional Gonggong” in the opening. The author has confirmed “Gonggong” as the authoritative spelling, including in the Frame I title (2 December 2026). The original source wording of the frame titles is preserved where quoted; the table uses the standard spelling of species as editorial metadata only.
 
 ## Development boundaries
 
