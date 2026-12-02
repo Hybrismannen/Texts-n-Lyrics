@@ -199,7 +199,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Digital samtid och social synlighet.
+- Bild-/berättargrepp: Plattformarna som samtidsmarkörer.
+- Föreslagna teman: Sociala medier, Historia.
+- Redaktionell kommentar: Texten kopplar historiskt lärande till sociala medieplattformar och beskriver uppmärksamhetsekonomins bildvärld..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Maximum likes, pon Facebook
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

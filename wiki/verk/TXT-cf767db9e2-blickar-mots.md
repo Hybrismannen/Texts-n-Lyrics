@@ -187,7 +187,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Ömsesidig närhet.
+- Bild-/berättargrepp: Blicken som kosmisk kraft.
+- Föreslagna teman: Kärlek, Närhet, Kosmos.
+- Redaktionell kommentar: Det intima du-tilltalet knyter blicken till gnistor och kosmiska krafter och gör ömsesidigheten till ett bildspråk..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> När - du - möter - min blick
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

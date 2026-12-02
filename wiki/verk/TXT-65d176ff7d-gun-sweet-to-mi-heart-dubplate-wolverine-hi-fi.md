@@ -201,7 +201,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kraftdemonstration på scen.
+- Bild-/berättargrepp: Våldsöverdrift som battle-trope.
+- Föreslagna teman: Soundclash, Konfrontation.
+- Redaktionell kommentar: Artisten presenterar soundet genom hotbilder och kraftuttryck. Våldsspråket är genrekodat battle-tilltal, inte belägg för verkliga handlingar..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Wolverine Hi-Fi deya from di start
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

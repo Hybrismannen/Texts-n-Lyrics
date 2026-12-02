@@ -154,7 +154,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Inre motstånd.
+- Bild-/berättargrepp: Upprepningen som form.
+- Föreslagna teman: Ilska, Självkontroll.
+- Redaktionell kommentar: Textjaget använder självstyrning, motstånd och upprepade påståenden för att bearbeta ilska och ärlighet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I would not subdue to anger
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

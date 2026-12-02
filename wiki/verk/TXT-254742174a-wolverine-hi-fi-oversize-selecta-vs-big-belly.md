@@ -198,7 +198,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Iscensatt rivalitet.
+- Bild-/berättargrepp: Kroppsstorlek som stridsmetafor.
+- Föreslagna teman: Soundclash, Förlöjligande.
+- Redaktionell kommentar: Riktad soundclash-diss med kroppsliga förolämpningar och överlägsenhetsanspråk. En framträdandegenre, inte faktauppgifter om personer..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Wolverine Hi-Fi gwaan style Big Belly
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

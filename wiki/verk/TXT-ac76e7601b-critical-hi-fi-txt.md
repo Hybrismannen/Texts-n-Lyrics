@@ -203,7 +203,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Publikens väntan på soundet.
+- Bild-/berättargrepp: Natten som scenisk tidsmarkör.
+- Föreslagna teman: Sound-system, Förväntan.
+- Redaktionell kommentar: Återkommande natt- och musikmarkörer bygger förväntan inför soundets ankomst och ger texten en publik refrängstruktur..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Waiting for the moon
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

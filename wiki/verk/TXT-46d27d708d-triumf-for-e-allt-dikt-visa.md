@@ -171,7 +171,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Skenvärde och hierarki.
+- Bild-/berättargrepp: Guld och zink som värdebilder.
+- Föreslagna teman: Satir, Materialism, Makt.
+- Redaktionell kommentar: En satirisk visa sammanför värdemetaller och vardagsliknelser med kritik av girighet och patriarkala roller..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Bilden flagnar patriarken
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

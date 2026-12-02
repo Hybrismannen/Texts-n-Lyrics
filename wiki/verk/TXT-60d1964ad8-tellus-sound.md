@@ -193,7 +193,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Sammanhållning i dansen.
+- Bild-/berättargrepp: Världsmetafor i ljudsystemets namn.
+- Föreslagna teman: Gemenskap, Musik.
+- Redaktionell kommentar: Refrängen förenar soundets status med en inbjudan till gemenskap över publikgränser..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> everybody inna di dance get along
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

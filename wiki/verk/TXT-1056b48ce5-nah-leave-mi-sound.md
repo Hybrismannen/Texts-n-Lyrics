@@ -164,7 +164,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Tillhörighet till ljudsystemet.
+- Bild-/berättargrepp: Soundet som trygg plats.
+- Föreslagna teman: Lojalitet, Musik.
+- Redaktionell kommentar: Ett lojalitetslöfte till soundet där trygghet och soundclashens tävlingsspråk möts..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Mi neva neva eva go leave my sound
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

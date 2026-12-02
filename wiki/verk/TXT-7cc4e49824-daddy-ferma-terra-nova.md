@@ -159,7 +159,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Erotisk själviscensättning.
+- Bild-/berättargrepp: Överdrivna artistanspråk.
+- Föreslagna teman: Erotik, Scenpersona.
+- Redaktionell kommentar: En kort, sexuellt explicit scenlyrik med skrytretorik. Det lyriska jagets anspråk är en artistpersona, inte självbiografiska belägg..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Dem want di Daddy fi keep dem company
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

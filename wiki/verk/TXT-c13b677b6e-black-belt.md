@@ -180,7 +180,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Romantiskt tilltal genom tävlingsspråk.
+- Bild-/berättargrepp: Det svarta bältet.
+- Föreslagna teman: Uppvaktning, Tävling.
+- Redaktionell kommentar: Uppvaktning blandas med martial arts-bilder; den svarte bältesrollen blir ett tävlingsinriktat artistjag..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Anywhere yuh goo gal
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

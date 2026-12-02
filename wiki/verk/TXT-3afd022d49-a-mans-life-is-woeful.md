@@ -162,7 +162,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Inre värderingar och tvivel.
+- Bild-/berättargrepp: Självprövning som textens rörelse.
+- Föreslagna teman: Existens, Självrannsakan.
+- Redaktionell kommentar: Dikten rör sig mellan självrannsakan, förmodat lidande och möjligheten till hopp utan att sluta frågandet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Directed at mi inner values
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

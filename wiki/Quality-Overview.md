@@ -5,8 +5,8 @@
 | Kontrollerbar status | Antal | Innebörd |
 | --- | --- | --- |
 | Unika kanoniska källtexter | 117 | Primär analysenhet; original+läskopia räknas en gång |
-| Textenheter med source-checked AI-närläsning | 12 | Belagd mot källtext men inte godkänd av författaren |
-| Textenheter som väntar på textspecifik närläsning | 105 | Enbart regelbaserad analys finns |
+| Textenheter med source-checked AI-närläsning | 49 | Belagd mot källtext men inte godkänd av författaren |
+| Textenheter som väntar på textspecifik närläsning | 68 | Enbart regelbaserad analys finns |
 | Källfiler med segmenteringsregler | 3 | Textblock undersökta, inte säkra individuella verk |
 | Preliminära deltextblock | 11 | Har egna sidor och räknas inte som nya källor |
 | Källor med endast osäkra artistnamnsomnämnanden | 20 | Inkluderas inte i säkra artisttotaler |

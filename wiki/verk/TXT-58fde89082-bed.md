@@ -161,7 +161,17 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Relationen till sömnen.
+- Bild-/berättargrepp: Sängen som samtalspart.
+- Föreslagna teman: Sömn, Vardag, Personifikation.
+- Redaktionell kommentar: Sängen behandlas som en förhandlande partner; sömn och återhämtning får formen av ett avtal..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> A mutual agreement with my self and my bed
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
