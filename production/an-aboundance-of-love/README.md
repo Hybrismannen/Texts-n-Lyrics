@@ -17,6 +17,7 @@
 | [Frame workbench](frame-workbench.md) | Separate development lanes for all parts and species works |
 | [Research register](research-register.md) | HARP research questions, evidence status and fiction/fact separation |
 | [Progress and decisions](progress-and-decisions.md) | Production status, author directives, unresolved choices and change log |
+| [Provenance ledger](ledger/README.md) | Independent author-input and AI-output archives, cross-references and capture status |
 
 ## Operating principle
 

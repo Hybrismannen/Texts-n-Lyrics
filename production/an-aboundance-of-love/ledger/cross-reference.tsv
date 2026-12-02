@@ -1,0 +1,11 @@
+sequence	author_id	ai_id	author_class	author_capture	ai_capture
+1	A001	AI001	manuscript	recovered_unverified	summary_only
+2	A002	AI002	concept	visible_copy	selected_excerpts
+3	A003	AI003	series_direction	visible_copy	selected_excerpts
+4	A004	AI004	operations	visible_copy	commit_reference
+5	A005	AI005	series_direction	visible_copy	selected_excerpts_and_commit
+6	A006	AI006	naming	visible_copy	commit_reference
+7	A007	AI007	naming	visible_copy	commit_reference
+8	A008	AI008	fictional_mechanism	visible_copy	selected_excerpts_and_commit
+9	A009	AI009	operations	visible_copy	commit_reference
+10	A010	AI010	provenance	visible_copy	ledger_implementation
