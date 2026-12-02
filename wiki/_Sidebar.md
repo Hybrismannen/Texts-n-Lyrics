@@ -19,6 +19,7 @@
 - [Fördjupade artistprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
 
 - [Kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)
+- [Verkfamiljer och textåterbruk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md)
 - [Verkgränser](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
 - [Artistattribuering](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
 - [Närläsningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)

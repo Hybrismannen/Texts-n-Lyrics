@@ -27,6 +27,8 @@ analytics/topic_by_genre.csv,analysis_data,5616,https://github.com/Hybrismannen/
 analytics/trigrams.csv,analysis_data,391085,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/trigrams.csv
 analytics/unique_text_index.csv,analysis_data,27931,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/unique_text_index.csv
 analytics/unique_text_index.json,analysis_data,75504,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/unique_text_index.json
+analytics/version_candidates.csv,analysis_data,1172,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/version_candidates.csv
+analytics/version_candidates.json,analysis_data,4512,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/version_candidates.json
 analytics/words.csv,analysis_data,191892,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words.csv
 analytics/words_by_genre.csv,analysis_data,440064,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words_by_genre.csv
 catalog/COVERAGE_GAPS.md,catalog_or_wiki,4146,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/COVERAGE_GAPS.md
@@ -45,7 +47,7 @@ docs/artists/senor-dia-y-noche.html,site_or_code,988,https://github.com/Hybrisma
 docs/artists/sublime-groove.html,site_or_code,975,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/sublime-groove.html
 docs/artists/trubadur-o.html,site_or_code,963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/trubadur-o.html
 docs/artists.html,site_or_code,937,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists.html
-docs/assets/app.js,site_or_code,22081,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
+docs/assets/app.js,site_or_code,22142,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
 docs/assets/style.css,site_or_code,11430,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/style.css
 docs/figures.html,site_or_code,951,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/figures.html
 docs/genres.html,site_or_code,946,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/genres.html
@@ -299,7 +301,7 @@ tools/build_work_homes.py,site_or_code,14734,https://github.com/Hybrismannen/Tex
 tools/compare_versions.py,site_or_code,4264,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/compare_versions.py
 tools/deep_analyze.py,site_or_code,40462,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
 tools/editorial_quality.py,site_or_code,6626,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
-tools/quality_report.py,site_or_code,13147,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/quality_report.py
+tools/quality_report.py,site_or_code,13358,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/quality_report.py
 tools/test_deep_wiki.py,site_or_code,2921,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_deep_wiki.py
 tools/test_editorial_quality.py,site_or_code,4201,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_editorial_quality.py
 tools/test_site.py,site_or_code,615,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_site.py
@@ -326,6 +328,7 @@ wiki/Texts-Index.md,catalog_or_wiki,39340,https://github.com/Hybrismannen/Texts-
 wiki/Unika-texter.md,catalog_or_wiki,33256,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Unika-texter.md
 wiki/Verkindex.md,catalog_or_wiki,23694,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkindex.md
 wiki/Verkshem.md,catalog_or_wiki,40562,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md
+wiki/Version-Candidates.md,catalog_or_wiki,2866,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md
 wiki/_Sidebar.md,catalog_or_wiki,355,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/_Sidebar.md
 wiki/delverk/SEG-3f96f480a6-lyrical-bonde-bubble-tribute.md,catalog_or_wiki,1751,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-3f96f480a6-lyrical-bonde-bubble-tribute.md
 wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md,catalog_or_wiki,1778,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md

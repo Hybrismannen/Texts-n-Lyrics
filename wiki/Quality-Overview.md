@@ -22,9 +22,10 @@
 
 ## Granskningsvägar
 
-- [105 textenheter att närläsa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
+- [0 textenheter att närläsa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
 - [Artistattribuering – belägg och osäkerhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
 - [Verkgränser och textåteranvändning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
+- [Möjliga textvarianter och återbruk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md)
 - [Alla individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
 - [Analysramverk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
 
