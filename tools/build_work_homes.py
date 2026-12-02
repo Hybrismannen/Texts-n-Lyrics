@@ -260,6 +260,8 @@ def main():
            ["**Samtliga verkshem**",len(rows)]]),"",
        "**Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.","",
        "[Publika verk och medverkanden]("+BASE+"wiki/Publika-verk.md)","",
+       "## Litterära utvecklingsprojekt (utanför korpusstatistiken)","",
+       "[An aboundance of love — litterär miniserie]("+BASE+"wiki/hem/an-aboundance-of-love.md) – eget utvecklingshem; fulltextpublicering separat.","",
        "## Apple Anteckningar – skärmbildstitlar","",
        tbl(["Titel","Synliga taggar","Visat datum","Fulltextstatus"],screenshot_rows),"",
        "## Hela registret","",

@@ -1,0 +1,23 @@
+# Series architecture — An aboundance of love
+
+**Status:** development outline, 2 December 2026. Author-directed frames; descriptions are editorial metadata, not manuscript or authorised additions. The title spelling follows the author's opening.
+
+| Frame | Work / sequence | Status |
+| --- | --- | --- |
+| I | Prologue + The Goggong | Unfinished opening exists |
+| II | The Adjustment Period | Planned |
+| III | How different species conceive relations: A Dolphin, A Lion, An Ant, A Bird | Planned |
+| IV | We among others / We amongst our selfs | Planned |
+| V | Dating, Mating, Eating, Speaking and all the rest | Planned / open-ended |
+
+The fictional apparatus is named “Chromotional Gonggong” in the opening; “Goggong” appears in the author's later frame directive. Both are retained as source variants, pending the author's choice. The original source wording of the frame titles is preserved where quoted; the table uses the standard spelling of species as editorial metadata only.
+
+## Development boundaries
+
+Each frame can contain independent short novels or essays within the same fictional world. The series is not required to become one large book. No fixed length, release schedule, final plot or species-specific characterisation has been approved. The author retains authority over prose, titles, naming and publication. Research for any actual species behaviour is a separate HARP task; fictional premises are not presented as scientific facts.
+
+## Source and editorial provenance
+
+The five frames are grounded in the author's current ChatGPT conversation (consulted 2 December 2026). Earlier assistant interpretations remain working suggestions rather than plot canon. Full text and detailed private manuscript notes are not copied to the public repository.
+
+[Return to work home](../an-aboundance-of-love.md).

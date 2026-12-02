@@ -19,6 +19,10 @@
 
 [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
 
+## Litterära utvecklingsprojekt (utanför korpusstatistiken)
+
+[An aboundance of love — litterär miniserie](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/an-aboundance-of-love.md) – eget utvecklingshem; fulltextpublicering separat.
+
 ## Apple Anteckningar – skärmbildstitlar
 
 | Titel | Synliga taggar | Visat datum | Fulltextstatus |
