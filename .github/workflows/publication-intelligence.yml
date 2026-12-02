@@ -1,0 +1,27 @@
+name: Publication Intelligence validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'publication-library/**'
+      - 'tools/publication_intelligence.py'
+      - 'tools/test_publication_intelligence.py'
+      - 'docs/data/publication_intelligence.json'
+      - 'docs/assets/app.js'
+      - '.github/workflows/publication-intelligence.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/publication_intelligence.py validate
+      - run: python3 tools/test_publication_intelligence.py
+      - run: python3 tools/test_match_publications.py
+      - run: python3 tools/test_site.py
+      - run: node --check docs/assets/app.js
