@@ -222,7 +222,7 @@ def main():
       "identity_warning":"homes are catalog identities, not verified unique literary works",
       "works":rows}
     write(ROOT/"docs"/"data"/"work_homes.json",json.dumps(result,ensure_ascii=False,indent=2))
-    linkline="- [Verkshem för varje textenhet]("+BASE+"wiki/Verkshem.md+") – text, metadata, om verket, analys och taggar."
+    linkline="- [Verkshem för varje textenhet]("+BASE+"wiki/Verkshem.md) – text, metadata, om verket, analys och taggar."
     for p in (ROOT/"README.md",ROOT/"wiki"/"Home.md",ROOT/"wiki"/"_Sidebar.md"):
         if not p.exists():continue
         txt=p.read_text(encoding="utf-8")
