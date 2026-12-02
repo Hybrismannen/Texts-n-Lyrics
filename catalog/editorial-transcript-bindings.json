@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "status": "editorial_transcriptions_only_not_author_approved",
+  "bindings": [
+    {
+      "work_id": "W-c82a4475373b",
+      "path": "readable/chat-poetry/_editorial/Nu är det så här!.txt"
+    },
+    {
+      "work_id": "W-e56397495026",
+      "path": "readable/chat-poetry/_editorial/Trubadur O - En kastanj faller sällan ensam.txt"
+    }
+  ]
+}
