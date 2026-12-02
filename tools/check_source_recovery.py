@@ -14,6 +14,14 @@ def main():
     assert all(w["public_release"]=="HOLD" for w in rows),"Unauthorized release"
     added=sorted(set(actual)-set(planned)); removed=sorted(set(planned)-set(actual))
     changed=sorted(i for i in actual.keys() & planned.keys() if actual[i]["status"]!=planned[i]["source_status"])
+    review=read("corrective/literary-review-queue.json")
+    expected={w["id"]:w["status"] for w in homes if w["status"]!="awaiting_original"}
+    actual_review={w["work_id"]:w["status"] for w in review["work_review"]}
+    assert len(actual_review)==len(review["work_review"]),"Duplicate review IDs"
+    assert actual_review==expected,"Literary review queue drift"
+    assert all(w["release"]=="HOLD" for w in review["work_review"]),"Unauthorized literary release"
+    ix=read("analytics/unique_text_index.json")
+    assert review["source_records"]==len(ix["records"]) and review["canonical_sources"]==ix["canonical_unique_texts"],"Source inventory drift"
     sections=[w["id"] for w in homes if w["status"]=="section_available"]
     print(json.dumps({"queue_baseline":queue["baseline"],"pending":len(actual),"added":added,"removed":removed,"changed":changed,"provisional_sections":sections,"status":"HOLD"},ensure_ascii=False,indent=2))
     if added or removed or changed: raise SystemExit("Queue drift: reconcile without overwriting historical source evidence")
