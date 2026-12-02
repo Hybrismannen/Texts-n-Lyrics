@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "description": "Empty private tracker contract. Do not store filled records in public repo. Not a deployed service.",
+  "required": [
+    "work_version_id",
+    "route_id",
+    "call_id",
+    "evidence_receipts",
+    "author_approval_receipt",
+    "prior_publication",
+    "ai_policy",
+    "rights",
+    "decision"
+  ],
+  "properties": {
+    "work_version_id": {
+      "type": "string"
+    },
+    "route_id": {
+      "type": "string"
+    },
+    "call_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_receipts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "source",
+          "observed_at",
+          "valid_until",
+          "result"
+        ]
+      }
+    },
+    "author_approval_receipt": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "prior_publication": {
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    },
+    "ai_policy": {
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    },
+    "rights": {
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    },
+    "decision": {
+      "enum": [
+        "HOLD",
+        "INELIGIBLE",
+        "NOT_AVAILABLE",
+        "READY"
+      ]
+    }
+  }
+}
