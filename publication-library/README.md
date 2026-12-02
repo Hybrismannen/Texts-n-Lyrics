@@ -1,5 +1,7 @@
 # Publication Library 2.0
 
+- [HARP / RefA – käll- och referensaudit](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp)
+
 **Operational source build / discovery only** · 2026-12-02
 
 [Canonical register](registry/registry.json) · [Taxonomy](taxonomy/literary-taxonomy.json) · [Source governance](SOURCE-GOVERNANCE.md) · [WP01](WP01-REPORT.md) · [WP02](WP02-REPORT.md) · [WP03](WP03-REPORT.md) · [User guide](USER-GUIDE.md) · [Dashboard source](../docs/publications.html)
