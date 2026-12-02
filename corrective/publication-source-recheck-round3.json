@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-02",
+  "records": [
+    {
+      "publication_id": "PUB-000010",
+      "name": "Guernica",
+      "url": "https://guernicamagazine.submittable.com/submit",
+      "locator": "General guidelines and poetry guidelines, lines 10–27 and 53–66",
+      "findings": {
+        "max_poems": 5,
+        "prior_publication": "unpublished, including personal websites and blogs; translated work may have appeared in another language subject to permissions",
+        "rights": "exclusive print and digital rights for 90 days; then non-exclusive, permanent online archive",
+        "simultaneous": "allowed with notification",
+        "channel": "submission portal",
+        "ai_policy": "not established in reviewed section"
+      },
+      "observed_on": "2026-12-02",
+      "retrieval": "official_cached",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000003",
+      "name": "Foglifter Journal & Press",
+      "url": "https://www.foglifterjournal.com/submit",
+      "locator": "Print, online exclusive, AI stance; lines 14–45, 54–81, 120–123",
+      "findings": {
+        "print_poems": [
+          3,
+          5
+        ],
+        "prior_publication": "unpublished",
+        "print_window": "Feb 1–Apr 1 and Aug 1–Oct 1 (declared recurring; not verified open)",
+        "ai_policy": "prohibits work written, edited or revised with generative AI and contributors using AI for creative purposes",
+        "digital_form": "performance, audio and hybrid formats; max five minutes for audio/video",
+        "author_eligibility": "publisher-defined; individual self-confirmation only",
+        "honorarium_usd": 100
+      },
+      "observed_on": "2026-12-02",
+      "retrieval": "official_cached",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000050",
+      "name": "Boston Review",
+      "url": "https://www.bostonreview.net/about/submissions/",
+      "locator": "Editorial submissions, lines 64–70",
+      "findings": {
+        "essay_scope": "long-form public-interest arguments and criticism",
+        "typical_words": [
+          2500,
+          5000
+        ],
+        "poetry_and_fiction": "not accepting in retrieved snapshot",
+        "route_open": "not live verified; current route status remains unknown"
+      },
+      "observed_on": "2026-12-02",
+      "retrieval": "official_cached",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000065",
+      "name": "Asymptote",
+      "url": "https://www.asymptotejournal.com/submit/",
+      "locator": "Submission guidelines and language policy, lines 88–94, 105–114, 147–178",
+      "findings": {
+        "form": "poetry translated into English; not general original English poetry",
+        "max_translation_pages": 10,
+        "max_combined_pages": 20,
+        "fee_usd": 10,
+        "fee_exemptions": "specified sub-Saharan Africa cases; recheck current conditions",
+        "prior_publication": "translation unpublished; original may have appeared",
+        "rights": "original and translation permissions required; rights revert after publication",
+        "simultaneous": "permitted notify",
+        "window": "rolling declared; not live verified"
+      },
+      "observed_on": "2026-12-02",
+      "retrieval": "official_cached",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000058",
+      "name": "Poetry Ireland Review",
+      "url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "locator": "Submitting/FAQ lines 23–36, 57–64",
+      "findings": {
+        "max_poems": 4,
+        "fee": 0,
+        "channel": "Duosuma or post",
+        "current_window": "unknown; retrieved 3-month cache describes May/June and a June 30 postal deadline, not December status; conflicting prior cache evidence preserved"
+      },
+      "observed_on": "2026-12-02",
+      "retrieval": "official_cached",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    }
+  ],
+  "scope": "four additional distinct publishers and one repeated discrepancy check; all cached; no clearance"
+}
