@@ -2,6 +2,8 @@
 
 `docs/index.html` är startsidan. Underinstrumenten finns under `works.html`, `artists.html`, `genres.html`, `themes.html`, `words.html`, `figures.html` och `quality.html`, med underprofiler i `artists/`.
 
+**Verkshem:** [199 katalogposter inklusive titlar utan originalfulltext](../wiki/Verkshem.md). Varje hem visar textstatus, metadata, Om verket, analys och taggar. Verkshem är inte verifierat antal unika litterära verk.
+
 Sidorna läser källbundna data från `docs/data/atlas.json` och delar källregister med `wiki/Texts-Index.md`. En webbläsare behöver JavaScript och en HTTP-server; dubbelklick i filsystemet fungerar inte nödvändigtvis eftersom `fetch` läser lokal JSON. Lokalt: `cd docs && python3 -m http.server 8000`; öppna `http://localhost:8000/`.
 
 GitHub visar endast HTML som källkod på blob-sidor. För en publik dashboardsajt måste GitHub Pages vara påslaget för repo och dess deploy-flöde vara godkänt. Källfilerna finns oberoende av Pages.
