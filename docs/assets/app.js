@@ -84,16 +84,16 @@ var data=state.homes,all=data.works.slice(),types=[
 ["","Alla textenheter"],["source_available","Fulltext – kanoniskt original"],
 ["section_available","Delverk i samlingsfil"],
 ["editorial_only","Endast redaktionell transkription"],
-["awaiting_original","Originaltext saknas"]];
+["awaiting_original","Fulltext ej inhämtad"]];
 var filterBox='<div class="controls"><div class="control search"><label for="hq">Sök titel, källfil eller ID</label><input id="hq" type="search" placeholder="Sök bland '+fmt(all.length)+' verkshem"></div>'+
 '<div class="control"><label for="hs">Källstatus</label><select id="hs">'+types.map(function(x){return '<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>'}).join("")+'</select></div></div>';
 var sum=data.status_counts;
 pane("view",title("Varje text har ett hem.<br><span>Även när originalet saknas.</span>",
 "En genomgående katalog där du kan se text, metadata, analyser och exakt vilka original som är verifierade. Antalet katalogposter är inte antalet självständiga litterära verk.")
-+stats([["Katalogposter",data.homes],["Fulltextkällor",sum.source_available],["Deltexter",sum.section_available],["Saknade original",sum.awaiting_original]])
++stats([["Katalogposter",data.homes],["Fulltextkällor",sum.source_available],["Deltexter",sum.section_available],["Fulltext ej inhämtad",sum.awaiting_original]])
 +box("Hela författarskapets textenheter",filterBox+
 '<p id="hcount" class="muted tiny"></p><div id="hlist"></div><div class="button-row"><button id="hmore" class="work-item" type="button">Visa fler träffar</button></div>',
-"Titlar från tidigare chattar och Apple Anteckningar finns separat även när originalfulltext saknas.")
+"Titlar från tidigare chattar och Apple Anteckningar finns separat även när fulltext ännu inte inhämtats.")
 +box("Källstatus – principer",
 '<p><strong>Kanonisk fulltext</strong> analyseras direkt. <strong>Delverk</strong> räknas redan i sin samlingsfil. <strong>Redaktionella transkriptioner</strong> är inte säkrade original. <strong>Titelreferenser</strong> får endast metadata, inte fabricerad litterär analys.</p>'+
 '<div class="list-links">'+a(url("wiki/Verkshem.md"),"Fullständigt Markdown-register")+a(url("catalog/COVERAGE_GAPS.md"),"Dokumenterade källuckor")+a(url("wiki/Review-Queue.md"),"Granskade tolkningar")+'</div>'));

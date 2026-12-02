@@ -1,5 +1,7 @@
 # Texts-n-Lyrics – drift, release och källtäckning
 
+**Källprincip (författarbeslut 2026-12-02):** En text som författaren själv skriver i en chatt är en primärkälla på samma nivå som Apple Anteckningar, Word, RTF, TXT eller en text i en samlingsfil. Ett separat originaldokument krävs inte. Varje identifierad text får ett eget verkshem, oberoende av källbärare. Källstatus beskriver åtkomst till texten, inte dess litterära status. AI-bearbetningar märks separat.
+
 ## Status per 2026-12-02
 
 | Kontrollenhet | Verifierat mått | Källa |
@@ -15,7 +17,7 @@
 | Verkshem med original/fulltext | 117 | `docs/data/work_homes.json` |
 | Verkshem med provisoriska deltexter | 11 | `docs/data/work_homes.json` |
 | Verkshem med enbart redaktionell transkription | 2 | `docs/data/work_homes.json` |
-| Verkshem som väntar på originaltext | 69 | `docs/data/work_homes.json` |
+| Verkshem som väntar på inhämtning av fulltext | 69 | `docs/data/work_homes.json` |
 | Historiska chattitlar i register | 62 | `docs/data/atlas.json` |
 | Titelobservationer från Apple Anteckningar | 12 | `catalog/apple_notes_screenshots.json` |
 | Observerade träffar i appens sökning #poesi | 72 | Skärmbildsmetadata; EJ antal unika verk |

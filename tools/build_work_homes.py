@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate one persistent Markdown work home per catalog unit.
-Title-only screenshot references get their own pages without invented fulltext.
+Every author-written chat, note or file is a primary source; no separate original document is required.
+Title-only references get their own pages without invented fulltext.
 Exact title matches attach provisional evidence, not proof of identical authorship.
 """
 import hashlib
@@ -54,8 +55,8 @@ def page(h,coverage):
     status=h["status"]
     labels={"source_available":"Verifierad kanonisk källtext",
       "section_available":"Deltext i samlingsdokument; avgränsning preliminär",
-      "editorial_only":"Redaktionell transkription; original saknas",
-      "awaiting_original":"Titeln belagd; originaltext saknas"}
+      "editorial_only":"Redaktionell transkription; författartext ännu ej inhämtad",
+      "awaiting_original":"Titeln belagd; fulltext ännu ej inhämtad"}
     tagset=sorted({t for x in screens for t in x.get("visible_tags",[])})
     rows=[["Verks-ID",h["id"]],["Källstatus",labels[status]],
        ["Identitet","Titelbaserad katalogpost; inte verifierad självständig verkidentitet"],
@@ -83,10 +84,14 @@ def page(h,coverage):
                  ["Individuellt verk slutligt verifierat","Nej"],
                  ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")]]
     elif editorial:
-        result+=["_Fullständig, verifierad originaltext saknas. En redaktionell transkription finns och ska inte förväxlas med originalet._","",
+        result+=["_En redaktionell transkription finns. Författarens egen formulering i chatten har ännu inte kunnat kontrolleras; inget separat originaldokument krävs._","",
                  "Redaktionellt material: "+", ".join(link(x["path"],x["title"]) for x in editorial),""]
+        for item in editorial:
+            transcript=ROOT/item["path"]
+            if transcript.is_file():
+                result += ["**Redaktionell transkription (ej verifierad författartext):**","",fence(transcript.read_text(encoding="utf-8")),""]
     else:
-        result+=["_Originaltext ännu inte tillgänglig. Titeln registreras utan att någon dikt, vers eller text rekonstrueras._",""]
+        result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
     if screens:
         dates=[x.get("date_iso") or x.get("date_label") for x in screens if x.get("date_iso") or x.get("date_label")]
         rows += [["Titeln syns i","Apple Anteckningar — iCloud, användarens skärmbild"],
@@ -94,7 +99,9 @@ def page(h,coverage):
                  ["Datum såsom visat i appen",", ".join(sorted(set(dates))) if dates else "Ej synligt"],
                  ["Visat datum avser","Anteckningens visning, inte belagt skrivdatum"],
                  ["Titeltexten i skärmbilden","Kan vara förkortad" if any(x["title_visibility"]!="complete" for x in screens) else "Fullständigt synlig"]]
-    if h["references"]:rows.append(["Register","Tidigare dokumenterad titel i chattverkregistret"])
+    if h["references"]:
+        rows.append(["Källbärare","ChatGPT — författarskriven chatttext är primärkälla"])
+        rows.append(["Register","Tidigare dokumenterad titel i chattverkregistret"])
     if editorial:rows.append(["Redaktionellt material","Tillgängligt, men ursprungskälla ej kontrollerad"])
     result+=["## Metadata","",tbl(["Fält","Uppgift"],rows),"","## Om verket",""]
     if src and src.get("editorial"):
@@ -105,7 +112,7 @@ def page(h,coverage):
     elif src or sec:
         result += ["_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._",""]
     else:
-        result += ["Verkets titel är belagd. Utan originaltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.",""]
+        result += ["Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.",""]
     if screens:
         result+=["Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. "+
              ("Synliga taggar: "+", ".join(tagset)+"." if tagset else "De individuella taggarna är inte säkert läsbara.")+
@@ -118,7 +125,7 @@ def page(h,coverage):
     elif sec:
         result+=["**"+str(sec["tokens"])+" ord** i det källavgränsade textblocket.","",
                  link(coverage["section_pages"][sec["id"]],"Öppna delverksanalys"),""]
-    else:result+=["_Ej beräkningsbar utan verifierad originaltext: ordstatistik, berättarröst, rim, tematik och metaforik._",""]
+    else:result+=["_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._",""]
     result+=["## Taggar",""]
     if tagset:result.append("- **Direkt avlästa taggar:** "+", ".join(tagset)+".")
     elif screens:result.append("- **Sökresultat:** #poesi (taggen kan inte säkert avläsas individuellt).")
@@ -132,7 +139,7 @@ def page(h,coverage):
     if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
     if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
     if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])
-    if h["references"]:result.append("- Tidigare inventerat chattverk: "+link("catalog/chat-register-2024-2026.md","källregister")+".")
+    if h["references"]:result.append("- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: "+link("catalog/chat-register-2024-2026.md","källregister")+".")
     if screens:result.append("- Skärmbildens metadata: "+link("catalog/apple_notes_screenshots.json","titelmanifest")+". Skärmbilderna har ännu inte arkiverats binärt i repot.")
     result+=["","**Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.",""]
     return "\n".join(result)
@@ -193,7 +200,7 @@ def main():
                 h["status"]])
     listing=[
        "# Varje verk har ett eget hem","",
-       "> Även när fulltext saknas får en verifierad titel ett eget hem med textstatus, metadata, Om verket, analysläge och taggar. En sididentitet är inte ett bevis för att verket är unikt efter fulltextjämförelse.","",
+       "> En författarskriven chatttext är en primärkälla, precis som en anteckning eller fil; separat originaldokument krävs inte. Även när fulltext saknas får en verifierad titel ett eget hem med textstatus, metadata, Om verket, analysläge och taggar. En sididentitet är inte ett bevis för att verket är unikt efter fulltextjämförelse.","",
        "## Täckning","",
        tbl(["Sidtyp","Antal"],[
            ["Kanoniska källtexter med fulltext",counts["source_available"]],
@@ -203,14 +210,14 @@ def main():
            ["**Samtliga verkshem**",len(rows)]]),"",
        "**Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.","",
        "## Apple Anteckningar – skärmbildstitlar","",
-       tbl(["Titel","Synliga taggar","Originalstatus"],screenshot_rows),"",
+       tbl(["Titel","Synliga taggar","Fulltextstatus"],screenshot_rows),"",
        "## Hela registret","",
        tbl(["Verkshem","Textstatus","Källbärare"],[
            ["["+h["title"]+"]("+h["url"]+")",h["status"],h["original"] or h["segment_source"] or "Titel-/screenshotreferens"]
            for h in rows]),"",
        "## Import av kommande bilder","",
        "Lägg till nya skärmbildsposter i "+link("catalog/apple_notes_screenshots.json","titelmanifestet")+
-       " och kör generatorn på nytt. Texten tas först in när originalet har kunnat läsas och källverifieras.","",
+       " och kör generatorn på nytt. Texten tas in direkt från sin källbärare när författartexten kan läsas. Separat originaldokument krävs inte.","",
        "Fullständigt maskinregister: "+link("docs/data/work_homes.json","JSON")+"."
     ]
     write(ROOT/"wiki"/"Verkshem.md","\n".join(listing))

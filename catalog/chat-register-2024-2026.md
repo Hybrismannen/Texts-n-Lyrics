@@ -1,8 +1,10 @@
 # Tidigare identifierade chattverk – kontrollregister
 
+**Källprincip (författarbeslut 2026-12-02):** En text som författaren själv skriver i en chatt är en primärkälla på samma nivå som Apple Anteckningar, Word, RTF, TXT eller en text i en samlingsfil. Ett separat originaldokument krävs inte. Varje identifierad text får ett eget verkshem, oberoende av källbärare. Källstatus beskriver åtkomst till texten, inte dess litterära status. AI-bearbetningar märks separat.
+
 Detta register bevarar de **62 tidigare identifierade titlarna/arbetsrubrikerna** från författarskapsinventeringen. Det är inte en katalog med 62 verifierade fulltexter. Titlar kan avse ett verk, arbetsutkast, textfragment eller alternativa versioner. Stavningar återges enligt tidigare inventeringsuppgifter, inte som definitiv titelstandard.
 
-**Kontrollbehov:** fulltext och källdatum hämtas ur respektive ursprungschatt/export innan text får etiketten ”arkiverad”. Filer från Google Drive i `originals/` kan överlappa det här registret. Detta ska verifieras genom textjämförelse, inte genom gissning.
+**Kontrollbehov:** författarens fulltext hämtas direkt ur respektive chatt eller export när den är åtkomlig; inget separat dokument behöver upprättas. Varje titel har redan ett individuellt verkshem. Filer från Google Drive i `originals/` kan överlappa det här registret. Detta ska verifieras genom textjämförelse, inte genom gissning.
 
 01. Contemporary Killing Seasons
 02. The Awakening

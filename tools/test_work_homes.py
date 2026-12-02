@@ -29,9 +29,11 @@ for x in rows:
     raw=(ROOT/x["page"]).read_text(encoding="utf-8")
     for title in ("## Texten","## Metadata","## Om verket","## Analys","## Taggar","## Källor och versionsrelationer"):
         assert title in raw,(x["page"],title)
+    if x["chat_ref_indices"]:
+        assert "ChatGPT — författarskriven chatttext är primärkälla" in raw
     if x["status"]=="awaiting_original":
-        assert "Originaltext ännu inte tillgänglig" in raw
-        assert "Ej beräkningsbar utan verifierad originaltext" in raw
+        assert "Fulltexten har ännu inte inhämtats från sin källbärare" in raw
+        assert "Ej beräkningsbar utan inhämtad författartext" in raw
 for source in screens["entries"]:
     matched=[r for r in rows if source["title"] in r["screenshot_titles"]]
     assert len(matched)==1,(source["title"],len(matched))
