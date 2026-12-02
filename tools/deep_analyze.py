@@ -169,6 +169,11 @@ def source_details(document):
     valence=tonal_markers(words)
     markers=tag_rows(LANGUAGE_MARKERS,words,c)
     positions=tag_rows(PRONOUN_FORMS,words,c)
+    named_figures=[]
+    for name,(kind,aliases) in A.FIGURES.items():
+        matches=sum(len(re.findall(r"(?<!\\w)"+re.escape(alias)+r"(?!\\w)",text,flags=re.I))
+                    for alias in aliases)
+        if matches:named_figures.append((name,kind,matches))
     return {
         "words":words,"lines":lines,"counts":c,"tokens":len(words),
         "types":len(c),"mattr50":mattr(words),"hapax":sum(v==1 for v in c.values()),
@@ -179,7 +184,7 @@ def source_details(document):
         "repeated_lines":repeat,"question_marks":q,"exclamations":bang,
         "suffix_match":rm,"suffix_eligible":eligible,"suffix_pairs":pairs,
         "semantic_domains":sem,"emotive_markers":valence,"language_markers":markers,
-        "voice_markers":positions,"negative_words":sum(c[w] for w in set(NEGATION)),
+        "voice_markers":positions,"named_figures":named_figures,"negative_words":sum(c[w] for w in set(NEGATION)),
         "top":quick_words(words),"phrases":phrase_pairs(lines),
         "start":first_words(lines,3),
     }
@@ -289,8 +294,11 @@ def source_page(doc,info,variants,similarities,lookups,df):
        stat_section("Känsloassocierade ordformer",info["emotive_markers"],"Inga av lexikonets ordformer identifierades."),
        "Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.","",
        "## 9. Figurer, röster och upphov","",
-       "Uttryckligen registrerade artist-/figurrefernser: **"+plain(artist)+"**.",
-       "Namngivna gestalter i berättelsen kräver separat entitets- och rollgranskning. Titel, artistpersona och författare hålls åtskilda.","",
+       "Uttryckligen registrerad artist-/röstmarkör: **"+plain(artist)+"**.","",
+       md_table(["Namn i den fördefinierade figurordlistan","Klass","Nämningar"],
+         [[name,kind,number] for name,kind,number in info["named_figures"]])
+         if info["named_figures"] else "_Inga namn ur det begränsade referenslexikonet identifierades._",
+       "Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.","",
        "## 10. Samband med andra källtexter",""]
     if pairs:
         section.append(md_table(["Annan källtext","Lexikal TF–IDF-likhet"],[
@@ -306,7 +314,9 @@ def source_page(doc,info,variants,similarities,lookups,df):
             "- Bild-/berättargrepp: "+plain(ed.get("figure_or_image",""))+".",
             "- Föreslagna teman: "+", ".join(map(plain,ed.get("themes",[])))+"."])
     else:section.append("_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._")
-    section.extend(["","### Källkontroll och begränsningar","",
+    section.extend(["","## 12. Kronologi och verkets dokumenterade utveckling","",
+        "Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.","",
+        "### Källkontroll och begränsningar","",
         "- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.",
         "- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.",
         "- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.",
