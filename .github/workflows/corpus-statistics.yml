@@ -12,6 +12,8 @@ on:
       - 'tools/editorial_quality.py'
       - 'tools/quality_report.py'
       - 'tools/test_editorial_quality.py'
+      - 'tools/compare_versions.py'
+      - 'tools/test_versions.py'
       - 'catalog/editorial_validation.json'
       - 'tools/deep_analyze.py'
       - 'tools/test_deep_wiki.py'
@@ -47,6 +49,10 @@ jobs:
         run: python3 tools/build_work_homes.py
       - name: Validate work homes, text fidelity and screenshot title coverage
         run: python3 tools/test_work_homes.py
+      - name: Find candidate versions and reused verses
+        run: python3 tools/compare_versions.py
+      - name: Validate overlap candidates and source invariants
+        run: python3 tools/test_versions.py
       - name: Validate every individual wiki page and source link
         run: python3 tools/test_deep_wiki.py
       - name: Commit generated statistics and wiki source
