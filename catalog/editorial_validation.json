@@ -204,6 +204,569 @@
       "status": "ai_source_checked_interpretation",
       "reviewed_against": "readable_text",
       "human_approved": false
+    },
+    "originals/dubplates/Critical Hi-Fi - TXT.rtf": {
+      "evidence": [
+        "Waiting for the moon"
+      ],
+      "interpretation": "Återkommande natt- och musikmarkörer bygger förväntan inför soundets ankomst och ger texten en publik refrängstruktur.",
+      "themes": [
+        "Sound-system",
+        "Förväntan"
+      ],
+      "focus": "Publikens väntan på soundet",
+      "figure_or_image": "Natten som scenisk tidsmarkör",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf": {
+      "evidence": [
+        "Wolverine Hi-Fi deya from di start"
+      ],
+      "interpretation": "Artisten presenterar soundet genom hotbilder och kraftuttryck. Våldsspråket är genrekodat battle-tilltal, inte belägg för verkliga handlingar.",
+      "themes": [
+        "Soundclash",
+        "Konfrontation"
+      ],
+      "focus": "Kraftdemonstration på scen",
+      "figure_or_image": "Våldsöverdrift som battle-trope",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/dubplates/Oversize selecta dubplate cut.doc": {
+      "evidence": [
+        "Million Vibes Sound come sort out di bizzniz"
+      ],
+      "interpretation": "Soundet framträder som ett kollektivt jag, med uttalad rivalitet och anspråk på musikaliskt överläge.",
+      "themes": [
+        "Soundclash",
+        "Gruppidentitet"
+      ],
+      "focus": "Prestige inom sound-systemkulturen",
+      "figure_or_image": "Vi-och-de-retorik",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/dubplates/Sir Maximus.rtf": {
+      "evidence": [
+        "Maximus, you a start as a junior"
+      ],
+      "interpretation": "Texten hyllar en selectas utveckling från junior till etablerad gestalt och bygger status genom upprepat direkt tilltal.",
+      "themes": [
+        "Hyllning",
+        "Utveckling"
+      ],
+      "focus": "Konstnärlig tillväxt",
+      "figure_or_image": "Sir som ceremoniell status",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/dubplates/Tellus sound.rtf": {
+      "evidence": [
+        "everybody inna di dance get along"
+      ],
+      "interpretation": "Refrängen förenar soundets status med en inbjudan till gemenskap över publikgränser.",
+      "themes": [
+        "Gemenskap",
+        "Musik"
+      ],
+      "focus": "Sammanhållning i dansen",
+      "figure_or_image": "Världsmetafor i ljudsystemets namn",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf": {
+      "evidence": [
+        "Wolverine Hi-Fi gwaan style Big Belly"
+      ],
+      "interpretation": "Riktad soundclash-diss med kroppsliga förolämpningar och överlägsenhetsanspråk. En framträdandegenre, inte faktauppgifter om personer.",
+      "themes": [
+        "Soundclash",
+        "Förlöjligande"
+      ],
+      "focus": "Iscensatt rivalitet",
+      "figure_or_image": "Kroppsstorlek som stridsmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/other/Blickar möts.txt": {
+      "evidence": [
+        "När - du - möter - min blick"
+      ],
+      "interpretation": "Det intima du-tilltalet knyter blicken till gnistor och kosmiska krafter och gör ömsesidigheten till ett bildspråk.",
+      "themes": [
+        "Kärlek",
+        "Närhet",
+        "Kosmos"
+      ],
+      "focus": "Ömsesidig närhet",
+      "figure_or_image": "Blicken som kosmisk kraft",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/other/Parentalhood in the stars.txt": {
+      "evidence": [
+        "Parenting, times that goes down in history"
+      ],
+      "interpretation": "Föräldraskap skildras genom tidens hastighet och science fiction-referenser som gör vardaglig uthållighet till ett rymdäventyr.",
+      "themes": [
+        "Föräldraskap",
+        "Tid",
+        "Science fiction"
+      ],
+      "focus": "Föräldraskapets vardag",
+      "figure_or_image": "Rymdberättelse som familjemetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/other/Svensk text.txt": {
+      "evidence": [
+        "Gräver tunnel, Malmö Lund"
+      ],
+      "interpretation": "Kort fragment med maktbilder och kommentarer om en tunnelplan; underlaget räcker inte för en säker helhetstolkning.",
+      "themes": [
+        "Makt",
+        "Infrastruktur",
+        "Fragment"
+      ],
+      "focus": "Planering och maktanspråk",
+      "figure_or_image": "Tunnel som konkret referens",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/other/Ton Load.txt": {
+      "evidence": [
+        "Lyrics just happens for me"
+      ],
+      "interpretation": "Den ordrika texten växlar mellan stridbara bilder och självreferens till textskapande. Överflödet presenteras som en performativ kraft.",
+      "themes": [
+        "Artistidentitet",
+        "Språklek"
+      ],
+      "focus": "Lyrisk produktivitet och framträdande",
+      "figure_or_image": "Tyngd som ljudlig metafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/A mans life is woeful.rtf": {
+      "evidence": [
+        "Directed at mi inner values"
+      ],
+      "interpretation": "Dikten rör sig mellan självrannsakan, förmodat lidande och möjligheten till hopp utan att sluta frågandet.",
+      "themes": [
+        "Existens",
+        "Självrannsakan"
+      ],
+      "focus": "Inre värderingar och tvivel",
+      "figure_or_image": "Självprövning som textens rörelse",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Banal et tu i (etui).rtf": {
+      "evidence": [
+        "Faces landing on me"
+      ],
+      "interpretation": "Associationspoesi med oväntade förbindelser mellan kropp, ting och värde. Ingen entydig berättelse kan beläggas.",
+      "themes": [
+        "Språkexperiment",
+        "Surrealism"
+      ],
+      "focus": "Språkliga associationssprång",
+      "figure_or_image": "Bildkollage",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Bed.rtf": {
+      "evidence": [
+        "A mutual agreement with my self and my bed"
+      ],
+      "interpretation": "Sängen behandlas som en förhandlande partner; sömn och återhämtning får formen av ett avtal.",
+      "themes": [
+        "Sömn",
+        "Vardag",
+        "Personifikation"
+      ],
+      "focus": "Relationen till sömnen",
+      "figure_or_image": "Sängen som samtalspart",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Cosy worms strapped around an odour.rtf": {
+      "evidence": [
+        "When the haunting starts we will make a scene"
+      ],
+      "interpretation": "Surrealistisk collagepoesi där kusliga och tekniska bilder samlas utan tydligt narrativt förlopp.",
+      "themes": [
+        "Surrealism",
+        "Språkexperiment"
+      ],
+      "focus": "Associativ bildlogik",
+      "figure_or_image": "Diagram och hemsökelsebilder",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Draft by tenicious settings of raw .rtf": {
+      "evidence": [
+        "I would not subdue to anger"
+      ],
+      "interpretation": "Textjaget använder självstyrning, motstånd och upprepade påståenden för att bearbeta ilska och ärlighet.",
+      "themes": [
+        "Ilska",
+        "Självkontroll"
+      ],
+      "focus": "Inre motstånd",
+      "figure_or_image": "Upprepningen som form",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Maka Löst dikt.doc": {
+      "evidence": [
+        "Maka löst har löst i makans ro"
+      ],
+      "interpretation": "Svenskspråkig ord- och klanglek där maka, makans och löst förskjuts mellan betydelser. Ålderdomliga vändningar bär rytmen.",
+      "themes": [
+        "Språklek",
+        "Rim"
+      ],
+      "focus": "Förskjutna betydelser",
+      "figure_or_image": "Paronomasi och arkaiserande ton",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Not so much of anything-moment is now .rtf": {
+      "evidence": [
+        "I dig deep inside to survive"
+      ],
+      "interpretation": "Texten bearbetar melankoli och överlevnad genom ett motsägelsefullt självtilltal som pendlar mellan avstånd och hopp.",
+      "themes": [
+        "Melankoli",
+        "Självreflektion"
+      ],
+      "focus": "Att hantera nedstämdhet",
+      "figure_or_image": "Melankoli som ifrågasatt ritual",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Places ought to parade.rtf": {
+      "evidence": [
+        "Professional sleeplessness"
+      ],
+      "interpretation": "Associativa kollisioner mellan natur, arbete och medicinska ord skapar en surrealistisk collageform.",
+      "themes": [
+        "Surrealism",
+        "Arbete"
+      ],
+      "focus": "Språkets oförutsedda kopplingar",
+      "figure_or_image": "Yrkes- och naturkollage",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/Triumf för é allt. - dikt-visa.rtf": {
+      "evidence": [
+        "Bilden flagnar patriarken"
+      ],
+      "interpretation": "En satirisk visa sammanför värdemetaller och vardagsliknelser med kritik av girighet och patriarkala roller.",
+      "themes": [
+        "Satir",
+        "Materialism",
+        "Makt"
+      ],
+      "focus": "Skenvärde och hierarki",
+      "figure_or_image": "Guld och zink som värdebilder",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/poetry/You and Mr Pan.doc": {
+      "evidence": [
+        "Between you and Mr Pan"
+      ],
+      "interpretation": "Ett skeptiskt tilltal ifrågasätter Mr Pans anspråk på charm och kärlek. Dialogpositionerna ger dramatisk rörelse.",
+      "themes": [
+        "Relation",
+        "Skepsis"
+      ],
+      "focus": "Misstro mot ett romantiskt anspråk",
+      "figure_or_image": "Mr Pan som namngiven motfigur",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Black belt .rtf": {
+      "evidence": [
+        "Anywhere yuh goo gal"
+      ],
+      "interpretation": "Uppvaktning blandas med martial arts-bilder; den svarte bältesrollen blir ett tävlingsinriktat artistjag.",
+      "themes": [
+        "Uppvaktning",
+        "Tävling"
+      ],
+      "focus": "Romantiskt tilltal genom tävlingsspråk",
+      "figure_or_image": "Det svarta bältet",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Courtesy.rtf": {
+      "evidence": [
+        "I bring courtesyyyy"
+      ],
+      "interpretation": "Publikt tilltal om artighet och kärlek, där vardaglig hänsyn ställs mot risken att ta varandra för givet.",
+      "themes": [
+        "Artighet",
+        "Gemenskap"
+      ],
+      "focus": "Mellanmänsklig hänsyn",
+      "figure_or_image": "Courtesy som refrängvärde",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma  - From one to another.rtf": {
+      "evidence": [
+        "I did not see gunshot"
+      ],
+      "interpretation": "Scenpersonan kontrasterar sin egen uppväxtmiljö mot schablonbilder av våld och definierar sig genom vad jaget inte gör anspråk på.",
+      "themes": [
+        "Identitet",
+        "Ursprung"
+      ],
+      "focus": "Självpresentation utan våldsromantik",
+      "figure_or_image": "Slättland kontra hotbilder",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Devotion.rtf": {
+      "evidence": [
+        "When we loose out, but the rules was fair"
+      ],
+      "interpretation": "Artistmanifest och tävlingsretorik blandas med frågor om rättvisa villkor. Återkommande utrop driver framträdandet.",
+      "themes": [
+        "Artistmanifest",
+        "Musik",
+        "Regler"
+      ],
+      "focus": "Artistens legitimitet i tävlan",
+      "figure_or_image": "Tävlingen som scen",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Future passion.rtf": {
+      "evidence": [
+        "Future passion built on solid foundation"
+      ],
+      "interpretation": "Kärlek gestaltas som en framtidsriktad relation som behöver stabil grund och gemensam uthållighet.",
+      "themes": [
+        "Kärlek",
+        "Framtid"
+      ],
+      "focus": "Gemensam framtid",
+      "figure_or_image": "Grund som relationsmetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Ice cold old friend.rtf": {
+      "evidence": [
+        "yuh can't come teef me freezer"
+      ],
+      "interpretation": "Kyl och frys får nästan personliga egenskaper i en humoristisk hushållsberättelse som förenar scenröst och vardagspraktik.",
+      "themes": [
+        "Humor",
+        "Hushåll"
+      ],
+      "focus": "Vardagliga föremål som komiska aktörer",
+      "figure_or_image": "Frys och kyl som gamla vänner",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Its all Santastic.rtf": {
+      "evidence": [
+        "Di time is near, dat di real Santa fear"
+      ],
+      "interpretation": "En julsatir där scenrösten lovar avslöja den egentliga tomtens hemligheter, i lek med kända myter och popkulturella referenser.",
+      "themes": [
+        "Satir",
+        "Jul",
+        "Populärkultur"
+      ],
+      "focus": "Komisk omtolkning av tomtemyten",
+      "figure_or_image": "Santa som avslöjandefigur",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Social we Social.rtf": {
+      "evidence": [
+        "Maximum likes, pon Facebook"
+      ],
+      "interpretation": "Texten kopplar historiskt lärande till sociala medieplattformar och beskriver uppmärksamhetsekonomins bildvärld.",
+      "themes": [
+        "Sociala medier",
+        "Historia"
+      ],
+      "focus": "Digital samtid och social synlighet",
+      "figure_or_image": "Plattformarna som samtidsmarkörer",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Daddy Ferma - Terra Nova.rtf": {
+      "evidence": [
+        "Dem want di Daddy fi keep dem company"
+      ],
+      "interpretation": "En kort, sexuellt explicit scenlyrik med skrytretorik. Det lyriska jagets anspråk är en artistpersona, inte självbiografiska belägg.",
+      "themes": [
+        "Erotik",
+        "Scenpersona"
+      ],
+      "focus": "Erotisk själviscensättning",
+      "figure_or_image": "Överdrivna artistanspråk",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf": {
+      "evidence": [
+        "I fly ova di world smooth like a seagull"
+      ],
+      "interpretation": "Självrefererande uppföljare där tempo, flygning och textens virtuosa framförande kopplas samman.",
+      "themes": [
+        "Artistidentitet",
+        "Hastighet"
+      ],
+      "focus": "Snabb lyrisk prestation",
+      "figure_or_image": "Måsen som rörelsemetafor",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Ital dutty.rtf": {
+      "evidence": [
+        "Banana try higgle past inna yellow suit"
+      ],
+      "interpretation": "En absurdistisk dancehalllek där matvaror får mänskliga drag och rimmens ljud stärker den komiska scenen.",
+      "themes": [
+        "Absurdism",
+        "Dans",
+        "Mat"
+      ],
+      "focus": "Komisk förvandling",
+      "figure_or_image": "Bananen i kostym",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Music is life.rtf": {
+      "evidence": [
+        "Let di music put your mind in peace"
+      ],
+      "interpretation": "Musik framställs som en kollektiv resurs som kan ge ro och social sammanhållning.",
+      "themes": [
+        "Musik",
+        "Gemenskap"
+      ],
+      "focus": "Musikens sociala funktion",
+      "figure_or_image": "Musik som gemensam livskraft",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Nah leave mi sound.rtf": {
+      "evidence": [
+        "Mi neva neva eva go leave my sound"
+      ],
+      "interpretation": "Ett lojalitetslöfte till soundet där trygghet och soundclashens tävlingsspråk möts.",
+      "themes": [
+        "Lojalitet",
+        "Musik"
+      ],
+      "focus": "Tillhörighet till ljudsystemet",
+      "figure_or_image": "Soundet som trygg plats",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/No is no - permanently.rtf": {
+      "evidence": [
+        "Mi neva cut mi afro"
+      ],
+      "interpretation": "Texten markerar självbestämmande över utseende och uttryck med afro och skägg som synliga identitetsmarkörer.",
+      "themes": [
+        "Identitet",
+        "Kropp"
+      ],
+      "focus": "Integritet och egen stil",
+      "figure_or_image": "Hår som identitetsmarkör",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Only one I need.rtf": {
+      "evidence": [
+        "dem waah nuff gal, need nuf gal"
+      ],
+      "interpretation": "Texten invänder mot skryt om många partners och använder motsatserna plenty och empty för att pröva relationellt överflöd.",
+      "themes": [
+        "Relation",
+        "Trohet"
+      ],
+      "focus": "Kritik av relationsskryt",
+      "figure_or_image": "Plenty/empty som kontrast",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Tell soo.rtf": {
+      "evidence": [
+        "Trickle down mek nuh effect"
+      ],
+      "interpretation": "Samhällskritisk lyrik som ifrågasätter fattigdomens påstådda naturlighet och ekonomisk trickle-down-retorik.",
+      "themes": [
+        "Fattigdom",
+        "Rättvisa"
+      ],
+      "focus": "Social orättvisa och ansvar",
+      "figure_or_image": "Direkt tal som krav",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
+    },
+    "originals/recording/Watering my inner.rtf": {
+      "evidence": [
+        "to choose di right words is to walk a fine line"
+      ],
+      "interpretation": "Kärlek och längtan kombineras med svårigheten att formulera uppskattning. Språklig otillräcklighet blir central.",
+      "themes": [
+        "Kärlek",
+        "Språk"
+      ],
+      "focus": "Att uttrycka känslor",
+      "figure_or_image": "Att välja ord som relationshandling",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "readable_text",
+      "human_approved": false
     }
   },
   "segment_rules": {
