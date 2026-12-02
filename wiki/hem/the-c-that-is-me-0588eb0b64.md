@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | The C - that is me |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-04: 2026-02-01 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-04 |

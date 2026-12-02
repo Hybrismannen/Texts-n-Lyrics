@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | Pappa Panda Pilot |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-05: 2025-08-30, notes-poesi-06: 2025-08-30 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-05, notes-poesi-06 |

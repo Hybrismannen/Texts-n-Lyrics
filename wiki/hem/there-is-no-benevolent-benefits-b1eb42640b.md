@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | There is no benevolent benefits |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-04: 2026-01-30, notes-poesi-05: 2026-01-30 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-04, notes-poesi-05 |

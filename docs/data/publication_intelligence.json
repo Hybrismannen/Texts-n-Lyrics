@@ -9,7 +9,7 @@
     "live_calls": 0,
     "sources": 98,
     "field_observations": 839,
-    "work_homes": 233
+    "work_homes": 247
   },
   "publications": [
     {
@@ -3964,6 +3964,19 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-4006c7d6b7ea",
+      "title": "A bit of a tragedy",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-2c1dfb33f0ab",
       "title": "A mans life is woeful",
       "source_status": "source_available",
@@ -5659,6 +5672,19 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-e5e7ece9ba60",
+      "title": "How aboy that",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/how-aboy-that-e5e7ece9ba.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-1399961b2670",
       "title": "Hämden röda tråd",
       "source_status": "awaiting_original",
@@ -5691,6 +5717,19 @@
         "form_source": "Dikt i samtalsarkiv",
         "scope": "source_file_not_work_confirmed"
       }
+    },
+    {
+      "work_id": "W-df8a5df30641",
+      "title": "I am lyrically gifted",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/i-am-lyrically-gifted-df8a5df306.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-89c706418543",
@@ -6045,6 +6084,19 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-f0eb0c3770cf",
+      "title": "Lyrics till Wolverine dans",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/lyrics-till-wolverine-dans-f0eb0c3770.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-23556fe16c11",
       "title": "Länge sen tre",
       "source_status": "awaiting_original",
@@ -6090,6 +6142,32 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-cd7c51e6833d",
+      "title": "Min första punk-text (typ) om julen",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/min-forsta-punk-text-typ-om-julen-cd7c51e683.md",
+      "classification_basis": null
+    },
+    {
+      "work_id": "W-e47056e2c462",
+      "title": "Modern Angel",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/modern-angel-e47056e2c4.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-2954db1d1558",
       "title": "Mr Dearhunter",
       "source_status": "source_available",
@@ -6128,6 +6206,19 @@
         "form_source": "Musiklyrik / dancehall-reggae (blandat)",
         "scope": "source_file_not_work_confirmed"
       }
+    },
+    {
+      "work_id": "W-751a272d2965",
+      "title": "Mr Mayhem",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/mr-mayhem-751a272d29.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-279325ce009f",
@@ -6744,6 +6835,19 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-6dacfc31bb5c",
+      "title": "Sippin on sin n juice",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/sippin-on-sin-n-juice-6dacfc31bb.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-60c56179f086",
       "title": "Sir Maximus",
       "source_status": "source_available",
@@ -7297,6 +7401,19 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-b71cd2bbb84b",
+      "title": "The Whisperer",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/the-whisperer-b71cd2bbb8.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-b1eb42640b61",
       "title": "There is no benevolent benefits",
       "source_status": "awaiting_original",
@@ -7472,6 +7589,19 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/travers-af23992f41.md",
+      "classification_basis": null
+    },
+    {
+      "work_id": "W-a0a2a7470c13",
+      "title": "Tremble",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/tremble-a0a2a7470c.md",
       "classification_basis": null
     },
     {
@@ -7741,6 +7871,19 @@
       }
     },
     {
+      "work_id": "W-f499d5d88a5d",
+      "title": "Waking up to the sound of the ancient",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/waking-up-to-the-sound-of-the-ancient-f499d5d88a.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-56cba836ed73",
       "title": "War end",
       "source_status": "source_available",
@@ -7851,6 +7994,32 @@
       "classification_basis": null
     },
     {
+      "work_id": "W-64b5719cf87c",
+      "title": "When inna di studio",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/when-inna-di-studio-64b5719cf8.md",
+      "classification_basis": null
+    },
+    {
+      "work_id": "W-82de8a7bdda4",
+      "title": "Whirlwind lovin",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/whirlwind-lovin-82de8a7bdd.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-2f389b59c630",
       "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
       "source_status": "source_available",
@@ -7873,6 +8042,19 @@
         "form_source": "Dubplate",
         "scope": "source_file_not_work_confirmed"
       }
+    },
+    {
+      "work_id": "W-d264785efee9",
+      "title": "Wonder and get lost please",
+      "source_status": "awaiting_original",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": null,
+      "source_page": "wiki/hem/wonder-and-get-lost-please-d264785efe.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-85f6c659d0f7",

@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | To her - To hear - To here (to Jabou) |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-09: 2024-10-08, notes-poesi-10: 18:45 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-09, notes-poesi-10 |

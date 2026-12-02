@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "homes": 233,
+  "homes": 247,
   "status_counts": {
-    "awaiting_original": 103,
+    "awaiting_original": 117,
     "source_available": 117,
     "section_available": 11,
     "editorial_only": 2
@@ -10,8 +10,8 @@
   "source_count": 117,
   "sections": 11,
   "pending_chat_titles": 62,
-  "screenshot_titles": 72,
-  "distinct_screenshot_placed": 72,
+  "screenshot_titles": 94,
+  "distinct_screenshot_placed": 94,
   "identity_warning": "homes are catalog identities, not verified unique literary works",
   "works": [
     {
@@ -27,6 +27,24 @@
       "chat_ref_indices": [
         25
       ],
+      "segment_source": null
+    },
+    {
+      "id": "W-4006c7d6b7ea",
+      "title": "A bit of a tragedy",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md",
+      "original": null,
+      "screenshot_titles": [
+        "A bit of a tragedy"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02",
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
       "segment_source": null
     },
     {
@@ -246,8 +264,12 @@
       "page": "wiki/hem/atlas-to-di-wap-4104f6b120.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/atlas-to-di-wap-4104f6b120.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Atlas to di wap"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
       "chat_ref_indices": [
         41
       ],
@@ -572,8 +594,12 @@
       "page": "wiki/hem/crea-8726bca729.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/crea-8726bca729.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Crea"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [
         11
       ],
@@ -886,8 +912,12 @@
       "page": "wiki/hem/diamonds-fruit-9806bede80.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/diamonds-fruit-9806bede80.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Diamonds & Fruit"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
       "chat_ref_indices": [
         21
       ],
@@ -1351,8 +1381,12 @@
       "page": "wiki/hem/glitch-64aac4add6.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/glitch-64aac4add6.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Glitch"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
       "chat_ref_indices": [
         43
       ],
@@ -1441,6 +1475,23 @@
       "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
     },
     {
+      "id": "W-e5e7ece9ba60",
+      "title": "How aboy that",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/how-aboy-that-e5e7ece9ba.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/how-aboy-that-e5e7ece9ba.md",
+      "original": null,
+      "screenshot_titles": [
+        "How aboy that"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-1399961b2670",
       "title": "Hämden röda tråd",
       "kind": "chat_reference",
@@ -1468,6 +1519,23 @@
       "chat_ref_indices": [
         39
       ],
+      "segment_source": null
+    },
+    {
+      "id": "W-df8a5df30641",
+      "title": "I am lyrically gifted",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/i-am-lyrically-gifted-df8a5df306.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-am-lyrically-gifted-df8a5df306.md",
+      "original": null,
+      "screenshot_titles": [
+        "I am lyrically gifted"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
+      "chat_ref_indices": [],
       "segment_source": null
     },
     {
@@ -1690,8 +1758,13 @@
       "page": "wiki/hem/love-algebra-33c771ff13.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/love-algebra-33c771ff13.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Daddy Ferma - “Love Algebra”"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01",
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [
         23
       ],
@@ -1731,8 +1804,12 @@
       "page": "wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Lyrical Bonde - Brand ny stil"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [
         42
       ],
@@ -1791,6 +1868,23 @@
       "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
     },
     {
+      "id": "W-f0eb0c3770cf",
+      "title": "Lyrics till Wolverine dans",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/lyrics-till-wolverine-dans-f0eb0c3770.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrics-till-wolverine-dans-f0eb0c3770.md",
+      "original": null,
+      "screenshot_titles": [
+        "Lyrics till Wolverine dans"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-23556fe16c11",
       "title": "Länge sen tre",
       "kind": "chat_reference",
@@ -1836,6 +1930,40 @@
       "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
     },
     {
+      "id": "W-cd7c51e6833d",
+      "title": "Min första punk-text (typ) om julen",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/min-forsta-punk-text-typ-om-julen-cd7c51e683.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/min-forsta-punk-text-typ-om-julen-cd7c51e683.md",
+      "original": null,
+      "screenshot_titles": [
+        "Min första punk-text (typ) om julen"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-e47056e2c462",
+      "title": "Modern Angel",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/modern-angel-e47056e2c4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/modern-angel-e47056e2c4.md",
+      "original": null,
+      "screenshot_titles": [
+        "Modern Angel"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-2954db1d1558",
       "title": "Mr Dearhunter",
       "kind": "canonical_source",
@@ -1858,6 +1986,23 @@
       "original": "originals/lyrics/Mr Gatcrasha.rtf",
       "screenshot_titles": [],
       "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-751a272d2965",
+      "title": "Mr Mayhem",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/mr-mayhem-751a272d29.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-mayhem-751a272d29.md",
+      "original": null,
+      "screenshot_titles": [
+        "Mr Mayhem"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [],
       "segment_source": null
     },
@@ -2342,6 +2487,23 @@
       "segment_source": null
     },
     {
+      "id": "W-6dacfc31bb5c",
+      "title": "Sippin on sin n juice",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/sippin-on-sin-n-juice-6dacfc31bb.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sippin-on-sin-n-juice-6dacfc31bb.md",
+      "original": null,
+      "screenshot_titles": [
+        "Sippin on sin n juice"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-60c56179f086",
       "title": "Sir Maximus",
       "kind": "canonical_source",
@@ -2677,8 +2839,12 @@
       "page": "wiki/hem/the-awakening-4eb8a7962e.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-awakening-4eb8a7962e.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "The Awakening"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [
         2
       ],
@@ -2839,6 +3005,23 @@
       ],
       "screenshot_source_ids": [
         "notes-poesi-09"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-b71cd2bbb84b",
+      "title": "The Whisperer",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/the-whisperer-b71cd2bbb8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-whisperer-b71cd2bbb8.md",
+      "original": null,
+      "screenshot_titles": [
+        "The Whisperer"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
       "segment_source": null
@@ -3019,6 +3202,23 @@
       "segment_source": null
     },
     {
+      "id": "W-a0a2a7470c13",
+      "title": "Tremble",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/tremble-a0a2a7470c.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tremble-a0a2a7470c.md",
+      "original": null,
+      "screenshot_titles": [
+        "Tremble"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-c87dbe2c00da",
       "title": "Trespassing my odds",
       "kind": "chat_reference",
@@ -3026,8 +3226,12 @@
       "page": "wiki/hem/trespassing-my-odds-c87dbe2c00.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trespassing-my-odds-c87dbe2c00.md",
       "original": null,
-      "screenshot_titles": [],
-      "screenshot_source_ids": [],
+      "screenshot_titles": [
+        "Trespassing my odds"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-01"
+      ],
       "chat_ref_indices": [
         20
       ],
@@ -3284,6 +3488,23 @@
       "segment_source": null
     },
     {
+      "id": "W-f499d5d88a5d",
+      "title": "Waking up to the sound of the ancient",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/waking-up-to-the-sound-of-the-ancient-f499d5d88a.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/waking-up-to-the-sound-of-the-ancient-f499d5d88a.md",
+      "original": null,
+      "screenshot_titles": [
+        "Waking up to the sound of the ancient"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-56cba836ed73",
       "title": "War end",
       "kind": "canonical_source",
@@ -3366,6 +3587,40 @@
       "segment_source": null
     },
     {
+      "id": "W-64b5719cf87c",
+      "title": "When inna di studio",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/when-inna-di-studio-64b5719cf8.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/when-inna-di-studio-64b5719cf8.md",
+      "original": null,
+      "screenshot_titles": [
+        "When inna di studio"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-82de8a7bdda4",
+      "title": "Whirlwind lovin",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/whirlwind-lovin-82de8a7bdd.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/whirlwind-lovin-82de8a7bdd.md",
+      "original": null,
+      "screenshot_titles": [
+        "Whirlwind lovin"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-03"
+      ],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
       "id": "W-2f389b59c630",
       "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
       "kind": "canonical_source",
@@ -3375,6 +3630,23 @@
       "original": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
       "screenshot_titles": [],
       "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null
+    },
+    {
+      "id": "W-d264785efee9",
+      "title": "Wonder and get lost please",
+      "kind": "screenshot_reference",
+      "status": "awaiting_original",
+      "page": "wiki/hem/wonder-and-get-lost-please-d264785efe.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wonder-and-get-lost-please-d264785efe.md",
+      "original": null,
+      "screenshot_titles": [
+        "Wonder and get lost please"
+      ],
+      "screenshot_source_ids": [
+        "notes-lyrics-02"
+      ],
       "chat_ref_indices": [],
       "segment_source": null
     },

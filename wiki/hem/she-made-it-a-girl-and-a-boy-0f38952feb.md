@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | She made it |
+| Sökning i Anteckningar | #poesi |
 | Titelkoppling | She made it — preliminär koppling; fulltextjämförelse återstår |
 | Visade datum/tider per bild | notes-poesi-04: 2026-03-17 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |

@@ -9,8 +9,8 @@
 | Kanoniska källtexter med fulltext | 117 |
 | Deltexter i samlingsfiler | 11 |
 | Endast redaktionell transkription | 2 |
-| Titel belagd, fulltext saknas | 103 |
-| **Samtliga verkshem** | 233 |
+| Titel belagd, fulltext saknas | 117 |
+| **Samtliga verkshem** | 247 |
 
 
 **Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.
@@ -91,6 +91,28 @@
 | [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md) | #Poesi | 2024-09-13 | awaiting_original |
 | [En text till en youghurt (blåbär).](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/en-text-till-en-youghurt-blabar-a7d8f8a8cf.md) | #Poesi | 2024-09-13 | awaiting_original |
 | [Bakom orden intet nytt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/bakom-orden-intet-nytt-173a46d935.md) | #Poesi | 2024-08-12 | awaiting_original |
+| [Tremble](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tremble-a0a2a7470c.md) | #Lyrics, #Eng | 18:46 | awaiting_original |
+| [How aboy that](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/how-aboy-that-e5e7ece9ba.md) | #Lyrics, #Eng | 02:38 | awaiting_original |
+| [Min första punk-text (typ) om julen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/min-forsta-punk-text-typ-om-julen-cd7c51e683.md) | #Lyrics | onsdag | awaiting_original |
+| [Glitch](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/glitch-64aac4add6.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [Trespassing my odds](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trespassing-my-odds-c87dbe2c00.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/atlas-to-di-wap-4104f6b120.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [Diamonds & Fruit](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/diamonds-fruit-9806bede80.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [Daddy Ferma - “Love Algebra”](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/love-algebra-33c771ff13.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-am-lyrically-gifted-df8a5df306.md) | #Lyrics | 2026-01-26 | awaiting_original |
+| [Modern Angel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/modern-angel-e47056e2c4.md) | #Lyrics | 2025-12-19 | awaiting_original |
+| [Lyrical Bonde - Brand ny stil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-brand-ny-stil-4f005a71d8.md) | #Lyrics | 2025-09-10 | awaiting_original |
+| [Mr Mayhem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-mayhem-751a272d29.md) | #Lyrics | 2025-07-03 | awaiting_original |
+| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wonder-and-get-lost-please-d264785efe.md) | #Lyrics | 2025-05-10 | awaiting_original |
+| [The Awakening](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-awakening-4eb8a7962e.md) | #Lyrics | 2025-05-09 | awaiting_original |
+| [Crea](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/crea-8726bca729.md) | #Lyrics | 2025-03-07 | awaiting_original |
+| [A bit of a tragedy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md) | #Lyrics | 2025-02-26 | awaiting_original |
+| [When inna di studio](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/when-inna-di-studio-64b5719cf8.md) | #Lyrics | 2024-12-12 | awaiting_original |
+| [Waking up to the sound of the ancient](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/waking-up-to-the-sound-of-the-ancient-f499d5d88a.md) | #Lyrics | 2024-10-22 | awaiting_original |
+| [The Whisperer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-whisperer-b71cd2bbb8.md) | #Lyrics | 2024-09-18 | awaiting_original |
+| [Whirlwind lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/whirlwind-lovin-82de8a7bdd.md) | #Lyrics | 2024-08-12 | awaiting_original |
+| [Sippin on sin n juice](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sippin-on-sin-n-juice-6dacfc31bb.md) | #Lyrics | 2024-08-12 | awaiting_original |
+| [Lyrics till Wolverine dans](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrics-till-wolverine-dans-f0eb0c3770.md) | #Lyrics | 2024-08-12 | awaiting_original |
 
 
 ## Hela registret
@@ -98,6 +120,7 @@
 | Verkshem | Textstatus | Källbärare |
 | --- | --- | --- |
 | [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md) | awaiting_original | Titel-/screenshotreferens |
+| [A bit of a tragedy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md) | awaiting_original | Titel-/screenshotreferens |
 | [A mans life is woeful](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md) | source_available | originals/poetry/A mans life is woeful.rtf |
 | [A unused gun wins the battle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md) | awaiting_original | Titel-/screenshotreferens |
 | [A warriors interior](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-warriors-interior-c5f29532fc.md) | awaiting_original | Titel-/screenshotreferens |
@@ -194,8 +217,10 @@
 | [Handbook for mercery – utkastvariant](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md) | section_available | originals/lyrics/Draftlyrics.rtf |
 | [Handbook for mercy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercy-8494917160.md) | source_available | originals/lyrics/Handbook for mercy.rtf |
 | [Homo reggae (arbetsrubrik)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
+| [How aboy that](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/how-aboy-that-e5e7ece9ba.md) | awaiting_original | Titel-/screenshotreferens |
 | [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hamden-roda-trad-1399961b26.md) | awaiting_original | Titel-/screenshotreferens |
 | [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hostrost-hostrusk-50182f105a.md) | source_available | originals/chat-poetry/Höströst - Höstrusk.txt |
+| [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-am-lyrically-gifted-df8a5df306.md) | awaiting_original | Titel-/screenshotreferens |
 | [I do think…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-do-think-89c7064185.md) | awaiting_original | Titel-/screenshotreferens |
 | [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md) | source_available | originals/lyrics/I see lyrics seh anywhere.doc |
 | [Illusionist varannan fredag](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/illusionist-varannan-fredag-7dcd350b1f.md) | awaiting_original | Titel-/screenshotreferens |
@@ -218,11 +243,15 @@
 | [Lyrical Bonde – Första battlen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
 | [Lyrical Bonde – Killa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-killa-ab89913a78.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
 | [Lyrical Bonde – Ta Ta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
+| [Lyrics till Wolverine dans](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrics-till-wolverine-dans-f0eb0c3770.md) | awaiting_original | Titel-/screenshotreferens |
 | [Länge sen tre](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lange-sen-tre-23556fe16c.md) | awaiting_original | Titel-/screenshotreferens |
 | [Maka Löst dikt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/maka-lost-dikt-2f891260b4.md) | source_available | originals/poetry/Maka Löst dikt.doc |
 | [Million Vibes Story (samlingsblock)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md) | section_available | originals/lyrics/Ferma DJ - texter.doc |
+| [Min första punk-text (typ) om julen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/min-forsta-punk-text-typ-om-julen-cd7c51e683.md) | awaiting_original | Titel-/screenshotreferens |
+| [Modern Angel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/modern-angel-e47056e2c4.md) | awaiting_original | Titel-/screenshotreferens |
 | [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-dearhunter-2954db1d15.md) | source_available | originals/lyrics/Mr Dearhunter.rtf |
 | [Mr Gatcrasha](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-gatcrasha-447b89325f.md) | source_available | originals/lyrics/Mr Gatcrasha.rtf |
+| [Mr Mayhem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/mr-mayhem-751a272d29.md) | awaiting_original | Titel-/screenshotreferens |
 | [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/music-is-life-279325ce00.md) | source_available | originals/recording/Music is life.rtf |
 | [Nah idle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nah-idle-bbc3624bcb.md) | source_available | originals/lyrics/Nah idle.rtf |
 | [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nah-leave-mi-sound-9e3025647a.md) | source_available | originals/recording/Nah leave mi sound.rtf |
@@ -256,6 +285,7 @@
 | [Rund smak & Tvärs kast](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/rund-smak-tvars-kast-8e9307d815.md) | awaiting_original | Titel-/screenshotreferens |
 | [Shake dear](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/shake-dear-98670cfc44.md) | source_available | originals/lyrics/Shake dear.rtf |
 | [She made it / A girl and a boy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/she-made-it-a-girl-and-a-boy-0f38952feb.md) | awaiting_original | Titel-/screenshotreferens |
+| [Sippin on sin n juice](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sippin-on-sin-n-juice-6dacfc31bb.md) | awaiting_original | Titel-/screenshotreferens |
 | [Sir Maximus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sir-maximus-60c56179f0.md) | source_available | originals/dubplates/Sir Maximus.rtf |
 | [Sit dun pon di riddm introduce dynamite](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sit-dun-pon-di-riddm-introduce-dynamite-6cb4dfe24f.md) | awaiting_original | Titel-/screenshotreferens |
 | [Sjurätters matprosa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/sjuratters-matprosa-b1a05bbff1.md) | awaiting_original | Titel-/screenshotreferens |
@@ -289,6 +319,7 @@
 | [The lumnious haze is now upon](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-lumnious-haze-is-now-upon-8393d06f2f.md) | awaiting_original | Titel-/screenshotreferens |
 | [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-shine-is-able-the-loss-is-stable-cad428ac08.md) | source_available | originals/lyrics/The shine is able, the loss is stable.rtf |
 | [The Tilt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-tilt-e5bac0d507.md) | awaiting_original | Titel-/screenshotreferens |
+| [The Whisperer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/the-whisperer-b71cd2bbb8.md) | awaiting_original | Titel-/screenshotreferens |
 | [There is no benevolent benefits](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/there-is-no-benevolent-benefits-b1eb42640b.md) | awaiting_original | Titel-/screenshotreferens |
 | [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/three-citys-c03498d37b.md) | source_available | originals/lyrics/Three Citys.doc |
 | [Till alla er som har grattt och kommer...](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/till-alla-er-som-har-grattt-och-kommer-0aa816a85a.md) | awaiting_original | Titel-/screenshotreferens |
@@ -300,6 +331,7 @@
 | [Trains show us!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trains-show-us-40b43820da.md) | source_available | originals/lyrics/Trains show us!.txt |
 | [Trance Europe Express](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trance-europe-express-f637f6dc54.md) | awaiting_original | Titel-/screenshotreferens |
 | [Travers:](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/travers-af23992f41.md) | awaiting_original | Titel-/screenshotreferens |
+| [Tremble](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tremble-a0a2a7470c.md) | awaiting_original | Titel-/screenshotreferens |
 | [Trespassing my odds](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trespassing-my-odds-c87dbe2c00.md) | awaiting_original | Titel-/screenshotreferens |
 | [Triumf för é allt. - dikt-visa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/triumf-for-e-allt-dikt-visa-2ea7a0726e.md) | source_available | originals/poetry/Triumf för é allt. - dikt-visa.rtf |
 | [Trubadur O – En kastanj faller sällan ensam](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/trubadur-o-en-kastanj-faller-sallan-ensam-e563974950.md) | editorial_only | Titel-/screenshotreferens |
@@ -317,13 +349,17 @@
 | [Vårsådd / Höstsådd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/varsadd-hostsadd-261161f4a8.md) | awaiting_original | Titel-/screenshotreferens |
 | [Vårätt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/varatt-12f342791d.md) | awaiting_original | Titel-/screenshotreferens |
 | [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wad-is-di-meaning-of-lovin-5be228ac0e.md) | source_available | originals/lyrics/Wad is di meaning of lovin.doc |
+| [Waking up to the sound of the ancient](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/waking-up-to-the-sound-of-the-ancient-f499d5d88a.md) | awaiting_original | Titel-/screenshotreferens |
 | [War end](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/war-end-56cba836ed.md) | source_available | originals/lyrics/War end.rtf |
 | [Ward 21 – kort lyrikutkast](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md) | section_available | originals/lyrics/Draftlyrics.rtf |
 | [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/watering-my-inner-ea9cffca42.md) | source_available | originals/recording/Watering my inner.rtf |
 | [WC-WC 2010](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wc-wc-2010-c7cfbad818.md) | source_available | originals/lyrics/WC-WC 2010.rtf |
 | [We are the Fungi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/we-are-the-fungi-fd064c6dc2.md) | source_available | originals/other/We are the Fungi.txt |
 | [We love when we be dancing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/we-love-when-we-be-dancing-28e519a847.md) | awaiting_original | Titel-/screenshotreferens |
+| [When inna di studio](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/when-inna-di-studio-64b5719cf8.md) | awaiting_original | Titel-/screenshotreferens |
+| [Whirlwind lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/whirlwind-lovin-82de8a7bdd.md) | awaiting_original | Titel-/screenshotreferens |
 | [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wolverine-hi-fi-oversize-selecta-vs-big-belly-2f389b59c6.md) | source_available | originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf |
+| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wonder-and-get-lost-please-d264785efe.md) | awaiting_original | Titel-/screenshotreferens |
 | [Wondering Heights](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wondering-heights-85f6c659d0.md) | awaiting_original | Titel-/screenshotreferens |
 | [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wordz-and-tinker-5a42cbbc2f.md) | source_available | originals/lyrics/Wordz and tinker.doc |
 | [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/workmanlike-2e395577ec.md) | source_available | originals/lyrics/Workmanlike.doc |

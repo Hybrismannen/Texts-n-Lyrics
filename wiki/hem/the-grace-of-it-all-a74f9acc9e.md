@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | The Grace of it all |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-06: 2025-06-08 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-06 |

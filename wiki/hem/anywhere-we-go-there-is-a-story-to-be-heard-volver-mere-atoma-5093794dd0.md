@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | Volver mere atoma |
+| Sökning i Anteckningar | #poesi |
 | Titelkoppling | Volver mere atoma — preliminär koppling; fulltextjämförelse återstår |
 | Visade datum/tider per bild | notes-poesi-04: 2026-05-07 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |

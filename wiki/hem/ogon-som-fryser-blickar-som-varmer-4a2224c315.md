@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | Ögon som fryser / Blickar som värmer |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-08: 2025-02-11 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-08 |

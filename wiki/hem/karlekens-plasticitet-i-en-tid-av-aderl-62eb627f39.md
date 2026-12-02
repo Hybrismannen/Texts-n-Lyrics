@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | Kärlekens plasticitet - i en tid av åderl... |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-04: 2026-03-17 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-04 |

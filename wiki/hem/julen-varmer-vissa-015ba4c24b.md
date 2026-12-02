@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | Ett Julevademekum: Julen värmer vi... |
+| Sökning i Anteckningar | #poesi |
 | Titelkoppling | Ett Julevademekum: Julen värmer vi... — preliminär koppling; fulltextjämförelse återstår |
 | Visade datum/tider per bild | notes-poesi-05: 2025-12-24 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |

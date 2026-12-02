@@ -19,6 +19,7 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Titel i Anteckningar | On Gaza - In Gaza - Being Gaza |
+| Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-04: 2026-05-31 |
 | Titeln syns i | Apple Anteckningar — iCloud, användarens skärmbild |
 | Bildreferens | notes-poesi-04 |
