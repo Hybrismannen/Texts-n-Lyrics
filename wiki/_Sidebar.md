@@ -1,5 +1,8 @@
 # Texts-n-Lyrics
 
+- [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
+
+
 - [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
 
 - [Hem](Home.md)

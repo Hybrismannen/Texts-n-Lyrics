@@ -8,6 +8,7 @@ path,role,bytes,github_url
 .github/workflows/deploy-dashboard.yml,site_or_code,1903,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/deploy-dashboard.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2490,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
 README.md,site_or_code,5904,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
+REPO_OPERATIONS.md,site_or_code,5955,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md
 analytics/bigrams.csv,analysis_data,265311,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv
 analytics/charts/content_words.svg,analysis_data,5317,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/content_words.svg
 analytics/charts/source_families.svg,analysis_data,4086,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/source_families.svg
@@ -37,7 +38,7 @@ catalog/SOURCE_MANIFEST.md,catalog_or_wiki,23708,https://github.com/Hybrismannen
 catalog/apple_notes_screenshots.json,catalog_or_wiki,4906,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json
 catalog/chat-register-2024-2026.md,catalog_or_wiki,2670,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md
 catalog/editorial_validation.json,catalog_or_wiki,75387,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
-docs/README.md,site_or_code,1317,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
+docs/README.md,site_or_code,1588,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
 docs/artists/abnocal.html,site_or_code,954,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/abnocal.html
 docs/artists/daddy-ferma.html,site_or_code,966,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/daddy-ferma.html
 docs/artists/hy-the-man.html,site_or_code,971,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/hy-the-man.html
@@ -47,10 +48,11 @@ docs/artists/senor-dia-y-noche.html,site_or_code,988,https://github.com/Hybrisma
 docs/artists/sublime-groove.html,site_or_code,975,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/sublime-groove.html
 docs/artists/trubadur-o.html,site_or_code,963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/trubadur-o.html
 docs/artists.html,site_or_code,937,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists.html
-docs/assets/app.js,site_or_code,22142,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
+docs/assets/app.js,site_or_code,25908,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
 docs/assets/style.css,site_or_code,11430,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/style.css
 docs/figures.html,site_or_code,951,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/figures.html
 docs/genres.html,site_or_code,946,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/genres.html
+docs/homes.html,site_or_code,913,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/homes.html
 docs/index.html,site_or_code,1099,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/index.html
 docs/quality.html,site_or_code,953,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/quality.html
 docs/themes.html,site_or_code,944,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/themes.html
@@ -176,6 +178,13 @@ originals/songs/Daddy Ferma - Social Gravitation.rtf,source,2399,https://github.
 originals/songs/Daddy Ferma - To narrow.rtf,source,2818,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20To%20narrow.rtf
 originals/songs/Daddy Ferma - Watering my inner.rtf,source,4052,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf
 originals/songs/Daddy Ferma - What a ting.rtf,source,3982,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20What%20a%20ting.rtf
+publication-library/INDEX.md,site_or_code,29925,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/INDEX.md
+publication-library/MATCHMAKING.md,site_or_code,2867,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/MATCHMAKING.md
+publication-library/README.md,site_or_code,3240,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/README.md
+publication-library/SCHEMA.md,site_or_code,2150,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/SCHEMA.md
+publication-library/publications.csv,site_or_code,41027,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/publications.csv
+publication-library/publications.json,site_or_code,148801,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/publications.json
+publication-library/sources.csv,site_or_code,14306,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/sources.csv
 readable/chat-poetry/_editorial/Nu är det så här!.txt,readable_copy,1759,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt
 readable/chat-poetry/_editorial/Trubadur O - En kastanj faller sällan ensam.txt,readable_copy,1350,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Trubadur%20O%20-%20En%20kastanj%20faller%20s%C3%A4llan%20ensam.txt
 readable/dubplates/Critical Hi-Fi - TXT.rtf.txt,readable_copy,2244,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf.txt
@@ -297,14 +306,16 @@ tools/__pycache__/editorial_quality.cpython-312.pyc,site_or_code,9750,https://gi
 tools/__pycache__/unique_texts.cpython-312.pyc,site_or_code,15047,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/unique_texts.cpython-312.pyc
 tools/analyze_archive.py,site_or_code,41573,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py
 tools/build_library.py,site_or_code,17696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
-tools/build_work_homes.py,site_or_code,14734,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_work_homes.py
+tools/build_work_homes.py,site_or_code,15291,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_work_homes.py
 tools/compare_versions.py,site_or_code,4264,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/compare_versions.py
 tools/deep_analyze.py,site_or_code,40462,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
 tools/editorial_quality.py,site_or_code,6626,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
+tools/match_publications.py,site_or_code,1601,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/match_publications.py
 tools/quality_report.py,site_or_code,13358,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/quality_report.py
 tools/test_deep_wiki.py,site_or_code,2921,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_deep_wiki.py
 tools/test_editorial_quality.py,site_or_code,4201,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_editorial_quality.py
-tools/test_site.py,site_or_code,615,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_site.py
+tools/test_match_publications.py,site_or_code,1023,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_match_publications.py
+tools/test_site.py,site_or_code,1086,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_site.py
 tools/test_versions.py,site_or_code,874,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_versions.py
 tools/test_work_homes.py,site_or_code,2687,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_work_homes.py
 tools/unique_texts.py,site_or_code,8831,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/unique_texts.py
@@ -318,7 +329,7 @@ wiki/Genre-och-form.md,catalog_or_wiki,32679,https://github.com/Hybrismannen/Tex
 wiki/Home.md,catalog_or_wiki,2987,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md
 wiki/Korpus-och-metod.md,catalog_or_wiki,3049,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Korpus-och-metod.md
 wiki/PUBLISHING.md,catalog_or_wiki,1564,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/PUBLISHING.md
-wiki/Quality-Overview.md,catalog_or_wiki,2313,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md
+wiki/Quality-Overview.md,catalog_or_wiki,2437,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md
 wiki/Redaktionell-analys.md,catalog_or_wiki,5242,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Redaktionell-analys.md
 wiki/Review-Queue.md,catalog_or_wiki,26111,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md
 wiki/Segmentation-Review.md,catalog_or_wiki,5602,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md
