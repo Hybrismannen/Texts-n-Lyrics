@@ -3,6 +3,10 @@ on:
   push:
     branches: [corrective/s01-integrity-runtime]
     paths: ['.github/workflows/corrective-rights-proposal.yml']
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+    paths: ['.github/workflows/corrective-rights-proposal.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reconcile:
-    if: github.ref == 'refs/heads/corrective/s01-integrity-runtime'
+    if: github.ref == 'refs/heads/corrective/s01-integrity-runtime' || (github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'corrective/s01-integrity-runtime' && github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     permissions:
       contents: write
