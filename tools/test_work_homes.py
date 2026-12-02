@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Contract test for stable work homes, screenshot provenance and unfilled text placeholders."""
+import json
+from pathlib import Path
+from build_work_homes import norm
+
+ROOT=Path(__file__).resolve().parents[1]
+def data(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
+atlas=data("docs/data/atlas.json")
+idx=data("docs/data/work_homes.json")
+screens=data("catalog/apple_notes_screenshots.json")
+rows=idx["works"]
+assert len(rows)==idx["homes"],"Work home count invalid"
+assert len(rows)==len(set(x["id"] for x in rows)),"Duplicate work IDs"
+assert len(rows)==len(set(x["page"] for x in rows)),"Duplicate home paths"
+assert idx["source_count"]==len(atlas["documents"])
+assert idx["sections"]==len(atlas["subworks"])
+assert idx["pending_chat_titles"]==len(atlas["pending_chat_titles"])
+assert idx["screenshot_titles"]==len(screens["entries"])
+assert sum(1 for x in rows if x["status"]=="source_available")==len(atlas["documents"])
+assert sum(1 for x in rows if x["status"]=="section_available")==len(atlas["subworks"])
+assert all((ROOT/x["page"]).is_file() for x in rows),"Missing work home"
+for doc in atlas["documents"]:
+    hits=[x for x in rows if x["original"]==doc["original"]]
+    assert len(hits)==1,doc["original"]
+    page=(ROOT/hits[0]["page"]).read_text(encoding="utf-8")
+    assert doc["full_text"].strip() in page,"Original full text missing: "+doc["title"]
+for x in rows:
+    raw=(ROOT/x["page"]).read_text(encoding="utf-8")
+    for title in ("## Texten","## Metadata","## Om verket","## Analys","## Taggar","## Källor och versionsrelationer"):
+        assert title in raw,(x["page"],title)
+    if x["status"]=="awaiting_original":
+        assert "Originaltext ännu inte tillgänglig" in raw
+        assert "Ej beräkningsbar utan verifierad originaltext" in raw
+for source in screens["entries"]:
+    matched=[r for r in rows if source["title"] in r["screenshot_titles"]]
+    assert len(matched)==1,(source["title"],len(matched))
+    page=(ROOT/matched[0]["page"]).read_text(encoding="utf-8")
+    for tag in source["visible_tags"]:
+        assert tag in page,(source["title"],tag)
+    if source.get("date_iso"):
+        assert source["date_iso"] in page,(source["title"],source["date_iso"])
+assert len([x for x in rows if "Eventually" in x["screenshot_titles"]])==1
+assert len([x for x in rows if "Natten" in x["screenshot_titles"]])==1
+assert (ROOT/"wiki"/"Verkshem.md").exists()
+assert len(set(norm(x["title"]) for x in screens["entries"]))==len(screens["entries"])
+print(json.dumps({"result":"PASS","verkshem":len(rows),"screenshot_titles":len(screens["entries"]),
+                  "statuses":idx["status_counts"]},ensure_ascii=False))
