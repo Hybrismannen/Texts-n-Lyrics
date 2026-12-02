@@ -41,7 +41,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Publik produktion: [BLÄCK 2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
+- Publik produktion: [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
 - Del av: [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

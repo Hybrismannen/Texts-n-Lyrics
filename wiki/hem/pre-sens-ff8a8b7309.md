@@ -42,7 +42,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Publik produktion: [BLÄCK 2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
+- Publik produktion: [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
 - Delverk: [Drift](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/drift-0b7a461fef.md).
 - Delverk: [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ohm-a165701f70.md).
 - Delverk: [Hrämndeologi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hramndeologi-b1c3fd7fab.md).

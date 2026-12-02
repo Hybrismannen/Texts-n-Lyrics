@@ -9,7 +9,7 @@ path,role,bytes,github_url
 .github/workflows/publication-intelligence.yml,site_or_code,837,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publication-intelligence.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2490,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
 README.md,site_or_code,5904,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/README.md
-REPO_OPERATIONS.md,site_or_code,6731,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md
+REPO_OPERATIONS.md,site_or_code,7102,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md
 analytics/bigrams.csv,analysis_data,265311,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv
 analytics/charts/content_words.svg,analysis_data,5317,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/content_words.svg
 analytics/charts/source_families.svg,analysis_data,4086,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/charts/source_families.svg
@@ -33,14 +33,14 @@ analytics/version_candidates.csv,analysis_data,1172,https://github.com/Hybrisman
 analytics/version_candidates.json,analysis_data,4512,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/version_candidates.json
 analytics/words.csv,analysis_data,191892,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words.csv
 analytics/words_by_genre.csv,analysis_data,440064,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words_by_genre.csv
-catalog/COVERAGE_GAPS.md,catalog_or_wiki,4998,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/COVERAGE_GAPS.md
+catalog/COVERAGE_GAPS.md,catalog_or_wiki,5488,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/COVERAGE_GAPS.md
 catalog/INDEX.md,catalog_or_wiki,3063,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/INDEX.md
 catalog/SOURCE_MANIFEST.md,catalog_or_wiki,23708,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/SOURCE_MANIFEST.md
 catalog/apple_notes_screenshots.json,catalog_or_wiki,50643,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json
 catalog/chat-register-2024-2026.md,catalog_or_wiki,3178,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md
 catalog/editorial_validation.json,catalog_or_wiki,75387,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
-catalog/public_works.json,catalog_or_wiki,5142,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/public_works.json
-docs/README.md,site_or_code,1790,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
+catalog/public_works.json,catalog_or_wiki,5556,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/public_works.json
+docs/README.md,site_or_code,2024,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
 docs/artists/abnocal.html,site_or_code,954,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/abnocal.html
 docs/artists/daddy-ferma.html,site_or_code,966,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/daddy-ferma.html
 docs/artists/hy-the-man.html,site_or_code,971,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/hy-the-man.html
@@ -196,7 +196,7 @@ publication-library/WP03-REPORT.md,site_or_code,1787,https://github.com/Hybrisma
 publication-library/publications.csv,site_or_code,41027,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/publications.csv
 publication-library/publications.json,site_or_code,148801,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/publications.json
 publication-library/registry/registry.json,site_or_code,627681,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/registry/registry.json
-publication-library/registry/work-bridge.json,site_or_code,131965,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/registry/work-bridge.json
+publication-library/registry/work-bridge.json,site_or_code,134001,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/registry/work-bridge.json
 publication-library/schemas/registry.schema.json,site_or_code,1730,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/schemas/registry.schema.json
 publication-library/sources.csv,site_or_code,14306,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/sources.csv
 publication-library/taxonomy/literary-taxonomy.json,site_or_code,4377,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/publication-library/taxonomy/literary-taxonomy.json
@@ -321,7 +321,7 @@ tools/__pycache__/editorial_quality.cpython-312.pyc,site_or_code,9750,https://gi
 tools/__pycache__/unique_texts.cpython-312.pyc,site_or_code,15047,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/__pycache__/unique_texts.cpython-312.pyc
 tools/analyze_archive.py,site_or_code,41573,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py
 tools/build_library.py,site_or_code,17696,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_library.py
-tools/build_work_homes.py,site_or_code,19654,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_work_homes.py
+tools/build_work_homes.py,site_or_code,19965,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/build_work_homes.py
 tools/compare_versions.py,site_or_code,4264,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/compare_versions.py
 tools/deep_analyze.py,site_or_code,40462,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py
 tools/editorial_quality.py,site_or_code,6626,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/editorial_quality.py
@@ -334,7 +334,7 @@ tools/test_match_publications.py,site_or_code,1023,https://github.com/Hybrismann
 tools/test_publication_intelligence.py,site_or_code,2388,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_publication_intelligence.py
 tools/test_site.py,site_or_code,1086,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_site.py
 tools/test_versions.py,site_or_code,874,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_versions.py
-tools/test_work_homes.py,site_or_code,3105,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_work_homes.py
+tools/test_work_homes.py,site_or_code,3198,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_work_homes.py
 tools/unique_texts.py,site_or_code,8831,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/unique_texts.py
 wiki/Amnen-och-fokus.md,catalog_or_wiki,13137,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Amnen-och-fokus.md
 wiki/Attribution-Review.md,catalog_or_wiki,9753,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md
@@ -348,7 +348,7 @@ wiki/Korpus-och-metod.md,catalog_or_wiki,3049,https://github.com/Hybrismannen/Te
 wiki/PUBLISHING.md,catalog_or_wiki,1564,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/PUBLISHING.md
 wiki/Publication-Intelligence.md,catalog_or_wiki,568,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publication-Intelligence.md
 wiki/Publika-verk.md,catalog_or_wiki,1010,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md
-wiki/Publikt-BLACK-2024.md,catalog_or_wiki,1675,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md
+wiki/Publikt-BLACK-2024.md,catalog_or_wiki,1867,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md
 wiki/Quality-Overview.md,catalog_or_wiki,2437,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md
 wiki/Redaktionell-analys.md,catalog_or_wiki,5242,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Redaktionell-analys.md
 wiki/Review-Queue.md,catalog_or_wiki,26111,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md
@@ -358,7 +358,7 @@ wiki/Teman-och-motiv.md,catalog_or_wiki,30728,https://github.com/Hybrismannen/Te
 wiki/Texts-Index.md,catalog_or_wiki,39340,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md
 wiki/Unika-texter.md,catalog_or_wiki,33256,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Unika-texter.md
 wiki/Verkindex.md,catalog_or_wiki,23694,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkindex.md
-wiki/Verkshem.md,catalog_or_wiki,63768,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md
+wiki/Verkshem.md,catalog_or_wiki,64777,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md
 wiki/Version-Candidates.md,catalog_or_wiki,2866,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md
 wiki/_Sidebar.md,catalog_or_wiki,355,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/_Sidebar.md
 wiki/delverk/SEG-3f96f480a6-lyrical-bonde-bubble-tribute.md,catalog_or_wiki,1751,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-3f96f480a6-lyrical-bonde-bubble-tribute.md
@@ -386,6 +386,7 @@ wiki/hem/angles-of-licorice-bcb65bdb0e.md,catalog_or_wiki,2576,https://github.co
 wiki/hem/any-kind-of-553c3da81a.md,catalog_or_wiki,2647,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-kind-of-553c3da81a.md
 wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md,catalog_or_wiki,1785,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md
 wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md,catalog_or_wiki,2704,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md
+wiki/hem/ashe-hem-8d201c88a9.md,catalog_or_wiki,1963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ashe-hem-8d201c88a9.md
 wiki/hem/atlas-to-di-wap-4104f6b120.md,catalog_or_wiki,2564,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/atlas-to-di-wap-4104f6b120.md
 wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md,catalog_or_wiki,2256,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md
 wiki/hem/backseat-mind-f00d4be356.md,catalog_or_wiki,4028,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/backseat-mind-f00d4be356.md
@@ -440,6 +441,7 @@ wiki/hem/do-somthing-091c2144aa.md,catalog_or_wiki,4073,https://github.com/Hybri
 wiki/hem/dosh-tidigt-utkast-81c84d459f.md,catalog_or_wiki,3423,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dosh-tidigt-utkast-81c84d459f.md
 wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md,catalog_or_wiki,3339,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md
 wiki/hem/draftlyrics-b540ad0de3.md,catalog_or_wiki,3675,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draftlyrics-b540ad0de3.md
+wiki/hem/drift-0b7a461fef.md,catalog_or_wiki,1960,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/drift-0b7a461fef.md
 wiki/hem/dubplate-80s-7be63a36bb.md,catalog_or_wiki,4270,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dubplate-80s-7be63a36bb.md
 wiki/hem/dukat-for-langtan-dcbe23aa3f.md,catalog_or_wiki,1769,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dukat-for-langtan-dcbe23aa3f.md
 wiki/hem/emberance-33d4b6ef6e.md,catalog_or_wiki,2546,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/emberance-33d4b6ef6e.md
@@ -469,9 +471,11 @@ wiki/hem/gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi-2404c386d3.md,catalog_or
 wiki/hem/hamden-roda-trad-1399961b26.md,catalog_or_wiki,1769,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hamden-roda-trad-1399961b26.md
 wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md,catalog_or_wiki,2985,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md
 wiki/hem/handbook-for-mercy-8494917160.md,catalog_or_wiki,3433,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercy-8494917160.md
+wiki/hem/hantverket-nervlatning-95a7ebc2c4.md,catalog_or_wiki,2024,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hantverket-nervlatning-95a7ebc2c4.md
 wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md,catalog_or_wiki,2601,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md
 wiki/hem/hostrost-hostrusk-50182f105a.md,catalog_or_wiki,5039,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hostrost-hostrusk-50182f105a.md
 wiki/hem/how-aboy-that-e5e7ece9ba.md,catalog_or_wiki,2232,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/how-aboy-that-e5e7ece9ba.md
+wiki/hem/hramndeologi-b1c3fd7fab.md,catalog_or_wiki,2041,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hramndeologi-b1c3fd7fab.md
 wiki/hem/i-am-lyrically-gifted-df8a5df306.md,catalog_or_wiki,2246,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-am-lyrically-gifted-df8a5df306.md
 wiki/hem/i-do-think-89c7064185.md,catalog_or_wiki,2566,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-do-think-89c7064185.md
 wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md,catalog_or_wiki,3390,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-see-lyrics-seh-anywhere-3b200005fa.md
@@ -518,6 +522,7 @@ wiki/hem/nu-ar-det-sa-har-c82a447537.md,catalog_or_wiki,4055,https://github.com/
 wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md,catalog_or_wiki,2199,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md
 wiki/hem/ogon-som-fryser-blickar-som-varmer-4a2224c315.md,catalog_or_wiki,2274,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ogon-som-fryser-blickar-som-varmer-4a2224c315.md
 wiki/hem/oh-girl-a1cb80d2bd.md,catalog_or_wiki,3473,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oh-girl-a1cb80d2bd.md
+wiki/hem/ohm-a165701f70.md,catalog_or_wiki,1963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ohm-a165701f70.md
 wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md,catalog_or_wiki,2604,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md
 wiki/hem/only-one-i-need-8b55b8adf3.md,catalog_or_wiki,4692,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/only-one-i-need-8b55b8adf3.md
 wiki/hem/onskar-vitt-och-brett-867f671fca.md,catalog_or_wiki,2572,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/onskar-vitt-och-brett-867f671fca.md
@@ -534,7 +539,7 @@ wiki/hem/peter-pan-ta-panta-mera-65a416a0d7.md,catalog_or_wiki,4548,https://gith
 wiki/hem/picknick-rende-vouz-0d172f15cd.md,catalog_or_wiki,3670,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/picknick-rende-vouz-0d172f15cd.md
 wiki/hem/pikant-ar-livet-3bc979ebec.md,catalog_or_wiki,3079,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pikant-ar-livet-3bc979ebec.md
 wiki/hem/places-ought-to-parade-d9cad2ff30.md,catalog_or_wiki,3695,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/places-ought-to-parade-d9cad2ff30.md
-wiki/hem/pre-sens-ff8a8b7309.md,catalog_or_wiki,1760,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md
+wiki/hem/pre-sens-ff8a8b7309.md,catalog_or_wiki,2756,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md
 wiki/hem/reder-ut-oreda-1f4f8182f6.md,catalog_or_wiki,2182,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/reder-ut-oreda-1f4f8182f6.md
 wiki/hem/refrang-7daa717d23.md,catalog_or_wiki,2587,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/refrang-7daa717d23.md
 wiki/hem/rund-smak-tvars-kast-8e9307d815.md,catalog_or_wiki,2574,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/rund-smak-tvars-kast-8e9307d815.md
