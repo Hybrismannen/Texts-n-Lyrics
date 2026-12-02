@@ -1,34 +1,40 @@
 # [Pre-Sens]
 
-> Eget verkshem · W-ff8a8b730947 · **Titeln belagd; fulltext ännu ej inhämtad**
+> Eget verkshem · W-ff8a8b730947 · **Sammansatt verk; individuella deltexter**
 
 [Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
 
 ## Texten
 
-_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._
+_Sammanhållet verk i fem delar; deltexterna har egna verkshem._
 
 ## Metadata
 
 | Fält | Uppgift |
 | --- | --- |
 | Verks-ID | W-ff8a8b730947 |
-| Källstatus | Titeln belagd; fulltext ännu ej inhämtad |
+| Källstatus | Sammansatt verk; individuella deltexter |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
 | Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källbärare | Författarens konceptdokument |
+| Källtitel | 0. Övergripande Koncept - Linus fem texter till Bläck |
+| Källstatus | Författarens källa genomgången 2026-12-02 |
+| Scenbelägg | Kompositionens koppling till BLÄCK är belagd i författarens manus; offentlig arkivpost verifierar medverkan, inte titel eller framförd text. |
 | Källbärare | ChatGPT — författarskriven chatttext är primärkälla |
 | Register | Tidigare dokumenterad titel i chattverkregistret |
 
 
 ## Om verket
 
-Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
+Författarens beteckning för ett polymorfiskt verk i fem delar med avsikten att skriva fram frihet för den svarta mannen.
+
+Beskrivning grundad i författarens koncept; ingen författargodkänd litterär närläsning ännu.
 
 ## Analys
 
-_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._
+_Ingen korpusstatistik: extern fulltext har lästs men inte importerats till det öppna repot. Tolvdimensionell närläsning återstår._
 
 ## Taggar
 
@@ -36,6 +42,12 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
+- Publik produktion: [BLÄCK 2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
+- Delverk: [Drift](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/drift-0b7a461fef.md).
+- Delverk: [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ohm-a165701f70.md).
+- Delverk: [Hrämndeologi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hramndeologi-b1c3fd7fab.md).
+- Delverk: [Hantverket: Nervlåtning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hantverket-nervlatning-95a7ebc2c4.md).
+- Delverk: [Ashe: Hem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ashe-hem-8d201c88a9.md).
 - Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

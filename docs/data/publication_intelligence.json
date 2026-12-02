@@ -9,7 +9,7 @@
     "live_calls": 0,
     "sources": 98,
     "field_observations": 839,
-    "work_homes": 247
+    "work_homes": 252
   },
   "publications": [
     {
@@ -3953,13 +3953,13 @@
     {
       "work_id": "W-ff8a8b730947",
       "title": "[Pre-Sens]",
-      "source_status": "awaiting_original",
+      "source_status": "composite_work",
       "form_suggestions": [],
       "theme_suggestions": [],
       "author_confirmed": false,
       "version_id": null,
       "language": null,
-      "public_exposure": null,
+      "public_exposure": "potentially_public",
       "source_page": "wiki/hem/pre-sens-ff8a8b7309.md",
       "classification_basis": null
     },
@@ -4175,6 +4175,19 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md",
+      "classification_basis": null
+    },
+    {
+      "work_id": "W-8d201c88a982",
+      "title": "Ashe: Hem",
+      "source_status": "external_text_read",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": "potentially_public",
+      "source_page": "wiki/hem/ashe-hem-8d201c88a9.md",
       "classification_basis": null
     },
     {
@@ -5175,6 +5188,19 @@
       }
     },
     {
+      "work_id": "W-0b7a461fefbb",
+      "title": "Drift",
+      "source_status": "external_text_read",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": "potentially_public",
+      "source_page": "wiki/hem/drift-0b7a461fef.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-7be63a36bbf8",
       "title": "Dubplate 80s",
       "source_status": "source_available",
@@ -5659,6 +5685,19 @@
       }
     },
     {
+      "work_id": "W-95a7ebc2c414",
+      "title": "Hantverket: Nervlåtning",
+      "source_status": "external_text_read",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": "potentially_public",
+      "source_page": "wiki/hem/hantverket-nervlatning-95a7ebc2c4.md",
+      "classification_basis": null
+    },
+    {
       "work_id": "W-b2fdfd1c5267",
       "title": "Homo reggae (arbetsrubrik)",
       "source_status": "section_available",
@@ -5682,6 +5721,19 @@
       "language": null,
       "public_exposure": null,
       "source_page": "wiki/hem/how-aboy-that-e5e7ece9ba.md",
+      "classification_basis": null
+    },
+    {
+      "work_id": "W-b1c3fd7fab4e",
+      "title": "Hrämndeologi",
+      "source_status": "external_text_read",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": "unknown",
+      "source_page": "wiki/hem/hramndeologi-b1c3fd7fab.md",
       "classification_basis": null
     },
     {
@@ -6464,6 +6516,19 @@
         "form_source": "Musiklyrik / dancehall-reggae (blandat)",
         "scope": "source_file_not_work_confirmed"
       }
+    },
+    {
+      "work_id": "W-a165701f7028",
+      "title": "Ohm",
+      "source_status": "external_text_read",
+      "form_suggestions": [],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": null,
+      "public_exposure": "potentially_public",
+      "source_page": "wiki/hem/ohm-a165701f70.md",
+      "classification_basis": null
     },
     {
       "work_id": "W-9953295ec026",

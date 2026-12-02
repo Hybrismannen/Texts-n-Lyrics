@@ -9,11 +9,15 @@
 | Kanoniska källtexter med fulltext | 117 |
 | Deltexter i samlingsfiler | 11 |
 | Endast redaktionell transkription | 2 |
-| Titel belagd, fulltext saknas | 117 |
-| **Samtliga verkshem** | 247 |
+| Titel belagd, fulltext saknas | 116 |
+| Fulltext läst i extern källa | 5 |
+| Sammansatta verk | 1 |
+| **Samtliga verkshem** | 252 |
 
 
 **Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.
+
+[Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
 
 ## Apple Anteckningar – skärmbildstitlar
 
@@ -119,7 +123,7 @@
 
 | Verkshem | Textstatus | Källbärare |
 | --- | --- | --- |
-| [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md) | awaiting_original | Titel-/screenshotreferens |
+| [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md) | composite_work | Google Drive / publik produktion |
 | [A bit of a tragedy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md) | awaiting_original | Titel-/screenshotreferens |
 | [A mans life is woeful](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-mans-life-is-woeful-2c1dfb33f0.md) | source_available | originals/poetry/A mans life is woeful.rtf |
 | [A unused gun wins the battle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md) | awaiting_original | Titel-/screenshotreferens |
@@ -134,6 +138,7 @@
 | [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-kind-of-553c3da81a.md) | source_available | originals/lyrics/Any Kind of.rtf |
 | [Any many wanna know how we complete](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/any-many-wanna-know-how-we-complete-ecf752f25f.md) | awaiting_original | Titel-/screenshotreferens |
 | [Anywhere we go there is a story to be heard / Volver mere atoma](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma-5093794dd0.md) | awaiting_original | Titel-/screenshotreferens |
+| [Ashe: Hem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ashe-hem-8d201c88a9.md) | external_text_read | Google Drive / publik produktion |
 | [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/atlas-to-di-wap-4104f6b120.md) | awaiting_original | Titel-/screenshotreferens |
 | [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/att-vara-tjenixen-med-fenixen-71eb2c4cef.md) | awaiting_original | Titel-/screenshotreferens |
 | [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/backseat-mind-f00d4be356.md) | source_available | originals/lyrics/Backseat mind.rtf |
@@ -186,6 +191,7 @@
 | [Dosh (tidigt utkast)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dosh-tidigt-utkast-81c84d459f.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
 | [Draft by tenicious settings of raw ](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draft-by-tenicious-settings-of-raw-beb14afe00.md) | source_available | originals/poetry/Draft by tenicious settings of raw .rtf |
 | [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/draftlyrics-b540ad0de3.md) | source_available | originals/lyrics/Draftlyrics.rtf |
+| [Drift](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/drift-0b7a461fef.md) | external_text_read | Google Drive / publik produktion |
 | [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dubplate-80s-7be63a36bb.md) | source_available | originals/lyrics/Dubplate 80s.rtf |
 | [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dukat-for-langtan-dcbe23aa3f.md) | awaiting_original | Titel-/screenshotreferens |
 | [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/daret-bort-anden-c8deb9d9aa.md) | awaiting_original | Titel-/screenshotreferens |
@@ -216,8 +222,10 @@
 | [Går på glas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/gar-pa-glas-9d5fb9cbc4.md) | awaiting_original | Titel-/screenshotreferens |
 | [Handbook for mercery – utkastvariant](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md) | section_available | originals/lyrics/Draftlyrics.rtf |
 | [Handbook for mercy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercy-8494917160.md) | source_available | originals/lyrics/Handbook for mercy.rtf |
+| [Hantverket: Nervlåtning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hantverket-nervlatning-95a7ebc2c4.md) | external_text_read | Google Drive / publik produktion |
 | [Homo reggae (arbetsrubrik)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md) | section_available | originals/lyrics/Lyrical Bonde Rhymes.doc |
 | [How aboy that](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/how-aboy-that-e5e7ece9ba.md) | awaiting_original | Titel-/screenshotreferens |
+| [Hrämndeologi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hramndeologi-b1c3fd7fab.md) | external_text_read | Google Drive / publik produktion |
 | [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hamden-roda-trad-1399961b26.md) | awaiting_original | Titel-/screenshotreferens |
 | [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hostrost-hostrusk-50182f105a.md) | source_available | originals/chat-poetry/Höströst - Höstrusk.txt |
 | [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/i-am-lyrically-gifted-df8a5df306.md) | awaiting_original | Titel-/screenshotreferens |
@@ -265,6 +273,7 @@
 | [Nu är det så här!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nu-ar-det-sa-har-c82a447537.md) | editorial_only | Titel-/screenshotreferens |
 | [Nya tider är alltid här](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/nya-tider-ar-alltid-har-0a3726d2db.md) | awaiting_original | Titel-/screenshotreferens |
 | [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oh-girl-a1cb80d2bd.md) | source_available | originals/lyrics/Oh Girl.rtf |
+| [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ohm-a165701f70.md) | external_text_read | Google Drive / publik produktion |
 | [On Gaza – In Gaza – Being Gaza](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/on-gaza-in-gaza-being-gaza-9953295ec0.md) | awaiting_original | Titel-/screenshotreferens |
 | [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/only-one-i-need-8b55b8adf3.md) | source_available | originals/recording/Only one I need.rtf |
 | [Oral quest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oral-quest-c62ebc1133.md) | source_available | originals/poetry/Oral quest.rtf |

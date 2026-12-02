@@ -1,7 +1,5 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
-- [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md) – scenframträdanden, utgåvor och konstnärliga samarbeten.
-
 - [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 

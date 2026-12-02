@@ -1,9 +1,11 @@
 {
   "schema_version": "1.0",
-  "homes": 247,
+  "homes": 252,
   "status_counts": {
-    "awaiting_original": 117,
+    "composite_work": 1,
+    "awaiting_original": 116,
     "source_available": 117,
+    "external_text_read": 5,
     "section_available": 11,
     "editorial_only": 2
   },
@@ -18,7 +20,7 @@
       "id": "W-ff8a8b730947",
       "title": "[Pre-Sens]",
       "kind": "chat_reference",
-      "status": "awaiting_original",
+      "status": "composite_work",
       "page": "wiki/hem/pre-sens-ff8a8b7309.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md",
       "original": null,
@@ -27,7 +29,9 @@
       "chat_ref_indices": [
         25
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "potentially_public"
     },
     {
       "id": "W-4006c7d6b7ea",
@@ -45,7 +49,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2c1dfb33f0ab",
@@ -58,7 +64,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-77847d83a044",
@@ -77,7 +85,9 @@
       "chat_ref_indices": [
         3
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c5f29532fccb",
@@ -96,7 +106,9 @@
       "chat_ref_indices": [
         49
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8fe5df222e7a",
@@ -113,7 +125,9 @@
         "notes-poesi-05"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d0ab858a4eeb",
@@ -130,7 +144,9 @@
         "notes-poesi-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d75e8e348c7e",
@@ -143,7 +159,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-125510cdf992",
@@ -156,7 +174,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6b3bb4feeafb",
@@ -171,7 +191,9 @@
       "chat_ref_indices": [
         54
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f1042d188e81",
@@ -188,7 +210,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-bcb65bdb0eab",
@@ -207,7 +231,9 @@
       "chat_ref_indices": [
         14
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-553c3da81ae7",
@@ -220,7 +246,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ecf752f25f22",
@@ -235,7 +263,9 @@
       "chat_ref_indices": [
         33
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5093794dd06e",
@@ -254,7 +284,24 @@
       "chat_ref_indices": [
         30
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
+    },
+    {
+      "id": "W-8d201c88a982",
+      "title": "Ashe: Hem",
+      "kind": "public_work",
+      "status": "external_text_read",
+      "page": "wiki/hem/ashe-hem-8d201c88a9.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ashe-hem-8d201c88a9.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "potentially_public"
     },
     {
       "id": "W-4104f6b12040",
@@ -273,7 +320,9 @@
       "chat_ref_indices": [
         41
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-71eb2c4cef1f",
@@ -290,7 +339,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f00d4be3563b",
@@ -303,7 +354,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-16cea51db8b2",
@@ -316,7 +369,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-173a46d93568",
@@ -333,7 +388,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a0065b80ba7c",
@@ -346,7 +403,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c5052532c220",
@@ -359,7 +418,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d79c13b3f7e7",
@@ -372,7 +433,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-30655e41ea6c",
@@ -385,7 +448,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-abaeee421df4",
@@ -398,7 +463,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-637c2a4a960e",
@@ -415,7 +482,9 @@
         "notes-poesi-08"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d75a29e4995e",
@@ -428,7 +497,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5fbf26eaec99",
@@ -446,7 +517,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9574bdf7783a",
@@ -459,7 +532,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-952366afa2e0",
@@ -472,7 +547,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c46e414339f2",
@@ -485,7 +562,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-816bb50f07c5",
@@ -502,7 +581,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-62a94194f300",
@@ -515,7 +596,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2701c37df46d",
@@ -530,7 +613,9 @@
       "chat_ref_indices": [
         1
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8a4fe47a1fff",
@@ -543,7 +628,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5f5a4dfb61df",
@@ -556,7 +643,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-eadc8039786c",
@@ -571,7 +660,9 @@
       "chat_ref_indices": [
         16
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ae8e0e940a94",
@@ -584,7 +675,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8726bca729a3",
@@ -603,7 +696,9 @@
       "chat_ref_indices": [
         11
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2264247b886c",
@@ -616,7 +711,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-fb83d49ff4fc",
@@ -629,7 +726,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c77174b4a1d2",
@@ -642,7 +741,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d16d39fcf3c1",
@@ -655,7 +756,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-506c4dea7f05",
@@ -668,7 +771,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f4597c55d242",
@@ -681,7 +786,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-69b8ba9fe993",
@@ -694,7 +801,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-883c4f2c117e",
@@ -707,7 +816,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-50ef94d25004",
@@ -720,7 +831,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0951a0bd5907",
@@ -733,7 +846,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f4ece4c68a03",
@@ -746,7 +861,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-51f913102c49",
@@ -759,7 +876,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6bec49a18e8f",
@@ -772,7 +891,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-74865d28f6d7",
@@ -785,7 +906,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c047a1df55f1",
@@ -798,7 +921,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3812fff64f73",
@@ -811,7 +936,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6494670420fb",
@@ -824,7 +951,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-45c1a9f337bb",
@@ -837,7 +966,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e6aa61912b72",
@@ -850,7 +981,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e42760c786a5",
@@ -865,7 +998,9 @@
       "chat_ref_indices": [
         19
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f7c419ba1f70",
@@ -883,7 +1018,9 @@
         "notes-poesi-09"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-55be00a0e461",
@@ -902,7 +1039,9 @@
       "chat_ref_indices": [
         4
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9806bede808c",
@@ -921,7 +1060,9 @@
       "chat_ref_indices": [
         21
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-77259096d365",
@@ -934,7 +1075,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-091c2144aae2",
@@ -947,7 +1090,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-81c84d459f61",
@@ -960,7 +1105,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-beb14afe0056",
@@ -973,7 +1120,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b540ad0de3b4",
@@ -986,7 +1135,24 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
+    },
+    {
+      "id": "W-0b7a461fefbb",
+      "title": "Drift",
+      "kind": "public_work",
+      "status": "external_text_read",
+      "page": "wiki/hem/drift-0b7a461fef.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/drift-0b7a461fef.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "potentially_public"
     },
     {
       "id": "W-7be63a36bbf8",
@@ -999,7 +1165,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-dcbe23aa3fa6",
@@ -1014,7 +1182,9 @@
       "chat_ref_indices": [
         35
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c8deb9d9aab6",
@@ -1033,7 +1203,9 @@
       "chat_ref_indices": [
         46
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a367cd6af9c1",
@@ -1052,7 +1224,9 @@
       "chat_ref_indices": [
         50
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-33d4b6ef6e5a",
@@ -1071,7 +1245,9 @@
       "chat_ref_indices": [
         15
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-123245f286a6",
@@ -1088,7 +1264,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-08b489e6d0bc",
@@ -1106,7 +1284,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a7d8f8a8cf72",
@@ -1123,7 +1303,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b3dba2772c71",
@@ -1142,7 +1324,9 @@
       "chat_ref_indices": [
         26
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-580913a01f6e",
@@ -1159,7 +1343,9 @@
         "notes-poesi-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ebb5d277260f",
@@ -1174,7 +1360,9 @@
       "chat_ref_indices": [
         18
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-711ee3e76246",
@@ -1189,7 +1377,9 @@
       "chat_ref_indices": [
         58
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3561cb047607",
@@ -1206,7 +1396,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c8bf82c2cbf5",
@@ -1225,7 +1417,9 @@
       "chat_ref_indices": [
         34
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0df4fcc411d5",
@@ -1238,7 +1432,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cfbe992bb2a9",
@@ -1251,7 +1447,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1808bf7aaeaf",
@@ -1264,7 +1462,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d3ad7a88d084",
@@ -1277,7 +1477,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6a4764a7f560",
@@ -1294,7 +1496,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-125bdfbc6c65",
@@ -1313,7 +1517,9 @@
       "chat_ref_indices": [
         22
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-955f2231acc8",
@@ -1328,7 +1534,9 @@
       "chat_ref_indices": [
         56
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a10bc2f4e4b1",
@@ -1341,7 +1549,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-16c9a125cbce",
@@ -1358,7 +1568,9 @@
         "notes-poesi-01"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-da12b55a8d23",
@@ -1371,7 +1583,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-64aac4add68a",
@@ -1390,7 +1604,9 @@
       "chat_ref_indices": [
         43
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9115790de870",
@@ -1403,7 +1619,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2404c386d348",
@@ -1416,7 +1634,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9d5fb9cbc41a",
@@ -1433,7 +1653,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-73cef0eb7840",
@@ -1446,7 +1668,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Draftlyrics.rtf"
+      "segment_source": "originals/lyrics/Draftlyrics.rtf",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8494917160e4",
@@ -1459,7 +1683,24 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
+    },
+    {
+      "id": "W-95a7ebc2c414",
+      "title": "Hantverket: Nervlåtning",
+      "kind": "public_work",
+      "status": "external_text_read",
+      "page": "wiki/hem/hantverket-nervlatning-95a7ebc2c4.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hantverket-nervlatning-95a7ebc2c4.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "potentially_public"
     },
     {
       "id": "W-b2fdfd1c5267",
@@ -1472,7 +1713,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e5e7ece9ba60",
@@ -1489,7 +1732,24 @@
         "notes-lyrics-01"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
+    },
+    {
+      "id": "W-b1c3fd7fab4e",
+      "title": "Hrämndeologi",
+      "kind": "public_work",
+      "status": "external_text_read",
+      "page": "wiki/hem/hramndeologi-b1c3fd7fab.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/hramndeologi-b1c3fd7fab.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "unknown"
     },
     {
       "id": "W-1399961b2670",
@@ -1504,7 +1764,9 @@
       "chat_ref_indices": [
         5
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-50182f105a07",
@@ -1519,7 +1781,9 @@
       "chat_ref_indices": [
         39
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-df8a5df30641",
@@ -1536,7 +1800,9 @@
         "notes-lyrics-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-89c706418543",
@@ -1555,7 +1821,9 @@
       "chat_ref_indices": [
         60
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3b200005fa31",
@@ -1568,7 +1836,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-7dcd350b1f85",
@@ -1583,7 +1853,9 @@
       "chat_ref_indices": [
         52
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cc008c3bfc08",
@@ -1596,7 +1868,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9a82f57d9bed",
@@ -1613,7 +1887,9 @@
         "notes-poesi-01"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-962b7b92c05b",
@@ -1626,7 +1902,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e3208bf6043d",
@@ -1643,7 +1921,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-72d2a3225585",
@@ -1656,7 +1936,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ae74d5ffa761",
@@ -1671,7 +1953,9 @@
       "chat_ref_indices": [
         61
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-810c678013b5",
@@ -1684,7 +1968,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-015ba4c24b54",
@@ -1703,7 +1989,9 @@
       "chat_ref_indices": [
         28
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-eef49c09e35d",
@@ -1716,7 +2004,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d374dd725221",
@@ -1731,7 +2021,9 @@
       "chat_ref_indices": [
         59
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-62eb627f39eb",
@@ -1748,7 +2040,9 @@
         "notes-poesi-04"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-33c771ff13a6",
@@ -1768,7 +2062,9 @@
       "chat_ref_indices": [
         23
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b5c71890a84c",
@@ -1781,7 +2077,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a6fcf3905b46",
@@ -1794,7 +2092,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-4f005a71d886",
@@ -1813,7 +2113,9 @@
       "chat_ref_indices": [
         42
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9c3365c67ddc",
@@ -1826,7 +2128,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-26efdadf33bf",
@@ -1839,7 +2143,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ab89913a7880",
@@ -1852,7 +2158,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6fc450eff8ad",
@@ -1865,7 +2173,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      "segment_source": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f0eb0c3770cf",
@@ -1882,7 +2192,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-23556fe16c11",
@@ -1901,7 +2213,9 @@
       "chat_ref_indices": [
         9
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2f891260b4ac",
@@ -1914,7 +2228,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-06e62edcfda3",
@@ -1927,7 +2243,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cd7c51e6833d",
@@ -1944,7 +2262,9 @@
         "notes-lyrics-01"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e47056e2c462",
@@ -1961,7 +2281,9 @@
         "notes-lyrics-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2954db1d1558",
@@ -1974,7 +2296,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-447b89325f24",
@@ -1987,7 +2311,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-751a272d2965",
@@ -2004,7 +2330,9 @@
         "notes-lyrics-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-279325ce009f",
@@ -2017,7 +2345,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-bbc3624bcb56",
@@ -2030,7 +2360,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-9e3025647ae3",
@@ -2043,7 +2375,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b38f89c5c907",
@@ -2056,7 +2390,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-97cb2bdc5319",
@@ -2076,7 +2412,9 @@
       "chat_ref_indices": [
         40
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-7b1c687e46f0",
@@ -2089,7 +2427,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-bc7d98064993",
@@ -2102,7 +2442,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-affce7da0afe",
@@ -2115,7 +2457,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a7e88c125dab",
@@ -2128,7 +2472,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ed5eb9a37e2d",
@@ -2146,7 +2492,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c82a4475373b",
@@ -2161,7 +2509,9 @@
       "chat_ref_indices": [
         38
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0a3726d2db94",
@@ -2179,7 +2529,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a1cb80d2bd7c",
@@ -2192,7 +2544,24 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
+    },
+    {
+      "id": "W-a165701f7028",
+      "title": "Ohm",
+      "kind": "public_work",
+      "status": "external_text_read",
+      "page": "wiki/hem/ohm-a165701f70.md",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ohm-a165701f70.md",
+      "original": null,
+      "screenshot_titles": [],
+      "screenshot_source_ids": [],
+      "chat_ref_indices": [],
+      "segment_source": null,
+      "public_event": "wiki/Publikt-BLACK-2024.md",
+      "public_exposure": "potentially_public"
     },
     {
       "id": "W-9953295ec026",
@@ -2211,7 +2580,9 @@
       "chat_ref_indices": [
         48
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8b55b8adf317",
@@ -2224,7 +2595,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c62ebc1133a0",
@@ -2237,7 +2610,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-775b6bcb563e",
@@ -2254,7 +2629,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-fe3dcdfc801a",
@@ -2267,7 +2644,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a13ea1a8b1a9",
@@ -2280,7 +2659,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-927f33ba76ef",
@@ -2293,7 +2674,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-48fe818a60bd",
@@ -2306,7 +2689,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Ferma DJ - texter.doc"
+      "segment_source": "originals/lyrics/Ferma DJ - texter.doc",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cd207eed9a4c",
@@ -2324,7 +2709,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0745c846ca44",
@@ -2337,7 +2724,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5da609a36b79",
@@ -2350,7 +2739,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-65a416a0d752",
@@ -2363,7 +2754,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0d172f15cdf9",
@@ -2376,7 +2769,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3bc979ebece1",
@@ -2389,7 +2784,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d9cad2ff3079",
@@ -2402,7 +2799,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1f4f8182f684",
@@ -2420,7 +2819,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-7daa717d238c",
@@ -2433,7 +2834,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8e9307d815ee",
@@ -2452,7 +2855,9 @@
       "chat_ref_indices": [
         57
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-98670cfc447c",
@@ -2465,7 +2870,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0f38952febd7",
@@ -2484,7 +2891,9 @@
       "chat_ref_indices": [
         29
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6dacfc31bb5c",
@@ -2501,7 +2910,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-60c56179f086",
@@ -2514,7 +2925,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6cb4dfe24feb",
@@ -2529,7 +2942,9 @@
       "chat_ref_indices": [
         53
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b1a05bbff1ac",
@@ -2546,7 +2961,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-6c5511de51a6",
@@ -2559,7 +2976,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-850d55bb8c5d",
@@ -2572,7 +2991,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3d7b89683382",
@@ -2591,7 +3012,9 @@
       "chat_ref_indices": [
         6
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1cda94b15856",
@@ -2606,7 +3029,9 @@
       "chat_ref_indices": [
         62
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-fb3f69476d17",
@@ -2619,7 +3044,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0d6be17b0a55",
@@ -2632,7 +3059,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-20709ea2d510",
@@ -2649,7 +3078,9 @@
         "notes-poesi-09"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e9951eacf7ae",
@@ -2666,7 +3097,9 @@
         "notes-poesi-08"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-22275945af23",
@@ -2679,7 +3112,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c11db6c43122",
@@ -2698,7 +3133,9 @@
       "chat_ref_indices": [
         51
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1dab480adc07",
@@ -2711,7 +3148,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-eea9a1cb46b1",
@@ -2724,7 +3163,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-eb8b34d30e2f",
@@ -2737,7 +3178,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-3a53b17acd60",
@@ -2750,7 +3193,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1596a0ec41b3",
@@ -2767,7 +3212,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d752e9cb392c",
@@ -2780,7 +3227,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e3ee7735dc0a",
@@ -2793,7 +3242,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-82caa08c4187",
@@ -2812,7 +3263,9 @@
       "chat_ref_indices": [
         24
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-964664d103b7",
@@ -2829,7 +3282,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-4eb8a7962e5d",
@@ -2848,7 +3303,9 @@
       "chat_ref_indices": [
         2
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0588eb0b6426",
@@ -2867,7 +3324,9 @@
       "chat_ref_indices": [
         45
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-27b6c00098d4",
@@ -2882,7 +3341,9 @@
       "chat_ref_indices": [
         12
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a74f9acc9ecd",
@@ -2901,7 +3362,9 @@
       "chat_ref_indices": [
         17
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-7cb84cb1dd6c",
@@ -2918,7 +3381,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-03b0d191d0f2",
@@ -2931,7 +3396,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e80c89dfd5a6",
@@ -2949,7 +3416,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f0ef90b37141",
@@ -2962,7 +3431,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-8393d06f2faa",
@@ -2977,7 +3448,9 @@
       "chat_ref_indices": [
         27
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cad428ac08a2",
@@ -2990,7 +3463,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e5bac0d50712",
@@ -3007,7 +3482,9 @@
         "notes-poesi-09"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b71cd2bbb84b",
@@ -3024,7 +3501,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-b1eb42640b61",
@@ -3044,7 +3523,9 @@
       "chat_ref_indices": [
         44
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c03498d37b02",
@@ -3057,7 +3538,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0aa816a85a3d",
@@ -3074,7 +3557,9 @@
         "notes-poesi-07"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-0f91657395fa",
@@ -3093,7 +3578,9 @@
       "chat_ref_indices": [
         8
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-cc0a5d7eb62a",
@@ -3106,7 +3593,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-db20e2d7e7b8",
@@ -3121,7 +3610,9 @@
       "chat_ref_indices": [
         10
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-dd9ec8b225c4",
@@ -3139,7 +3630,9 @@
         "notes-poesi-10"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-bf6715093c14",
@@ -3152,7 +3645,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-40b43820da63",
@@ -3165,7 +3660,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f637f6dc5483",
@@ -3182,7 +3679,9 @@
         "notes-poesi-09"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-af23992f41c3",
@@ -3199,7 +3698,9 @@
         "notes-poesi-06"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-a0a2a7470c13",
@@ -3216,7 +3717,9 @@
         "notes-lyrics-01"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c87dbe2c00da",
@@ -3235,7 +3738,9 @@
       "chat_ref_indices": [
         20
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2ea7a0726ea2",
@@ -3248,7 +3753,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-e56397495026",
@@ -3263,7 +3770,9 @@
       "chat_ref_indices": [
         37
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5529da4daa70",
@@ -3280,7 +3789,9 @@
         "notes-poesi-08"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c3915884415c",
@@ -3293,7 +3804,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-774ea90095e4",
@@ -3306,7 +3819,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-1542bf9fa235",
@@ -3325,7 +3840,9 @@
       "chat_ref_indices": [
         7
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-144aa22a0309",
@@ -3340,7 +3857,9 @@
       "chat_ref_indices": [
         13
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-df7198286473",
@@ -3357,7 +3876,9 @@
         "notes-poesi-09"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-42cb86be3800",
@@ -3370,7 +3891,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-64c4b28481bb",
@@ -3385,7 +3908,9 @@
       "chat_ref_indices": [
         55
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f78a6547ac8c",
@@ -3402,7 +3927,9 @@
         "notes-poesi-08"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-96c5e6ff8abc",
@@ -3421,7 +3948,9 @@
       "chat_ref_indices": [
         32
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-235178360cc5",
@@ -3439,7 +3968,9 @@
         "notes-poesi-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-261161f4a87b",
@@ -3454,7 +3985,9 @@
       "chat_ref_indices": [
         31
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-12f342791da9",
@@ -3472,7 +4005,9 @@
         "notes-poesi-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5be228ac0e7d",
@@ -3485,7 +4020,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-f499d5d88a5d",
@@ -3502,7 +4039,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-56cba836ed73",
@@ -3515,7 +4054,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-533e96177dac",
@@ -3528,7 +4069,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": "originals/lyrics/Draftlyrics.rtf"
+      "segment_source": "originals/lyrics/Draftlyrics.rtf",
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-ea9cffca4206",
@@ -3541,7 +4084,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c7cfbad81873",
@@ -3554,7 +4099,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-fd064c6dc248",
@@ -3567,7 +4114,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-28e519a847db",
@@ -3584,7 +4133,9 @@
         "notes-poesi-05"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-64b5719cf87c",
@@ -3601,7 +4152,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-82de8a7bdda4",
@@ -3618,7 +4171,9 @@
         "notes-lyrics-03"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2f389b59c630",
@@ -3631,7 +4186,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-d264785efee9",
@@ -3648,7 +4205,9 @@
         "notes-lyrics-02"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-85f6c659d0f7",
@@ -3663,7 +4222,9 @@
       "chat_ref_indices": [
         36
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-5a42cbbc2fd9",
@@ -3676,7 +4237,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-2e395577ec02",
@@ -3689,7 +4252,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-c94e8af352bb",
@@ -3702,7 +4267,9 @@
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-4a2224c3159c",
@@ -3719,7 +4286,9 @@
         "notes-poesi-08"
       ],
       "chat_ref_indices": [],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     },
     {
       "id": "W-867f671fca8e",
@@ -3738,7 +4307,9 @@
       "chat_ref_indices": [
         47
       ],
-      "segment_source": null
+      "segment_source": null,
+      "public_event": null,
+      "public_exposure": null
     }
   ]
 }
