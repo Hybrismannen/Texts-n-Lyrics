@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-02",
+  "baseline": "5cd7b853cb93ca1c0e060a0555554d6ad8bafd3a",
+  "supersedes_for_folder_scope": "corrective/drive-metadata-reconciliation.json",
+  "scope": "complete observed descendant traversal of Lyrics & Riddims, excluding shortcut targets; no claim about other Drive roots, Notes, or chat export",
+  "depths": [
+    {
+      "depth": 0,
+      "folders": 1
+    },
+    {
+      "depth": 1,
+      "folders": 10
+    },
+    {
+      "depth": 2,
+      "folders": 6
+    },
+    {
+      "depth": 3,
+      "folders": 9
+    },
+    {
+      "depth": 4,
+      "folders": 3
+    }
+  ],
+  "folder_pages_complete": 29,
+  "folders_blocked": 0,
+  "remaining_observed_subfolders": 0,
+  "text_format_candidate_count_by_depth_batch": [
+    110,
+    5,
+    7,
+    4
+  ],
+  "text_format_candidate_count_sum": 126,
+  "candidate_count_note": "First batch combines depths 0–1. Each batch deduplicated by Drive file ID; cross-batch duplication not independently ruled out. Filename matching is only discovery.",
+  "unmatched_filename_candidates": 5,
+  "raw_files_retrieved": 5,
+  "raw_blob_matches": 2,
+  "raw_blob_nonmatches": 3,
+  "unmatched_candidates": [
+    {
+      "case_id": "DR-20261202-01",
+      "disposition": "EXISTING_IDENTICAL_BYTES",
+      "existing_original": "originals/lyrics/Untitled-archive-01.rtf"
+    },
+    {
+      "case_id": "DR-20261202-02",
+      "disposition": "NO_LOCKED_BLOB_MATCH_REVIEW_PRIVATE"
+    },
+    {
+      "case_id": "DR-20261202-03",
+      "disposition": "NO_LOCKED_BLOB_MATCH_REVIEW_PRIVATE"
+    },
+    {
+      "case_id": "DR-20261202-04",
+      "disposition": "EXISTING_IDENTICAL_BYTES",
+      "existing_original": "originals/dubplates/Critical Hi-Fi - TXT.rtf"
+    },
+    {
+      "case_id": "DR-20261202-05",
+      "disposition": "NO_LOCKED_BLOB_MATCH_REVIEW_PRIVATE",
+      "encoding_review_required": true
+    }
+  ],
+  "conversion_note": "All five RTF containers retrieved and unrtf conversion returned exit 0. One conversion contained replacement characters using UTF-8 decoding; conversion success is not authorial-text fidelity. No normalized text equivalence asserted for three raw nonmatches.",
+  "originals_added": 0,
+  "work_homes_promoted": 0,
+  "author_approval": "PENDING",
+  "public_release": "HOLD",
+  "privacy": "No private file names, locators, raw hashes or text transferred to repository. Existing public original paths only."
+}

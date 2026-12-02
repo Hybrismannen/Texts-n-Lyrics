@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-02",
+  "records": [
+    {
+      "publication_id": "PUB-000011",
+      "name": "Poetry London",
+      "route_id": "ROUTE-PUB-000011-poetry",
+      "url": "https://poetrylondon.co.uk/submissions/",
+      "locator": "Submitting poems; Terms & Conditions 1–8 (lines 23–62)",
+      "findings": {
+        "prior_publication": "exceptional editor-approved reprints only",
+        "rights": "first non-exclusive print and digital publication; issue archive rights; proof and author consent before changes",
+        "simultaneous": "online only, withdraw accepted work",
+        "postal_max_poems": 6,
+        "ai_policy": "not established in inspected section"
+      },
+      "retrieval": "official_cached",
+      "observed_on": "2026-12-02",
+      "load_bearing": false,
+      "status": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000007",
+      "name": "Poet Lore",
+      "route_id": "ROUTE-PUB-000007-general",
+      "url": "https://www.poetlore.com/general-submission-guidelines/",
+      "locator": "General poetry, translation and mail guidelines (lines 16–46)",
+      "findings": {
+        "prior_publication": "previous publication including blogs and social media not accepted",
+        "simultaneous": "allowed with notice",
+        "ai_policy": "AI-modified or AI-generated work excluded; exact route wording must be rechecked",
+        "route_open": "not live verified"
+      },
+      "retrieval": "official_cached",
+      "observed_on": "2026-12-02",
+      "load_bearing": false,
+      "status": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000013",
+      "name": "Palette Poetry",
+      "route_id": "ROUTE-PUB-000013-featured",
+      "url": "https://www.palettepoetry.com/submit/",
+      "locator": "Featured Poetry, guidelines and author rights (lines 21–56)",
+      "findings": {
+        "fee": 0,
+        "payment_usd_per_poem": 50,
+        "payment_max_usd": 150,
+        "max_poems": 5,
+        "max_pages": 10,
+        "languages": [
+          "en"
+        ],
+        "prior_publication": "unpublished; blogs and social media excluded",
+        "rights": "three-month first publication rights",
+        "window": "described as year-round, not live verified",
+        "ai_policy": "AI-generated work and AI tools for poem or cover letter excluded"
+      },
+      "retrieval": "official_cached",
+      "observed_on": "2026-12-02",
+      "load_bearing": false,
+      "status": "HOLD",
+      "additional_sources": [
+        {
+          "url": "https://www.palettepoetry.com/faq/",
+          "locator": "Previously published work and AI questions (lines 54–60,93–94)"
+        }
+      ]
+    },
+    {
+      "publication_id": "PUB-000063",
+      "name": "Frontier Poetry",
+      "route_id": null,
+      "url": "https://www.frontierpoetry.com/submit/",
+      "locator": "New Voices guidelines (lines 73–88)",
+      "findings": {
+        "fee": 0,
+        "payment_usd_per_poem": 50,
+        "max_poems": 5,
+        "max_pages": 10,
+        "author_eligibility": "emerging poets, at most one full-length poetry publication published or forthcoming",
+        "ai_policy": "AI tools excluded",
+        "prior_publication": "self-publication, blogs and social media excluded in New Voices",
+        "simultaneous": "allowed notify",
+        "window": "described as year-round; not live verified",
+        "rights": "three-month first publication rights"
+      },
+      "retrieval": "official_cached",
+      "observed_on": "2026-12-02",
+      "load_bearing": false,
+      "status": "HOLD",
+      "candidate_route_id": "ROUTE-PUB-000063-new-voices",
+      "additional_sources": [
+        {
+          "url": "https://www.frontierpoetry.com/faq/",
+          "locator": "New Voices prior-publication and rights FAQ (lines 66–74,111–113)"
+        }
+      ]
+    },
+    {
+      "publication_id": "PUB-000058",
+      "name": "Poetry Ireland Review",
+      "route_id": "ROUTE-PUB-000058-poetry",
+      "url": "https://www.poetryireland.ie/poets/submission-poetry-ireland-review",
+      "locator": "Submitting and FAQ (lines 6–38,57–64)",
+      "findings": {
+        "languages": [
+          "ga",
+          "en"
+        ],
+        "fee": 0,
+        "max_poems": 4,
+        "channel": "Duosuma or post; Irish language email indicated",
+        "route_open": "unknown; old page snapshot and recent search snippet disagree on issue, so no current open status",
+        "date_discrepancy": "cached page describes issue 149 closed and issue 150 forthcoming; newer search excerpt describes issue 150 window 2026-09-14 to 2026-10-31; window is past as of 2026-12-02, but no current issue confirmed"
+      },
+      "retrieval": "official_cached",
+      "observed_on": "2026-12-02",
+      "load_bearing": false,
+      "status": "HOLD"
+    }
+  ]
+}

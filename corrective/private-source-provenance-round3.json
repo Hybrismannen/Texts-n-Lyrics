@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-02",
+  "scope": "Five privately retrieved RTF carriers, metadata-only public receipt",
+  "baseline": "cf408652d2d8e9d18735cce5bed0da96a4c5a80e",
+  "privacy": "No private file names, locators, raw hashes or literary text stored. Line counts and external source metadata only.",
+  "cases": [
+    {
+      "id": "DR-20261202-01",
+      "disposition": "DUPLICATE_BYTES",
+      "existing_original": "originals/lyrics/Untitled-archive-01.rtf",
+      "carrier_count": 1
+    },
+    {
+      "id": "DR-20261202-02",
+      "disposition": "MIXED_COUNTERTEXT_AND_EXTERNAL_REFERENCE",
+      "family": "PF-01",
+      "external_reference_ids": [
+        "EXT-01",
+        "EXT-02"
+      ],
+      "own_text_boundary": "PROVISIONAL",
+      "author_attribution": "PENDING",
+      "canonical_work_count": null
+    },
+    {
+      "id": "DR-20261202-03",
+      "disposition": "RELATED_ADAPTATION_CARRIER",
+      "family": "PF-02",
+      "external_reference_ids": [
+        "EXT-03"
+      ],
+      "own_text_boundary": "PROVISIONAL",
+      "author_attribution": "PENDING",
+      "canonical_work_count": null
+    },
+    {
+      "id": "DR-20261202-04",
+      "disposition": "DUPLICATE_BYTES",
+      "existing_original": "originals/dubplates/Critical Hi-Fi - TXT.rtf",
+      "carrier_count": 1
+    },
+    {
+      "id": "DR-20261202-05",
+      "disposition": "MIXED_ADAPTATION_AND_EXTERNAL_REFERENCE",
+      "family": "PF-02",
+      "external_reference_ids": [
+        "EXT-03"
+      ],
+      "own_text_boundary": "PROVISIONAL",
+      "author_attribution": "PENDING",
+      "canonical_work_count": null,
+      "conversion": "unrtf output contains Latin-1 bytes; decoding as Latin-1 avoids UTF-8 replacement characters; visual fidelity not independently certified"
+    }
+  ],
+  "relations": [
+    {
+      "from": "DR-20261202-03",
+      "to": "DR-20261202-05",
+      "type": "adaptation_family_candidate",
+      "comparison": {
+        "method": "nonempty extracted lines; casefold, NFKD, ASCII alphanumeric token normalization; best line SequenceMatcher similarity in target",
+        "source_lines": 28,
+        "target_lines": 70,
+        "normalized_exact_matches": 26,
+        "similarity_gte_0_85": 28,
+        "distinct_target_lines": 28,
+        "monotonic_target_order": true
+      },
+      "status": "AI_SOURCE_CHECKED_NOT_AUTHOR_APPROVED",
+      "direction_of_revision": "UNKNOWN"
+    }
+  ],
+  "external_references": [
+    {
+      "id": "EXT-01",
+      "citation": "Reggae Translate (n.d.). House Cleaning – Mavado. Accessed 2 December 2026.",
+      "url": "https://reggaetranslate.com/song/house-cleaning/12629",
+      "locator": "Song title, chorus and verse sections",
+      "source_quality": "secondary user-contributed transcription",
+      "itr1": "PERFORMER_AND_WORK_IDENTIFIED",
+      "itr2": "PARTIAL_CONTEXT_READ",
+      "itr4": "RECORDED",
+      "itr5": "AI_CONTEXT_CHECK_HUMAN_PENDING",
+      "itr6": "HOLD"
+    },
+    {
+      "id": "EXT-02",
+      "citation": "Jah Lyrics (n.d.). Mavado – House Cleaning Lyrics. Accessed 2 December 2026.",
+      "url": "https://www.jah-lyrics.com/song/mavado-house-cleaning",
+      "locator": "Title and chorus/verse sections",
+      "source_quality": "secondary transcription; composer and rights holder not independently established",
+      "itr1": "CORROBORATES_WORK_IDENTITY",
+      "itr2": "PARTIAL_CONTEXT_READ",
+      "itr4": "RECORDED",
+      "itr5": "AI_CONTEXT_CHECK_HUMAN_PENDING",
+      "itr6": "HOLD"
+    },
+    {
+      "id": "EXT-03",
+      "citation": "Svenskt visarkiv (n.d.). Brev från kolonien. Vis- och låtregister, record 980929. Accessed 2 December 2026.",
+      "url": "https://katalog.visarkiv.se/lib/views/visolat/ShowRecord.aspx?id=980929",
+      "locator": "Indexed catalogue title and author/composer fields",
+      "source_quality": "institutional catalogue metadata; direct open failed; search index observed",
+      "itr1": "ATTRIBUTION_IDENTIFIED",
+      "itr2": "FULL_RECORD_ACCESS_BLOCKED",
+      "itr4": "RECORDED",
+      "itr5": "AI_METADATA_CHECK_HUMAN_PENDING",
+      "itr6": "HOLD"
+    }
+  ],
+  "summary": {
+    "carriers_reviewed": 5,
+    "byte_duplicates": 2,
+    "nonmatching_carriers": 3,
+    "provisional_related_families": 2,
+    "external_works_identified": 2,
+    "canonical_works_added": 0,
+    "originals_added": 0,
+    "fulltext_published": 0,
+    "author_approved": 0
+  },
+  "release": "HOLD",
+  "notes": "Adaptation or countertext is a literary relationship, not a copyright exception or ownership conclusion. No rewriting, extraction promotion or counting third-party words as authorial output. Direction, dates, source boundaries, permission and authorship remain pending."
+}

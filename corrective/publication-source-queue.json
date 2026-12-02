@@ -1,0 +1,2323 @@
+{
+  "baseline": "a6dd0b9f451af986a2e645fef825b5b4c7db64a6",
+  "records": [
+    {
+      "publication_id": "PUB-000001",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "P001",
+        "SRC-PILOT-PUB-000001"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000001-poetry",
+        "ROUTE-PUB-000001-fiction"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000002",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000003",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "SRC-PILOT-PUB-000003"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000003-poetry",
+        "ROUTE-PUB-000003-prose",
+        "ROUTE-PUB-000003-hybrid"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000004",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000005",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000006",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "SRC-PILOT-PUB-000006"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000006-poetry-free",
+        "ROUTE-PUB-000006-flash-free"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000007",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "S02",
+        "SRC-PILOT-PUB-000007"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000007-general",
+        "ROUTE-PUB-000007-translation"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000008",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000009",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000010",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "P002",
+        "SRC-PILOT-PUB-000010"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000010-completed"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000011",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "SRC-PILOT-PUB-000011"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000011-poetry"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000012",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "P003",
+        "SRC-PILOT-PUB-000012"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000012-essay",
+        "ROUTE-PUB-000012-poetry",
+        "ROUTE-PUB-000012-fiction",
+        "ROUTE-PUB-000012-mentions"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000013",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "S01",
+        "SRC-PILOT-PUB-000013"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000013-featured"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000014",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000015",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000016",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000017",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000018",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000019",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000020",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000021",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000022",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000023",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000024",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000025",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S01"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000026",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02",
+        "P004"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000027",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000028",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02",
+        "P005",
+        "P-CIN-FEE"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000029",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000030",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02",
+        "P007"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000031",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000032",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000033",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000034",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02",
+        "P008"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000035",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000036",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000037",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000038",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02",
+        "P009"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000039",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000040",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000041",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000042",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S02"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000043",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P010",
+        "SRC-PILOT-PUB-000043"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000043-poetry"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000044",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P011"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000045",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P012"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000046",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P013"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000047",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P014"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000048",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P015"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000049",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P016"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000050",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P017",
+        "SRC-PILOT-PUB-000050"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000050-essay"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000051",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P018"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000052",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P019"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000053",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P020"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000054",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P021"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000055",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P022"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000056",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P023"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000057",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P024",
+        "SRC-PILOT-PUB-000057"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000057-general"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000058",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P025",
+        "SRC-PILOT-PUB-000058"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000058-poetry",
+        "ROUTE-PUB-000058-article"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000059",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P026"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000060",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P027"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000061",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P028"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000062",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P029"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000063",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P030",
+        "SRC-PILOT-PUB-000063"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000063-myths-2026"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000064",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P031"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000065",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P032",
+        "SRC-PILOT-PUB-000065"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000065-climate",
+        "ROUTE-PUB-000065-outsider"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000066",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "P033",
+        "SRC-PILOT-PUB-000066"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000066-poetry",
+        "ROUTE-PUB-000066-prose"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000067",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P034"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000068",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P035"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000069",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P036"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000070",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P037"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000071",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P038"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000072",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P039"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000073",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P040"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000074",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P041"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000075",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "P042"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000076",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000077",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000078",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000079",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000080",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000081",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000082",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000083",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000084",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000085",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000086",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000087",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000088",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000089",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000090",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000091",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000092",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000093",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S05"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000094",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S06"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000095",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S06"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000096",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S06"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000097",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S06"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000098",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S07"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000099",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S07"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000100",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S07"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000101",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S07"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000102",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000103",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000104",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000105",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000106",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000107",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S10"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000108",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S12"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000109",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S12"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000110",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S12"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000111",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S13"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000112",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S13"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000113",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S12"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000114",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S15"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000115",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S15"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000116",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S15"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000117",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S15"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000118",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S15"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000119",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S16"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000120",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S26"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000121",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000122",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000123",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000124",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000125",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000126",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000127",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000128",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000129",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000130",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000131",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000132",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000133",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000134",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000135",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000136",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000137",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000138",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000139",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000140",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000141",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000142",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000143",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000144",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000145",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000146",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04",
+        "S17"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000147",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S18"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000148",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S18"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000149",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000150",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20",
+        "S30"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000151",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000152",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000153",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19",
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000154",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000155",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000156",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000157",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000158",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S20"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000159",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S39"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000160",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S39"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000161",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000162",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000163",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000164",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000165",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000166",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000167",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000168",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000169",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000170",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000171",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000172",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000173",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000174",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S04"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000175",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S23"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000176",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S23"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000177",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S22"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000178",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S22"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000179",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S31"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000180",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S31"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000181",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S31"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000182",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S35"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000183",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000184",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000185",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000186",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000187",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000188",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000189",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000190",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000191",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000192",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000193",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000194",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000195",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000196",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000197",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000198",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000199",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000200",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000201",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000202",
+      "profile_level": "legacy_unverified",
+      "priority": "P2_VERIFY_IDENTITY",
+      "source_ids": [
+        "S19"
+      ],
+      "route_ids": [],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000203",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "SRC-PILOT-PUB-000203"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000203-regular"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    },
+    {
+      "publication_id": "PUB-000204",
+      "profile_level": "declared_primary",
+      "priority": "P1_RECHECK_PRIMARY",
+      "source_ids": [
+        "SRC-PILOT-PUB-000204"
+      ],
+      "route_ids": [
+        "ROUTE-PUB-000204-flash"
+      ],
+      "status": "HOLD",
+      "automation": "BLOCKED_PENDING_PERMISSION"
+    }
+  ]
+}
