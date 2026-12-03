@@ -37,10 +37,16 @@ jobs:
           node --check docs/assets/app.js
       - name: Full registered source and claim comparison
         run: python3 tools/final_corrective_audit.py --out /tmp/registered-inventory-audit.json
+      - name: Classify extraction differences without modifying literary text
+        run: |
+          python3 tools/test_extraction_forensics.py
+          python3 tools/extraction_forensics.py --out /tmp/extraction-forensics.json
       - name: Confirm no repository content modified
         run: git diff --exit-code && test -z "$(git status --porcelain --untracked-files=no)"
       - uses: actions/upload-artifact@v4
         with:
           name: registered-inventory-audit
-          path: /tmp/registered-inventory-audit.json
+          path: |
+            /tmp/registered-inventory-audit.json
+            /tmp/extraction-forensics.json
           retention-days: 30
