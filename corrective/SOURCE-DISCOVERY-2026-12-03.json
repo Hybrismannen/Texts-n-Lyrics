@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-03",
+  "scope": "additional bounded read-only source discovery, not full Drive or chat export",
+  "drive": {
+    "root_listed": true,
+    "root_direct_items": 12,
+    "selected_folders": [
+      {
+        "group": "books",
+        "direct_items": 78,
+        "folders": 3,
+        "exact_normalized_pending_title_matches": 0
+      },
+      {
+        "group": "scribbles",
+        "direct_items": 3,
+        "folders": 3,
+        "exact_normalized_pending_title_matches": 0
+      },
+      {
+        "group": "theatre",
+        "direct_items": 1,
+        "folders": 0,
+        "exact_normalized_pending_title_matches": 0
+      },
+      {
+        "group": "shared-texts",
+        "direct_items": 3,
+        "folders": 0,
+        "exact_normalized_pending_title_matches": 0
+      },
+      {
+        "group": "books-articles",
+        "direct_items": 1,
+        "folders": 0,
+        "exact_normalized_pending_title_matches": 0
+      }
+    ],
+    "notes": "No recursive completion claim. Unmatched filenames cannot rule out manuscript content. No private metadata exported."
+  },
+  "historical_messages": [
+    {
+      "work_id": "W-c5f29532fccb",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-a367cd6af9c1",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-580913a01f6e",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-1399961b2670",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-015ba4c24b54",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-9953295ec026",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-cd207eed9a4c",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    },
+    {
+      "work_id": "W-c11db6c43122",
+      "source_status": "awaiting_original",
+      "disposition": "HISTORICAL_MESSAGE_METADATA_ONLY",
+      "exact_body_retrieved": false,
+      "public_release": "HOLD"
+    }
+  ],
+  "original_bodies_retrieved": 0,
+  "work_homes_promoted": 0,
+  "release": "HOLD"
+}

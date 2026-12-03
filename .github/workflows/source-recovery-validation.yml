@@ -1,0 +1,27 @@
+name: Corpus source recovery ledger validation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'corrective/source-recovery-queue.json'
+      - 'corrective/literary-review-queue.json'
+      - 'corrective/drive-metadata-reconciliation.json'
+      - 'corrective/drive-recursive-reconciliation-2026-12-02.json'
+      - 'corrective/private-source-provenance-round3.json'
+      - 'tools/check_source_recovery.py'
+      - 'docs/data/work_homes.json'
+      - '.github/workflows/source-recovery-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/check_source_recovery.py

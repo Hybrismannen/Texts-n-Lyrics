@@ -1,0 +1,2 @@
+# WP05–06 pilot addendum
+Three first-party publisher guideline pages re-read on 2 December 2026 using cached web retrieval. See publication-source-pilot-2026-12-02.json for exact locators, limited claims and HOLD. These are supplemental observations, not current live route clearance. The original registry is unchanged pending reviewed source promotion. A local private-case gate and synthetic tests are implemented; it does not persist data, send work or grant independent approval. Do not commit private records. No actual READY status issued.

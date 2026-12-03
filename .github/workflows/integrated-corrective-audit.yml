@@ -1,0 +1,62 @@
+name: Integrated corrective audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'corrective/**'
+      - 'tools/final_corrective_audit.py'
+      - 'tools/extraction_forensics.py'
+      - 'tools/test_extraction_forensics.py'
+      - 'tools/extraction_metadata_diagnosis.py'
+      - 'tools/test_extraction_metadata_diagnosis.py'
+      - '.github/workflows/integrated-corrective-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install read-only extraction utilities
+        run: sudo apt-get update && sudo apt-get install -y antiword unrtf catdoc python3-olefile
+      - name: Validate committed literary surfaces and proposal receipts
+        run: |
+          python3 tools/test_author_lock.py
+          python3 tools/author_lock.py
+          python3 tools/rights_notice.py --check
+          python3 tools/test_work_homes.py
+          python3 tools/check_source_recovery.py
+          python3 tools/test_publication_intelligence.py
+          python3 tools/test_private_submission_gate.py
+          python3 tools/check_publication_rechecks.py
+          python3 tools/check_publication_round3.py
+          python3 tools/check_publication_round4.py
+          python3 tools/validate_harp.py
+          python3 tools/test_site.py
+          node --check docs/assets/app.js
+      - name: Full registered source and claim comparison
+        run: python3 tools/final_corrective_audit.py --out /tmp/registered-inventory-audit.json
+      - name: Classify extraction differences without modifying literary text
+        run: |
+          python3 tools/test_extraction_forensics.py
+          python3 tools/extraction_forensics.py --out /tmp/extraction-forensics.json
+      - name: Diagnose metadata and hyperlink instruction differences
+        run: |
+          /usr/bin/python3 tools/test_extraction_metadata_diagnosis.py
+          /usr/bin/python3 tools/extraction_metadata_diagnosis.py --forensics /tmp/extraction-forensics.json --out /tmp/extraction-metadata-diagnosis.json
+      - name: Confirm no repository content modified
+        run: git diff --exit-code && test -z "$(git status --porcelain --untracked-files=no)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registered-inventory-audit
+          path: |
+            /tmp/registered-inventory-audit.json
+            /tmp/extraction-forensics.json
+            /tmp/extraction-metadata-diagnosis.json
+          retention-days: 30

@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "status": "HOLD_NOT_PROMOTED",
+  "sources": [
+    {
+      "id": "SRC-CORRECTIVE-FRONTIER-FAQ-20261202",
+      "name": "Frontier Poetry FAQ",
+      "url": "https://www.frontierpoetry.com/faq/",
+      "kind": "primary",
+      "scope": "Manual official cached FAQ reading; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    }
+  ],
+  "routes": [
+    {
+      "id": "ROUTE-PUB-000063-new-voices",
+      "publication_id": "PUB-000063",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.frontierpoetry.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000063-new-voices-fee",
+        "E-ROUTE-PUB-000063-new-voices-payment",
+        "E-ROUTE-PUB-000063-new-voices-max_poems",
+        "E-ROUTE-PUB-000063-new-voices-max_pages",
+        "E-ROUTE-PUB-000063-new-voices-author_eligibility",
+        "E-ROUTE-PUB-000063-new-voices-ai_policy",
+        "E-ROUTE-PUB-000063-new-voices-prior_publication",
+        "E-ROUTE-PUB-000063-new-voices-simultaneous",
+        "E-ROUTE-PUB-000063-new-voices-window",
+        "E-ROUTE-PUB-000063-new-voices-rights"
+      ],
+      "rules": {
+        "fee": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "payment": {
+          "amount": 50,
+          "currency": "USD",
+          "unit": "poem"
+        },
+        "max_poems": 5,
+        "max_pages": 10,
+        "author_eligibility": "emerging_max_one_full_length_poetry_work",
+        "ai_policy": "no_ai_tools",
+        "prior_publication": "unpublished_required",
+        "simultaneous": "allowed_notify",
+        "window": "rolling_declared",
+        "rights": "first_publication_three_months"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-fee",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "fee",
+      "value": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-payment",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "payment",
+      "value": {
+        "amount": 50,
+        "currency": "USD",
+        "unit": "poem"
+      },
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-max_poems",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-max_pages",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "max_pages",
+      "value": 10,
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-author_eligibility",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "author_eligibility",
+      "value": "emerging_max_one_full_length_poetry_work",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-ai_policy",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "ai_policy",
+      "value": "no_ai_tools",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-prior_publication",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "prior_publication",
+      "value": "unpublished_required",
+      "source_ids": [
+        "SRC-CORRECTIVE-FRONTIER-FAQ-20261202"
+      ],
+      "locator": "FAQ lines 66–74,111–113",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-simultaneous",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-window",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "window",
+      "value": "rolling_declared",
+      "source_ids": [
+        "SRC-PILOT-PUB-000063"
+      ],
+      "locator": "New Voices guidelines lines 73–88",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000063-new-voices-rights",
+      "entity_id": "ROUTE-PUB-000063-new-voices",
+      "field": "rights",
+      "value": "first_publication_three_months",
+      "source_ids": [
+        "SRC-CORRECTIVE-FRONTIER-FAQ-20261202"
+      ],
+      "locator": "FAQ lines 66–74,111–113",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged proposal only; publisher live rule and access conditions require review."
+    }
+  ],
+  "source_attachment": {
+    "publication_id": "PUB-000063",
+    "source_id": "SRC-CORRECTIVE-FRONTIER-FAQ-20261202"
+  }
+}

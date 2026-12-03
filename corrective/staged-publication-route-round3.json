@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "status": "HOLD_NOT_PROMOTED",
+  "sources": [
+    {
+      "id": "SRC-CORRECTIVE-GUERNICA-POETRY-20261202",
+      "name": "Guernica official submission portal",
+      "url": "https://guernicamagazine.submittable.com/submit",
+      "kind": "primary",
+      "scope": "Manual official cached route reading; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months or older"
+    },
+    {
+      "id": "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202",
+      "name": "Asymptote official guidelines",
+      "url": "https://www.asymptotejournal.com/submit/",
+      "kind": "primary",
+      "scope": "Manual official cached route reading; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months or older"
+    }
+  ],
+  "routes": [
+    {
+      "id": "ROUTE-PUB-000010-poetry-general",
+      "publication_id": "PUB-000010",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://guernicamagazine.submittable.com/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000010-poetry-general-max_poems",
+        "E-ROUTE-PUB-000010-poetry-general-prior_publication",
+        "E-ROUTE-PUB-000010-poetry-general-simultaneous",
+        "E-ROUTE-PUB-000010-poetry-general-rights",
+        "E-ROUTE-PUB-000010-poetry-general-channel"
+      ],
+      "rules": {
+        "max_poems": 5,
+        "prior_publication": "unpublished_including_personal_websites_or_blogs; translation exception subject to permission",
+        "simultaneous": "allowed_notify",
+        "rights": "exclusive_print_digital_90_days_then_nonexclusive_and_permanent_archive",
+        "channel": "submission_portal"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000065-translated-poetry",
+      "publication_id": "PUB-000065",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.asymptotejournal.com/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000065-translated-poetry-translation_required",
+        "E-ROUTE-PUB-000065-translated-poetry-languages",
+        "E-ROUTE-PUB-000065-translated-poetry-max_translation_pages",
+        "E-ROUTE-PUB-000065-translated-poetry-max_combined_pages",
+        "E-ROUTE-PUB-000065-translated-poetry-fee",
+        "E-ROUTE-PUB-000065-translated-poetry-prior_publication",
+        "E-ROUTE-PUB-000065-translated-poetry-rights",
+        "E-ROUTE-PUB-000065-translated-poetry-simultaneous",
+        "E-ROUTE-PUB-000065-translated-poetry-window"
+      ],
+      "rules": {
+        "translation_required": true,
+        "languages": [
+          "en"
+        ],
+        "max_translation_pages": 10,
+        "max_combined_pages": 20,
+        "fee": {
+          "amount": 10,
+          "currency": "USD",
+          "condition": "specified exemptions; recheck"
+        },
+        "prior_publication": "translation_unpublished_original_may_have_appeared",
+        "rights": "original_and_translation_permissions_required_revert_after_publication",
+        "simultaneous": "allowed_notify",
+        "window": "rolling_declared"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-ROUTE-PUB-000010-poetry-general-max_poems",
+      "entity_id": "ROUTE-PUB-000010-poetry-general",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+      ],
+      "locator": "General and poetry guidelines lines 10–27,53–66",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-poetry-general-prior_publication",
+      "entity_id": "ROUTE-PUB-000010-poetry-general",
+      "field": "prior_publication",
+      "value": "unpublished_including_personal_websites_or_blogs; translation exception subject to permission",
+      "source_ids": [
+        "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+      ],
+      "locator": "General and poetry guidelines lines 10–27,53–66",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-poetry-general-simultaneous",
+      "entity_id": "ROUTE-PUB-000010-poetry-general",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+      ],
+      "locator": "General and poetry guidelines lines 10–27,53–66",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-poetry-general-rights",
+      "entity_id": "ROUTE-PUB-000010-poetry-general",
+      "field": "rights",
+      "value": "exclusive_print_digital_90_days_then_nonexclusive_and_permanent_archive",
+      "source_ids": [
+        "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+      ],
+      "locator": "General and poetry guidelines lines 10–27,53–66",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000010-poetry-general-channel",
+      "entity_id": "ROUTE-PUB-000010-poetry-general",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+      ],
+      "locator": "General and poetry guidelines lines 10–27,53–66",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-translation_required",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "translation_required",
+      "value": true,
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-languages",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-max_translation_pages",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "max_translation_pages",
+      "value": 10,
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-max_combined_pages",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "max_combined_pages",
+      "value": 20,
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-fee",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "fee",
+      "value": {
+        "amount": 10,
+        "currency": "USD",
+        "condition": "specified exemptions; recheck"
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "prior_publication",
+      "value": "translation_unpublished_original_may_have_appeared",
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-rights",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "rights",
+      "value": "original_and_translation_permissions_required_revert_after_publication",
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    },
+    {
+      "id": "E-ROUTE-PUB-000065-translated-poetry-window",
+      "entity_id": "ROUTE-PUB-000065-translated-poetry",
+      "field": "window",
+      "value": "rolling_declared",
+      "source_ids": [
+        "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+      ],
+      "locator": "Guidelines lines 88–94,112–114,147–175",
+      "observed_at": "2026-12-02",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; current rule and access conditions require review."
+    }
+  ],
+  "source_attachments": [
+    {
+      "publication_id": "PUB-000010",
+      "source_id": "SRC-CORRECTIVE-GUERNICA-POETRY-20261202"
+    },
+    {
+      "publication_id": "PUB-000065",
+      "source_id": "SRC-CORRECTIVE-ASYMPTOTE-POETRY-20261202"
+    }
+  ]
+}

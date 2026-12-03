@@ -1,0 +1,28 @@
+name: Corrective rights reconciliation verification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'wiki/**'
+      - 'tools/rights_notice.py'
+      - 'tools/author_lock.py'
+      - 'catalog/editorial-transcript-bindings.json'
+      - '.github/workflows/corrective-rights-proposal.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/test_author_lock.py
+      - run: python3 tools/test_rights_notice.py
+      - run: python3 tools/rights_notice.py --check
+      - run: python3 tools/test_work_homes.py
+      - run: python3 tools/author_lock.py

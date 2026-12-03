@@ -1,0 +1,126 @@
+{
+  "observed_on": "2026-12-02",
+  "mode": "Drive read-only metadata inventory; no private titles, file IDs or links transferred",
+  "scope": "Lyrics & Riddims root and 10 observed direct subfolders, one page each; no claim of complete recursive inventory or file reading",
+  "groups": [
+    {
+      "group": "competition",
+      "status": "LISTED",
+      "direct_files": 1,
+      "direct_subfolders": 0,
+      "text_format_candidates": 1,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 1,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "dubplate",
+      "status": "LISTED",
+      "direct_files": 0,
+      "direct_subfolders": 2,
+      "text_format_candidates": 0,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 0,
+      "more_pages": false,
+      "nested_folders_remaining": 2
+    },
+    {
+      "group": "grime",
+      "status": "LISTED",
+      "direct_files": 1,
+      "direct_subfolders": 0,
+      "text_format_candidates": 1,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 1,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "grime-lyrics",
+      "status": "ACCESS_BLOCKED",
+      "reason": "folder listing returned error; not counted as empty"
+    },
+    {
+      "group": "interpretation",
+      "status": "LISTED",
+      "direct_files": 2,
+      "direct_subfolders": 0,
+      "text_format_candidates": 2,
+      "unique_candidate_titles_not_matching_original_filename": 2,
+      "matched_existing_original_filename": 0,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "lyrical-bonde",
+      "status": "LISTED",
+      "direct_files": 1,
+      "direct_subfolders": 0,
+      "text_format_candidates": 1,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 1,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "lyrics",
+      "status": "LISTED",
+      "direct_files": 78,
+      "direct_subfolders": 10,
+      "text_format_candidates": 72,
+      "unique_candidate_titles_not_matching_original_filename": 2,
+      "matched_existing_original_filename": 70,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "oversize",
+      "status": "LISTED",
+      "direct_files": 0,
+      "direct_subfolders": 1,
+      "text_format_candidates": 0,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 0,
+      "more_pages": false,
+      "nested_folders_remaining": 1
+    },
+    {
+      "group": "poetry",
+      "status": "LISTED",
+      "direct_files": 14,
+      "direct_subfolders": 0,
+      "text_format_candidates": 14,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 14,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "project",
+      "status": "LISTED",
+      "direct_files": 2,
+      "direct_subfolders": 0,
+      "text_format_candidates": 1,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 1,
+      "more_pages": false,
+      "nested_folders_remaining": 0
+    },
+    {
+      "group": "recording",
+      "status": "LISTED",
+      "direct_files": 15,
+      "direct_subfolders": 2,
+      "text_format_candidates": 15,
+      "unique_candidate_titles_not_matching_original_filename": 0,
+      "matched_existing_original_filename": 15,
+      "more_pages": false,
+      "nested_folders_remaining": 2
+    }
+  ],
+  "unique_text_format_candidates": 107,
+  "unmatched_original_filename_candidates": 4,
+  "existing_pending_work_title_hits": [],
+  "notes": "Filename match is not a full-text match. Unmatched title candidates are not verified unique works. Further traversal, exact text retrieval, deduplication and author approval are required."
+}

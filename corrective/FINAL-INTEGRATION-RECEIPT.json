@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "baseline": "5cd7b853cb93ca1c0e060a0555554d6ad8bafd3a",
+  "integration_sources": [
+    {
+      "pr": 5,
+      "head": "1308cee924275ab6f47de54737f972ad3594c4fd",
+      "files": 452
+    },
+    {
+      "pr": 6,
+      "head": "b6b414f420a4c0a588d6adac2bccce0e9356f7a7",
+      "files": 21
+    },
+    {
+      "pr": 7,
+      "head": "e5538e0320cb80601dc4561264e2e7482a27d73e",
+      "files": 10
+    }
+  ],
+  "integrated_files": 483,
+  "overlaps": 0,
+  "protected_source_changes": 0,
+  "production_project_changes": 0,
+  "excluded_security_pr": 9,
+  "status": "HOLD_PENDING_EXACT_AUTHOR_REVIEW",
+  "historical_chat_candidates": {
+    "identified_metadata": 5,
+    "verbatim_text_imported": 0,
+    "reason": "Exact message bodies not retrieved. No reconstructed text."
+  },
+  "registered_claim_reconciliation": {
+    "rows": 839,
+    "matched": 839,
+    "locators": 163,
+    "legacy_unverified": 676,
+    "official_cached": 163,
+    "source_automation_blocked": 10,
+    "source_automation_blocked_pending_review": 88
+  },
+  "registered_version_reconciliation": {
+    "rows": 120,
+    "matched_index_rows": 120,
+    "formats": {
+      "txt": 7,
+      "rtf": 86,
+      "doc": 25,
+      "docx": 2
+    }
+  },
+  "human_approval": 0,
+  "refa": "HOLD"
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-03",
+  "records": [
+    {
+      "publication_id": "PUB-000044",
+      "name": "Provins",
+      "url": "https://www.tidskriftenprovins.se/om-provins/",
+      "locator": "Official index extract; direct page open failed",
+      "snapshot_age": "last month",
+      "findings": {
+        "forms": [
+          "poetry",
+          "fiction",
+          "essay"
+        ],
+        "channel": "email",
+        "formats": [
+          "pdf"
+        ],
+        "regional_focus": "Northern Sweden; not verified as an eligibility condition"
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000045",
+      "name": "Ponton",
+      "url": "https://ponton.nu/skicka-in/",
+      "locator": "Official indexed page: Bli publicerad and Ha tålamod",
+      "snapshot_age": "2 weeks",
+      "findings": {
+        "min_age": 14,
+        "max_age": 21,
+        "languages": [
+          "sv"
+        ],
+        "max_pages": 2,
+        "channel": "form_or_email",
+        "formats_preferred": [
+          "doc",
+          "email_text",
+          "form_text"
+        ],
+        "pdf_accepted": false
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000046",
+      "name": "Textur",
+      "url": "https://jonkopingslitteraturhus.se/textur/",
+      "locator": "Direct cached lines 40–56; newer index extract",
+      "snapshot_age": "4 months direct; 1 month index",
+      "findings": {
+        "channel": "email",
+        "formats": [
+          "docx"
+        ],
+        "regional_preference": "Jönköping County; others considered",
+        "max_words": 2500,
+        "poetry_pages_historical": 1,
+        "deadline_observations": [
+          "2026-04-19",
+          "2026-10-18"
+        ]
+      },
+      "conflict": "Conflicting past deadlines; neither supports current opening. One-page poetry limit only in older cache.",
+      "observed_on": "2026-12-03",
+      "retrieval": "official_cached_direct",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000149",
+      "name": "Glänta",
+      "url": "https://www.glanta.org/tidskrift/",
+      "locator": "Official indexed page: Om tidskriften, Medverkan, Planerade teman 2026; direct open failed",
+      "snapshot_age": "2 weeks",
+      "findings": {
+        "channel": "editorial_contact",
+        "forms": [
+          "essay"
+        ],
+        "digital_rights": "publisher reserves electronic publication unless agreed otherwise",
+        "theme_inquiry": "encouraged before sending",
+        "planned_theme": "Förvandlingar (provisional year-end theme)"
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000153",
+      "name": "Fronesis",
+      "url": "https://fronesis.nu/om-fronesis/",
+      "locator": "Official indexed page: Vad vi gör, Organisation",
+      "snapshot_age": "last month",
+      "findings": {
+        "editorial_model": "thematic issue teams select existing translations and commission writers",
+        "forms": [
+          "essay",
+          "translation"
+        ],
+        "general_submission_route": "not established"
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000055",
+      "name": "AGNI",
+      "url": "https://agnionline.bu.edu/submit/",
+      "locator": "Direct cached guidelines lines 83–125",
+      "snapshot_age": "3 months",
+      "findings": {
+        "languages": [
+          "en"
+        ],
+        "prior_publication": "no_previous_english_publication_including_web_social_video",
+        "ai_policy": "disclose_algorithm_AI_collaboration_and_found_material",
+        "fee": {
+          "amount": 3,
+          "currency": "USD",
+          "condition": "online; paper free"
+        },
+        "rights": "first_worldwide_serial_rights_copyright_retained",
+        "simultaneous": "allowed_notify",
+        "max_poems": 5,
+        "max_essays": 1,
+        "window": "Sep 1–Dec 15 and Jan 15–May 31 Eastern Time",
+        "channel": "portal_or_post_not_email",
+        "poetry_payment": {
+          "amount": 50,
+          "max_total": 300,
+          "currency": "USD",
+          "unit": "printed_page",
+          "translation_multiplier": 1.5
+        },
+        "prose_payment": {
+          "amount": 30,
+          "max_total": 300,
+          "currency": "USD",
+          "unit": "printed_page",
+          "translation_multiplier": 1.5
+        },
+        "length": "no fixed limit"
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_cached_direct",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000064",
+      "name": "Poetry Magazine",
+      "url": "https://www.poetryfoundation.org/poetrymagazine/submit",
+      "locator": "Official indexed submission page and editorial policy; direct official page failed; portal cached lines 9–13",
+      "snapshot_age": "today index; 4 months portal",
+      "findings": {
+        "prior_publication": "no_prior_publication_including_social_media",
+        "simultaneous": "allowed_notify",
+        "ai_policy": "human_written_only; exact assistance boundaries not established",
+        "payment": {
+          "amount": 500,
+          "currency": "USD",
+          "unit": "text_poem"
+        },
+        "window": "Sep 15–Jun 15 declared",
+        "channel": "submission_portal",
+        "portal_url": "https://poetry.submittable.com/submit"
+      },
+      "conflict": "Old portal snapshot showed no calls; cannot establish live availability.",
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    },
+    {
+      "publication_id": "PUB-000150",
+      "name": "Ord & Bild",
+      "url": "https://www.tidskriftenordobild.se/om-ord-bild",
+      "locator": "Official indexed page: Tidskriften, redaktörer, kontakt",
+      "snapshot_age": "last month",
+      "findings": {
+        "identity": "editorial team and contact established",
+        "general_submission_route": "not established"
+      },
+      "conflict": null,
+      "observed_on": "2026-12-03",
+      "retrieval": "official_index_extract",
+      "load_bearing": false,
+      "itr6": "HOLD"
+    }
+  ]
+}

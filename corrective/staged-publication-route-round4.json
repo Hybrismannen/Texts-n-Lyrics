@@ -1,0 +1,1024 @@
+{
+  "schema_version": "1.0",
+  "status": "HOLD_NOT_PROMOTED",
+  "sources": [
+    {
+      "id": "SRC-CORRECTIVE-PUB-000044-20261203",
+      "name": "Provins official information",
+      "url": "https://www.tidskriftenprovins.se/om-provins/",
+      "kind": "primary",
+      "scope": "official_index_extract; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "last month"
+    },
+    {
+      "id": "SRC-CORRECTIVE-PUB-000045-20261203",
+      "name": "Ponton official information",
+      "url": "https://ponton.nu/skicka-in/",
+      "kind": "primary",
+      "scope": "official_index_extract; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "2 weeks"
+    },
+    {
+      "id": "SRC-CORRECTIVE-PUB-000046-20261203",
+      "name": "Textur official information",
+      "url": "https://jonkopingslitteraturhus.se/textur/",
+      "kind": "primary",
+      "scope": "official_cached_direct; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "4 months direct; 1 month index"
+    },
+    {
+      "id": "SRC-CORRECTIVE-PUB-000149-20261203",
+      "name": "Glänta official information",
+      "url": "https://www.glanta.org/tidskrift/",
+      "kind": "primary",
+      "scope": "official_index_extract; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "2 weeks"
+    },
+    {
+      "id": "SRC-CORRECTIVE-PUB-000055-20261203",
+      "name": "AGNI official information",
+      "url": "https://agnionline.bu.edu/submit/",
+      "kind": "primary",
+      "scope": "official_cached_direct; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "3 months"
+    },
+    {
+      "id": "SRC-CORRECTIVE-PUB-000064-20261203",
+      "name": "Poetry Magazine official information",
+      "url": "https://www.poetryfoundation.org/poetrymagazine/submit",
+      "kind": "primary",
+      "scope": "official_index_extract; not live clearance",
+      "legacy_observed_date": null,
+      "permission": {
+        "automation": "blocked_pending_review",
+        "storage": "short_factual_paraphrases_only",
+        "redistribution": "factual_metadata_only_pending_full_review",
+        "terms_url": null
+      },
+      "last_reviewed": null,
+      "snapshot_age": "today index; 4 months portal"
+    }
+  ],
+  "routes": [
+    {
+      "id": "ROUTE-PUB-000044-literary-manuscript",
+      "publication_id": "PUB-000044",
+      "forms": [
+        "poetry",
+        "fiction",
+        "essay"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.tidskriftenprovins.se/om-provins/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000044-literary-manuscript-channel",
+        "E-ROUTE-PUB-000044-literary-manuscript-formats"
+      ],
+      "rules": {
+        "channel": "email",
+        "formats": [
+          "pdf"
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000045-young-writers",
+      "publication_id": "PUB-000045",
+      "forms": [
+        "poetry",
+        "fiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://ponton.nu/skicka-in/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000045-young-writers-min_age",
+        "E-ROUTE-PUB-000045-young-writers-max_age",
+        "E-ROUTE-PUB-000045-young-writers-languages",
+        "E-ROUTE-PUB-000045-young-writers-max_pages",
+        "E-ROUTE-PUB-000045-young-writers-channel",
+        "E-ROUTE-PUB-000045-young-writers-formats_preferred",
+        "E-ROUTE-PUB-000045-young-writers-pdf_accepted"
+      ],
+      "rules": {
+        "min_age": 14,
+        "max_age": 21,
+        "languages": [
+          "sv"
+        ],
+        "max_pages": 2,
+        "channel": "form_or_email",
+        "formats_preferred": [
+          "doc",
+          "email_text",
+          "form_text"
+        ],
+        "pdf_accepted": false
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000046-literary-manuscript",
+      "publication_id": "PUB-000046",
+      "forms": [
+        "poetry",
+        "fiction",
+        "hybrid",
+        "criticism",
+        "journalism"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://jonkopingslitteraturhus.se/textur/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000046-literary-manuscript-channel",
+        "E-ROUTE-PUB-000046-literary-manuscript-formats",
+        "E-ROUTE-PUB-000046-literary-manuscript-regional_preference",
+        "E-ROUTE-PUB-000046-literary-manuscript-max_words"
+      ],
+      "rules": {
+        "channel": "email",
+        "formats": [
+          "docx"
+        ],
+        "regional_preference": "Jönköping County; other submissions considered",
+        "max_words": 2500
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000149-editorial-material",
+      "publication_id": "PUB-000149",
+      "forms": [
+        "essay"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.glanta.org/tidskrift/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000149-editorial-material-channel",
+        "E-ROUTE-PUB-000149-editorial-material-rights",
+        "E-ROUTE-PUB-000149-editorial-material-theme_inquiry"
+      ],
+      "rules": {
+        "channel": "editorial_contact",
+        "rights": "electronic_publication_reserved_unless_otherwise_agreed",
+        "theme_inquiry": "encouraged_before_sending"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000055-poetry",
+      "publication_id": "PUB-000055",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://agnionline.bu.edu/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000055-poetry-languages",
+        "E-ROUTE-PUB-000055-poetry-prior_publication",
+        "E-ROUTE-PUB-000055-poetry-ai_policy",
+        "E-ROUTE-PUB-000055-poetry-fee",
+        "E-ROUTE-PUB-000055-poetry-rights",
+        "E-ROUTE-PUB-000055-poetry-simultaneous",
+        "E-ROUTE-PUB-000055-poetry-window",
+        "E-ROUTE-PUB-000055-poetry-channel",
+        "E-ROUTE-PUB-000055-poetry-max_poems",
+        "E-ROUTE-PUB-000055-poetry-payment"
+      ],
+      "rules": {
+        "languages": [
+          "en"
+        ],
+        "prior_publication": "no_previous_english_publication_including_web_social_video",
+        "ai_policy": "disclose_algorithm_AI_collaboration_and_found_material",
+        "fee": {
+          "amount": 3,
+          "currency": "USD",
+          "condition": "online; paper free"
+        },
+        "rights": "first_worldwide_serial_rights_copyright_retained",
+        "simultaneous": "allowed_notify",
+        "window": "Sep 1–Dec 15 and Jan 15–May 31 Eastern Time",
+        "channel": "portal_or_post_not_email",
+        "max_poems": 5,
+        "payment": {
+          "amount": 50,
+          "max_total": 300,
+          "currency": "USD",
+          "unit": "printed_page",
+          "translation_multiplier": 1.5
+        }
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000055-essay",
+      "publication_id": "PUB-000055",
+      "forms": [
+        "essay",
+        "creative_nonfiction"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://agnionline.bu.edu/submit/",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000055-essay-languages",
+        "E-ROUTE-PUB-000055-essay-prior_publication",
+        "E-ROUTE-PUB-000055-essay-ai_policy",
+        "E-ROUTE-PUB-000055-essay-fee",
+        "E-ROUTE-PUB-000055-essay-rights",
+        "E-ROUTE-PUB-000055-essay-simultaneous",
+        "E-ROUTE-PUB-000055-essay-window",
+        "E-ROUTE-PUB-000055-essay-channel",
+        "E-ROUTE-PUB-000055-essay-max_pieces",
+        "E-ROUTE-PUB-000055-essay-payment",
+        "E-ROUTE-PUB-000055-essay-excluded"
+      ],
+      "rules": {
+        "languages": [
+          "en"
+        ],
+        "prior_publication": "no_previous_english_publication_including_web_social_video",
+        "ai_policy": "disclose_algorithm_AI_collaboration_and_found_material",
+        "fee": {
+          "amount": 3,
+          "currency": "USD",
+          "condition": "online; paper free"
+        },
+        "rights": "first_worldwide_serial_rights_copyright_retained",
+        "simultaneous": "allowed_notify",
+        "window": "Sep 1–Dec 15 and Jan 15–May 31 Eastern Time",
+        "channel": "portal_or_post_not_email",
+        "max_pieces": 1,
+        "payment": {
+          "amount": 30,
+          "max_total": 300,
+          "currency": "USD",
+          "unit": "printed_page",
+          "translation_multiplier": 1.5
+        },
+        "excluded": [
+          "academic_essay",
+          "pure_journalism"
+        ]
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    },
+    {
+      "id": "ROUTE-PUB-000064-poetry",
+      "publication_id": "PUB-000064",
+      "forms": [
+        "poetry"
+      ],
+      "kind": "manuscript",
+      "guidelines_url": "https://www.poetryfoundation.org/poetrymagazine/submit",
+      "evidence_ids": [
+        "E-ROUTE-PUB-000064-poetry-prior_publication",
+        "E-ROUTE-PUB-000064-poetry-simultaneous",
+        "E-ROUTE-PUB-000064-poetry-payment",
+        "E-ROUTE-PUB-000064-poetry-channel"
+      ],
+      "rules": {
+        "prior_publication": "no_prior_publication_including_social_media",
+        "simultaneous": "allowed_notify",
+        "payment": {
+          "amount": 500,
+          "currency": "USD",
+          "unit": "text_poem"
+        },
+        "channel": "submission_portal"
+      },
+      "live_status": "unknown",
+      "review_status": "primary_cached_recheck_required"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-ROUTE-PUB-000044-literary-manuscript-channel",
+      "entity_id": "ROUTE-PUB-000044-literary-manuscript",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000044-20261203"
+      ],
+      "locator": "Official index extract, Om Provins; direct page unavailable",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000044-literary-manuscript-formats",
+      "entity_id": "ROUTE-PUB-000044-literary-manuscript",
+      "field": "formats",
+      "value": [
+        "pdf"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000044-20261203"
+      ],
+      "locator": "Official index extract, Om Provins; direct page unavailable",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-min_age",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "min_age",
+      "value": 14,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-max_age",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "max_age",
+      "value": 21,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-languages",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "languages",
+      "value": [
+        "sv"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-max_pages",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "max_pages",
+      "value": 2,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-channel",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "channel",
+      "value": "form_or_email",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-formats_preferred",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "formats_preferred",
+      "value": [
+        "doc",
+        "email_text",
+        "form_text"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000045-young-writers-pdf_accepted",
+      "entity_id": "ROUTE-PUB-000045-young-writers",
+      "field": "pdf_accepted",
+      "value": false,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000045-20261203"
+      ],
+      "locator": "Official indexed Bli publicerad section",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000046-literary-manuscript-channel",
+      "entity_id": "ROUTE-PUB-000046-literary-manuscript",
+      "field": "channel",
+      "value": "email",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000046-20261203"
+      ],
+      "locator": "Direct cached lines 40–52; corroborated by newer index",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000046-literary-manuscript-formats",
+      "entity_id": "ROUTE-PUB-000046-literary-manuscript",
+      "field": "formats",
+      "value": [
+        "docx"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000046-20261203"
+      ],
+      "locator": "Direct cached lines 40–52; corroborated by newer index",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000046-literary-manuscript-regional_preference",
+      "entity_id": "ROUTE-PUB-000046-literary-manuscript",
+      "field": "regional_preference",
+      "value": "Jönköping County; other submissions considered",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000046-20261203"
+      ],
+      "locator": "Direct cached lines 40–52; corroborated by newer index",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000046-literary-manuscript-max_words",
+      "entity_id": "ROUTE-PUB-000046-literary-manuscript",
+      "field": "max_words",
+      "value": 2500,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000046-20261203"
+      ],
+      "locator": "Direct cached lines 40–52; corroborated by newer index",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000149-editorial-material-channel",
+      "entity_id": "ROUTE-PUB-000149-editorial-material",
+      "field": "channel",
+      "value": "editorial_contact",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000149-20261203"
+      ],
+      "locator": "Official indexed Medverkan; direct page unavailable",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000149-editorial-material-rights",
+      "entity_id": "ROUTE-PUB-000149-editorial-material",
+      "field": "rights",
+      "value": "electronic_publication_reserved_unless_otherwise_agreed",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000149-20261203"
+      ],
+      "locator": "Official indexed Medverkan; direct page unavailable",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000149-editorial-material-theme_inquiry",
+      "entity_id": "ROUTE-PUB-000149-editorial-material",
+      "field": "theme_inquiry",
+      "value": "encouraged_before_sending",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000149-20261203"
+      ],
+      "locator": "Official indexed Medverkan; direct page unavailable",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-languages",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "prior_publication",
+      "value": "no_previous_english_publication_including_web_social_video",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-ai_policy",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "ai_policy",
+      "value": "disclose_algorithm_AI_collaboration_and_found_material",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-fee",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "fee",
+      "value": {
+        "amount": 3,
+        "currency": "USD",
+        "condition": "online; paper free"
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-rights",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "rights",
+      "value": "first_worldwide_serial_rights_copyright_retained",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-window",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "window",
+      "value": "Sep 1–Dec 15 and Jan 15–May 31 Eastern Time",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-channel",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "channel",
+      "value": "portal_or_post_not_email",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-max_poems",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "max_poems",
+      "value": 5,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-poetry-payment",
+      "entity_id": "ROUTE-PUB-000055-poetry",
+      "field": "payment",
+      "value": {
+        "amount": 50,
+        "max_total": 300,
+        "currency": "USD",
+        "unit": "printed_page",
+        "translation_multiplier": 1.5
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-languages",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "languages",
+      "value": [
+        "en"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-prior_publication",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "prior_publication",
+      "value": "no_previous_english_publication_including_web_social_video",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-ai_policy",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "ai_policy",
+      "value": "disclose_algorithm_AI_collaboration_and_found_material",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-fee",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "fee",
+      "value": {
+        "amount": 3,
+        "currency": "USD",
+        "condition": "online; paper free"
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-rights",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "rights",
+      "value": "first_worldwide_serial_rights_copyright_retained",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-simultaneous",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-window",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "window",
+      "value": "Sep 1–Dec 15 and Jan 15–May 31 Eastern Time",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-channel",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "channel",
+      "value": "portal_or_post_not_email",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-max_pieces",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "max_pieces",
+      "value": 1,
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-payment",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "payment",
+      "value": {
+        "amount": 30,
+        "max_total": 300,
+        "currency": "USD",
+        "unit": "printed_page",
+        "translation_multiplier": 1.5
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000055-essay-excluded",
+      "entity_id": "ROUTE-PUB-000055-essay",
+      "field": "excluded",
+      "value": [
+        "academic_essay",
+        "pure_journalism"
+      ],
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000055-20261203"
+      ],
+      "locator": "Direct cached lines 83–125",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000064-poetry-prior_publication",
+      "entity_id": "ROUTE-PUB-000064-poetry",
+      "field": "prior_publication",
+      "value": "no_prior_publication_including_social_media",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000064-20261203"
+      ],
+      "locator": "Official index extract, submission page; direct open failed; portal snapshot not live",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000064-poetry-simultaneous",
+      "entity_id": "ROUTE-PUB-000064-poetry",
+      "field": "simultaneous",
+      "value": "allowed_notify",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000064-20261203"
+      ],
+      "locator": "Official index extract, submission page; direct open failed; portal snapshot not live",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000064-poetry-payment",
+      "entity_id": "ROUTE-PUB-000064-poetry",
+      "field": "payment",
+      "value": {
+        "amount": 500,
+        "currency": "USD",
+        "unit": "text_poem"
+      },
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000064-20261203"
+      ],
+      "locator": "Official index extract, submission page; direct open failed; portal snapshot not live",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    },
+    {
+      "id": "E-ROUTE-PUB-000064-poetry-channel",
+      "entity_id": "ROUTE-PUB-000064-poetry",
+      "field": "channel",
+      "value": "submission_portal",
+      "source_ids": [
+        "SRC-CORRECTIVE-PUB-000064-20261203"
+      ],
+      "locator": "Official index extract, submission page; direct open failed; portal snapshot not live",
+      "observed_at": "2026-12-03",
+      "quality": "official_cached",
+      "valid_until": null,
+      "load_bearing": false,
+      "notes": "Staged only; publisher-declared rule requires current and full-context recheck."
+    }
+  ],
+  "source_attachments": [
+    {
+      "publication_id": "PUB-000044",
+      "source_id": "SRC-CORRECTIVE-PUB-000044-20261203"
+    },
+    {
+      "publication_id": "PUB-000045",
+      "source_id": "SRC-CORRECTIVE-PUB-000045-20261203"
+    },
+    {
+      "publication_id": "PUB-000046",
+      "source_id": "SRC-CORRECTIVE-PUB-000046-20261203"
+    },
+    {
+      "publication_id": "PUB-000149",
+      "source_id": "SRC-CORRECTIVE-PUB-000149-20261203"
+    },
+    {
+      "publication_id": "PUB-000055",
+      "source_id": "SRC-CORRECTIVE-PUB-000055-20261203"
+    },
+    {
+      "publication_id": "PUB-000064",
+      "source_id": "SRC-CORRECTIVE-PUB-000064-20261203"
+    }
+  ]
+}
