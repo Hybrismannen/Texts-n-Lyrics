@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install read-only extraction utilities
-        run: sudo apt-get update && sudo apt-get install -y antiword unrtf
+        run: sudo apt-get update && sudo apt-get install -y antiword unrtf catdoc
       - name: Validate committed literary surfaces and proposal receipts
         run: |
           python3 tools/test_author_lock.py

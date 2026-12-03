@@ -1,5 +1,5 @@
 import unittest
-from extraction_forensics import classify,changes
+from extraction_forensics import classify,changes,locate_blocks
 class Tests(unittest.TestCase):
     def test_strict_categories(self):
         for a,b,want in [
@@ -20,4 +20,14 @@ class Tests(unittest.TestCase):
         self.assertEqual(r["edit_counts"]["replace_blocks"],1)
         self.assertEqual(r["edit_counts"]["source_tokens_affected"],1)
         self.assertNotEqual(r["lexeme_sequence_similarity"],1)
+    def test_duplicate_prefix_and_positions(self):
+        r=locate_blocks("one two three","one two one two three")
+        self.assertEqual(len(r),1)
+        self.assertEqual(r[0]["operation"],"insert")
+        self.assertTrue(r[0]["equals_other_prefix"])
+        self.assertEqual(r[0]["identical_sequence_occurrences_in_other"],1)
+        r=locate_blocks("one two three","one three")
+        self.assertEqual(r[0]["operation"],"delete")
+        self.assertFalse(r[0]["at_source_start"])
+        self.assertFalse(r[0]["at_source_end"])
 if __name__=="__main__":unittest.main()
