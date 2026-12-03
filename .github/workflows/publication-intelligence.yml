@@ -33,6 +33,7 @@ jobs:
       - run: python3 tools/test_private_submission_gate.py
       - run: python3 tools/check_publication_rechecks.py
       - run: python3 tools/check_publication_round3.py
+      - run: python3 tools/check_publication_round4.py
       - run: python3 tools/validate_harp.py
       - run: python3 tools/test_site.py
       - run: node --check docs/assets/app.js

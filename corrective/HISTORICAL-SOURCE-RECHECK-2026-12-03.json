@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-03",
+  "scope": "targeted historical message retrieval; metadata only",
+  "cases": [
+    {
+      "work_id": "W-82caa08c4187",
+      "message_date_hint": "2025-09-30",
+      "status": "RETRIEVAL_POINTER_ONLY",
+      "exact_body_retrieved": false
+    },
+    {
+      "work_id": "W-dcbe23aa3fa6",
+      "status": "PARTIAL_OR_METADATA_ONLY",
+      "exact_body_retrieved": false
+    },
+    {
+      "work_id": "W-261161f4a87b",
+      "status": "METADATA_ONLY",
+      "exact_body_retrieved": false
+    }
+  ],
+  "originals_added": 0,
+  "work_homes_promoted": 0,
+  "release": "HOLD",
+  "note": "Retrieval summary indicated possible original message for first case but did not return verbatim body. No original text or private message locator disclosed."
+}

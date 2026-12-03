@@ -24,3 +24,6 @@ Use `python3 tools/private_submission_gate.py /absolute/private/case.json --as-o
 
 ## Editorial samples (staged)
 `python3 tools/check_publication_round3.py` validates the combined proposed route overlay and sample metadata without promoting. Editorial observations describe individually read samples only; no acceptance probability, representative editorial DNA or author eligibility is inferred. Never store external poem full text; use factual attribution, source locator and original analysis. All source and route approvals remain HOLD.
+
+## Swedish and English route extension (staged)
+`python3 tools/check_publication_round4.py` validates ten combined staged routes, including seven from round 4, without promoting. Editorial invitations and age/geographic restrictions are distinct from open calls. Cached deadlines and index extracts do not establish live status. No actual author eligibility inferred.
