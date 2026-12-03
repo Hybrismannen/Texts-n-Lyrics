@@ -6,6 +6,12 @@ import olefile
 from final_corrective_audit import ROOT,decode,extract,blob
 from extraction_forensics import lex,locate_blocks
 
+def decode_property_string(value,codepage):
+    # OLE SummaryInformation PID_CODEPAGE uses 10000 for Macintosh Roman.
+    # Python's cp10000 alias is not guaranteed to exist; do not silently decode as Windows-1252.
+    enc={10000:"mac_roman",1200:"utf-16le",1201:"utf-16be",65001:"utf-8"}.get(codepage,"cp"+str(codepage))
+    return value.decode(enc,errors="strict").rstrip("\0")
+
 def metadata_candidates(path):
     with olefile.OleFileIO(str(path)) as ole:
         md=ole.get_metadata()
@@ -14,8 +20,8 @@ def metadata_candidates(path):
         for name in ("title","subject","comments","keywords","author","last_saved_by","template"):
             x=getattr(md,name,None)
             if isinstance(x,bytes):
-                try:x=x.decode("utf-16le" if cp==1200 else "cp"+str(cp),errors="strict")
-                except (UnicodeError,LookupError):x=decode(x)[0]
+                try:x=decode_property_string(x,cp)
+                except (UnicodeError,LookupError):continue
             if isinstance(x,str) and x.strip():fields[name]=lex(x)
         return fields
 
