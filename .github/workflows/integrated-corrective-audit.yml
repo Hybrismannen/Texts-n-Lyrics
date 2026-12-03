@@ -5,6 +5,9 @@ on:
     paths:
       - 'corrective/**'
       - 'tools/final_corrective_audit.py'
+      - 'tools/extraction_forensics.py'
+      - 'tools/test_extraction_forensics.py'
+      - 'tools/extraction_metadata_diagnosis.py'
       - '.github/workflows/integrated-corrective-audit.yml'
   workflow_dispatch:
 permissions:
@@ -20,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install read-only extraction utilities
-        run: sudo apt-get update && sudo apt-get install -y antiword unrtf catdoc
+        run: sudo apt-get update && sudo apt-get install -y antiword unrtf catdoc python3-olefile
       - name: Validate committed literary surfaces and proposal receipts
         run: |
           python3 tools/test_author_lock.py
@@ -41,6 +44,8 @@ jobs:
         run: |
           python3 tools/test_extraction_forensics.py
           python3 tools/extraction_forensics.py --out /tmp/extraction-forensics.json
+      - name: Diagnose metadata and hyperlink instruction differences
+        run: /usr/bin/python3 tools/extraction_metadata_diagnosis.py --forensics /tmp/extraction-forensics.json --out /tmp/extraction-metadata-diagnosis.json
       - name: Confirm no repository content modified
         run: git diff --exit-code && test -z "$(git status --porcelain --untracked-files=no)"
       - uses: actions/upload-artifact@v4
@@ -49,4 +54,5 @@ jobs:
           path: |
             /tmp/registered-inventory-audit.json
             /tmp/extraction-forensics.json
+            /tmp/extraction-metadata-diagnosis.json
           retention-days: 30
