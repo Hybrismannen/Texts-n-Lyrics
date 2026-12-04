@@ -32,7 +32,7 @@ def main():
     unchecked=[d for d in docs if d.get("editorial_review_status")!="source_checked_ai_interpretation"]
     if len(review)!=len(config["reviews"]):
         raise SystemExit("Editorial review count mismatch")
-    if len(docs)!=117 or coverage["canonical"]!=len(docs):
+    if coverage["canonical"]!=len(docs) or atlas["summary"]["canonical_unique_texts"]!=len(docs):
         raise SystemExit("Canonical grain unexpected, inspect source before continue")
     for d in review:
         cfg=config["reviews"].get(d["original"])
@@ -81,12 +81,12 @@ def main():
       ["Källfiler med segmenteringsregler",len(segdoc),"Textblock undersökta, inte säkra individuella verk"],
       ["Preliminära deltextblock",len(segments),"Har egna sidor och räknas inte som nya källor"],
       ["Källor med endast osäkra artistnamnsomnämnanden",sum(bool(d["tentative_performer_ids"]) for d in docs),"Inkluderas inte i säkra artisttotaler"],
-      ["Chattreferenser utan verifierad fulltext",len(atlas["pending_chat_titles"]),"Metadata finns, men inget källunderlag för djupanalys"],
+      ["Historiska chattreferenser",len(atlas["pending_chat_titles"]),"Referensregister, inte antal saknade fulltexter"],
       ["Mänskligt godkända litterära tolkningar",0,"Författarens godkännande har inte dokumenterats"]
     ])+"\n"
     overview+="## Valideringsnivåer\n\n"
-    overview+="1. **Maskinkontrollerad fulltext:** för 117 källor; frekvens och struktur kan räknas om.\n"
-    overview+="2. **Källankrad AI-närläsning:** 12 specifika texter, med kontrollerade belägg.\n"
+    overview+="1. **Maskinkontrollerad fulltext:** för "+str(len(docs))+" källor; frekvens och struktur kan räknas om.\n"
+    overview+="2. **Källankrad AI-närläsning:** "+str(len(review))+" specifika texter, med kontrollerade belägg.\n"
     overview+="3. **Provisorisk verksegmentering:** elva textblock ur tre källor; en angiven återanvändning av text.\n"
     overview+="4. **Författarens godkännande:** ännu inte registrerat, får aldrig antas.\n\n"
     overview+="## Granskningsvägar\n\n"
@@ -99,7 +99,7 @@ def main():
     overview+="**Kvalitetsprincip:** artistnämning ≠ artistkredit, fil ≠ litterärt verk, dokumentversion ≠ nytt verk, ordträff ≠ bevisad tolkning.\n"
     write(WIKI/"Quality-Overview.md",overview)
     queue_text="# Närläsningskö – redaktionell validering\n\n"
-    queue_text+="**Status:** "+str(len(review))+" av "+str(len(docs))+" har fått källankrad AI-tolkning; "+str(len(unchecked))+" återstår. Alla 117 har redan kvantitativa analyssidor.\n\n"
+    queue_text+="**Status:** "+str(len(review))+" av "+str(len(docs))+" har fått källankrad AI-tolkning; "+str(len(unchecked))+" återstår. Alla "+str(len(docs))+" har redan kvantitativa analyssidor.\n\n"
     queue_text+="Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en rangordning av verkens litterära värde.\n\n"
     queue_text+="## Källankrade tolkningar som redan finns\n\n"
     queue_text+=table(["Text","Källbelägg","Status"],[

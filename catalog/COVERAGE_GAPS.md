@@ -66,3 +66,7 @@ Håll följande separata i UI och API:
 ## Drive: BLÄCK 2024 (2026-12-02)
 
 Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egna verkshem med extern källstatus. Det sammansatta verket samt den offentligt verifierade medverkan dokumenteras separat i [Publika verk och medverkanden](../wiki/Publika-verk.md). Ingen privat manusfulltext har återpublicerats eller räknats som importerad korpus. Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter.
+
+## Fulltextinhämtning 2026-12-04
+
+Författarens beslut: om en text finns och kan läsas ska den införas i arkivet. 13 textrepresentationer och en patoisversion har säkrats från Drive och filbiblioteket, med [källspårning](fulltext_intake_2026-12-04.json). De fem BLÄCK-texterna ingår i importen. Chattretrieval gav belägg för ytterligare titlar men inte de kompletta ordagranna meddelandena; dessa får inte rekonstrueras. Innehållet i Apple Anteckningar är inte direkt åtkomligt via skärmbilderna. Author Lock kräver författarens exakta PR-godkännande innan förslaget får bli auktoriserat.

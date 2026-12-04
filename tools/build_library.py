@@ -223,7 +223,7 @@ def main():
       "physical_text_files":unique_index["source_files"]+len(readable_paths),
       "detected_subworks_in_compilations":len(subworks),
       "potential_work_units":len(documents)+sum(max(0,r["container_segments"]-1) for r in documents),
-      "count_note":"The 117 canonical unique source texts are deduplicated. Subworks in collection files are not added to the main count. This is not a verified count of distinct literary works.",
+      "count_note":"Canonical unique source texts are deduplicated. Subworks in collection files are not added to the main count. This is not a verified count of distinct literary works.",
       "editorial_transcriptions":len(editorial_entries),"word_tokens":sum(r["tokens"] for r in documents),
       "distinct_wordforms":len(lexical),"duplicate_source_sets":[g["members"] for g in unique_index["groups"] if len(g["members"])>1],
       "source_genres":dict(genre),"theme_document_frequency":dict(themes),"subject_document_frequency":dict(subjects),

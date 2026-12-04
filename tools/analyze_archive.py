@@ -418,7 +418,7 @@ def main():
       "[Ladda ned hela spårbarhetsregistret](../analytics/unique_text_index.csv) · [JSON med detaljer](../analytics/unique_text_index.json)\n")
     # Non-wiki GitHub README (generated)
     readme=("# Texts-n-Lyrics · Linus Fast\n\n"
-      "> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\n"
+      "> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Apple Anteckningar och historiska chattreferenser är delvis avstämda; ytterligare fulltexter återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\n"
 
       "Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.\n\n"
       "## Arkivet i siffror – unika källtexter\n\n"+table([["Unika textkällor","Ordförekomster","Distinkta ordformer","Upprepade rader borttagna (ord)"],

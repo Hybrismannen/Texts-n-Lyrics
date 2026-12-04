@@ -101,6 +101,9 @@ def page(h,coverage):
         if public.get("version_note"):rows.append(["Version",public["version_note"]])
     else:
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
+    if src and public:
+        rows += [["Källbärare",public["source_form"]],["Källtitel",public["source_title"]],["Scenbelägg",public["performance_evidence"]]]
+        if public.get("version_note"):rows.append(["Version",public["version_note"]])
     if screens:
         rows.append(["Titel i Anteckningar",", ".join(x["title"] for x in screens)])
         rows.append(["Sökning i Anteckningar",", ".join(queries)])
@@ -166,6 +169,8 @@ def page(h,coverage):
         if public.get("parent"):result.append("- Del av: "+link(public["parent_page"],public["parent"])+".")
         if public.get("children"):
             for title,p in zip(public["children"],public["child_pages"]):result.append("- Delverk: "+link(p,title)+".")
+    if src and src["original"] in h.get("intake_sources",{}):
+        result.append("- Källspårning: "+link("catalog/fulltext_intake_2026-12-04.json","Importmanifest")+".")
     if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
     if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
     if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])
@@ -183,12 +188,14 @@ def main():
         key=norm(title)
         if key in homes:return homes[key]
         h=home(title,key,kind);homes[key]=h;return h
+    intake_path=ROOT/"catalog/fulltext_intake_2026-12-04.json"
+    intake_sources={x["path"]:x for x in load("catalog/fulltext_intake_2026-12-04.json")["records"]} if intake_path.exists() else {}
     for doc in atlas["documents"]:
         key=norm(doc["title"])
         if key in homes and homes[key]["source"]:
             key=key+"--"+hashlib.sha256(doc["original"].encode()).hexdigest()[:10]
         h=homes.setdefault(key,home(doc["title"],key,"canonical_source"))
-        h["source"]=doc;h["status"]="source_available"
+        h["source"]=doc;h["status"]="source_available";h["intake_sources"]=intake_sources
     for idx,ref in enumerate(atlas["pending_chat_titles"],1):
         h=existing(ref["title"],"chat_reference")
         h["references"].append({"index":idx,"title":ref["title"]})

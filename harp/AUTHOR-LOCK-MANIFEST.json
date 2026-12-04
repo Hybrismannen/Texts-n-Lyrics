@@ -241,6 +241,27 @@
     "readable/songs/Daddy Ferma - Social Gravitation.rtf.txt": "4f8f32b10677731fe69230f678ef27b143b4d333",
     "readable/songs/Daddy Ferma - To narrow.rtf.txt": "e10b3467c6819e177d13b5b4e920ddc5d3644cf8",
     "readable/songs/Daddy Ferma - Watering my inner.rtf.txt": "b84070e443e95f9a32a16d1f1b721822afecf75a",
-    "readable/songs/Daddy Ferma - What a ting.rtf.txt": "b938f21b9a046b340a4e05d027815a7bb6ce2dfb"
+    "readable/songs/Daddy Ferma - What a ting.rtf.txt": "b938f21b9a046b340a4e05d027815a7bb6ce2dfb",
+    "originals/lyrics/Couteraction Housecleaning.txt": "819d7f59774b2c38d0756aef084d40d20c246915",
+    "originals/lyrics/Message from di yard.txt": "a3444372b3f903291e7257770cfd864ef2948fd3",
+    "originals/lyrics/_versions/Message from di yard - version 2.txt": "e4cc403f1548a7a74cbdf20c60c70dd090fd1501",
+    "originals/poetry/Ashe: Hem.txt": "1cd0c654285ca68060c70b7055d423d62ca13df8",
+    "originals/poetry/Drift.txt": "8eda0f3948a819939eda420799b649c13c149bff",
+    "originals/poetry/Gemener.txt": "8739f06cf57e323bd284e2e36180415c2b317037",
+    "originals/poetry/Hantverket: Nervlåtning.txt": "c2fe4cc0d54b424cb116d420bd7be0816ddd49e9",
+    "originals/poetry/Hrämndeologi.txt": "f7549369b8b0150b3f10c34ed18bdbf5cff25c1f",
+    "originals/poetry/Ingen blöt filt vid bästfronten.txt": "d92d72add251347f9b72f217e69f701f2eb05dd7",
+    "originals/poetry/Ohm.txt": "147ccc69065b5fa462d71b6e2df000c8b706363f",
+    "originals/poetry/Sjurätters matprosa.txt": "fb164dce87f7d7619626b91ef7b4bfe8eb3cf34e",
+    "originals/poetry/Tempura.txt": "8011c5b1251bfafcb1e55e7b22a75f93d89cf368",
+    "originals/poetry/Vårätt.txt": "1dccca1b162b29ea56783ab365c8a1cbfe3a9440",
+    "originals/poetry/Önskar vitt och brett.txt": "5f228ca70abdaff7fb04a0673961744b7d4591a9"
+  },
+  "proposed_addition": {
+    "source_commit": "23568eb59413c8a8beb7f9bc087b333198cd22e4",
+    "source_manifest": "catalog/fulltext_intake_2026-12-04.json",
+    "status": "proposal_requires_exact_author_approval",
+    "old_files_unchanged": 236,
+    "additional_files": 14
   }
 }
