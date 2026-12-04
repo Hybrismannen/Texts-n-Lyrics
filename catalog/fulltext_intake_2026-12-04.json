@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "author_instruction": "Hämta in alla texter - om texten finns ska den läggas in",
+  "records": [
+    {
+      "title": "Drift",
+      "path": "originals/poetry/Drift.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "1. Drift",
+        "url": "https://docs.google.com/document/d/1jcWFCR4AnNGgE97We_mu3IFhFjt6YAnJMNHwCc_Mwi4/edit",
+        "revision_id": "AHj4eMRmNPCyYNusCaiZsYZOFjFIcOGnSn4DrGEOU6XdFb2pZdutyr0dBlY_GWMDvsGHyIae0k06NM7H38VTeA"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Ohm",
+      "path": "originals/poetry/Ohm.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "2. Ohm",
+        "url": "https://docs.google.com/document/d/1xV9pBLopiJmrWTPgyilzhoOsiItXh8dGYneQF3kWzPo/edit",
+        "revision_id": "AHj4eMRt1pQbzkSXzZZcQX5vKsxyKy9oAhscbRq3C1F2X9Q8BSqY608QigqWnOWALWZyAmAb0enDoxM2T_aU0w"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Hrämndeologi",
+      "path": "originals/poetry/Hrämndeologi.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "3. Hrämndeologi",
+        "url": "https://docs.google.com/document/d/10floGphLM6BAKnBobd2-kDiBScqH-pYZrnY84DHO6z0/edit",
+        "revision_id": "AHj4eMRTeRT4gfC9JuVjfnOsZvK1M4h65dKxVxuFUH2DN9_qn8poWBl9CxYWyTaCe8ImCFRU8y4_wh8FbKXVgw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Scenanvisningar och versmått i den separata källtexten har bevarats. Framfördes inte på BLÄCK 2024."
+    },
+    {
+      "title": "Hantverket: Nervlåtning",
+      "path": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "4. Hantverket: Nervlåtning",
+        "url": "https://docs.google.com/document/d/1mppwDDsecpuLmhff5QAERIgTGIVH-K5klsAqIYigjko/edit",
+        "revision_id": "AHj4eMRpx2xKSEVO_GxzBOmVCcvYVIF-See1FDbXLRJJ_00Q6FUmfNmQoI3JEyGt8ACJRKuWlk9rQ_Vv0wWkOg"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Ashe: Hem",
+      "path": "originals/poetry/Ashe: Hem.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "5. Ashe: Hem",
+        "url": "https://docs.google.com/document/d/1gG_dgPIWbtqGV4_FNTB9Jg-hvCFnudxnVPqPaqhVymw/edit",
+        "revision_id": "AHj4eMQsAGDqwyKyQJbYWgbGIUYFu_nnHpV1YoNiWE4H6M0vd3w3W2q_yqe5bhLvMN_mgRU4hr_8wYcBGri3bw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Tempura",
+      "path": "originals/poetry/Tempura.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "1. Tempura",
+        "url": "https://docs.google.com/document/d/1DHLAuv5SggAOi97aU-8ZbQFwnHP0Rdw-VWzxKHjLv2E/edit",
+        "revision_id": "AHj4eMQn39aM15Vx2ka1Fgg0B6s4tdH8tvR_88Aagp3lvMd9-1xbmd5DVkxqmQ74QowfHFrcvMj-uaEPaG1Wtw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Önskar vitt och brett",
+      "path": "originals/poetry/Önskar vitt och brett.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: ”Önskar vitt och brett”"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Sjurätters matprosa",
+      "path": "originals/poetry/Sjurätters matprosa.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Sjurätters matprosa"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Vårätt",
+      "path": "originals/poetry/Vårätt.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Vårätt"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Gemener",
+      "path": "originals/poetry/Gemener.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: ”Gemener”"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Ingen blöt filt vid bästfronten",
+      "path": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Ingen blöt filt vid bästfronten"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Couteraction Housecleaning",
+      "path": "originals/lyrics/Couteraction Housecleaning.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "Couteraction Housecleaning.rtf",
+        "url": "https://drive.google.com/file/d/1P79CnIkBQinDekSBfyF0K_D_nBo4RLgF/view"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens counteraction-del; den efterföljande jämförelsetexten har utelämnats eftersom den inte är författarens eget verk. Bearbetnings- och rättighetsstatus ej slutverifierad."
+    },
+    {
+      "title": "Message from di yard",
+      "path": "originals/lyrics/Message from di yard.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "Message from di yard.rtf",
+        "url": "https://drive.google.com/file/d/1r76YMwIo1ByjyMk71zWvmVKSnJdkFo5h/view"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Fulltext från fristående RTF. Patoisbearbetning, inte anspråk på upphov till svensk förlaga."
+    },
+    {
+      "title": "brev från kolonin – patoisbearbetning",
+      "path": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "brev från kolonin.rtf",
+        "url": "https://drive.google.com/file/d/1hr78fcEQnr9siypEBS3NtiZKURiXxRTx/view"
+      },
+      "version_of": "originals/lyrics/Message from di yard.txt",
+      "format": "UTF-8 extract",
+      "note": "Endast författarens växelvisa patoisstrofer, inklusive ofullständig avslutningsstrof. Svensk tredjepartsförlaga utelämnad. Bevaras som variant, inte nytt kanoniskt verk."
+    }
+  ],
+  "excluded": "No reconstructed chat text; third-party comparison lyrics excluded; source documents unchanged."
+}
