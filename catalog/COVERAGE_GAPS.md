@@ -2,7 +2,9 @@
 
 **Status: ofullständig.** Detta är ett granskningsregister, inte en uppskattning av det totala antalet unika litterära verk.
 
-## Vad som har verifierats
+**Aktuell förslagsrevision, 2026-12-04:** 242 kanoniska källtexter, 258 verkshem, två saknade fulltexter och två separat redaktionella transkriptioner. 117-siffrorna nedan är historisk baslinje, inte aktuell korpus. Se [WP01-kvitto](../analytics/wp01_integrity.json) och [WP02 statusanalys](../reports/WP02/STATUS-AUDIT-2026-12-04.md). Main och extern publicering kvarstår HOLD.
+
+## Historisk inventering (117-baslinjen; före fulltextintaget)
 
 | Samling | Observerat antal | Vad antalet betyder | Ingår i nuvarande 117? |
 | --- | ---: | --- | --- |
