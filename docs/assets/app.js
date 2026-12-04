@@ -23,7 +23,7 @@ function go(k){return ROOT+(k==="home"?"index.html":k+".html")}
 function box(title,inner,note){return '<section class="block"><h2>'+esc(title)+'</h2>'+(note?'<p class="block-note">'+esc(note)+'</p>':"")+inner+'</section>'}
 function num(label,value){return '<div class="metric"><strong>'+esc(fmt(value))+'</strong><small>'+esc(label)+'</small></div>'}
 function stats(data){return '<div class="metrics">'+data.map(function(x){return num(x[0],x[1])}).join("")+'</div>'}
-function rows(head,body){return '<div class="table-wrap"><table class="data-table"><thead><tr>'+head.map(function(x){return "<th>"+esc(x)+"</th>"}).join("")+'</tr></thead><tbody>'+body.map(function(row){return "<tr>"+row.map(function(val){return "<td>"+val+"</td>"}).join("")+"</tr>"}).join("")+'</tbody></table></div>'}
+function rows(head,body){return '<div class="table-wrap" tabindex="0" role="region" aria-label="Rullningsbar datatabell"><table class="data-table"><thead><tr>'+head.map(function(x){return '<th scope="col">'+esc(x)+'</th>'}).join("")+'</tr></thead><tbody>'+body.map(function(row){return "<tr>"+row.map(function(val){return "<td>"+val+"</td>"}).join("")+"</tr>"}).join("")+'</tbody></table></div>'}
 function tally(items){var m=new Map();items.forEach(function(k){m.set(k,(m.get(k)||0)+1)});return [...m].sort(function(a,b){return b[1]-a[1]})}
 function fromObj(o){return Object.entries(o||{}).sort(function(a,b){return b[1]-a[1]})}
 function chart(data,style,maxItems){data=data.slice(0,maxItems||12);var m=Math.max(1,...data.map(function(d){return d[1]}));return '<div class="bars">'+data.map(function(d){return '<div class="bar-item"><div class="bar-label">'+esc(d[0])+'</div><div class="bar-track"><div class="bar-fill '+(style||"")+'" style="width:'+Math.max(1,d[1]/m*100).toFixed(2)+'%"></div></div><div class="bar-val">'+fmt(d[1])+'</div></div>'}).join("")+"</div>"}
@@ -69,7 +69,7 @@ var ds=state.atlas.documents,gen=[...new Set(ds.map(function(d){return d.genre})
 var form='<div class="controls"><div class="control search"><label for="q">Sök i text och titel</label><input id="q" type="search" placeholder="Sök på ord, tema eller titel"></div><div class="control"><label for="genre">Form/källgrupp</label><select id="genre"><option value="">Alla</option>'+gen.map(function(g){return '<option>'+esc(g)+'</option>'}).join("")+'</select></div><div class="control"><label for="role">Artistkredit</label><select id="role"><option value="">Alla</option><option value="linus-fast">Linus Fast</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option><option value="hy-the-man">The Hy The Man</option><option value="trubadur-o">Trubadur O</option><option value="none">Ej tilldelad kredit</option></select></div></div>';
 pane("view",title("Alla textkällor.<br><span>En spårbar katalog.</span>","Sök bland deduplicerade originaltextkällor och gå ned till deras individuella Markdown-sidor.")
 +stats([["Kanoniska källor",ds.length],["Deltextblock",state.atlas.subworks.length],["Chattreferenser",state.atlas.pending_chat_titles.length],["Samtliga wiki-textsidor",ds.length+state.atlas.subworks.length+state.atlas.pending_chat_titles.length+state.atlas.editorial_transcriptions.length]])
-+box("Sök och jämför",form+'<p class="tiny muted" id="work-count"></p><div class="split"><div id="work-list"></div><aside class="block work-detail" id="work-detail"></aside></div>')+
++box("Sök och jämför",form+'<p class="tiny muted" id="work-count" role="status"></p><div class="split"><div id="work-list"></div><aside class="block work-detail" id="work-detail"></aside></div>')+
 box("Delverk och ännu osäkrade original",'<p>Deltextblock granskas separat och räknas inte igen i totalsumman. Historiska chattitlar är referenser, inte importerade original.</p>'+a(url("wiki/Texts-Index.md"),"Alla individuella textenheter och källkontrollsidor →")));
 function update(){
 var q=document.getElementById("q").value.toLocaleLowerCase("sv-SE"),g=document.getElementById("genre").value,role=document.getElementById("role").value;
@@ -97,7 +97,7 @@ pane("view",title("Varje text har ett hem.<br><span>Oavsett källbärare.</span>
 "En genomgående katalog där du kan se text, metadata, analyser och exakt vilka original som är verifierade. Antalet katalogposter är inte antalet självständiga litterära verk.")
 +stats([["Katalogposter",data.homes],["Fulltextkällor",sum.source_available],["Deltexter",sum.section_available],["Fulltext ej inhämtad",sum.awaiting_original]])
 +box("Hela författarskapets textenheter",filterBox+
-'<p id="hcount" class="muted tiny"></p><div id="hlist"></div><div class="button-row"><button id="hmore" class="work-item" type="button">Visa fler träffar</button></div>',
+'<p id="hcount" class="muted tiny" role="status"></p><div id="hlist"></div><div class="button-row"><button id="hmore" class="work-item" type="button">Visa fler träffar</button></div>',
 "Titlar från tidigare chattar och Apple Anteckningar finns separat även när fulltext ännu inte inhämtats.")
 +box("Källstatus – principer",
 '<p><strong>Kanonisk fulltext</strong> analyseras direkt. <strong>Delverk</strong> räknas redan i sin samlingsfil. <strong>Redaktionella transkriptioner</strong> är inte säkrade original. <strong>Titelreferenser</strong> får endast metadata, inte fabricerad litterär analys.</p>'+
@@ -128,11 +128,11 @@ refresh(true);
 function chooseDocs(){return state.atlas.documents.filter(function(d){return !ARTIST||(ARTIST==="linus-fast"?d.publication_credit_id==="linus-fast":d.performer_ids?.includes(ARTIST))})}
 function artist(){
 var a0=state.atlas,profiles=a0.artist_metadata, profile=profiles.find(function(p){return p.id===ARTIST})||profiles[0];
-var id=ARTIST||profile.id, ap=a0.artists[id], ds=(id==="linus-fast"?a0.documents.filter(function(d){return d.publication_credit_id==="linus-fast"}):a0.documents.filter(function(d){return d.performer_ids?.includes(id)}));
+var id=ARTIST||profile.id, ap=a0.artists[id], ds=a0.documents.filter(function(d){return d.publication_credit_id===id});
 var mentions=a0.documents.filter(function(d){return d.tentative_performer_ids?.includes(id)});
 var links='<div class="subnav">'+profiles.map(function(p){return '<a class="'+(p.id===id?"active":"")+'" href="'+ROOT+'artists/'+p.id+'.html">'+esc(p.title)+'</a>'}).join("")+'</div>';
 pane("view",title(esc(profile.title)+".<br><span>Ord och uttryck.</span>",ap.description)
-+links+stats([["Källor med accepterad attributering",ds.length],["Ordförekomster",ap.tokens],["Osäkra namnträffar",mentions.length],["Källfamiljer",Object.keys(ap.genre_distribution).length]])
++links+stats([["Källor med accepterad attributering",ds.length],["Ordförekomster",ds.reduce(function(n,d){return n+d.tokens},0)],["Osäkra namnträffar",mentions.length],["Källfamiljer",groupGenres(ds).length]])
 +'<div class="sections"><div class="grid2">'+box("Genre-/formfördelning",chart(groupGenres(ds),"",12))+box("Tematisk profil",chart(groupThemes(ds),"gold",12))+'</div>'
 +box("Artistens lexikon",chart(contentFreq(ds,20),"blue",20),"Mäter innehållsord i den för närvarande styrkta delkorpusen.")
 +box("Källor med tydligare artistbelägg",rows(["Titel","Form","Ord","Läs"],ds.map(docRow)))+
@@ -166,7 +166,7 @@ document.getElementById("theme").onchange=update;update();
 function words(){
 var ds=state.atlas.documents;
 pane("view",title("Semantisk ordatlas.<br><span>En lexikal karta.</span>","Analysera ordformernas förekomst och spridning, och öppna de textrader där de faktiskt används.")
-+box("Filter och ordsökning",'<div class="controls"><div class="control"><label for="ww">Ordform</label><input id="ww" type="search" value="love"></div><div class="control"><label for="wg">Genre</label><select id="wg"><option value="">Alla</option>'+groupGenres(ds).map(function(x){return '<option>'+esc(x[0])+'</option>'}).join("")+'</select></div><div class="control"><label for="wa">Artist</label><select id="wa"><option value="">Alla</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option></select></div></div><div id="word-detail"></div>'));
++box("Filter och ordsökning",'<div class="controls"><div class="control"><label for="ww">Ordform</label><input id="ww" type="search" value="love"></div><div class="control"><label for="wg">Genre</label><select id="wg"><option value="">Alla</option>'+groupGenres(ds).map(function(x){return '<option>'+esc(x[0])+'</option>'}).join("")+'</select></div><div class="control"><label for="wa">Artist</label><select id="wa"><option value="">Alla</option><option value="linus-fast">Linus Fast</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option><option value="hy-the-man">The Hy The Man</option></select></div></div><div id="word-detail"></div>'));
 var params=new URLSearchParams(location.search);if(params.has("word"))document.getElementById("ww").value=params.get("word");if(params.has("artist"))document.getElementById("wa").value=params.get("artist");
 function update(){
 var w=document.getElementById("ww").value.trim().toLocaleLowerCase("sv-SE");
