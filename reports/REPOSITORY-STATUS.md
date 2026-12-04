@@ -44,3 +44,7 @@ Korpussiffror är dokumentbaserade, inte ett verifierat antal självständiga ve
 ## Author Lock – ändrad godkännandemodell
 
 Författarens direktiv 2026-12-04: [ägarlås utan dubbla konton](../AUTHOR-LOCK.md). Native migrering och verifiering återstår enligt [inställningsguide](../governance/OWNER-LOCK-SETUP.md). Ingen ändring av källor eller tidigare analysstatus, ingen merge eller author approval.
+
+## BDH – lokal granskning 2026-12-04
+
+[BDH output review](BDH-OUTPUT-REVIEW-2026-12-04.md): 347/347 kontroller, 19 HTML-sidor, 3 diagram, 41 renderade skärmbilder. Lokal granskning PASS inom testad omfattning; publicering, full tillgänglighetscertifiering, RefA och individuell rättighetskontroll HOLD. Inga originaländringar.

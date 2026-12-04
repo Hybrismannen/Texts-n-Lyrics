@@ -8,7 +8,7 @@
 
 ## Author Lock – ägarlås
 
-[Ägarstyrd merge](AUTHOR-LOCK.md) · [Engångsinställning](governance/OWNER-LOCK-SETUP.md). Författaren behöver inte ett andra konto. AI får föreslå; endast författaren får personligen acceptera exakt granskad PR-revision och sammanfoga. Native ruleset-migrering återstår; ingen automatisk merge.
+[Ägarstyrd merge](AUTHOR-LOCK.md) · [Engångsinställning](governance/OWNER-LOCK-SETUP.md). Författaren behöver inte ett andra konto. AI får föreslå; endast författaren får personligen acceptera exakt granskad PR-revision och sammanfoga. Native ruleset migrerad och verifierad aktiv 2026-12-04; anslutningens PR-bypass visar att exklusiv mänsklig behörighet ännu inte är säkerställd. Ingen automatisk merge.
 
 ## Aktuell datastatus
 
@@ -45,13 +45,13 @@ Källkod: [webbdashboard](docs/index.html) · [alla verkshem i webbgränssnittet
 
 **Publiceringsstatus vid baslinjen:** HTML, JavaScript och verkshemsdata kan byggas och valideras. GitHub Pages är **inte aktiverat**; en lyckad byggkörning utan körda `Setup Pages`, `Upload site artifact` och `Deploy GitHub Pages` är **inte** en publicerad webbplats.
 
-**Engångsåtgärd för ägaren:** Öppna repository **Settings → Pages → Build and deployment → Source: GitHub Actions**. Spara. Öppna sedan [Publish Texts-n-Lyrics Dashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/deploy-dashboard.yml) och välj **Run workflow**. Verifiera att även **deploy**-jobbet har genomförts och att GitHub visar en riktig `page_url` innan någon publik webbplatsadress kommuniceras.
+**Publiceringsgrind:** [BDH output review](reports/BDH-OUTPUT-REVIEW-2026-12-04.md) är lokal granskning, inte publiceringsklarering. Pages körs endast manuellt från main efter separat Director-beslut, RefA PASS och BDH SEO-releasebevis. Ingen automatisk Pages-publicering vid merge. När dessa grindar är uppfyllda kan ägaren aktivera Settings → Pages → Source: GitHub Actions och köra [Publish Texts-n-Lyrics Dashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/deploy-dashboard.yml).
 
 ## Separat GitHub Wiki
 
 Alla Markdown-sidor fungerar direkt i repoets `wiki/`-mapp. Den separata GitHub Wiki-fliken kräver ett initialt `Home` i Wiki-UI innan GitHub skapar `Texts-n-Lyrics.wiki.git`.
 
-**Engångsåtgärd:** Öppna [Wiki](https://github.com/Hybrismannen/Texts-n-Lyrics/wiki) och skapa/initialisera startsidan `Home`, om detta ännu inte har gjorts. Kör sedan [Corpus statistics and literary wiki source](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/corpus-statistics.yml). Den aktuella skyddade korpus-workflowen speglar inte till native Wiki. En separat godkänd spegling och verifiering krävs; Markdown-wikin i repot är den kanoniska källan.
+**Separat publiceringsbeslut:** Native Wiki initialiseras av ägaren och speglas endast genom manuellt godkänd [Wiki-workflow](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/publish-native-wiki.yml) från main när RefA är PASS. Korpus-workflowen speglar inte till native Wiki. Markdown-wikin i repot är den kanoniska källan.
 
 ## Omkörning av alla analyser
 

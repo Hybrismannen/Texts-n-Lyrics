@@ -25,3 +25,5 @@ Delverk och alternativa versioner dubbelräknas inte. Historisk källkreditering
 Kör `cd docs && python3 -m http.server 8000` och öppna `http://localhost:8000/`. JavaScript hämtar lokala JSON-filer; direkt öppning från filsystemet kan därför misslyckas. GitHub visar HTML-källkod, inte en driftsatt webbplats. Källregister på förslagsbranch är avsedda att granskas där; navigeringen använder källrevisionen i `data/repository_status.json`; samma-revisionslänkar används i Markdown. Ingen automatisk övergång till main.
 
 GitHub Pages är inte aktiverat vid kontroll 2026-12-04. Ingen påhittad webbplatsadress. Aktivering och eventuell separat Wiki-spegling är egna publiceringsbeslut, efter Author Lock och tillämplig RefA. [Driftinstruktion](../REPO_OPERATIONS.md) · [Author Lock](../AUTHOR-LOCK.md).
+
+[BDH output review](../reports/BDH-OUTPUT-REVIEW-2026-12-04.md) · 347/347 lokala kontroller; separat publiceringsgrind HOLD.

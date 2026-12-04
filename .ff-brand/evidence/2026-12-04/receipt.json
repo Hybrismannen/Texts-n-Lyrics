@@ -1,0 +1,1811 @@
+{
+  "revision": "4a069e66741f996ec3108a253413e5f1f5b9847d",
+  "routes": [
+    "docs/artists.html",
+    "docs/artists/abnocal.html",
+    "docs/artists/daddy-ferma.html",
+    "docs/artists/hy-the-man.html",
+    "docs/artists/linus-fast.html",
+    "docs/artists/lyrical-bonde.html",
+    "docs/artists/senor-dia-y-noche.html",
+    "docs/artists/sublime-groove.html",
+    "docs/artists/trubadur-o.html",
+    "docs/figures.html",
+    "docs/genres.html",
+    "docs/homes.html",
+    "docs/index.html",
+    "docs/publications.html",
+    "docs/quality.html",
+    "docs/themes.html",
+    "docs/words.html",
+    "docs/works.html",
+    "docs/wp02.html"
+  ],
+  "charts": [
+    "analytics/charts/content_words.svg",
+    "analytics/charts/source_families.svg",
+    "analytics/charts/themes.svg"
+  ],
+  "tests": [
+    {
+      "test": "docs_artists_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nArtistprofiler.\nEn katalog över röster.\n\nKrediterade kanoniska källtexter; noll betyder att ingen sådan källa är registrerad i aktuell korpus, inte "
+    },
+    {
+      "test": "docs_artists_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_1440 artist index",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nAbnocal.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte bevi"
+    },
+    {
+      "test": "docs_artists_abnocal_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_abnocal_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_abnocal_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_abnocal_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nDaddy Ferma.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte "
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nThe Hy The Man.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. In"
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_hy-the-man_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nLinus Fast.\nOrd och uttryck.\n\nLitterär kreditering som Linus Fast; det överordnade författarskapet omfattar hela arkivet separat.\n\nLinus Fast\nDaddy "
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_linus-fast_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nLyrical Bonde.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Int"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSeñor Día y Noche.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat."
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSublime Groove.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. In"
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_sublime-groove_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nTrubadur O.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte b"
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_trubadur-o_1440 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nFigurer och röster.\nÅterkommande namn.\n\nEtt urval explicit namngivna personer, figurer och artistpersonae. Namnträffar är inte bevis för huvudperson"
+    },
+    {
+      "test": "docs_figures_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_figures_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_figures_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_genres_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nGenrer och former.\nTextens miljö.\n\nVälj en källfamilj och jämför språk, motiv, omfång och original.\n\n10\nKällfamiljer\n242\nUnika textkällor\nArkivfamil"
+    },
+    {
+      "test": "docs_genres_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_genres_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_genres_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nVarje text har ett hem.\nOavsett källbärare.\n\nEn genomgående katalog där du kan se text, metadata, analyser och exakt vilka original som är verifiera"
+    },
+    {
+      "test": "docs_homes_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_homes_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_1440 complete homes",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_1440 missing filter",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nEtt författarskap.\nMånga litterära röster.\n\nKälltroget arkiv, språkliga mönster och analyser på författar-, artist-, genre- och textnivå.\n\n242\nUnika"
+    },
+    {
+      "test": "docs_index_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_index_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_index_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nPublication Intelligence.\nPubliceringsbibliotek.\n\nRedaktionell upptäckt och källbundna manusvägar. Ingen post är klar för inskick. Inga manus skicka"
+    },
+    {
+      "test": "docs_publications_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_publications_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_1440 publication filter",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nKällor och kvalitet.\nVarje påstående har en status.\n\nRedovisning av deduplicering, attribuering, redaktionell validering och återstående osäkerheter"
+    },
+    {
+      "test": "docs_quality_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_quality_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_quality_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_themes_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nTeman och ämnen.\nBetydelser i förändring.\n\nAutomatiska temamarkörer skiljs från litterär närläsning och källbelagda tolkningar.\n\nTematiska markörer\n"
+    },
+    {
+      "test": "docs_themes_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_themes_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_themes_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSemantisk ordatlas.\nEn lexikal karta.\n\nAnalysera ordformernas förekomst och spridning, och öppna de textrader där de faktiskt används.\n\nFilter och o"
+    },
+    {
+      "test": "docs_words_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_words_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_1440 word search zero",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nAlla textkällor.\nEn spårbar katalog.\n\nSök bland deduplicerade originaltextkällor och gå ned till deras individuella Markdown-sidor.\n\n242\nKanoniska k"
+    },
+    {
+      "test": "docs_works_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_works_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_works_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_works_1440 complete archive",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 no misleading page total",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 zero search",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 text search",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_1440 keyboard selection",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nWP02 · Författarskapsanalys\n\nRedaktionellt analysförslag · RefA HOLD. Arkivets införlivande är inte författargodkännande av analysen.\n\n242\nKanoniska"
+    },
+    {
+      "test": "docs_wp02_1440 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_wp02_1440 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_wp02_1440 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_wp02_1440 reports",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_1440 WP02 count",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nArtistprofiler.\nEn katalog över röster.\n\nKrediterade kanoniska källtexter; noll betyder att ingen sådan källa är registrerad i aktuell korpus, inte "
+    },
+    {
+      "test": "docs_artists_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_390 artist index",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nAbnocal.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte bevi"
+    },
+    {
+      "test": "docs_artists_abnocal_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_abnocal_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_abnocal_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_abnocal_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_abnocal_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nDaddy Ferma.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte "
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_daddy-ferma_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nThe Hy The Man.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. In"
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_hy-the-man_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nLinus Fast.\nOrd och uttryck.\n\nLitterär kreditering som Linus Fast; det överordnade författarskapet omfattar hela arkivet separat.\n\nLinus Fast\nDaddy "
+    },
+    {
+      "test": "docs_artists_linus-fast_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_linus-fast_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_linus-fast_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_linus-fast_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_linus-fast_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nLyrical Bonde.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Int"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_lyrical-bonde_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSeñor Día y Noche.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat."
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_senor-dia-y-noche_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSublime Groove.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. In"
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_sublime-groove_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nTrubadur O.\nOrd och uttryck.\n\nFörfattarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte b"
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_artists_trubadur-o_390 credit counts",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nFigurer och röster.\nÅterkommande namn.\n\nEtt urval explicit namngivna personer, figurer och artistpersonae. Namnträffar är inte bevis för huvudperson"
+    },
+    {
+      "test": "docs_figures_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_figures_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_figures_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_figures_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_genres_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nGenrer och former.\nTextens miljö.\n\nVälj en källfamilj och jämför språk, motiv, omfång och original.\n\n10\nKällfamiljer\n242\nUnika textkällor\nArkivfamil"
+    },
+    {
+      "test": "docs_genres_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_genres_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_genres_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_genres_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nVarje text har ett hem.\nOavsett källbärare.\n\nEn genomgående katalog där du kan se text, metadata, analyser och exakt vilka original som är verifiera"
+    },
+    {
+      "test": "docs_homes_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_homes_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_homes_390 complete homes",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_homes_390 missing filter",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nEtt författarskap.\nMånga litterära röster.\n\nKälltroget arkiv, språkliga mönster och analyser på författar-, artist-, genre- och textnivå.\n\n242\nUnika"
+    },
+    {
+      "test": "docs_index_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_index_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_index_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_index_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nPublication Intelligence.\nPubliceringsbibliotek.\n\nRedaktionell upptäckt och källbundna manusvägar. Ingen post är klar för inskick. Inga manus skicka"
+    },
+    {
+      "test": "docs_publications_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_publications_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_publications_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_publications_390 publication filter",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nKällor och kvalitet.\nVarje påstående har en status.\n\nRedovisning av deduplicering, attribuering, redaktionell validering och återstående osäkerheter"
+    },
+    {
+      "test": "docs_quality_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_quality_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_quality_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_quality_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_themes_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nTeman och ämnen.\nBetydelser i förändring.\n\nAutomatiska temamarkörer skiljs från litterär närläsning och källbelagda tolkningar.\n\nTematiska markörer\n"
+    },
+    {
+      "test": "docs_themes_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_themes_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_themes_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_themes_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nSemantisk ordatlas.\nEn lexikal karta.\n\nAnalysera ordformernas förekomst och spridning, och öppna de textrader där de faktiskt används.\n\nFilter och o"
+    },
+    {
+      "test": "docs_words_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_words_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_words_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_words_390 word search zero",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nAlla textkällor.\nEn spårbar katalog.\n\nSök bland deduplicerade originaltextkällor och gå ned till deras individuella Markdown-sidor.\n\n242\nKanoniska k"
+    },
+    {
+      "test": "docs_works_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_works_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_works_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_works_390 complete archive",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 no misleading page total",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 zero search",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 text search",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_works_390 keyboard selection",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 rendered",
+      "pass_": true,
+      "detail": "TEXTS-N-LYRICS / LITTERÄR ATLAS\nWP02 · Författarskapsanalys\n\nRedaktionellt analysförslag · RefA HOLD. Arkivets införlivande är inte författargodkännande av analysen.\n\n242\nKanoniska"
+    },
+    {
+      "test": "docs_wp02_390 errors",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_wp02_390 reflow",
+      "pass_": true,
+      "detail": "0"
+    },
+    {
+      "test": "docs_wp02_390 heading",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 navigation",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 table keyboard access",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 reduced motion",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 local links",
+      "pass_": true,
+      "detail": "[]"
+    },
+    {
+      "test": "docs_wp02_390 reports",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "docs_wp02_390 WP02 count",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "analytics_charts_content_words SVG rendered",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "analytics_charts_source_families SVG rendered",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "test": "analytics_charts_themes SVG rendered",
+      "pass_": true,
+      "detail": ""
+    }
+  ],
+  "failures": 0,
+  "external_network": "blocked; system font fallback allowed; no public SEO or external rights certification",
+  "screenshots": [
+    "docs_artists_1440.png",
+    "docs_artists_abnocal_1440.png",
+    "docs_artists_daddy-ferma_1440.png",
+    "docs_artists_hy-the-man_1440.png",
+    "docs_artists_linus-fast_1440.png",
+    "docs_artists_lyrical-bonde_1440.png",
+    "docs_artists_senor-dia-y-noche_1440.png",
+    "docs_artists_sublime-groove_1440.png",
+    "docs_artists_trubadur-o_1440.png",
+    "docs_figures_1440.png",
+    "docs_genres_1440.png",
+    "docs_homes_1440.png",
+    "docs_index_1440.png",
+    "docs_publications_1440.png",
+    "docs_quality_1440.png",
+    "docs_themes_1440.png",
+    "docs_words_1440.png",
+    "docs_works_1440.png",
+    "docs_wp02_1440.png",
+    "docs_artists_390.png",
+    "docs_artists_abnocal_390.png",
+    "docs_artists_daddy-ferma_390.png",
+    "docs_artists_hy-the-man_390.png",
+    "docs_artists_linus-fast_390.png",
+    "docs_artists_lyrical-bonde_390.png",
+    "docs_artists_senor-dia-y-noche_390.png",
+    "docs_artists_sublime-groove_390.png",
+    "docs_artists_trubadur-o_390.png",
+    "docs_figures_390.png",
+    "docs_genres_390.png",
+    "docs_homes_390.png",
+    "docs_index_390.png",
+    "docs_publications_390.png",
+    "docs_quality_390.png",
+    "docs_themes_390.png",
+    "docs_words_390.png",
+    "docs_works_390.png",
+    "docs_wp02_390.png",
+    "analytics_charts_content_words.png",
+    "analytics_charts_source_families.png",
+    "analytics_charts_themes.png"
+  ]
+}

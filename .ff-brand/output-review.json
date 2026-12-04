@@ -1,0 +1,137 @@
+{
+  "schema": "ff.bdh.output-review/v1",
+  "policyVersion": "2.0.0",
+  "tier": "T1",
+  "authorityCommit": "6efbaa388e495089723f40c8bac323e50005b75e",
+  "reviewedBy": "ChatGPT — AI-assisted source and rendered-output inspection, not Director approval",
+  "reviewedAt": "2026-12-04",
+  "reviewedRevision": "4a069e66741f996ec3108a253413e5f1f5b9847d",
+  "reviewedFiles": [
+    "analytics/charts/content_words.svg",
+    "analytics/charts/source_families.svg",
+    "analytics/charts/themes.svg",
+    "docs/artists.html",
+    "docs/artists/abnocal.html",
+    "docs/artists/daddy-ferma.html",
+    "docs/artists/hy-the-man.html",
+    "docs/artists/linus-fast.html",
+    "docs/artists/lyrical-bonde.html",
+    "docs/artists/senor-dia-y-noche.html",
+    "docs/artists/sublime-groove.html",
+    "docs/artists/trubadur-o.html",
+    "docs/assets/app.js",
+    "docs/assets/style.css",
+    "docs/figures.html",
+    "docs/genres.html",
+    "docs/homes.html",
+    "docs/index.html",
+    "docs/publications.html",
+    "docs/quality.html",
+    "docs/themes.html",
+    "docs/words.html",
+    "docs/works.html",
+    "docs/wp02.html"
+  ],
+  "roomsChecked": [
+    "BDH-R04",
+    "BDH-R05",
+    "BDH-R06",
+    "BDH-R07",
+    "BDH-R08",
+    "BDH-R09"
+  ],
+  "reviewedBlobHashes": {
+    "analytics/charts/content_words.svg": "42db0488e734a852d2d6642c43d952d059fbe741",
+    "analytics/charts/source_families.svg": "d37279cc574d0ac3266fc077f598030545f5eff9",
+    "analytics/charts/themes.svg": "0ef37f35a8afbc8067ec25c4604de919a91186ba",
+    "docs/artists.html": "358e026f368ee5ef30a114ac9bd2efe0dcd0b425",
+    "docs/artists/abnocal.html": "0e2cec87234cfb4bda4b105b2cdca68d1f99e7d3",
+    "docs/artists/daddy-ferma.html": "10d15f95f3c2cf9fedc5eca98ab7a63eea058404",
+    "docs/artists/hy-the-man.html": "d40e98594c1191c456697c4189c545088ecbbc8d",
+    "docs/artists/linus-fast.html": "39fdbc1fee3da9531c3e889f33481256e563aea2",
+    "docs/artists/lyrical-bonde.html": "020683336f718df7624ab423e76ff2bdfeb71dd3",
+    "docs/artists/senor-dia-y-noche.html": "01e163382eda0a6582278446e5a9c2c7cc1da82d",
+    "docs/artists/sublime-groove.html": "b26a5f810c342ff0c8225d5812ad0bd338d86c81",
+    "docs/artists/trubadur-o.html": "ef87fd786b37826b66ec4746fd60fbd5d9ef2f42",
+    "docs/assets/app.js": "471e2f0295c7b499eb4240c80c306b8eadf5f5ec",
+    "docs/assets/style.css": "c9eed4cfc4dffefe5bd6cd7fcda515495965e495",
+    "docs/figures.html": "c1bc7e4e8dba50873006536a66bfd2f1f467f1ff",
+    "docs/genres.html": "28b67c88e062e08df8a48ff2fa28063d45eb9bdc",
+    "docs/homes.html": "5af371a9366a0a3f246e42714da0fd2a40ba795f",
+    "docs/index.html": "29a157b7ad6785014fcc111eea1a070592eb2773",
+    "docs/publications.html": "97ae00e3a4ecd0871066dda17bdc757f6a32b74a",
+    "docs/quality.html": "bce15e808050c5edbe1d3ca128a51fbd7f679db1",
+    "docs/themes.html": "b3677f0a3b1bd06855ab7edd7b4173aaaad2f732",
+    "docs/words.html": "065f622f57db9af010a3fe6ee1de7e3c1edf7e56",
+    "docs/works.html": "591e85f0d8a9a67c69a54bc1f0c34e19503753a5",
+    "docs/wp02.html": "8393e3630143bcd439cbcb6148f7685370aab3a0",
+    "docs/data/repository_status.json": "ea2ccc28e0afadfe4369c64ad9881d7861ad4873",
+    "docs/data/atlas.json": "1f00509e97d4d36c158406372a681997fe7d6d82",
+    "docs/data/editorial_quality_audit.json": "6db58b13e71343f295daa20e520e6a6a71898f50",
+    "docs/data/wiki_links.json": "7d8da5a2359d6373f58725514f5ed5c878004873",
+    "docs/data/work_homes.json": "b5017f570e3aab885b773283a30c6c784f8ffa5b",
+    "docs/data/publication_intelligence.json": "edb503c2eb6f25c939ca8863ce6ae7530c3f42a1",
+    "docs/data/wp02_summary.json": "07167a743c111aba39c1ef8b280acc872e76eab9"
+  },
+  "evidenceRefs": [
+    "https://github.com/Hybrismannen/Texts-n-Lyrics/actions/runs/47379808283",
+    "https://github.com/Hybrismannen/Texts-n-Lyrics/actions/runs/47379808283/job/145204538410",
+    "reports/BDH-OUTPUT-REVIEW-2026-12-04.md",
+    ".ff-brand/evidence/2026-12-04/receipt.json",
+    ".ff-brand/evidence/2026-12-04/contact-0.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-1.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-2.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-3.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-4.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-5.jpg",
+    ".ff-brand/evidence/2026-12-04/contact-6.jpg"
+  ],
+  "decision": "PASS_SCOPED_SOURCE_RENDER_REVIEW_ONLY",
+  "roomResults": {
+    "BDH-R04": {
+      "status": "PASS_TESTED_LOCAL_CONTROLS",
+      "evidence": "19 routes, two viewports, 11 main navigation entries, local links, archive and home filters, artist index and exact artist metrics; visual contact sheets inspected."
+    },
+    "BDH-R05": {
+      "status": "PASS_SCOPED_TESTS_PUBLIC_ACCESSIBILITY_HOLD",
+      "evidence": "Chromium rendered reflow, JS exceptions, one h1, reduced motion, keyboard work selection and focusable tables; targeted contrast correction. Not full WCAG 2.2 AA, assistive technology or all interaction states."
+    },
+    "BDH-R06": {
+      "status": "HOLD_PUBLIC_RELEASE",
+      "evidence": "Local HTTP preview with external network blocked; no deployed URL, index, SEO G01–G12 or performance certification. Release workflows now explicit and RefA-gated."
+    },
+    "BDH-R07": {
+      "status": "PASS_REPRESENTATION_REVIEW_RIGHTS_HOLD",
+      "evidence": "Copyright and author declaration read; AI interpretation and RefA HOLD identified; canonical counts and attribution checked. No independent per-work rights, authorship, publication or author consent certification."
+    },
+    "BDH-R08": {
+      "status": "PASS_SCOPED_VISUAL_SEMANTICS",
+      "evidence": "Three SVG charts rendered and reviewed; genre chart values total 242; zero bars do not show fictitious magnitude; empty data explicit; 258 homes separated from 62 historical chat references; local word-frequency method disclosed."
+    },
+    "BDH-R09": {
+      "status": "PASS_REVIEW_WITH_ADVISORY_LIMITS",
+      "evidence": "Consistent typography and hierarchy in 41 first-viewport screenshots; fallback fonts used under network restriction. Font assets/licensing and complete typography/icon certification not asserted."
+    }
+  },
+  "publicRelease": "HOLD",
+  "refa": "HOLD",
+  "authorAcceptance": "NOT_INFERRED",
+  "browser": {
+    "engine": "Chromium",
+    "viewports": [
+      1440,
+      390
+    ],
+    "tests": 347,
+    "failures": 0,
+    "screenshots": 41,
+    "contactSheets": 7
+  },
+  "limitations": [
+    "First-viewport screenshots, not exhaustive full-page manual interaction walkthrough.",
+    "System font fallback; external network intentionally blocked.",
+    "No full WCAG audit, screen-reader or real-device validation.",
+    "No public SEO, performance, rights or release clearance.",
+    "Originals, readable sources and source lock manifest unchanged by BDH."
+  ]
+}
