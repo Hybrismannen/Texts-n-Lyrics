@@ -1,6 +1,6 @@
 # The shine is able, the loss is stable
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-8cf23e840e |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/The shine is able, the loss is stable.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
-| Läsbar text | [readable/lyrics/The shine is able, the loss is stable.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) |
+| Original | [originals/lyrics/The shine is able, the loss is stable.rtf](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
+| Läsbar text | [readable/lyrics/The shine is able, the loss is stable.rtf.txt](../../readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,17 +41,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | snow | 7 | 3 |
-| falling | 7 | 1 |
-| please | 6 | 30 |
-| wake | 6 | 5 |
+| falling | 7 | 2 |
+| please | 6 | 37 |
+| wake | 6 | 6 |
 | don't | 4 | 16 |
 | let's | 4 | 4 |
-| stay | 4 | 17 |
+| stay | 4 | 23 |
 | chrous | 3 | 1 |
-| want | 3 | 26 |
-| miss | 3 | 3 |
+| want | 3 | 40 |
+| miss | 3 | 13 |
 | beautiful | 3 | 1 |
-| morning | 3 | 10 |
+| morning | 3 | 17 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,9 +59,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | snow | 7 | 3 |
-| falling | 7 | 1 |
+| falling | 7 | 2 |
 | chrous | 3 | 1 |
-| miss | 3 | 3 |
 | beautiful | 3 | 1 |
 | darlin | 3 | 1 |
 | christmas | 2 | 2 |
@@ -163,7 +162,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -179,11 +178,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.104 |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.085 |
-| [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | 0.082 |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.078 |
-| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.076 |
+| [Tellus sound](TXT-60d1964ad8-tellus-sound.md) | 0.105 |
+| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.09 |
+| [Watering my inner](TXT-a525a69118-watering-my-inner.md) | 0.084 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.082 |
+| [Cinemamurda](TXT-75f315118a-cinemamurda.md) | 0.079 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -220,4 +219,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Frank Sinatra jul sång
 > The shine is able, the loss is stable
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

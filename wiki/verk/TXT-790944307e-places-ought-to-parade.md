@@ -1,6 +1,6 @@
 # Places ought to parade
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Places%20ought%20to%20parade.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-790944307e |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Places ought to parade.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf) |
-| Läsbar text | [readable/poetry/Places ought to parade.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Places%20ought%20to%20parade.rtf.txt) |
+| Original | [originals/poetry/Places ought to parade.rtf](../../originals/poetry/Places%20ought%20to%20parade.rtf) |
+| Läsbar text | [readable/poetry/Places ought to parade.rtf.txt](../../readable/poetry/Places%20ought%20to%20parade.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -42,16 +42,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | ranccon | 3 | 1 |
 | mint | 2 | 1 |
-| figure | 2 | 3 |
-| later | 2 | 12 |
-| live | 2 | 30 |
+| figure | 2 | 5 |
+| later | 2 | 14 |
+| live | 2 | 44 |
 | jitters | 2 | 1 |
-| early | 2 | 14 |
+| early | 2 | 22 |
 | places | 1 | 2 |
-| ought | 1 | 1 |
-| parade | 1 | 2 |
-| wind | 1 | 4 |
-| unravel | 1 | 1 |
+| ought | 1 | 3 |
+| parade | 1 | 3 |
+| wind | 1 | 8 |
+| unravel | 1 | 2 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -60,7 +60,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | ranccon | 3 | 1 |
 | mint | 2 | 1 |
-| figure | 2 | 3 |
 | jitters | 2 | 1 |
 
 
@@ -144,7 +143,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -157,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Draft by tenicious settings of raw](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | 0.054 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.043 |
-| [Daddy Ferma - Ice cold old friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.043 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.04 |
-| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.038 |
+| [Draft by tenicious settings of raw](TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | 0.055 |
+| [Daddy Ferma - Ice cold old friend](TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.045 |
+| [Eventually](TXT-6b99c85795-eventually.md) | 0.045 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.041 |
+| [Waking up to the sound of the ancient](TXT-511d80bc35-waking-up-to-the-sound-of-the-ancient.md) | 0.04 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -198,4 +197,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Places ought to parade -The Ranccon
 > Wind unravel draped mint squeeze
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Wolverine Hi-Fi - Oversize Selecta vs Big Belly
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-254742174a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf) |
-| Läsbar text | [readable/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf.txt) |
+| Original | [originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf](../../originals/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf) |
+| Läsbar text | [readable/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf.txt](../../readable/dubplates/Wolverine%20Hi-Fi%20-%20Oversize%20Selecta%20vs%20Big%20Belly.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,27 +41,27 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | oversize | 28 | 4 |
-| kill | 15 | 14 |
-| gonna | 12 | 13 |
-| selecta | 10 | 10 |
-| loose | 8 | 14 |
-| wolverine | 7 | 2 |
-| big | 7 | 29 |
-| belly | 7 | 4 |
-| weight | 7 | 9 |
-| maybe | 7 | 17 |
+| kill | 15 | 23 |
+| gonna | 12 | 18 |
+| selecta | 10 | 11 |
+| loose | 8 | 18 |
+| wolverine | 7 | 3 |
+| big | 7 | 36 |
+| belly | 7 | 5 |
+| weight | 7 | 10 |
+| maybe | 7 | 29 |
 | select | 7 | 6 |
-| betta | 7 | 14 |
+| betta | 7 | 16 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| wolverine | 7 | 2 |
+| wolverine | 7 | 3 |
 | hotsteppa | 4 | 3 |
 | superpowa | 4 | 3 |
-| brim | 3 | 2 |
+| brim | 3 | 3 |
 | joka | 3 | 1 |
 
 
@@ -168,13 +168,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -187,11 +188,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.711 |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.612 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.205 |
-| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.154 |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.132 |
+| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.724 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.623 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.214 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.156 |
+| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.136 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -228,4 +229,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Dum Bom Riddim – Oversize Selecta – pitcha plus två
 > Lazy body we no want no fat body now… haha
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

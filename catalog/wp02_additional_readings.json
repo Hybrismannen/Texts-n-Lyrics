@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a",
+  "sections": [
+    {
+      "id": "fragment-027-01",
+      "title": "Ward 21 – kort lyrikutkast",
+      "parent": "originals/lyrics/Draftlyrics.rtf",
+      "evidence": [
+        "I draw lyrics straight from mi belly",
+        "not from di telly"
+      ],
+      "interpretation": "Kroppslig autenticitet ställs mot medierad prestation. Två täta lyrikrader med riddim-anteckning.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-027-02",
+      "title": "Handbook for mercery – utkastvariant",
+      "parent": "originals/lyrics/Draftlyrics.rtf",
+      "evidence": [
+        "Hard times are coming by the knock",
+        "Operating wid hands in a handcuff"
+      ],
+      "interpretation": "Refrängen gestaltar hämmad handlingsförmåga; berättandet och skapandet fungerar som motrörelse. Utkastrelation till den längre lyriken förblir separat.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-031-01",
+      "title": "Million Vibes Story (samlingsblock)",
+      "parent": "originals/lyrics/Ferma DJ - texter.doc",
+      "evidence": [
+        "Million Vibes story in a flash of a light",
+        "Di crowd a mi family"
+      ],
+      "interpretation": "Kollektiv krönika och humoristiska selectaporträtt övergår i MC-personans självhävdelse och erotisk refräng. Flera möjliga kompositionsgränser.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-031-02",
+      "title": "Dancehall hart – soundkilla tune (samlingsblock)",
+      "parent": "originals/lyrics/Ferma DJ - texter.doc",
+      "evidence": [
+        "A sound dat gets straight to your soul",
+        "million vibes nuh bow fi any sound plenty"
+      ],
+      "interpretation": "Soundclashens kampmetaforik används för kollektiv stolthet och tävlingspositionering. Texten belägger inte verkligt våld.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-031-03",
+      "title": "Oversize selecta och scenfragment (textblock)",
+      "parent": "originals/lyrics/Ferma DJ - texter.doc",
+      "evidence": [
+        "One an two an three an four",
+        "Mi neat mi sweet mi know how fi dweet"
+      ],
+      "interpretation": "Rivaladress övergår i publikledning och upprepad självintroduktion. Svenska tempoanteckningar och flera lyrikblock talar för sceniskt samlingsmaterial.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-01",
+      "title": "Dosh (tidigt utkast)",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "mi have a new style mi tink fi call dosh",
+        "Dosh is dead before it is even born"
+      ],
+      "interpretation": "Självrefererande namngivning och kommersiella associationer vänder den vanliga MC-boasten till självironisk anti-boast.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-02",
+      "title": "Lyrical Bonde – Killa",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "I love action when mi flash out mi line",
+        "dis is a ritual and not a crime"
+      ],
+      "interpretation": "Grotesk skräckpersona använder våldsamma fiktionseffekter och självförsvarande formuleringar. Konstnärlig röst skiljs från faktiskt handlande.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-03",
+      "title": "Lyrical Bonde – Ta Ta",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "The hole can never be filled up",
+        "so you figured, my real name is Linus"
+      ],
+      "interpretation": "Hålrummet, kontrollen och det metatextuella tilltalet bygger en grotesk persona. Namnreferensen i diktrösten bevisar inte utomtextliga händelser.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-04",
+      "title": "Homo reggae (arbetsrubrik)",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "Homo reggae!!! controversal",
+        "How would you feel"
+      ],
+      "interpretation": "Provokation byggd kring hypotetiska andrapersonsscenarier; stereotypiserande sexualitets- och könsspråk kräver kritisk kontextualisering. Ingen tillskrivning av författarens faktiska övertygelser.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-05",
+      "title": "Lyrical Bonde – Första battlen",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "sting like a feather",
+        "Boohoo thats not even right"
+      ],
+      "interpretation": "Battle-retorik där misslyckad liknelse och självkorrigering undergräver skrytet; komisk timing är del av tävlingsformen.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    },
+    {
+      "id": "fragment-040-06",
+      "title": "Lyrical Bonde – Bubble tribute",
+      "parent": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "evidence": [
+        "A we two a kick it seh wi double trouble",
+        "a we di wickeda stage show pair"
+      ],
+      "interpretation": "Duettens gemensamma stolthet och ömsesidiga erkännande ersätter den ensamma MC-personans dominans. Mytiska referenser och humor utvecklar relationen.",
+      "status": "provisional_segment_ai_reading",
+      "human_approved": false
+    }
+  ],
+  "editorial_transcriptions": [
+    {
+      "path": "readable/chat-poetry/_editorial/Nu är det så här!.txt",
+      "evidence": [
+        "rummet är folkets",
+        "livets låga"
+      ],
+      "interpretation": "Aforistisk, politiskt oraklande röst med bildväxlingar mellan rum, sjöfart och eld; slutets återtagning ger cirkulär komposition.",
+      "status": "editorial_transcription_ai_reading_not_original_verified",
+      "human_approved": false
+    },
+    {
+      "path": "readable/chat-poetry/_editorial/Trubadur O - En kastanj faller sällan ensam.txt",
+      "evidence": [
+        "En ulv i fårakläder",
+        "Varje strof biter sig fast som ett ormbett"
+      ],
+      "interpretation": "Monsterallegori och skrytsam trubadurröst låter satir och självreflexiv poetik samverka. Redaktionell transkription, ej verifierat original.",
+      "status": "editorial_transcription_ai_reading_not_original_verified",
+      "human_approved": false
+    }
+  ],
+  "versions": [
+    {
+      "path": "originals/lyrics/_versions/Backup of Wordz and tinker.doc",
+      "readable": "readable/lyrics/Backup of Wordz and tinker.doc.txt",
+      "parent": "originals/lyrics/Wordz and tinker.doc",
+      "title": "Wordz and tinker",
+      "similarity": 0.975,
+      "reason": "near_identical_text",
+      "evidence": [
+        "Ponder is one thing but I want debate"
+      ],
+      "interpretation": "Samma metapoetiska kärna; inledningsrad upprepas före rubriken i säkerhetskopian.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "readable": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "parent": "originals/lyrics/Message from di yard.txt",
+      "title": "Message from di yard",
+      "similarity": 0.8531,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "Soonstop writing, all is good here",
+        "Many people, friends"
+      ],
+      "interpretation": "Version 2 förändrar interpunktion och språkdetaljer och fortsätter efter den kanoniska textens familjescen med en ofullbordad strof.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/lyrics/_versions/Summer breeze - alternate.docx",
+      "readable": "readable/lyrics/Summer breeze.docx.txt",
+      "parent": "originals/lyrics/Summer breeze.doc",
+      "title": "Summer breeze",
+      "similarity": 0.8298,
+      "reason": "explicit_named_version",
+      "evidence": [
+        "Summer breeze soo waaarm and freeee"
+      ],
+      "interpretation": "Alternativet bevarar årstidsmotivet och refrängen, med separat produktionsrubrik och riddim/pitch-notering. Ingen riktning mellan versionerna fastställs.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Gemener - version 2.txt",
+      "readable": "originals/poetry/_versions/Gemener - version 2.txt",
+      "parent": "originals/poetry/Gemener.txt",
+      "title": "Gemener",
+      "similarity": 0.9643,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "Ord lever i en social centrifugalkraft"
+      ],
+      "interpretation": "Kärntexten och den sociala språkbilden bevaras; skillnader i paratext, byline, taggar och radpresentation.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt",
+      "readable": "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt",
+      "parent": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "title": "Ingen blöt filt vid bästfronten",
+      "similarity": 0.9286,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "Vi delar lika på vinsten"
+      ],
+      "interpretation": "Samma centrala poetiska argument; kontaktuppgift och presentationsskillnader i versionen hålls utanför analyscitaten.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Sjurätters matprosa - version 2.txt",
+      "readable": "originals/poetry/_versions/Sjurätters matprosa - version 2.txt",
+      "parent": "originals/poetry/Sjurätters matprosa.txt",
+      "title": "Sjurätters matprosa",
+      "similarity": 0.9741,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "En kulinarisk dirigent med gaffel håller takten"
+      ],
+      "interpretation": "Måltidens komposition och dirigentbilden bevaras; byline/taggar och radbrytningar skiljer versionerna.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Säkerhetskopia avMaka Löst dikt.doc",
+      "readable": "readable/poetry/Säkerhetskopia avMaka Löst dikt.doc.txt",
+      "parent": "originals/poetry/Maka Löst dikt.doc",
+      "title": "Maka Löst",
+      "similarity": 0.9429,
+      "reason": "near_identical_text",
+      "evidence": [
+        "Maka löst det på det heliga tär"
+      ],
+      "interpretation": "Säkerhetskopian har upprepad öppningsrad före rubriken; ordlek kring hushåll, makt och språklig upplösning. Inget belagt versionsföreträde.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "readable": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "parent": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "title": "The Death of the Golden Tooth Fairy",
+      "similarity": 0.0313,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "Not every glow is worth the pursuit."
+      ],
+      "interpretation": "Version 2 är en genomgripande omformulering med regelbundnare strofer och uttalad moral. Samma berättelsegrund, men mycket låg exakt textlikhet; upphov till omarbetningen ej belagt.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Vårätt - version 2.txt",
+      "readable": "originals/poetry/_versions/Vårätt - version 2.txt",
+      "parent": "originals/poetry/Vårätt.txt",
+      "title": "Vårätt",
+      "similarity": 0.9435,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "2025-05-09"
+      ],
+      "interpretation": "Poetisk kärna bevarad; versionen har explicit dateringsrad men datumets funktion (skapande/revision/publicering) är ej belagd.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    },
+    {
+      "path": "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "readable": "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "parent": "originals/poetry/Önskar vitt och brett.txt",
+      "title": "Önskar vitt och brett",
+      "similarity": 0.9231,
+      "reason": "explicit_source_version",
+      "evidence": [
+        "Text: Linus Fast - 2026-05-28"
+      ],
+      "interpretation": "Versionen har daterad textbyline och särskild uppgift om AI-bild; bildmarkeringen avser inte automatiskt själva texten. Radpresentation och paratext varierar.",
+      "status": "comparative_version_reading",
+      "human_approved": false
+    }
+  ],
+  "composite": {
+    "title": "[Pre-Sens]",
+    "children": [
+      "Drift",
+      "Ohm",
+      "Hrämndeologi",
+      "Hantverket: Nervlåtning",
+      "Ashe: Hem"
+    ],
+    "interpretation": "Kompositionen kan läsas som en rörelse från historiskt och internaliserat tvång, via frågans och handlingsmöjlighetens villkor, till emotionell metabolism, individuellt hantverk och existentiell hemhörighet. Drift etablerar kättingen; Ohm prövar frågans villkor; Hrämndeologi formulerar en egen transformationsmodell; Hantverket skiljer destruktiv påverkan från medvetet arbete; Ashe: Hem återför friheten till kropp, minne och tillhörighet. Femdelad litterär komposition, inte belagd ordningsföljd i framförandet. Hrämndeologi framfördes inte i BLÄCK 2024 enligt författaren; de övriga fyra ingår i cue-manuset men faktiskt framförd version är inte oberoende verifierad.",
+    "status": "source_anchored_composite_reading",
+    "human_approved": false,
+    "source": "catalog/public_works.json"
+  },
+  "missing_title_status": "not_analysed_no_text",
+  "notes": [
+    "Kanonisk textstatistik räknar inte dessa enheter på nytt.",
+    "Titelliknande andra källor får inte antas utan belägg."
+  ]
+}

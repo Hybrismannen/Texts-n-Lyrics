@@ -10,12 +10,13 @@ import re
 import unicodedata
 from collections import Counter
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 from rights_notice import notice
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"wiki"/"hem"
-BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 
 def load(path):
     return json.loads((ROOT/path).read_text(encoding="utf-8"))
@@ -73,10 +74,16 @@ def page(h,coverage):
        "## Texten",""]
     if src:
         p=src["readable"] or src["original"]
+        rows.append(["Källans titel",h.get("intake_sources",{}).get(src["original"],{}).get("title",src["title"])])
         result+=["**Fulltext från:** "+link(p,"läskopia")+" · "+link(src["original"],"originalfil"),"",
                  fence(src["full_text"]) if src.get("full_text","").strip() else "_Textfilen är tom._",""]
         rows += [["Arkivgrupp",src["genre"]],
-                 ["Artistkreditering",", ".join(src.get("performer_ids",[])) or "Ingen fastställd"],
+                 ["Artist-/författarkreditering",{"daddy-ferma":"Daddy Ferma","lyrical-bonde":"Lyrical Bonde","linus-fast":"Linus Fast","trubadur-o":"Trubadur O","hy-the-man":"The Hy The Man"}.get(src.get("publication_credit_id"),"Ej fastställd")],
+                 ["Attribueringsregel",src.get("identity_routing",{}).get("rule") or "Ej tilldelad"],
+                 ["Attribueringsstatus",src.get("identity_routing",{}).get("status","Ej fastställd")],
+                 ["Språk-/genrebasis",str(src.get("identity_routing",{}).get("language_base"))+" / "+str(src.get("identity_routing",{}).get("form"))],
+                 ["Historisk källkreditering",", ".join(src.get("source_credit_ids",[])) or "Ingen"],
+                 ["Kontrollflaggor",", ".join(src.get("identity_routing",{}).get("flags",[])) or "Inga"],
                  ["Obestyrkta artistomnämnanden",", ".join(src.get("tentative_performer_ids",[])) or "Inga registrerade"],
                  ["Källtext",link(src["original"],"Original")],
                  ["Detaljerad analys",link(coverage["source_pages"][src["original"]],"Tolvdimensionell analys")]]
@@ -87,7 +94,10 @@ def page(h,coverage):
                  ["Verkgräns",sec.get("boundary_type","Preliminär")],
                  ["Avgränsningssäkerhet",sec.get("boundary_confidence","Ej bedömd")],
                  ["Individuellt verk slutligt verifierat","Nej"],
-                 ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")]]
+                 ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")],
+                 ["Artist-/författarkreditering",sec.get("publication_credit_id") or "Ej fastställd"],
+                 ["Historisk källkreditering",", ".join(sec.get("source_credit_ids",[])) or "Ingen"],
+                 ["Attribueringsregel",sec.get("identity_routing",{}).get("rule") or "Ej tilldelad"]]
     elif editorial:
         result+=["_En redaktionell transkription finns. Författarens egen formulering i chatten har ännu inte kunnat kontrolleras; inget separat originaldokument krävs._","",
                  "Redaktionellt material: "+", ".join(link(x["path"],x["title"]) for x in editorial),""]
@@ -101,6 +111,15 @@ def page(h,coverage):
         if public.get("version_note"):rows.append(["Version",public["version_note"]])
     else:
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
+    if src and src["original"] in h.get("intake_sources",{}):
+        item=h["intake_sources"][src["original"]]
+        if item.get("source",{}).get("type")=="author_supplied_pdf":
+            rows += [["Källbärare","Författarens uppladdade PDF"],["Källtitel",item["title"]],["Källfil",item["source"]["filename"]],["Extraktionsstatus","PDF-textutdrag; typografi och sidbrytningar kan avvika från källan"]]
+        if item.get("source",{}).get("type")=="apple_notes_pdf_export":
+            rows += [["Källbärare","Apple Anteckningar — PDF-export"],["Källtitel",item["title"]],["Källfil",item["source"]["filename"]],["Extraktionsstatus","PDF-textutdrag; layout och sidbrytningar kan avvika från originalet"]]
+    if src and public:
+        rows += [["Källbärare",public["source_form"]],["Källtitel",public["source_title"]],["Scenbelägg",public["performance_evidence"]]]
+        if public.get("version_note"):rows.append(["Version",public["version_note"]])
     if screens:
         rows.append(["Titel i Anteckningar",", ".join(x["title"] for x in screens)])
         rows.append(["Sökning i Anteckningar",", ".join(queries)])
@@ -166,6 +185,14 @@ def page(h,coverage):
         if public.get("parent"):result.append("- Del av: "+link(public["parent_page"],public["parent"])+".")
         if public.get("children"):
             for title,p in zip(public["children"],public["child_pages"]):result.append("- Delverk: "+link(p,title)+".")
+    if src and src["original"] in h.get("intake_sources",{}):
+        result.append("- Källspårning: "+link("catalog/fulltext_intake_2026-12-04.json","Importmanifest")+".")
+    if src:
+        for item in h.get("intake_sources",{}).values():
+            if item.get("version_of")==src["original"]:
+                result.append("- Separat källversion: "+link(item["path"],item["title"])+" ("+item["source"]["type"]+").")
+    if src and h["title"]=="An aboundance of love":
+        result.append("- Utvecklingsprojekt och seriearkitektur: "+link("wiki/hem/an-aboundance-of-love.md","An aboundance of love — utvecklingshem")+".")
     if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
     if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
     if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])
@@ -183,12 +210,16 @@ def main():
         key=norm(title)
         if key in homes:return homes[key]
         h=home(title,key,kind);homes[key]=h;return h
+    intake_path=ROOT/"catalog/fulltext_intake_2026-12-04.json"
+    intake_sources={x["path"]:x for x in load("catalog/fulltext_intake_2026-12-04.json")["records"]} if intake_path.exists() else {}
     for doc in atlas["documents"]:
-        key=norm(doc["title"])
+        source_title=doc["title"]
+        home_title=intake_sources.get(doc["original"],{}).get("work_home_title",source_title)
+        key=norm(home_title)
         if key in homes and homes[key]["source"]:
             key=key+"--"+hashlib.sha256(doc["original"].encode()).hexdigest()[:10]
-        h=homes.setdefault(key,home(doc["title"],key,"canonical_source"))
-        h["source"]=doc;h["status"]="source_available"
+        h=homes.setdefault(key,home(home_title,key,"canonical_source"))
+        h["source"]=doc;h["status"]="source_available";h["intake_sources"]=intake_sources
     for idx,ref in enumerate(atlas["pending_chat_titles"],1):
         h=existing(ref["title"],"chat_reference")
         h["references"].append({"index":idx,"title":ref["title"]})
@@ -230,9 +261,12 @@ def main():
         rows.append({"id":h["id"],"title":h["title"],"kind":h["kind"],"status":h["status"],
                      "page":h["path"],"url":h["url"],
                      "original":h["source"]["original"] if h["source"] else None,
+                     "publication_credit_id":h["source"].get("publication_credit_id") if h["source"] else h["section"].get("publication_credit_id") if h["section"] else None,
+                     "identity_routing":h["source"].get("identity_routing") if h["source"] else h["section"].get("identity_routing") if h["section"] else None,
                      "screenshot_titles":[x["title"] for x in h["screenshots"]],
                      "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
                      "chat_ref_indices":[x["index"] for x in h["references"]],
+                     "editorial_paths":[x["path"] for x in h["editorial"]],
                      "segment_source":h["section"]["source"] if h["section"] else None,
                      "public_event":h.get("public_work",{}).get("event_page"),
                      "public_events":h.get("public_work",{}).get("event_pages",[]),

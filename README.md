@@ -1,37 +1,43 @@
 # Texts-n-Lyrics · Linus Fast
 
-**© Linus Fast – [Alla rättigheter förbehållna / Copyright](COPYRIGHT.md).**
+<!-- repo-status:start -->
+> **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
+<!-- repo-status:end -->
 
-- [HARP / RefA – käll- och referensaudit](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp)
+- [WP02 – författarskapsanalys och tio rapporter](reports/WP02/README.md)
 
-- [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
+- [Artistattribuering – regel och granskningskö](wiki/Artist-Routing.md)
+
+- [Drift, uppdatering och publiceringsstatus](REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 
-- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+- [Verkshem för varje textenhet](wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
 
-
-## Litterära utvecklingsprojekt
-
-- [An aboundance of love – literary miniseries in development](wiki/hem/an-aboundance-of-love.md) – dedicated work home; [parallel production home](production/an-aboundance-of-love/README.md); manuscript publication clearance separate.
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 117 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Analysmetod och tolv dimensioner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
-- [Genre- och formgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
-- [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+- [Alla 242 unika källtexter med individuella Markdown-sidor](wiki/Texts-Index.md)
+- [Analysmetod och tolv dimensioner](wiki/Deep-Method.md)
+- [Genre- och formgrupper](wiki/Deep-Genres.md)
+- [Artistidentiteter](wiki/Deep-Artists.md)
 
 
-> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
+**© Linus Fast – [Alla rättigheter förbehållna](COPYRIGHT.md).** [Author Lock](AUTHOR-LOCK.md) · [HARP](harp/README.md) · [Publika verk och medverkanden](wiki/Publika-verk.md) · [WP01](reports/WP01-CORPUS-INTEGRITY.md) · [Artistregel](catalog/artist-routing-policy.json).
+
+## Litterära utvecklingsprojekt
+
+- [An aboundance of love](wiki/hem/an-aboundance-of-love.md) · [Production Home](production/an-aboundance-of-love/README.md).
+
+> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext hålls separata. Se aktuell inventering. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
 
 Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
 
 ## Arkivet i siffror – unika källtexter
 
-| Unika textkällor | Ordförekomster | Distinkta ordformer | Upprepade rader borttagna (ord) |
+| Unika textkällor | Ordförekomster | Distinkta ordformer | Ordförekomster efter borttagna upprepade rader |
 | --- | --- | --- | --- |
-| 117 | 37,971 | 5,941 | 32,091 |
-**Deduplicering:** 120 fysiska original → **117 unika källtexter**; 3 dubbletter/versioner exkluderade. 116 läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.
+| 242 | 70,884 | 12,478 | 64,403 |
+**Deduplicering:** 252 fysiska original → **242 unika källtexter**; 10 dubbletter/versioner exkluderade. 116 läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.
 
 ## Utforska samlingen
 
@@ -56,52 +62,52 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Form/källfamilj | Källfiler | Andel |
 | --- | --- | --- |
-| Musiklyrik / dancehall-reggae (blandat) | 64 | 54.7 % |
-| Inspelningslyrik (blandat) | 18 | 15.4 % |
-| Dikt och prosalyrik | 13 | 11.1 % |
-| Dubplate | 6 | 5.1 % |
-| Fristående text | 5 | 4.3 % |
-| Fristående låtprojekt | 5 | 4.3 % |
-| Grime / junglist | 2 | 1.7 % |
-| Övrig sångtext | 2 | 1.7 % |
-| Dikt i samtalsarkiv | 1 | 0.9 % |
-| Svensk rap / visa | 1 | 0.9 % |
+| Dikt och prosalyrik | 103 | 42.6 % |
+| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.6 % |
+| Inspelningslyrik (blandat) | 18 | 7.4 % |
+| Fristående text | 13 | 5.4 % |
+| Dubplate | 6 | 2.5 % |
+| Fristående låtprojekt | 5 | 2.1 % |
+| Grime / junglist | 2 | 0.8 % |
+| Övrig sångtext | 2 | 0.8 % |
+| Dikt i samtalsarkiv | 1 | 0.4 % |
+| Svensk rap / visa | 1 | 0.4 % |
 ## Återkommande teman – lexikala indikatorer
 
 ![Teman per källfil](analytics/charts/themes.svg)
 
 | Tema | Källfiler | Andel | Visuell andel |
 | --- | --- | --- | --- |
-| Musik, ljud och dans | 43 | 36.8 % | ▰▰▰▰▰▰ |
-| Liv, existens och identitet | 37 | 31.6 % | ▰▰▰▰▰ |
-| Tid, minne och förändring | 28 | 23.9 % | ▰▰▰▰ |
-| Språk, kunskap och tänkande | 28 | 23.9 % | ▰▰▰▰ |
-| Vardag, hem och arbete | 15 | 12.8 % | ▰▰ |
-| Konflikt, hot och våld | 14 | 12.0 % | ▰▰ |
-| Natur, rum och kosmos | 13 | 11.1 % | ▰▰ |
-| Kärlek och relationer | 13 | 11.1 % | ▰▰ |
-| Solidaritet och gemenskap | 8 | 6.8 % | ▰ |
-| Politik, makt och ojämlikhet | 5 | 4.3 % | ▰ |
+| Liv, existens och identitet | 60 | 24.8 % | ▰▰▰▰ |
+| Musik, ljud och dans | 51 | 21.1 % | ▰▰▰ |
+| Tid, minne och förändring | 40 | 16.5 % | ▰▰ |
+| Språk, kunskap och tänkande | 40 | 16.5 % | ▰▰ |
+| Konflikt, hot och våld | 21 | 8.7 % | ▰ |
+| Kärlek och relationer | 19 | 7.9 % | ▰ |
+| Vardag, hem och arbete | 18 | 7.4 % | ▰ |
+| Natur, rum och kosmos | 15 | 6.2 % | ▰ |
+| Solidaritet och gemenskap | 9 | 3.7 % | ▰ |
+| Politik, makt och ojämlikhet | 6 | 2.5 % | ▰ |
 ## Retoriskt fokus – provisorisk indexering
 
 | Fokus | Källfiler |
 | --- | --- |
-| Ej fastställt | 52 |
-| Musik och scen | 35 |
-| Kärlek och relation | 13 |
-| Språk och reflektion | 12 |
-| Samhällskritik | 5 |
+| Ej fastställt | 153 |
+| Musik och scen | 42 |
+| Språk och reflektion | 22 |
+| Kärlek och relation | 19 |
+| Samhällskritik | 6 |
 ## Sakområden – ämnesklassning
 
 | Ämne | Källfiler |
 | --- | --- |
-| Musik, scen och ljud | 40 |
-| Kärlek och partnerskap | 12 |
-| Krig och våld | 10 |
-| Natur, väder och årstider | 9 |
-| Ekonomi, marknad och klass | 9 |
-| Resor och geografi | 4 |
-| Barn, familj och föräldraskap | 2 |
+| Musik, scen och ljud | 47 |
+| Krig och våld | 17 |
+| Kärlek och partnerskap | 17 |
+| Natur, väder och årstider | 11 |
+| Ekonomi, marknad och klass | 11 |
+| Resor och geografi | 6 |
+| Barn, familj och föräldraskap | 3 |
 | Teknik och digitalisering | 2 |
 | Rättvisa och välfärd | 1 |
 ## Vanliga innehållsord
@@ -110,27 +116,27 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Ordform | Antal | Källfiler |
 | --- | --- | --- |
-| man | 119 | 53 |
-| tell | 112 | 40 |
-| dis | 100 | 52 |
-| love | 87 | 34 |
-| life | 85 | 47 |
-| neva | 84 | 35 |
-| time | 81 | 35 |
-| good | 77 | 38 |
-| sound | 75 | 17 |
-| oversize | 75 | 4 |
-| ferma | 73 | 41 |
-| walk | 69 | 26 |
-| ting | 67 | 31 |
-| back | 66 | 40 |
-| need | 63 | 33 |
+| inte | 216 | 52 |
+| man | 174 | 72 |
+| men | 169 | 60 |
+| life | 124 | 69 |
+| tell | 122 | 48 |
+| love | 122 | 51 |
+| never | 119 | 63 |
+| time | 113 | 56 |
+| dis | 110 | 60 |
+| neva | 102 | 45 |
+| back | 100 | 60 |
+| ting | 99 | 48 |
+| good | 99 | 54 |
+| bout | 89 | 46 |
+| right | 86 | 43 |
 
 ## Röst och återkommande figurregister
 
 | Namn | Typ | Filer |
 | --- | --- | --- |
-| Daddy Ferma | artistpersona | 37 |
+| Daddy Ferma | artistpersona | 41 |
 | Klara | namngiven person i text | 3 |
 | Jah Cure | artistreferens | 2 |
 | Santa | kulturfigur | 2 |
@@ -151,4 +157,4 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 [Arkivets källstatus](catalog/INDEX.md) · [62 tidigare identifierade chattverk](catalog/chat-register-2024-2026.md) · [Källmanifest](catalog/SOURCE_MANIFEST.md)
 
-*Statistik genererad 2026-12-02 med tools/analyze_archive.py.*
+*Statistik genererad 2026-12-04 med tools/analyze_archive.py.*

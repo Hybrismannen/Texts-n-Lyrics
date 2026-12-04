@@ -1,6 +1,6 @@
 # Celebrating Bangaran & Club Killer
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-5ef22dbea2 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Celebrating Bangaran & Club Killer.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf) |
-| Läsbar text | [readable/lyrics/Celebrating Bangaran & Club Killer.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf.txt) |
+| Original | [originals/lyrics/Celebrating Bangaran & Club Killer.rtf](../../originals/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf) |
+| Läsbar text | [readable/lyrics/Celebrating Bangaran & Club Killer.rtf.txt](../../readable/lyrics/Celebrating%20Bangaran%20%26%20Club%20Killer.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,16 +41,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | bangarang | 4 | 1 |
-| club | 4 | 2 |
+| club | 4 | 3 |
 | hi-fi | 3 | 6 |
 | killer | 3 | 2 |
-| years | 3 | 10 |
+| years | 3 | 13 |
 | gustav | 2 | 1 |
 | celebrating | 2 | 1 |
-| great | 2 | 8 |
-| gentle | 2 | 3 |
+| great | 2 | 9 |
+| gentle | 2 | 6 |
 | rudie | 2 | 1 |
-| love | 2 | 34 |
+| love | 2 | 51 |
 | truly | 2 | 2 |
 
 
@@ -59,11 +59,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | bangarang | 4 | 1 |
-| club | 4 | 2 |
+| club | 4 | 3 |
 | killer | 3 | 2 |
 | gustav | 2 | 1 |
 | celebrating | 2 | 1 |
-| gentle | 2 | 3 |
 | rudie | 2 | 1 |
 | truly | 2 | 2 |
 
@@ -161,11 +160,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -174,11 +176,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.077 |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.073 |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.068 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.067 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.061 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.082 |
+| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.081 |
+| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.07 |
+| [Never never](TXT-a389d21127-never-never.md) | 0.069 |
+| [We love when we be dancing](TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.069 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -215,4 +217,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > vore kul om du gjorde två vocals på samma. en om bangarang hi-fi och en om oss och Club Killers som är me…
 > Celebrating Bangarang & Club Killer
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Mr Gatcrasha
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Mr%20Gatcrasha.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Mr%20Gatcrasha.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-c3b980f1e8 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Mr Gatcrasha.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Mr%20Gatcrasha.rtf) |
-| Läsbar text | [readable/lyrics/Mr Gatcrasha.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Mr%20Gatcrasha.rtf.txt) |
+| Original | [originals/lyrics/Mr Gatcrasha.rtf](../../originals/lyrics/Mr%20Gatcrasha.rtf) |
+| Läsbar text | [readable/lyrics/Mr Gatcrasha.rtf.txt](../../readable/lyrics/Mr%20Gatcrasha.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,17 +41,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | gatecrasha | 5 | 1 |
-| keep | 5 | 14 |
+| keep | 5 | 18 |
 | nuttin | 4 | 11 |
-| hold | 4 | 22 |
+| hold | 4 | 43 |
 | mash | 4 | 3 |
 | e-veryone | 4 | 1 |
 | gain | 4 | 2 |
-| walking | 4 | 4 |
+| walking | 4 | 6 |
 | thru | 4 | 20 |
-| pain | 4 | 8 |
-| never | 3 | 29 |
-| work | 2 | 16 |
+| pain | 4 | 10 |
+| never | 3 | 63 |
+| work | 2 | 24 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -159,11 +159,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -172,11 +175,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Social Gravitation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be51c7d52b-daddy-ferma-social-gravitation.md) | 0.086 |
-| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | 0.073 |
-| [Blood first](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3980c3ffeb-blood-first.md) | 0.07 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.066 |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | 0.065 |
+| [Daddy Ferma - Social Gravitation](TXT-be51c7d52b-daddy-ferma-social-gravitation.md) | 0.09 |
+| [Three Citys](TXT-e43a1c5f19-three-citys.md) | 0.077 |
+| [Blood first](TXT-3980c3ffeb-blood-first.md) | 0.076 |
+| [Never never](TXT-a389d21127-never-never.md) | 0.074 |
+| [Wordz and tinker](TXT-22b752f2e1-wordz-and-tinker.md) | 0.071 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -213,4 +216,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Mr Gatecrasher
 > Reggae 85bpm
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

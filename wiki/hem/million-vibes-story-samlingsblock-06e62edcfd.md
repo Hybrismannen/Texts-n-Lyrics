@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-06e62edcfda3 · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -168,6 +168,22 @@ I nuh boast jus look and yuh see it
 I like it I mussy admit
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -175,14 +191,17 @@ I like it I mussy admit
 | Verks-ID | W-06e62edcfda3 |
 | Källstatus | Deltext i samlingsdokument; avgränsning preliminär |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
 | Verkgräns | explicit_heading |
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md) |
+| Delverksanalys | [Analys](../delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | daddy-ferma |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket
@@ -193,7 +212,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **689 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md)
+[Öppna delverksanalys](../delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md)
 
 ## Taggar
 
@@ -201,6 +220,16 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc).
+- Del av: [originals/lyrics/Ferma DJ - texter.doc](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kollektiv krönika och humoristiska selectaporträtt övergår i MC-personans självhävdelse och erotisk refräng. Flera möjliga kompositionsgränser.
+
+Textankare: ”Million Vibes story in a flash of a light”; ”Di crowd a mi family”.

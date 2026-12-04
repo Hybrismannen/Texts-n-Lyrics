@@ -1,6 +1,6 @@
 # The Hatter
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20Hatter.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/The%20Hatter.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/The Hatter.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20Hatter.rtf) |
-| Läsbar text | [readable/lyrics/The Hatter.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/The%20Hatter.rtf.txt) |
+| Original | [originals/lyrics/The Hatter.rtf](../../originals/lyrics/The%20Hatter.rtf) |
+| Läsbar text | [readable/lyrics/The Hatter.rtf.txt](../../readable/lyrics/The%20Hatter.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,17 +41,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | hatter | 3 | 1 |
-| style | 2 | 17 |
-| dapper | 2 | 1 |
-| lyrics | 2 | 23 |
-| bad | 2 | 24 |
-| living | 2 | 10 |
-| again | 2 | 24 |
-| daddy | 1 | 43 |
-| ferma | 1 | 41 |
-| neva | 1 | 35 |
-| wear | 1 | 5 |
-| matter | 1 | 4 |
+| style | 2 | 22 |
+| dapper | 2 | 2 |
+| lyrics | 2 | 30 |
+| bad | 2 | 29 |
+| living | 2 | 16 |
+| again | 2 | 36 |
+| daddy | 1 | 49 |
+| ferma | 1 | 45 |
+| neva | 1 | 45 |
+| wear | 1 | 10 |
+| matter | 1 | 11 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,7 +59,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | hatter | 3 | 1 |
-| dapper | 2 | 1 |
+| dapper | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -145,13 +145,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | source_header_or_persona_declaration | medium | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -165,11 +165,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | 0.086 |
-| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | 0.082 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.077 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.076 |
-| [Courtesy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ff3c47611c-courtesy.md) | 0.073 |
+| [Interrogation X](TXT-fe77c291ca-interrogation-x.md) | 0.086 |
+| [Black belt](TXT-c13b677b6e-black-belt.md) | 0.084 |
+| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.082 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.08 |
+| [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.08 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -207,4 +207,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > The Hatter!!
 > Daddy Ferma a di hatter
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

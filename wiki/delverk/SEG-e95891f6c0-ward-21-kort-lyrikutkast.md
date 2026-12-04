@@ -9,10 +9,10 @@
 - Säkerhet i avgränsningen: medium
 - Avgränsning i lästext (teckenpositioner): 1–190
 - Individuellt unikt verk verifierat: **Nej**
-- Kanonisk källa: [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md)
-- Källdokument: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf)
+- Kanonisk källa: [Draftlyrics](../verk/TXT-30afe4fd1d-draftlyrics.md)
+- Källdokument: [originals/lyrics/Draftlyrics.rtf](../../originals/lyrics/Draftlyrics.rtf)
 - Antal ord i deltext: 40
-- Artistindikation: Ej belagd
+- Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil
@@ -32,4 +32,32 @@ Den här texten är **inte separat tillagd till korpusens totalordantal**, efter
 > Ward 21 hård mörk dancehall
 > I draw lyrics straight from mi belly, look a dem a look n look how dem a stare
 
-[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+[Till samlingsdokumentets analys](../verk/TXT-30afe4fd1d-draftlyrics.md) · [Analysmetod](../Deep-Method.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kroppslig autenticitet ställs mot medierad prestation. Två täta lyrikrader med riddim-anteckning.
+
+Textankare: ”I draw lyrics straight from mi belly”; ”not from di telly”.

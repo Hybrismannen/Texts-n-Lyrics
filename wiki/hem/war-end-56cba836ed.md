@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-56cba836ed73 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/War%20end.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/War%20end.rtf)
+**Fulltext från:** [läskopia](../../readable/lyrics/War%20end.rtf.txt) · [originalfil](../../originals/lyrics/War%20end.rtf)
 
 ````text
 
@@ -42,6 +42,22 @@ peopla a easy,
 Same thing agwaan since long time
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -49,14 +65,20 @@ Same thing agwaan since long time
 | Verks-ID | W-56cba836ed73 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | War end |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | author_rule_routed |
+| Språk-/genrebasis | en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/War%20end.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e04b8c4ffe-war-end.md) |
+| Källtext | [Original](../../originals/lyrics/War%20end.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-e04b8c4ffe-war-end.md) |
 
 
 ## Om verket
@@ -72,7 +94,7 @@ Tematiska förslag: Fred, Krig, Dialog.
 **142 ord**, **76 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e04b8c4ffe-war-end.md)
+[Öppna fördjupad textanalys](../verk/TXT-e04b8c4ffe-war-end.md)
 
 ## Taggar
 
@@ -81,6 +103,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/War end.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/War%20end.rtf).
+- Originalfil: [originals/lyrics/War end.rtf](../../originals/lyrics/War%20end.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

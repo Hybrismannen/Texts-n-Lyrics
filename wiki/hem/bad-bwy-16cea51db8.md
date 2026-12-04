@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-16cea51db8b2 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Bad%20bwy.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Bad%20bwy.doc)
+**Fulltext från:** [läskopia](../../readable/lyrics/Bad%20bwy.doc.txt) · [originalfil](../../originals/lyrics/Bad%20bwy.doc)
 
 ````text
 
@@ -69,7 +69,13 @@ Mi tell unno suh
 
 Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -79,14 +85,20 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 | Verks-ID | W-16cea51db8b2 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Bad bwy |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | author_rule_routed |
+| Språk-/genrebasis | en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | daddy-ferma |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Bad%20bwy.doc) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) |
+| Källtext | [Original](../../originals/lyrics/Bad%20bwy.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-1e5ca598d0-bad-bwy.md) |
 
 
 ## Om verket
@@ -102,7 +114,7 @@ Tematiska förslag: Battle, Konflikt, Överdrift.
 **246 ord**, **123 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md)
+[Öppna fördjupad textanalys](../verk/TXT-1e5ca598d0-bad-bwy.md)
 
 ## Taggar
 
@@ -111,6 +123,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/Bad bwy.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Bad%20bwy.doc).
+- Originalfil: [originals/lyrics/Bad bwy.doc](../../originals/lyrics/Bad%20bwy.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

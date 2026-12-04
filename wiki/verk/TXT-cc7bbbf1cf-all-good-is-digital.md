@@ -1,6 +1,6 @@
 # All good is digital
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/All%20good%20is%20digital.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/All%20good%20is%20digital.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/All good is digital.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/All%20good%20is%20digital.doc) |
-| Läsbar text | [readable/lyrics/All good is digital.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/All%20good%20is%20digital.doc.txt) |
+| Original | [originals/lyrics/All good is digital.doc](../../originals/lyrics/All%20good%20is%20digital.doc) |
+| Läsbar text | [readable/lyrics/All good is digital.doc.txt](../../readable/lyrics/All%20good%20is%20digital.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -42,16 +42,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | digital | 25 | 2 |
 | digita | 13 | 1 |
-| tell | 7 | 40 |
-| naah | 7 | 5 |
+| tell | 7 | 48 |
+| naah | 7 | 6 |
 | prefer | 6 | 1 |
-| less | 6 | 16 |
+| less | 6 | 18 |
 | logical | 6 | 1 |
-| good | 3 | 38 |
-| life | 3 | 47 |
+| good | 3 | 54 |
+| life | 3 | 69 |
 | sång | 2 | 5 |
 | bionic | 2 | 1 |
-| look | 2 | 32 |
+| look | 2 | 46 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -166,13 +166,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | source_header_or_persona_declaration | medium | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -185,11 +185,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.067 |
-| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.064 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.062 |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.05 |
-| [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | 0.05 |
+| [It is such a bigga riddim](TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.073 |
+| [Ovastand](TXT-16cce504b6-ovastand.md) | 0.065 |
+| [Music is life](TXT-f17d336141-music-is-life.md) | 0.064 |
+| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.055 |
+| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.053 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -226,4 +226,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Digital we digita a al - why you come fi tell mi seh we naah digital
 > Daddy Ferma - All good is digital – Payback riddim av Victorious
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

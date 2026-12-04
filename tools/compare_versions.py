@@ -3,10 +3,11 @@
 import csv, json, re
 from itertools import combinations
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 def tok(s):
     return re.findall(r"[^\W\d_]+",s.casefold(),re.U)
 def ngrams(s,n=5):

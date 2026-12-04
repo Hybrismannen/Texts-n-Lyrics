@@ -1,6 +1,6 @@
 # DnB Lyrics cuts each for 
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-802d3ed107 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/DnB Lyrics cuts each for .doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc) |
-| Läsbar text | [readable/lyrics/DnB Lyrics cuts each for .doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc.txt) |
+| Original | [originals/lyrics/DnB Lyrics cuts each for .doc](../../originals/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc) |
+| Läsbar text | [readable/lyrics/DnB Lyrics cuts each for .doc.txt](../../readable/lyrics/DnB%20Lyrics%20cuts%20each%20for%20.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| lyrics | 4 | 23 |
-| dis | 3 | 52 |
+| lyrics | 4 | 30 |
+| dis | 3 | 60 |
 | dnb | 2 | 1 |
 | cuts | 2 | 1 |
-| big | 2 | 29 |
+| big | 2 | 36 |
 | rins | 2 | 1 |
-| outta | 2 | 19 |
-| dance | 2 | 22 |
-| look | 2 | 32 |
-| man | 2 | 53 |
-| start | 2 | 16 |
-| never | 2 | 29 |
+| outta | 2 | 20 |
+| dance | 2 | 27 |
+| look | 2 | 46 |
+| man | 2 | 72 |
+| start | 2 | 26 |
+| never | 2 | 63 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -158,13 +158,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -177,11 +178,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | 0.207 |
-| [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | 0.103 |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.098 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.09 |
-| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.085 |
+| [Wordz and tinker](TXT-22b752f2e1-wordz-and-tinker.md) | 0.211 |
+| [Jungelist massive - Live Lyrics bleeps](TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | 0.11 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.099 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.092 |
+| [Music is life](TXT-f17d336141-music-is-life.md) | 0.092 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -218,4 +219,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > DnB Lyrics cuts each for each//
 > DnB Lyrics cuts each for each//
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

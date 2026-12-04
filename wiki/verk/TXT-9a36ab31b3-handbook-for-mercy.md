@@ -1,6 +1,6 @@
 # Handbook for mercy
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Handbook%20for%20mercy.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Handbook%20for%20mercy.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-9a36ab31b3 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Handbook for mercy.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Handbook%20for%20mercy.rtf) |
-| Läsbar text | [readable/lyrics/Handbook for mercy.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Handbook%20for%20mercy.rtf.txt) |
+| Original | [originals/lyrics/Handbook for mercy.rtf](../../originals/lyrics/Handbook%20for%20mercy.rtf) |
+| Läsbar text | [readable/lyrics/Handbook for mercy.rtf.txt](../../readable/lyrics/Handbook%20for%20mercy.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| time | 2 | 35 |
-| dis | 2 | 52 |
-| hard | 2 | 20 |
-| times | 2 | 5 |
-| coming | 2 | 4 |
+| time | 2 | 56 |
+| dis | 2 | 60 |
+| hard | 2 | 30 |
+| times | 2 | 12 |
+| coming | 2 | 8 |
 | knock | 2 | 3 |
-| thought | 2 | 10 |
-| key | 2 | 9 |
-| lock | 2 | 12 |
+| thought | 2 | 19 |
+| key | 2 | 10 |
+| lock | 2 | 15 |
 | disease | 2 | 2 |
-| knows | 2 | 1 |
-| fuck | 2 | 8 |
+| knows | 2 | 3 |
+| fuck | 2 | 11 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -60,8 +60,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | knock | 2 | 3 |
 | disease | 2 | 2 |
-| knows | 2 | 1 |
-| operating | 2 | 2 |
+| knows | 2 | 3 |
+| operating | 2 | 3 |
 | handcuff | 2 | 2 |
 
 
@@ -157,11 +157,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -170,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | 0.854 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.071 |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | 0.057 |
-| [Bed](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58fde89082-bed.md) | 0.054 |
-| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.05 |
+| [Draftlyrics](TXT-30afe4fd1d-draftlyrics.md) | 0.858 |
+| [Wealth inside](TXT-bee1fe127d-wealth-inside.md) | 0.077 |
+| [Never never](TXT-a389d21127-never-never.md) | 0.065 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.063 |
+| [Bed](TXT-58fde89082-bed.md) | 0.058 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -211,4 +214,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Kaptenens Old time something riddim-be fixxa en längre
 > Namn: Handbook for mercy
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

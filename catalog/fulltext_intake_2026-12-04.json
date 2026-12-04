@@ -1,0 +1,2268 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "author_instruction": "Hämta in alla texter - om texten finns ska den läggas in",
+  "records": [
+    {
+      "title": "Drift",
+      "path": "originals/poetry/Drift.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "1. Drift",
+        "url": "https://docs.google.com/document/d/1jcWFCR4AnNGgE97We_mu3IFhFjt6YAnJMNHwCc_Mwi4/edit",
+        "revision_id": "AHj4eMRmNPCyYNusCaiZsYZOFjFIcOGnSn4DrGEOU6XdFb2pZdutyr0dBlY_GWMDvsGHyIae0k06NM7H38VTeA"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Ohm",
+      "path": "originals/poetry/Ohm.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "2. Ohm",
+        "url": "https://docs.google.com/document/d/1xV9pBLopiJmrWTPgyilzhoOsiItXh8dGYneQF3kWzPo/edit",
+        "revision_id": "AHj4eMRt1pQbzkSXzZZcQX5vKsxyKy9oAhscbRq3C1F2X9Q8BSqY608QigqWnOWALWZyAmAb0enDoxM2T_aU0w"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Hrämndeologi",
+      "path": "originals/poetry/Hrämndeologi.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "3. Hrämndeologi",
+        "url": "https://docs.google.com/document/d/10floGphLM6BAKnBobd2-kDiBScqH-pYZrnY84DHO6z0/edit",
+        "revision_id": "AHj4eMRTeRT4gfC9JuVjfnOsZvK1M4h65dKxVxuFUH2DN9_qn8poWBl9CxYWyTaCe8ImCFRU8y4_wh8FbKXVgw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Scenanvisningar och versmått i den separata källtexten har bevarats. Framfördes inte på BLÄCK 2024."
+    },
+    {
+      "title": "Hantverket: Nervlåtning",
+      "path": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "4. Hantverket: Nervlåtning",
+        "url": "https://docs.google.com/document/d/1mppwDDsecpuLmhff5QAERIgTGIVH-K5klsAqIYigjko/edit",
+        "revision_id": "AHj4eMRpx2xKSEVO_GxzBOmVCcvYVIF-See1FDbXLRJJ_00Q6FUmfNmQoI3JEyGt8ACJRKuWlk9rQ_Vv0wWkOg"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Ashe: Hem",
+      "path": "originals/poetry/Ashe: Hem.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "5. Ashe: Hem",
+        "url": "https://docs.google.com/document/d/1gG_dgPIWbtqGV4_FNTB9Jg-hvCFnudxnVPqPaqhVymw/edit",
+        "revision_id": "AHj4eMQsAGDqwyKyQJbYWgbGIUYFu_nnHpV1YoNiWE4H6M0vd3w3W2q_yqe5bhLvMN_mgRU4hr_8wYcBGri3bw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Tempura",
+      "path": "originals/poetry/Tempura.txt",
+      "source": {
+        "type": "google_docs",
+        "title": "1. Tempura",
+        "url": "https://docs.google.com/document/d/1DHLAuv5SggAOi97aU-8ZbQFwnHP0Rdw-VWzxKHjLv2E/edit",
+        "revision_id": "AHj4eMQn39aM15Vx2ka1Fgg0B6s4tdH8tvR_88Aagp3lvMd9-1xbmd5DVkxqmQ74QowfHFrcvMj-uaEPaG1Wtw"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens separata textversion; ingen språklig redigering."
+    },
+    {
+      "title": "Önskar vitt och brett",
+      "path": "originals/poetry/Önskar vitt och brett.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: ”Önskar vitt och brett”"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Sjurätters matprosa",
+      "path": "originals/poetry/Sjurätters matprosa.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Sjurätters matprosa"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Vårätt",
+      "path": "originals/poetry/Vårätt.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Vårätt"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Gemener",
+      "path": "originals/poetry/Gemener.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: ”Gemener”"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Ingen blöt filt vid bästfronten",
+      "path": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "source": {
+        "type": "library_docx",
+        "title": "Linus Fast - Dikter till Productive Planet.docx",
+        "locator": "Separat författarkrediterad dikt: Ingen blöt filt vid bästfronten"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Extraherad ur samlingsdokument; renderade sidmarkörer borttagna, ord och radföljd bevarade; typografisk layout ej byte-identisk."
+    },
+    {
+      "title": "Couteraction Housecleaning",
+      "path": "originals/lyrics/Couteraction Housecleaning.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "Couteraction Housecleaning.rtf",
+        "url": "https://drive.google.com/file/d/1P79CnIkBQinDekSBfyF0K_D_nBo4RLgF/view"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Författarens counteraction-del; den efterföljande jämförelsetexten har utelämnats eftersom den inte är författarens eget verk. Bearbetnings- och rättighetsstatus ej slutverifierad."
+    },
+    {
+      "title": "Message from di yard",
+      "path": "originals/lyrics/Message from di yard.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "Message from di yard.rtf",
+        "url": "https://drive.google.com/file/d/1r76YMwIo1ByjyMk71zWvmVKSnJdkFo5h/view"
+      },
+      "format": "UTF-8 textual representation, not original file bytes",
+      "note": "Fulltext från fristående RTF. Patoisbearbetning, inte anspråk på upphov till svensk förlaga."
+    },
+    {
+      "title": "brev från kolonin – patoisbearbetning",
+      "path": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "source": {
+        "type": "drive_rtf",
+        "title": "brev från kolonin.rtf",
+        "url": "https://drive.google.com/file/d/1hr78fcEQnr9siypEBS3NtiZKURiXxRTx/view"
+      },
+      "version_of": "originals/lyrics/Message from di yard.txt",
+      "format": "UTF-8 extract",
+      "note": "Endast författarens växelvisa patoisstrofer, inklusive ofullständig avslutningsstrof. Svensk tredjepartsförlaga utelämnad. Bevaras som variant, inte nytt kanoniskt verk."
+    },
+    {
+      "title": "Tremble",
+      "work_home_title": "Tremble",
+      "path": "originals/lyrics/Tremble.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Tremble.pdf",
+        "pdf_sha256": "9c30a0573815f4ea5411ca7e5a460fb329b091312e3d27bd718c9e09737cbd2e",
+        "pages": 2,
+        "raw_text_sha256": "9d29078aa9821064bd45c4f3816befcb0b34e009ca81d757711791d9d22133e8"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Tema: Till Salu",
+      "work_home_title": "Till Salu",
+      "path": "originals/poetry/Till Salu.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Tema: Till Salu.pdf",
+        "pdf_sha256": "5de468af51add041479e07c9ceeaee06d07b4660316e4908b1cd21a11d9fbe82",
+        "pages": 2,
+        "raw_text_sha256": "84e8c9f41bc75a4f048be8055e3bf53a9a05692f9022fd54b8b6556ba4081e65"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "Varför äter vi ofta oss själva",
+      "work_home_title": "Varför äter vi ofta oss själva",
+      "path": "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Varför äter vi ofta oss själva.pdf",
+        "pdf_sha256": "8d9b97103e80e905651d1fb471d19d5f081165bc3791fe7af3b3dde7e7d0ce94",
+        "pages": 2,
+        "raw_text_sha256": "24a5efee47d2671f2478afdb3ffc7b6bd4e6d43170a14e85f81a209e8a31f7c7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Tema: Jag Vill Också Ha!",
+      "work_home_title": "Tema: Jag Vill Också Ha!",
+      "path": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Tema: Jag Vill Också Ha!.pdf",
+        "pdf_sha256": "6a92a4cae941dca14988d7b66d88ceb461b6ad614ec2f6b55bf1ea0474a1d669",
+        "pages": 1,
+        "raw_text_sha256": "f539c4d65e2742998e2da7840c228bbd539cb27ba38be306f274163d26004c31"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "A woman who feeds from the shadow",
+      "work_home_title": "A woman who feeds from the shadow",
+      "path": "originals/poetry/A woman who feeds from the shadow.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "A woman who feeds from the shadow.pdf",
+        "pdf_sha256": "4d9d804cd70e287895e6b95d89713da091eeae78fd8ebb0fbd071d6869f772d6",
+        "pages": 2,
+        "raw_text_sha256": "6cbb29a76438be134abda883c1abda3a470226089ade9feaebe589d6d4055db7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Sjurätters matprosa",
+      "work_home_title": "Sjurätters matprosa",
+      "path": "originals/poetry/_versions/Sjurätters matprosa - version 2.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Sjurätters matprosa.pdf",
+        "pdf_sha256": "4ec064ee3a8662a3f5e04bf46547b11e5b57483282f40d1498c8a0ef8ae716ad",
+        "pages": 2,
+        "raw_text_sha256": "23534065b9139e57fcc33b76cd0ab26c2a3888f0c1ce5feda0ad2fa988d35544"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "version_of": "originals/poetry/Sjurätters matprosa.txt",
+      "shared_fivegram_jaccard": 0.9740634,
+      "note": "Separate Notes export of same named poem; earlier Productive Planet source retained as canonical pending author review."
+    },
+    {
+      "title": "Modern Angel",
+      "work_home_title": "Modern Angel",
+      "path": "originals/lyrics/Modern Angel.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Modern Angel.pdf",
+        "pdf_sha256": "ec34353e41fa9dfb4945c927ff29da2af01ce89ed37f44edf53d905d01d5013f",
+        "pages": 2,
+        "raw_text_sha256": "c0e2e2d8853c84f71fc08a0bd1d9b633b8b18c418fa7d9dc775299dc427e4226"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Ironisk Yoga",
+      "work_home_title": "Ironisk Yoga",
+      "path": "originals/poetry/Ironisk Yoga.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Ironisk Yoga.pdf",
+        "pdf_sha256": "f52b37518f0f7b197d73ec2f60cb3f070e72e1baeb71b380c7221e2212fb315f",
+        "pages": 2,
+        "raw_text_sha256": "012298921ce7e9d854aebae50ace4444d6e55cb33669e32235038812b25faf88"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Undran om var gränsen går?”",
+      "work_home_title": "Undran om var gränsen går?",
+      "path": "originals/poetry/Undran om var gränsen går -.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Undran om var gränsen går?”.pdf",
+        "pdf_sha256": "8da164ace9f4b220625a5f5b03a63a4a567482eb5548b09b2701dbfe8940d5c7",
+        "pages": 1,
+        "raw_text_sha256": "ec6c546ca1b472d1fed4162d9c5ffcf76c3d5ac4428d1468b6262afc9ae57460"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Travers:",
+      "work_home_title": "Travers:",
+      "path": "originals/poetry/Travers -.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Travers:.pdf",
+        "pdf_sha256": "0a89136ebb5c026fff6a17f0cc055c053700c8b6663ac9827316547240e89197",
+        "pages": 2,
+        "raw_text_sha256": "1599f58c4e3587610c7519e1c8e2368c8443ae565ef6e305b28b6687ac52cf24"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Allt eller tinget",
+      "work_home_title": "Allt eller tinget",
+      "path": "originals/poetry/Allt eller tinget.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Allt eller tinget.pdf",
+        "pdf_sha256": "80630469098c1a6cc85a53261f0d88ad5e6bf7ec548b3f81af86016626becb6c",
+        "pages": 1,
+        "raw_text_sha256": "ffbfd19281259cf1953e3a187bc78fbb117a43ba04a98b036cc88bf3ef19ed48"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "I do think…",
+      "work_home_title": "I do think…",
+      "path": "originals/poetry/I do think….txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "I do think….pdf",
+        "pdf_sha256": "a8a7df6439befd71e0ba4974c0729f227e6b80563115141195e47c36d65baaac",
+        "pages": 1,
+        "raw_text_sha256": "b031d8a04f3c38b0355878cb80e739fbf5dc1c1977accf5b98b297c5bf7de0fa"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "The Whisperer",
+      "work_home_title": "The Whisperer",
+      "path": "originals/lyrics/The Whisperer.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The Whisperer.pdf",
+        "pdf_sha256": "e28b6bc69d8fb9b74b88154de90aa73a80d822bac600b077300a3621dff53ea4",
+        "pages": 2,
+        "raw_text_sha256": "74a83fa0bdf6f9a16b3d73e5a124e399d99e1aed9bd6ebb58a78074bebd5e42e"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Glitch",
+      "work_home_title": "Glitch",
+      "path": "originals/lyrics/Glitch.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Glitch.pdf",
+        "pdf_sha256": "6de7950c0ee215a38cd7e1b4999c99ec4800e51d900523b578afc0ff1ad066e2",
+        "pages": 2,
+        "raw_text_sha256": "8891f213fea5309daf62176aa8fcd695f6f5dcd93968f5c34a4fb75560e13703"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Angles of Licorice",
+      "work_home_title": "Angles of Licorice",
+      "path": "originals/poetry/Angles of Licorice.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Angles of Licorice.pdf",
+        "pdf_sha256": "6e9a8a1dc32b573d3a6472a0ef124d55e4afa6d610f3743715b050122e7504c8",
+        "pages": 2,
+        "raw_text_sha256": "7d9a996bea35756ffa2da1121c37059efa5dc164dbda0bac84bf1b0051ab56f0"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Önskar vitt och brett”",
+      "work_home_title": "Önskar vitt och brett",
+      "path": "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Önskar vitt och brett”.pdf",
+        "pdf_sha256": "e3fc5e28e6ac981427adb6f5910b208d3a3cd36052ffea82fd56fd0c0a75d1d6",
+        "pages": 2,
+        "raw_text_sha256": "71d0d390ebc41a03af558ab4cfeb1446b5d1f4aeefcc41e2fed0a2075118dda1"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "version_of": "originals/poetry/Önskar vitt och brett.txt",
+      "shared_fivegram_jaccard": 0.9230769,
+      "note": "Separate Notes export of same named poem; earlier Productive Planet source retained as canonical pending author review."
+    },
+    {
+      "title": "Delicately addressing temptations",
+      "work_home_title": "Delicately addressing temptations",
+      "path": "originals/poetry/Delicately addressing temptations.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Delicately addressing temptations.pdf",
+        "pdf_sha256": "45ea1bb2b782f0e46103ef5ce45989aafa0806f3a1d9d361647a9f2bb2253099",
+        "pages": 2,
+        "raw_text_sha256": "f1ab227af6b602d6bff5b1683563bd67c41a616df9cf9dd9879f51f05a2b13ed"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "How aboy that",
+      "work_home_title": "How aboy that",
+      "path": "originals/lyrics/How aboy that.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "How aboy that.pdf",
+        "pdf_sha256": "087d1133a1c6982f917fd61e4877776399241d992f52f013499c8c592d8a910d",
+        "pages": 2,
+        "raw_text_sha256": "bd054268ce94efa8e9876ee895773ad2942bcd59dfc457115b1bf40b913be922"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Lyrics till Wolverine dans",
+      "work_home_title": "Lyrics till Wolverine dans",
+      "path": "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Lyrics till Wolverine dans.pdf",
+        "pdf_sha256": "497f6e858997f7424c98d33d516d6b326798811b140a3596debdbba048445d54",
+        "pages": 2,
+        "raw_text_sha256": "415bc3dcc15654edaa4dcbf8073890c1db4276012692b598f3f43edd8ea94e5c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Crea",
+      "work_home_title": "Crea",
+      "path": "originals/lyrics/Crea.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Crea.pdf",
+        "pdf_sha256": "c89ae871ce1e2e23d4f46d7c41ca815356a83ff21dc9aee0cdca44a17f5d1a0d",
+        "pages": 2,
+        "raw_text_sha256": "ea6a97e6eac26aaab613217f0f11e8d0c332bee81f97e6c6c74304232b3b1df6"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Den där”",
+      "work_home_title": "Den där",
+      "path": "originals/poetry/Den där.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Den där”.pdf",
+        "pdf_sha256": "d67f14211534326a90156f5472c387cd9d04677d3914887504f3887ea4a715f3",
+        "pages": 1,
+        "raw_text_sha256": "6f9e9829d6be6b9f9f6ca8d62d90be75320e1659eebe98ffdfca81d16e72a350"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Nya tider är alltid här",
+      "work_home_title": "Nya tider är alltid här",
+      "path": "originals/poetry/Nya tider är alltid här.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Nya tider är alltid här.pdf",
+        "pdf_sha256": "9193ed964d4437025317c5681383b5212872c380a32d85ae52ba6afe41d53053",
+        "pages": 2,
+        "raw_text_sha256": "2291499d37e54cbcb804946030f5f03ec99186ab9957aa53b67d82456db64a38"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Emberance",
+      "work_home_title": "Emberance",
+      "path": "originals/poetry/Emberance.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Emberance.pdf",
+        "pdf_sha256": "da3a4cf9e2bc859786a2ff983965c93748de6637a15fe85a249d0dfd11113471",
+        "pages": 1,
+        "raw_text_sha256": "d4244c7b492aea69ec0dbe5ddd1d6c69a285a6f9cd1ecf96977401ef12202f0b"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Strength of a QCMBR” - A poem about a Poem",
+      "work_home_title": "Strength of a QCMBR / A poem about a Poem",
+      "path": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Strength of a QCMBR” - A poem about a Poem.pdf",
+        "pdf_sha256": "db49a234ad291ba75b32ef05a997f84dd56d186e1d2ead286e250af192ae820e",
+        "pages": 2,
+        "raw_text_sha256": "d49ac31bcb4badf92c171f4bb68591d72342a5206a15b838ee973e139207b7a2"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "When inna di studio",
+      "work_home_title": "When inna di studio",
+      "path": "originals/lyrics/When inna di studio.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "When inna di studio.pdf",
+        "pdf_sha256": "c54feb5bf69a820ba9ef03abc7c62698f288626cc5c2451cf325544c1273db7a",
+        "pages": 1,
+        "raw_text_sha256": "0c67425ca71df312aa3782d581665d7f73380d6ff2c5e21d9924121827560421"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Volver mere atoma",
+      "work_home_title": "Anywhere we go there is a story to be heard / Volver mere atoma",
+      "path": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Volver mere atoma.pdf",
+        "pdf_sha256": "c99b61148d546f2867faaec9388fc1ff260f6db0d5e8ccd1acfaf19113540111",
+        "pages": 3,
+        "raw_text_sha256": "e2a04c3efe9fd1fa756f6639ebd0621f6529391ca40c2d4ffb335cf2fca3fbe5"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "To her - To hear - To here",
+      "work_home_title": "To her - To hear - To here (to Jabou)",
+      "path": "originals/other/To her - To hear - To here (to Jabou).txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "To her - To hear - To here.pdf",
+        "pdf_sha256": "b6b2cdfca5de865aad398e62a1a83a5bedf6e46eb837a09013ac765f55f342ea",
+        "pages": 2,
+        "raw_text_sha256": "5084d7493d2acb99eb026ed6981b9032aebd3c76ce7411ccbe9b71c40ee5a265"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "The Homo Sapian involuntarily Arsonist",
+      "work_home_title": "The Homo Sapian involuntarily Arsonist",
+      "path": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The Homo Sapian involuntarily Arsonist.pdf",
+        "pdf_sha256": "2abb47facbc57271774cdc302ffeab1569b2af2584daba8b4c636fdd58f0e967",
+        "pages": 2,
+        "raw_text_sha256": "0ef61dc6eed95e234f908fa98faf203a1594150c5390309ccd7d18593f3f9a87"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Emmalj: Så särsdeles",
+      "work_home_title": "Emmalj: Så särsdeles",
+      "path": "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Emmalj: Så särsdeles.pdf",
+        "pdf_sha256": "657c5518a6ee858e380e6c6ee875d2524828226f1d968d36d1feac436b3868b8",
+        "pages": 2,
+        "raw_text_sha256": "36dc034050a6d2818ba03b3cab424b11e202662613eb7c4a0f8c7fd682f170f1"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Vårätt",
+      "work_home_title": "Vårätt",
+      "path": "originals/poetry/_versions/Vårätt - version 2.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Vårätt.pdf",
+        "pdf_sha256": "0283b70eebb830de0d5dd362eb42395e17e88f43c8cfce6ca5ec66dbce14c723",
+        "pages": 1,
+        "raw_text_sha256": "6a985afe10bc593977c30ece59fc7002f9475358a44cd1be3847ad4e35648ec5"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "version_of": "originals/poetry/Vårätt.txt",
+      "shared_fivegram_jaccard": 0.9435484,
+      "note": "Separate Notes export of same named poem; earlier Productive Planet source retained as canonical pending author review."
+    },
+    {
+      "title": "A warriors interior",
+      "work_home_title": "A warriors interior",
+      "path": "originals/poetry/A warriors interior.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "A warriors interior.pdf",
+        "pdf_sha256": "d32ba85e3ec2f7b9c1b3bcb88d02ea006ca08725185aa189a54eb026c8920770",
+        "pages": 2,
+        "raw_text_sha256": "c536352fc90dc7029dc33c56ca18e1685ccde3d406f40c9e337440c8dfd83b60"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Täljer & Yxar",
+      "work_home_title": "Täljer & Yxar",
+      "path": "originals/poetry/Täljer & Yxar.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Täljer & Yxar.pdf",
+        "pdf_sha256": "30324edcd97203f9d3763cacbcf38b15267aafbbbe4e28aa2923099b6a0d9a29",
+        "pages": 1,
+        "raw_text_sha256": "f8c2767920d759816febd2947446e37ec3751db8fbfc088e66029fd5daf08d68"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Reder ut oreda...",
+      "work_home_title": "Reder ut oreda…",
+      "path": "originals/poetry/Reder ut oreda….txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Reder ut oreda....pdf",
+        "pdf_sha256": "60827c7c323b64cd999337851fa9e73d4e30dccd8874276c805306b481c964df",
+        "pages": 2,
+        "raw_text_sha256": "165dba4dbb525bed884f9e93ef853509f3b99c4c15afb68fa6f9d3367e6abe52"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Flätar och flätar",
+      "work_home_title": "Flätar och flätar",
+      "path": "originals/poetry/Flätar och flätar.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Flätar och flätar.pdf",
+        "pdf_sha256": "acac32c349aa8aeb5d6b1433b611f76cdf090b577dc029bf187d597d63541427",
+        "pages": 1,
+        "raw_text_sha256": "19b4cf02f9fe1cf300a15bb5e292d59d483823fc48d8c5c1dc0eaf49d5f87af0"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Däret Bort-anden",
+      "work_home_title": "Däret Bort-anden",
+      "path": "originals/poetry/Däret Bort-anden.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Däret Bort-anden.pdf",
+        "pdf_sha256": "b9e520cdf3a10bed115f61739efc33963d711bab88b0d8a952bc483638ffa66d",
+        "pages": 2,
+        "raw_text_sha256": "cbdac344a739af3dee37d8832361cf903527b6e91de29c7893042a1b093cb70a"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Går på glas",
+      "work_home_title": "Går på glas",
+      "path": "originals/poetry/Går på glas.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Går på glas.pdf",
+        "pdf_sha256": "b81e79e0a6a0855006a2001afbee5cd7646e96ed5c6ff4ea85dd787db0dd33f9",
+        "pages": 2,
+        "raw_text_sha256": "e76e9ae25f6bd1b92db9ab198991e29552b101afaccfc15865c8e9847c06e04f"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "We love when we be dancing",
+      "work_home_title": "We love when we be dancing",
+      "path": "originals/poetry/We love when we be dancing.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "We love when we be dancing.pdf",
+        "pdf_sha256": "45dd65ad982b4dbbcfa3047af2518ba102a58eea9a7c75637515ae8c1d414576",
+        "pages": 2,
+        "raw_text_sha256": "d185294e415273e6420ceef5ad1555f9fae1959dc3223d2c95f997d4d4e8a14d"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Tellusen & Terrängen",
+      "work_home_title": "Tellusen & Terrängen",
+      "path": "originals/poetry/Tellusen & Terrängen.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Tellusen & Terrängen.pdf",
+        "pdf_sha256": "48141106cca21e57c1161392a9e52aa4ac68a329b5bdba2d529b3244af4b6705",
+        "pages": 1,
+        "raw_text_sha256": "208cb29e809e43824bcc70dea8d46fbf92258cb2b5cd6ed66c01d49f7987aaa5"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“Trance Europe Express”",
+      "work_home_title": "Trance Europe Express",
+      "path": "originals/poetry/Trance Europe Express.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“Trance Europe Express”.pdf",
+        "pdf_sha256": "2b1c45dc04890db1bc15b49330a9e31e3135215152305f75b6ff7455e4305000",
+        "pages": 2,
+        "raw_text_sha256": "a305ea7d950aa6da11b11620ce5311dd9483cc54a25da5438d881518de1a2b77"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”The Grace of it all”",
+      "work_home_title": "The Grace of it all",
+      "path": "originals/poetry/The Grace of it all.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”The Grace of it all”.pdf",
+        "pdf_sha256": "6d27955dbf76b7bbc2a6b26a6d57e1a53776bb310cea74e392116265e34c6682",
+        "pages": 3,
+        "raw_text_sha256": "8bd78e3256b959129de2f818856779eb6bee2a76ac076c23f8d185d56862f334"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Lyrical Bonde - Brand ny stil",
+      "work_home_title": "Lyrical Bonde – Brand ny stil",
+      "path": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Lyrical Bonde - Brand ny stil.pdf",
+        "pdf_sha256": "6939e2471577d8be2ca6c98f7d328e0c04a9db11e5e09656fec8f6bb9fd24304",
+        "pages": 2,
+        "raw_text_sha256": "98b22b6145a8158f37859bf56034ff721a15d4f25bb7cb2664e7984e4e58de9e"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”En typis obelisk i arslet”",
+      "work_home_title": "En typis obelisk i arslet",
+      "path": "originals/poetry/En typis obelisk i arslet.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”En typis obelisk i arslet”.pdf",
+        "pdf_sha256": "a31b5f69f817ad3e3a76e1925eeae67d0c7815982e4f5174c7ab8c4e82b7dff3",
+        "pages": 2,
+        "raw_text_sha256": "8e476c010e9b7d0ff0e387059f9bac8346c15de7dbc507c47613f28c7918058c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Däribland en smula stillhet”",
+      "work_home_title": "Däribland en smula stillhet",
+      "path": "originals/poetry/Däribland en smula stillhet.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Däribland en smula stillhet”.pdf",
+        "pdf_sha256": "4df75cf89e1d354304b2f5e10abca08762caeee13d5f1492b2ccea5b2c076171",
+        "pages": 2,
+        "raw_text_sha256": "eaa69f3ee52910b9ad6347acc4574aabf6556e6f3f1aa74f8540af359732200c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Natten”",
+      "work_home_title": "Natten",
+      "path": "originals/poetry/Natten.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Natten”.pdf",
+        "pdf_sha256": "95b7accfdacbbc0886f5080168ac5a60307e79a0a453acc58d6c5120da0c3c61",
+        "pages": 2,
+        "raw_text_sha256": "38c22dfb5d0d81c12f52d1b1759a27f01a171133789e79d8da6d53ebfeae4dd1"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Circles",
+      "work_home_title": "Circles",
+      "path": "originals/poetry/Circles.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Circles.pdf",
+        "pdf_sha256": "3c3f520253a8b426fc4645e45fae61928cc1bb73556427f8f451f0210f7f1e34",
+        "pages": 1,
+        "raw_text_sha256": "50a822cdf5ed63563538ce1671aa1da5b0b0f141dea0622c9f6c3ba462399a20"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "The C - that is me",
+      "work_home_title": "The C that is me",
+      "path": "originals/poetry/The C that is me.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The C - that is me.pdf",
+        "pdf_sha256": "2c5694448d9b27b4821bb4c470e2fcb78dae954616d3a8ae2331666ac4e92ab8",
+        "pages": 2,
+        "raw_text_sha256": "3fe4f2e93799be3cb5ca8e89728aa768c1271a47fc57113c64bd3327a893d3aa"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "En mittfältare mitt i livet",
+      "work_home_title": "En mittfältare mitt i livet",
+      "path": "originals/poetry/En mittfältare mitt i livet.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "En mittfältare mitt i livet.pdf",
+        "pdf_sha256": "6d5b1c8ebcdd6942b40c7af8f932c6c6a2dfcdf2620b15f4c88158811506fc0e",
+        "pages": 3,
+        "raw_text_sha256": "724a2073243996f78b9467ef08916e884d18faed8d8606853ef097dc9dfdfc53"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Whirlwind lovin",
+      "work_home_title": "Whirlwind lovin",
+      "path": "originals/lyrics/Whirlwind lovin.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Whirlwind lovin.pdf",
+        "pdf_sha256": "c7c0f938cc133f83082444e9585680011d07c5e7fadb1027684ff3e335d39be3",
+        "pages": 1,
+        "raw_text_sha256": "b9d87e5da0459199822ce5ea953c48d9666bdbdf5d36b549b00f69b24dcad54b"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Pappa Panda Pilot”",
+      "work_home_title": "Pappa Panda Pilot",
+      "path": "originals/poetry/Pappa Panda Pilot.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Pappa Panda Pilot”.pdf",
+        "pdf_sha256": "d14ec39f44d5c91d09e3af17d7efd1213291dae7e638dfafcaf4e0a26378133b",
+        "pages": 1,
+        "raw_text_sha256": "529b29a336f51b6ede1164facb7ed8be376c7b7a58950c63fd598f9a87712805"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "On Gaza - In Gaza - Being Gaza",
+      "work_home_title": "On Gaza – In Gaza – Being Gaza",
+      "path": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "On Gaza - In Gaza - Being Gaza.pdf",
+        "pdf_sha256": "b1997d07ca80bf5f0309f82792774f4595936ee67bf072eb44200a7973676c2f",
+        "pages": 2,
+        "raw_text_sha256": "1313211f656d4ea5cee13d540c25f44a03a686a7b34a82bc0aa7d0cb4721ea69"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Välkommen till dig",
+      "work_home_title": "Välkommen till dig",
+      "path": "originals/poetry/Välkommen till dig.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Välkommen till dig.pdf",
+        "pdf_sha256": "a4940d71eb900eb00edc0df24e691e97d766a2173f21f4613a04a7f7801e8db7",
+        "pages": 1,
+        "raw_text_sha256": "eea33f5dc98f14e43f2c26c68b56ce4e6a269615859cfd6b2c98f49ceeb33580"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "En text till en youghurt (blåbär).",
+      "work_home_title": "En text till en youghurt (blåbär).",
+      "path": "originals/poetry/En text till en youghurt (blåbär).txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "En text till en youghurt (blåbär)..pdf",
+        "pdf_sha256": "06d3018984a25a24d8e65a4c35a90c1c3d10867d3e4c1f8c00bfc223b1949cbc",
+        "pages": 2,
+        "raw_text_sha256": "bb63c860a1047c87ccc0f6b242a97ad3582eab3cf056006317a4ecfbe9e9998c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Blodigelns distanslöpning”",
+      "work_home_title": "Det bästa är / Blodigeln distanslöpning",
+      "path": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Blodigelns distanslöpning”.pdf",
+        "pdf_sha256": "8b5ea810d7f154ada87d03ecabd987e5e71e03b1f1a9d107ee17e3b1949dbbe0",
+        "pages": 2,
+        "raw_text_sha256": "85af67bd221bfd32737bab7e5b6b9a0939cf195b9ddc921431b1082bdfad156d"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "”Trägen terräng”",
+      "work_home_title": "Trägen terräng",
+      "path": "originals/poetry/Trägen terräng.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Trägen terräng”.pdf",
+        "pdf_sha256": "efd3cda5c2c73a8cc20269ed7399369058e62ce1122ac689724971cdb06ccf37",
+        "pages": 1,
+        "raw_text_sha256": "3d25687ac104c87d26816e12e0a3210f8efd7e8e8cdb978f12711aac0362e409"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Sippin on sin n juice",
+      "work_home_title": "Sippin on sin n juice",
+      "path": "originals/lyrics/Sippin on sin n juice.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Sippin on sin n juice.pdf",
+        "pdf_sha256": "a34a30563aaaa805d18f381527de28a9f62d152f9b419a9f04154682fa4b8629",
+        "pages": 2,
+        "raw_text_sha256": "cb6a9c9788c861dd7333300278bbd909e2886edc1d0394ab2e4cb1cdbd22d660"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Wealth inside",
+      "work_home_title": "Wealth inside",
+      "path": "originals/other/Wealth inside.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Wealth inside.pdf",
+        "pdf_sha256": "9fc70392556e55e6b74a2a3a1f5dbdd0f8c0740b4c2e80ebce918518f8d2bed7",
+        "pages": 2,
+        "raw_text_sha256": "9d20a7874365c538ec42af37b432b0ede44d4df8404a6e289842e6ea4acd35b7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "new_home",
+      "title_match_note": null
+    },
+    {
+      "title": "“A unused gun wins the battle”",
+      "work_home_title": "A unused gun wins the battle",
+      "path": "originals/poetry/A unused gun wins the battle.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“A unused gun wins the battle”.pdf",
+        "pdf_sha256": "801a94f3ae5d2d8b8ef3795ce07d061f2649b7cb3696faf6a070f2111b6c5820",
+        "pages": 2,
+        "raw_text_sha256": "c15df060754672061b70ba6bbe15f8bad52324f49843daa64d543131786b01d7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“Trespassing my odds”",
+      "work_home_title": "Trespassing my odds",
+      "path": "originals/lyrics/Trespassing my odds.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“Trespassing my odds”.pdf",
+        "pdf_sha256": "a75899deb5687f870a1749b9f7da1dbabb57dfea496b7391b0a0476a3b82ab0b",
+        "pages": 2,
+        "raw_text_sha256": "77500358fcaa0772fa7b063cd7df24d3c3ff0224c6773d87ba88cb0f95a568f7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "additional_source_evidence": [
+        {
+          "source": {
+            "type": "author_supplied_pdf",
+            "archive": "Nya 22.zip",
+            "filename": "“Trespassing my odds”.pdf",
+            "pdf_sha256": "37fb41e9b3d3a95d9a381ccb2cc407152cf85ae289408ac5b9a8a4c89829524a",
+            "pages": 2
+          },
+          "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+        }
+      ]
+    },
+    {
+      "title": "”Ett Julevademekum: Julen värmer vissa”",
+      "work_home_title": "Julen värmer vissa",
+      "path": "originals/other/Julen värmer vissa.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Ett Julevademekum: Julen värmer vissa”.pdf",
+        "pdf_sha256": "42472db8f2f353e7f44b4f7a22e7c3c68a40dd70074a9ba93ea91435c082c03f",
+        "pages": 2,
+        "raw_text_sha256": "2918e4d16fae8bbd573fdb9add6ffe5355b4985537b67bac215fa3f5401373e1"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "Att vara tjenixen med Fenixen",
+      "work_home_title": "Att vara tjenixen med Fenixen",
+      "path": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Att vara tjenixen med Fenixen.pdf",
+        "pdf_sha256": "f394cacd56a95addce74ef9a3675fa0f0982ab6a5edc322f5d18ca96c710ebdc",
+        "pages": 2,
+        "raw_text_sha256": "60f042977d33637e143960fb269007574edb05668570377d9cff1e7ba096a083"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“AI models are less fun than models”",
+      "work_home_title": "AI models are less fun than models",
+      "path": "originals/poetry/AI models are less fun than models.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“AI models are less fun than models”.pdf",
+        "pdf_sha256": "8f291e8b222a563677405276d5ced9d214ef23851f3a8afb6a2f33f209c9c562",
+        "pages": 3,
+        "raw_text_sha256": "c452e38491dc2d413e29e836d091a04c3f8d95343e9aaa8e6d4b0719d96561b7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Ögon som fryser : Blickar som värmer”",
+      "work_home_title": "Ögon som fryser / Blickar som värmer",
+      "path": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Ögon som fryser : Blickar som värmer”.pdf",
+        "pdf_sha256": "a89bfaceaba4aa494975f9282b6ae10e5dafceb8211eba3041e62642b60ab76e",
+        "pages": 3,
+        "raw_text_sha256": "749d4d5c906cd6af16b656dd551fb711e667ea2b903353cfb7515f93300cf58c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Till alla er som har grattat och kommer gratulerat mig för att jag…",
+      "work_home_title": "Till alla er som har grattt och kommer...",
+      "path": "originals/other/Till alla er som har grattt och kommer.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Till alla er som har grattat och kommer gratulerat mig för att jag….pdf",
+        "pdf_sha256": "7f40e0fbbbb93232455839e59c22f0d58714cbd213deca282ae3dfbd9eceb44f",
+        "pages": 2,
+        "raw_text_sha256": "bc9a63cd573690769a08eccea6a178b9700d3b2245e71be740f0654289cb6656"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "“Eventually”",
+      "work_home_title": "Eventually",
+      "path": "originals/poetry/Eventually.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“Eventually”.pdf",
+        "pdf_sha256": "7b9661a80290dca0b37c8866b361ee133211548fe35b00c2c960e8a4a508c7b7",
+        "pages": 2,
+        "raw_text_sha256": "f19fd2e4579d78e43b8f103c4d33fd6a671dce7a161adfee9b450d814d3f1778"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Daddy Ferma - “Love Algebra”",
+      "work_home_title": "Love Algebra",
+      "path": "originals/lyrics/Love Algebra.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Daddy Ferma - “Love Algebra”.pdf",
+        "pdf_sha256": "b0a7fafe186d2f9f8c67a781217ab006dd8fc77e7fffafeaf5514422cc6c0fd6",
+        "pages": 2,
+        "raw_text_sha256": "4e61794ee7a6b238fe4d47f2794dd7edc15d9b86bc5f5e80bfee645426e08b4f"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "Ovanför kansliet",
+      "work_home_title": "Ovanför kansliet",
+      "path": "originals/poetry/Ovanför kansliet.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Ovanför kansliet.pdf",
+        "pdf_sha256": "438cbda76794fb9a3ecf27c6c8ab8004c8a6b46172f0db66b28c13764a997a42",
+        "pages": 2,
+        "raw_text_sha256": "d4bd482e385d76da07a657d8c4625a21d0222b2ea82a43b6682f54704b832bc0"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Waking up to the sound of the ancient",
+      "work_home_title": "Waking up to the sound of the ancient",
+      "path": "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Waking up to the sound of the ancient.pdf",
+        "pdf_sha256": "bffd8bfad2138644aebf6a03f19074acbe3e38c41a85398c392a7219a27f4f63",
+        "pages": 2,
+        "raw_text_sha256": "8228cb55d45eea64a14f03b03b693f9238245baa1dd764cb0ac7eef572ac10f7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Bygg en bro till vår mentala Ö",
+      "work_home_title": "Bygg en bro till vår mentala Ö",
+      "path": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Bygg en bro till vår mentala Ö.pdf",
+        "pdf_sha256": "7fbcf4550fd1dbb275f37494a78a49dc6392c0a5b2ba68a4613f624355f7d4fd",
+        "pages": 2,
+        "raw_text_sha256": "aa7a5be3fbe1a1b9685521065e17ac939b5f02d5442cc5a6965274725f370f3e"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Spirulina from the Ironclad city",
+      "work_home_title": "Spirulina from the Ironclad city",
+      "path": "originals/poetry/Spirulina from the Ironclad city.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Spirulina from the Ironclad city.pdf",
+        "pdf_sha256": "e4913c2d453cc21e30cd2a5f0f161af92b2a3d46b4d14b8296f4b7ddd7157855",
+        "pages": 1,
+        "raw_text_sha256": "dc315d19aa56bfce41189d49a0837ec1bc518675253c2e0524d3596fdc5881f7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Länge sen tre",
+      "work_home_title": "Länge sen tre",
+      "path": "originals/poetry/Länge sen tre.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Länge sen tre.pdf",
+        "pdf_sha256": "b33c4377b622577100459ede28b8b59cc80d022f95efe1f260f208bdcf771c4f",
+        "pages": 2,
+        "raw_text_sha256": "cac259e43cd9290587982a543cfe56cc44ba20a95570b43158116e6b4f45a9f0"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Ingen blöt filt vid bästfronten",
+      "work_home_title": "Ingen blöt filt vid bästfronten",
+      "path": "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Ingen blöt filt vid bästfronten.pdf",
+        "pdf_sha256": "fc0001f75f1f0014835e27b5679a6b0ee675c9b34bbf8bfbf0cc7c1e20804f56",
+        "pages": 2,
+        "raw_text_sha256": "a90fe939600ebcf6fd4cb5b45841e69279723f35b0b76893a98bdf5dd08e781c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "version_of": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "shared_fivegram_jaccard": 0.9285714,
+      "note": "Separate Notes export of same named poem; earlier Productive Planet source retained as canonical pending author review."
+    },
+    {
+      "title": "Vad betyder förlåt",
+      "work_home_title": "Vad betyder förlåt",
+      "path": "originals/poetry/Vad betyder förlåt.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Vad betyder förlåt.pdf",
+        "pdf_sha256": "666082eef7f21ab25aa2a4adae056a7e852f6cbe7484936332192abbe8d88373",
+        "pages": 2,
+        "raw_text_sha256": "746e7a2ffb87b25282631a33e976f2eb15e8d4d6dd84212b80252dfb4375af0b"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "The Awakening",
+      "work_home_title": "The Awakening",
+      "path": "originals/lyrics/The Awakening.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The Awakening.pdf",
+        "pdf_sha256": "718954878237b81b25275b6ad5682c5187cd8205d1998319d020c06e355e9445",
+        "pages": 2,
+        "raw_text_sha256": "752ad21dff16bd7fc855822bd44f1d55d6e7ba18eb75c7802efd3d554507f653"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Mr Mayhem",
+      "work_home_title": "Mr Mayhem",
+      "path": "originals/lyrics/Mr Mayhem.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Mr Mayhem.pdf",
+        "pdf_sha256": "ce623df99e9d94e34ab0ee1028d908c68ef858881c09e5e72e3e71e30c60c03d",
+        "pages": 1,
+        "raw_text_sha256": "c2ea5f88f4ca258e3cf43dae312dee64ef702219be93b9d78b6ad9f0ba26083c"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”En tidafördriven lexikån”",
+      "work_home_title": "En tidafördriven lexikån",
+      "path": "originals/poetry/En tidafördriven lexikån.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”En tidafördriven lexikån”.pdf",
+        "pdf_sha256": "93b2d9b09e6abf7465c72b80fd4078509ccd8c7e455169aea6f437f3e3ae80c7",
+        "pages": 2,
+        "raw_text_sha256": "df2f9a1fafca888144181c7b8e1d5d70c3a016d6fc9f468e8aa590f8cfd4cb6a"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Min första punk-text (typ) om julen",
+      "work_home_title": "Min första punk-text (typ) om julen",
+      "path": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Min första punk-text (typ) om julen.pdf",
+        "pdf_sha256": "f297db2630f3f8436a36e24f74bafaf1ce7caada392cb699b9f59729e2e68628",
+        "pages": 1,
+        "raw_text_sha256": "85f1692708fa998b4b0eae401059d8cad1d98ba04f81bacdad8906bccf78fad8"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "I am lyrically gifted",
+      "work_home_title": "I am lyrically gifted",
+      "path": "originals/lyrics/I am lyrically gifted.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "I am lyrically gifted.pdf",
+        "pdf_sha256": "29b270b6ff91e0131c7ab8f98e8c8326ce923f8e62fc5c8faf27b479745420ce",
+        "pages": 2,
+        "raw_text_sha256": "5fc17b12d6086a5b5b9301735014da183d26e397584bd47baacc0504bf476dd4"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "The Tilt",
+      "work_home_title": "The Tilt",
+      "path": "originals/poetry/The Tilt.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The Tilt.pdf",
+        "pdf_sha256": "a41f310aa853afa00444701483ca33d74219a9416540201ecc59f96184723db2",
+        "pages": 2,
+        "raw_text_sha256": "f0062d955a1a1fbfe50c2929a1e2fc0741a1873454a97b0fd14614d4e3a21b33"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "The graunlarity of you",
+      "work_home_title": "The graunlarity of you",
+      "path": "originals/poetry/The graunlarity of you.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "The graunlarity of you.pdf",
+        "pdf_sha256": "eab1ce37f001a74fbfda9865521efc3967d3c4aaed98ebd1e1a597ff432102f6",
+        "pages": 1,
+        "raw_text_sha256": "ea3b1c28ad052712fa14b43504f74e1d4b37484e4fd234a6d46fcd2ba7f1d3a7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Bakom orden intet nytt",
+      "work_home_title": "Bakom orden intet nytt",
+      "path": "originals/poetry/Bakom orden intet nytt.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Bakom orden intet nytt.pdf",
+        "pdf_sha256": "1e2778a0fdd0f4fbe454c6cedc65b2508df2732541330797731f22b2034194af",
+        "pages": 2,
+        "raw_text_sha256": "8a4722412a1bc7936f346cb2e3135057b6d13a5355d9dbc24aa7433b6f9839dd"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "A bit of a tragedy",
+      "work_home_title": "A bit of a tragedy",
+      "path": "originals/lyrics/A bit of a tragedy.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "A bit of a tragedy.pdf",
+        "pdf_sha256": "6cb75a07ed94930b06ec1f0368aa34bb035e684c82d302dadbc544a9286b3ed7",
+        "pages": 1,
+        "raw_text_sha256": "a5b580627a47cb372232e5ef3aae737fd2ed96d02487712a356daeccd113a2b7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Slöseriet",
+      "work_home_title": "Slöseriet",
+      "path": "originals/poetry/Slöseriet.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Slöseriet.pdf",
+        "pdf_sha256": "587e24278cb0a63b8acf0462d06eca225290cc67e084d25155b16e5fc144ca80",
+        "pages": 2,
+        "raw_text_sha256": "eac1c43a185b2df0f088da94ef452b747bd62070189938df539aac213b3db0c9"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Wonder and get lost please",
+      "work_home_title": "Wonder and get lost please",
+      "path": "originals/lyrics/Wonder and get lost please.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Wonder and get lost please.pdf",
+        "pdf_sha256": "87e49a02c4fec8f702132da6eddd3a7352766567dee86b35022632aa87ea9985",
+        "pages": 2,
+        "raw_text_sha256": "72aa20d97260b9e9f244cf6a984bf3736909ff4b3ea94b8372eabc70500a8e68"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Diamonds & Fruit",
+      "work_home_title": "Diamonds & Fruit",
+      "path": "originals/lyrics/Diamonds & Fruit.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Diamonds & Fruit.pdf",
+        "pdf_sha256": "7fc810a4342b337e92476d148c802cf3223f9ad7538f0dc34347796941da0e12",
+        "pages": 2,
+        "raw_text_sha256": "29ec2fa169c5aca956edd62925088620bb10e877e3ee26048fa6e27f08b6f672"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Folk-Mord-Slut”",
+      "work_home_title": "Folk-Mord-Slut",
+      "path": "originals/poetry/Folk-Mord-Slut.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Folk-Mord-Slut”.pdf",
+        "pdf_sha256": "a3cfd01ac811d6b7f5dec655c11015228daf08c9dab5c6143813a358378c4b41",
+        "pages": 2,
+        "raw_text_sha256": "dcedc17493ecb0fecc39b5ffe7f6f8703203d367c9b578ca678cb03b00c1d1c8"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“Atlas to di wap”",
+      "work_home_title": "Atlas to di wap",
+      "path": "originals/lyrics/Atlas to di wap.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "“Atlas to di wap”.pdf",
+        "pdf_sha256": "b1e3dfae1fe77be4c12340930e10430fef25f0ad4094b972d75f966b00dec74c",
+        "pages": 2,
+        "raw_text_sha256": "d55dc49945522cbcf96d6095a812a1509f690bc78c7dc77ea976bae8061b7ca5"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "She made it",
+      "work_home_title": "She made it / A girl and a boy",
+      "path": "originals/poetry/She made it  -  A girl and a boy.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "She made it.pdf",
+        "pdf_sha256": "e617323100c6543355d70bf0b840aa6b5ed486fdd19c812d651686a9ffc6c575",
+        "pages": 2,
+        "raw_text_sha256": "7061d9ca686933b29f7ca25723ed32c4f0104c77a22cfc3e2e927f2df711cd1d"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Explicit provisional title correspondence; preserve both source title and previous home identity. Chat version not independently compared."
+    },
+    {
+      "title": "Now",
+      "work_home_title": "Now",
+      "path": "originals/poetry/Now.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Now.pdf",
+        "pdf_sha256": "82ac5c397c1346bdfdde7313aaaab197da8dc4b749352006243d6490af0a32bc",
+        "pages": 2,
+        "raw_text_sha256": "cfd2e2ba6667a823dfa1669d366cb50286d94e2fd32ff496ed9d207b5e90f8c1"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Ett moment klockan 22”",
+      "work_home_title": "Ett moment klockan 22",
+      "path": "originals/poetry/Ett moment klockan 22.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Ett moment klockan 22”.pdf",
+        "pdf_sha256": "e0e6f88528f1daa81e03373a4eccfad22a09a4d03457982c1721d9632854c8a1",
+        "pages": 2,
+        "raw_text_sha256": "8eed1c6c219607234aa11ccd109b4a5dadb62199e6dfb1fee15ba78348b1aa57"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "additional_source_evidence": [
+        {
+          "source": {
+            "type": "author_supplied_pdf",
+            "archive": "Nya 22.zip",
+            "filename": "”Ett moment klockan 22”.pdf",
+            "pdf_sha256": "4cb31487695055a5c0f5dbf3c89a573c613d09e586f6dd3feddfda8256df486c",
+            "pages": 2
+          },
+          "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+        }
+      ]
+    },
+    {
+      "title": "”Bromsmedicinen som försvann”",
+      "work_home_title": "Bromsmedicinen som försvann",
+      "path": "originals/poetry/Bromsmedicinen som försvann.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Bromsmedicinen som försvann”.pdf",
+        "pdf_sha256": "cf8339c8366f4f1b809abd3acaf3fc2c28ae40722d65dcf5e405f8ea855ab3b8",
+        "pages": 2,
+        "raw_text_sha256": "5e057940ecfad0b1992ee3aa7c4465fb9983b22fc8eb60aeb18ee454fd3245b7"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Rund smak & Tvärs kast",
+      "work_home_title": "Rund smak & Tvärs kast",
+      "path": "originals/poetry/Rund smak & Tvärs kast.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Rund smak & Tvärs kast.pdf",
+        "pdf_sha256": "04160841a92b06d97c096e027ce433cd76d7dc8b6520494782e857bfe3e0a758",
+        "pages": 2,
+        "raw_text_sha256": "246d931baea391fa465cae04fff54f53bf3d7aacf31c6fd70a8bf6a13f749aab"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Spiller",
+      "work_home_title": "Spiller",
+      "path": "originals/poetry/Spiller.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Spiller.pdf",
+        "pdf_sha256": "0141cd1d8db9438c30dc49c436c6ea2e25dfe9a76b2196b9d83782b933cf1755",
+        "pages": 1,
+        "raw_text_sha256": "e55224e26fe8c4899d3e9271069c74340ea8b7ef69142b3805cd2cb74c94ebd5"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "”Gemener”",
+      "work_home_title": "Gemener",
+      "path": "originals/poetry/_versions/Gemener - version 2.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "”Gemener”.pdf",
+        "pdf_sha256": "f83940c623284b78ea6e9527854e3e4a9e087851924e2828b5ab45744e7f61fb",
+        "pages": 2,
+        "raw_text_sha256": "acc8326f0a876d81b698d26f06de4ea1e5564b23b6c55e941b55a0261e6ac45e"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null,
+      "version_of": "originals/poetry/Gemener.txt",
+      "shared_fivegram_jaccard": 0.9642857,
+      "note": "Separate Notes export of same named poem; earlier Productive Planet source retained as canonical pending author review."
+    },
+    {
+      "title": "There is no benevolent benefits",
+      "work_home_title": "There is no benevolent benefits",
+      "path": "originals/poetry/There is no benevolent benefits.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "There is no benevolent benefits.pdf",
+        "pdf_sha256": "3bb16cb4ff94ffa1dfc6c20796c62ac07d9154d4f763d1f55c579bd473d1cc59",
+        "pages": 2,
+        "raw_text_sha256": "6b605f3eaa979f9bfec8baf1d2fde82431d36538420cc53f8364d26e072bca39"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Talar tillbaka",
+      "work_home_title": "Talar tillbaka",
+      "path": "originals/poetry/Talar tillbaka.txt",
+      "source": {
+        "type": "apple_notes_pdf_export",
+        "archive": "Texter från anteckningar.zip",
+        "filename": "Talar tillbaka.pdf",
+        "pdf_sha256": "a9a3d0fbe6ee86372f73a3340c3eac02fcff933671d200c43beab6742fab4f90",
+        "pages": 1,
+        "raw_text_sha256": "06dc3c6b758548837cdb096df61c98972451d1a5a5715845647eaa73c2a41c23"
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Kärlekens plasticitet - i en tid av åderlåtning",
+      "work_home_title": "Kärlekens plasticitet - i en tid av åderl...",
+      "path": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Kärlekens plasticitet - i en tid av åderlåtning.pdf",
+        "pdf_sha256": "4c5a1a01dd98ea26dd1783dcd34f3db8e0fe11348b092ad431d668a8be82e5f8",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "To a friend",
+      "work_home_title": "To a friend",
+      "path": "originals/poetry/To a friend.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "To a friend.pdf",
+        "pdf_sha256": "044b0ac5ba46bd948af3e7b06b7eaecec3833f6735f2ad75bd3f81b79548122e",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Wondering heights",
+      "work_home_title": "Wondering Heights",
+      "path": "originals/poetry/Wondering Heights.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Wondering heights.pdf",
+        "pdf_sha256": "a562fc294293baf05fd3ea43b4e61ac7543a69b69247e643a03f0d726f5072e9",
+        "pages": 3
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "“Just a…”",
+      "work_home_title": "Just a…",
+      "path": "originals/poetry/Just a….txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "“Just a…”.pdf",
+        "pdf_sha256": "c50681dee2634046550b99f2c5c996985ee74cf39fe3e24e731af17af1080a37",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Daddy Ferma - Tools and Unrest",
+      "work_home_title": "Unboxing heist, a cypher wid a far out schematic",
+      "path": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - Tools and Unrest.pdf",
+        "pdf_sha256": "98607bf538105eea741a4ee723d490a3ecb4ba0592f29311ac26e45b0d459d81",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Alla sover sött”",
+      "work_home_title": "Alla sover sött",
+      "path": "originals/poetry/Alla sover sött.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Alla sover sött”.pdf",
+        "pdf_sha256": "e23ae71ac7ce0bee29e9d84ec804963dae92a9ad0304bd791eecd3084ffb1d64",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Coura est un vent qui fait respirer le cœur",
+      "work_home_title": "Coura est un vent qui fait respirer le cœur",
+      "path": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Coura est un vent qui fait respirer le cœur.pdf",
+        "pdf_sha256": "d39903a391de7bccc6c9c601ee6fe02ed008470e2f8fbe1bf77e45d64fde8b45",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Front Row Hideout",
+      "work_home_title": "Front Row Hideout",
+      "path": "originals/poetry/Front Row Hideout.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Front Row Hideout.pdf",
+        "pdf_sha256": "347f523e63557579dbfa52472766f7f8991e5cb5dde8cdadf109c5343f299065",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Hämden röda tråd",
+      "work_home_title": "Hämden röda tråd",
+      "path": "originals/poetry/Hämden röda tråd.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Hämden röda tråd.pdf",
+        "pdf_sha256": "5aad79939780ca11ac3f47203173639b2641b4369b7d42a3e2c9e2b56b487b11",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“It would actually have been resolved”",
+      "work_home_title": "It would actually have been resolved",
+      "path": "originals/poetry/It would actually have been resolved.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "“It would actually have been resolved”.pdf",
+        "pdf_sha256": "8c79a64a2b0a099c81e8492f7a69d69233564342dd8b14385fa4507223f1fa02",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Ett medikament för is”",
+      "work_home_title": "Ett medikament för is",
+      "path": "originals/poetry/Ett medikament för is.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Ett medikament för is”.pdf",
+        "pdf_sha256": "321fe7751483d70611c077e0e787afbbab67e0bc3dd9cb7c7ebb0da24799a0fb",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”",
+      "work_home_title": "So they say / I been around since early one day",
+      "path": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”.pdf",
+        "pdf_sha256": "ca00c5aa4052e8ca092c5dfea828a609e173a013cf7f6633be4f9335c02b9734",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Contemporary Seasons",
+      "work_home_title": "Contemporary Killing Seasons",
+      "path": "originals/poetry/Contemporary Killing Seasons.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Contemporary Seasons.pdf",
+        "pdf_sha256": "1e9e52f1d02b65d0d172d015bf089b09c28025c5c05eb0db2eb258e2fe60e598",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Ofärdig text::",
+      "work_home_title": "The lumnious haze is now upon",
+      "path": "originals/poetry/The lumnious haze is now upon.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Ofärdig text::.pdf",
+        "pdf_sha256": "e577efc7e18ff22264fcecd04ef1b17d7fd7f879d3c1911f803dfc606d8aaace",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Explicit unfinished text, identified by opening line; do not mark as a finished literary work."
+    },
+    {
+      "title": "Version 1",
+      "work_home_title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "path": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Version 1.pdf",
+        "pdf_sha256": "047aa9deaed865209cef14ead1770c03f501b3bde061227df1c8caef93f4fcb3",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Explicit Version 1 in supplied PDF. Version 2 separately preserved. Source split at explicit slash / Version 2 boundary."
+    },
+    {
+      "title": "Version 1",
+      "work_home_title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "path": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Version 1.pdf",
+        "pdf_sha256": "047aa9deaed865209cef14ead1770c03f501b3bde061227df1c8caef93f4fcb3",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "version_of": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "note": "Explicit Version 2 supplied in same PDF. Origin of this revision (author or editorial/AI) not established. Excluded from canonical corpus pending author review."
+    },
+    {
+      "title": "Vårsådd : Höstsådd",
+      "work_home_title": "Vårsådd / Höstsådd",
+      "path": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Vårsådd : Höstsådd.pdf",
+        "pdf_sha256": "865fcff8f3ad6112f61633391313e11e3130b9e5b2442bf04f0861b6bdef95be",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Battle of two royales",
+      "work_home_title": "Battle of two royales",
+      "path": "originals/poetry/Battle of two royales.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Battle of two royales.pdf",
+        "pdf_sha256": "3fbbaaf4491397964606ad02a2aa644ba1a16bb0cf5afaf18bb6c2f9ac35d80b",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "new_home",
+      "title_match_note": null
+    },
+    {
+      "title": "An aboundance of love",
+      "work_home_title": "An aboundance of love",
+      "path": "originals/other/An aboundance of love.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "An aboundance of love.pdf",
+        "pdf_sha256": "d52e7048f475ba2b11dfc3edd1e768a65c46660a40eedb4c10f662d9e2bcf816",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "new_home",
+      "title_match_note": null,
+      "note": "Author-supplied incomplete opening of the existing literary development project; retain development home and link manuscript separately; exact Author Lock approval still required."
+    },
+    {
+      "title": "”Dukat för längtan”",
+      "work_home_title": "Dukat för längtan",
+      "path": "originals/other/Dukat för längtan.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Dukat för längtan”.pdf",
+        "pdf_sha256": "cb17e7e071f9e36181a9adb32c5e10d37cfe4face5c30240e1e96339c058c9be",
+        "pages": 3
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Reading-order extraction differed in placement of dialogue dashes; layout extraction chosen, first page checked visually against PDF. No wording revised."
+    },
+    {
+      "title": "Daddy Ferma - D just mite",
+      "work_home_title": "Sit dun pon di riddm introduce dynamite",
+      "path": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - D just mite.pdf",
+        "pdf_sha256": "93d7b85f4e0e00affad6c6c6e4ca136deb4cd2b01f12f4d0b970674ddf61422c",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Illusionist varannan fredag”",
+      "work_home_title": "Illusionist varannan fredag",
+      "path": "originals/poetry/Illusionist varannan fredag.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Illusionist varannan fredag”.pdf",
+        "pdf_sha256": "67c73bbd7e16e49d691b6bf4c386bf652bf906f7c110930c4c56ff346d553abc",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Etiqotour and the Empriciation Manifesto (2025)",
+      "work_home_title": "Etiqutour and the Empriciation Manifesto",
+      "path": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "separate upload",
+        "filename": "Etiqotour and the Empriciation Manifesto (2025).pdf",
+        "pdf_sha256": "f881fc0b3beb5236b3bc62981599c6ddc4d3816d6ade97b315df72652e62d3ad",
+        "pages": 5
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "PDF contains manifesto, keywords and Lexicon of the Empriciation Field; preserved as complete supplied document. Internal title Etiqutour differs from filename Etiqotour.",
+      "source_date_observations": [
+        {
+          "date_iso": "2025-07-14",
+          "kind": "author_byline",
+          "locator": "PDF page 1 / [Linus Fast, 2025-07-14]",
+          "meaning": "Explicit source byline; not a verified composition date."
+        }
+      ]
+    }
+  ],
+  "excluded": "No reconstructed chat text; third-party comparison lyrics excluded; source documents unchanged.",
+  "apple_notes_export": {
+    "pdf_count": 95,
+    "pages": 172,
+    "all_readable": true,
+    "existing_home_matches": 94,
+    "additional_home_titles": [
+      "Wealth inside"
+    ],
+    "prior_intake_versions": 5,
+    "unmatched_screenshot_titles": [
+      "Kärlekens plasticitet - i en tid av åderl..."
+    ],
+    "extract_method": "Poppler pdftotext -layout; whitespace-normalized text cross-checked against PyMuPDF extraction for each PDF",
+    "image_note": "Only selectable text is ingested; embedded images and original typography remain in supplied PDFs.",
+    "status": "proposed; exact author approval required"
+  },
+  "additional_pdf_intake": {
+    "archive": "Nya 22.zip plus separately uploaded manifesto",
+    "pdf_count": 24,
+    "pages": 50,
+    "new_text_files": 23,
+    "duplicate_source_exports": [
+      {
+        "title": "“Trespassing my odds”",
+        "existing_path": "originals/lyrics/Trespassing my odds.txt",
+        "source": {
+          "type": "author_supplied_pdf",
+          "archive": "Nya 22.zip",
+          "filename": "“Trespassing my odds”.pdf",
+          "pdf_sha256": "37fb41e9b3d3a95d9a381ccb2cc407152cf85ae289408ac5b9a8a4c89829524a",
+          "pages": 2
+        },
+        "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+      },
+      {
+        "title": "”Ett moment klockan 22”",
+        "existing_path": "originals/poetry/Ett moment klockan 22.txt",
+        "source": {
+          "type": "author_supplied_pdf",
+          "archive": "Nya 22.zip",
+          "filename": "”Ett moment klockan 22”.pdf",
+          "pdf_sha256": "4cb31487695055a5c0f5dbf3c89a573c613d09e586f6dd3feddfda8256df486c",
+          "pages": 2
+        },
+        "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+      }
+    ],
+    "existing_gaps_matched": 20,
+    "new_catalog_titles": [
+      "Battle of two royales",
+      "An aboundance of love"
+    ],
+    "remaining_title_gaps": [
+      "Any many wanna know how we complete",
+      "Utter disregard for petulant subtleties"
+    ],
+    "editorial_only_unresolved": [
+      "Nu är det så här!",
+      "Trubadur O – En kastanj faller sällan ensam"
+    ],
+    "status": "proposed; exact author approval required"
+  }
+}

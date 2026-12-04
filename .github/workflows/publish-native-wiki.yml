@@ -1,11 +1,12 @@
 name: Publish corpus atlas to native GitHub Wiki
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'wiki/**'
-      - '.github/workflows/publish-native-wiki.yml'
+    inputs:
+      release_approved:
+        description: 'Separate Director approval for native Wiki publication'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -13,6 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Enforce separate Wiki release gate
+        env:
+          RELEASE_APPROVED: ${{ inputs.release_approved }}
+        run: |
+          test "$RELEASE_APPROVED" = true
+          test "${{ github.ref }}" = refs/heads/main
+          python3 -c 'import json; assert json.load(open("docs/data/repository_status.json"))["refa"] == "PASS", "RefA HOLD"'
       - name: Verify author lock before Wiki publication
         run: |
           python3 tools/author_lock.py

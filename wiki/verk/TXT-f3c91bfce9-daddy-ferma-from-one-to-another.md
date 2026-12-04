@@ -1,6 +1,6 @@
 # Daddy Ferma  - From one to another
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Daddy Ferma  - From one to another.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf) |
-| Läsbar text | [readable/recording/Daddy Ferma  - From one to another.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf.txt) |
+| Original | [originals/recording/Daddy Ferma  - From one to another.rtf](../../originals/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf) |
+| Läsbar text | [readable/recording/Daddy Ferma  - From one to another.rtf.txt](../../readable/recording/Daddy%20Ferma%20%20-%20From%20one%20to%20another.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| another | 3 | 14 |
+| another | 3 | 18 |
 | hoods | 3 | 1 |
-| big | 3 | 29 |
-| still | 3 | 26 |
-| cos | 2 | 5 |
-| land | 2 | 7 |
+| big | 3 | 36 |
+| still | 3 | 41 |
+| cos | 2 | 16 |
+| land | 2 | 12 |
 | flat | 2 | 2 |
 | acre | 2 | 1 |
-| after | 2 | 7 |
-| life | 2 | 47 |
-| same | 2 | 24 |
-| good | 2 | 38 |
+| after | 2 | 11 |
+| life | 2 | 69 |
+| same | 2 | 31 |
+| good | 2 | 54 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -151,13 +151,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -171,11 +171,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.108 |
-| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.107 |
-| [Golddigga treaty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-625fae6ea1-golddigga-treaty.md) | 0.098 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.092 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.09 |
+| [Untitled-archive-01](TXT-69e058af61-untitled-archive-01.md) | 0.11 |
+| [Daddy Ferma - To narrow](TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.109 |
+| [Golddigga treaty](TXT-625fae6ea1-golddigga-treaty.md) | 0.101 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.096 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.096 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -212,4 +212,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > a gal a watch yuh riddim (har i itunes)
 > Daddy Ferma  - From one to another
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

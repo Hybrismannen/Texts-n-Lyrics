@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-73cef0eb7840 · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -43,6 +43,22 @@ Capture a disease from what the fuck
 Operating wid hands in a handcuff
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -50,14 +66,17 @@ Operating wid hands in a handcuff
 | Verks-ID | W-73cef0eb7840 |
 | Källstatus | Deltext i samlingsdokument; avgränsning preliminär |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf) |
+| Samlingsfil | [Original](../../originals/lyrics/Draftlyrics.rtf) |
 | Verkgräns | source_working_note |
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) |
+| Delverksanalys | [Analys](../delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | Ingen |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket
@@ -68,7 +87,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **178 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md)
+[Öppna delverksanalys](../delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md)
 
 ## Taggar
 
@@ -76,6 +95,16 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf).
+- Del av: [originals/lyrics/Draftlyrics.rtf](../../originals/lyrics/Draftlyrics.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Refrängen gestaltar hämmad handlingsförmåga; berättandet och skapandet fungerar som motrörelse. Utkastrelation till den längre lyriken förblir separat.
+
+Textankare: ”Hard times are coming by the knock”; ”Operating wid hands in a handcuff”.

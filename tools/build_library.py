@@ -6,6 +6,7 @@ import math
 import re
 import sys
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from collections import Counter, defaultdict
 from urllib.parse import quote
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,7 +14,8 @@ sys.path.insert(0,str(ROOT/"tools"))
 import analyze_archive as A
 from editorial_quality import reviewed_note, classify_identity, extract_units, validate_overlap
 from unique_texts import build as build_unique_index
-BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+from artist_routing import route
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 OUT=ROOT/"docs"/"data"
 def rel(p):return p.relative_to(ROOT).as_posix()
 def link(p):return BASE+quote(p,safe="/")
@@ -72,11 +74,11 @@ def editorial(path,title,text):
     return None
 def profile_entry(key,records,wordcounts,source_registry):
     if key=="linus-fast":
-        active=records
-        stated="Arkivets författar-/upphovsnivå; ingår samtliga textkällor med förbehåll för upphovsgranskning."
+        active=[r for r in records if r.get("publication_credit_id")=="linus-fast"]
+        stated="Litterär kreditering som Linus Fast; det överordnade författarskapet omfattar hela arkivet separat."
     else:
         active=[r for r in records if key in r["performer_ids"]]
-        stated="Endast titelkreditering, samlingsnamn eller tidig källrubrik/personadeklaration räknas. Namn i löptext registreras separat som osäkra omnämnanden; detta är inte juridisk upphovsattribuering."
+        stated="Författarens genre- och språkregel tillämpas med källbelägg; äldre kreditering och osäkra fall bevaras separat. Inte bevis för framförande eller juridiskt upphov."
     counter=Counter(); theme=Counter();subject=Counter(); genres=Counter()
     for r in active:
         counter.update(wordcounts.get(r["id"],{}))
@@ -88,7 +90,7 @@ def profile_entry(key,records,wordcounts,source_registry):
     distinct=[{"word":w,"count":c,"per1000":round(c/max(1,n)*1000,2)} for w,c in counter.most_common() if len(w)>2 and w not in A.STOP]
     return {"id":key,"size":len(active),"tokens":n,"description":stated,"genre_distribution":genres,"theme_distribution":theme,
             "topic_distribution":subject,"top_content_words":top,"profile_words":distinct[:100],
-            "works":[r["id"] for r in active],"coverage":"author_archive" if key=="linus-fast" else "explicit_performer_reference"}
+            "works":[r["id"] for r in active],"coverage":"literary_credit" if key=="linus-fast" else "effective_artist_credit"}
 def extract_segments(text,path):
     # Source verified: Lyrical Bonde Rhymes.doc contains six titled/identifiable pieces.
     if Path(path).name!="Lyrical Bonde Rhymes.doc":return []
@@ -117,6 +119,10 @@ def main():
     original_paths=[ROOT/r["original"] for r in canonical_records]
     index_by_original={r["original"]:r for r in canonical_records}
     readable_paths=sorted([p for p in (ROOT/"readable").rglob("*") if p.is_file()])
+    old_atlas=json.loads((OUT/"atlas.json").read_text(encoding="utf-8")) if (OUT/"atlas.json").exists() else {"documents":[],"subworks":[]}
+    old_ids={d["original"]:d["id"] for d in old_atlas["documents"]}
+    old_sections={(d["source"],d["title"]):d["id"] for d in old_atlas["subworks"]}
+    import hashlib
     documents=[];wordcounts={};subworks=[];missing=[];mappings=[]
     for index,p in enumerate(original_paths,1):
         raw=rel(p)
@@ -130,20 +136,21 @@ def main():
         analytic_text="\n".join(line.strip() for line in text.splitlines() if line.strip() and not A.META.fullmatch(line.strip()))
         x=tokens(analytic_text);count=Counter(x)
         lineage="variant" if "/_versions/" in raw else "unclassified" if "/_unclassified/" in raw else "source"
-        attribution=classify_identity(raw,title,text)
+        attribution=route(raw,title,text,classify_identity(raw,title,text))
         ids=attribution["performer_ids"]
-        literary="linus-fast" if raw.startswith(("originals/poetry/","originals/other/","originals/chat-poetry/")) and not ids else None
+        literary=attribution["literary_voice"]
         structure,segment_audit=extract_units(raw,text)
         genre=A.FAMILY.get(p.relative_to(ROOT/"originals").parts[0],p.parent.name)
         auto_themes=A.tags(text,A.THEMES) if text else {}
         auto_subjects=A.tags(text,A.SUBJECTS,2,2) if text else {}
         editorial_note=reviewed_note(raw,text)
         document={
-          "id":f"source-{index:03d}","title":title,"original":raw,"readable":rpath,
+          "id":old_ids.get(raw,"source-"+hashlib.sha256(raw.encode()).hexdigest()[:16]),"title":title,"original":raw,"readable":rpath,
           "original_url":link(raw),"text_url":link(rpath or raw),
           "genre":genre,"source_group":p.relative_to(ROOT/"originals").parts[0],
           "role":lineage,"text_status":"full_text" if ok else "unparsed_binary",
           "performer_ids":ids,"literary_voice":literary,
+          "publication_credit_id":attribution["publication_credit_id"],"source_credit_ids":attribution["source_credit_ids"],"identity_routing":attribution["identity_routing"],
           "tentative_performer_ids":attribution["tentative_performer_ids"],
           "attribution_evidence":attribution["attribution_evidence"],
           "archival_author":attribution["archival_author"],
@@ -163,26 +170,32 @@ def main():
         for i,segment in enumerate(structure,1):
             subtokens=tokens(segment["text"])
             overlap=validate_overlap(segment,text)
+            historical_ids=segment.get("performer_ids",[])
+            sa=classify_identity(raw,segment["title"],segment["text"])
+            sa["performer_ids"]=sorted(set(sa["performer_ids"]+historical_ids))
+            sr=route(raw,segment["title"],segment["text"],sa,segment=True)
             subworks.append({
-              "id":f"fragment-{index:03d}-{i:02d}","title":segment["title"],"source_id":document["id"],
+              "id":old_sections.get((raw,segment["title"]),"fragment-"+hashlib.sha256((raw+"#"+segment["title"]).encode()).hexdigest()[:16]),"title":segment["title"],"source_id":document["id"],
               "source":raw,"text_url":link(rpath or raw),"text_status":"extracted_section",
               "editorial_status":segment["segment_status"],"boundary_type":segment["boundary"],
               "boundary_confidence":segment["confidence"],
               "independent_work_verified":segment["independent_work_verified"],
               "start_char":segment["start"],"end_char":segment["end"],
               "tokens":len(subtokens),"overlap_evidence":overlap,
-              "performer_ids":segment.get("performer_ids",[]),"full_text":segment["text"],
+              "performer_ids":sr["performer_ids"],"source_credit_ids":sa["performer_ids"],"publication_credit_id":sr["publication_credit_id"],"identity_routing":sr["identity_routing"],"full_text":segment["text"],
               "genre":genre+" (samlingsdokument)"})
     # Figures in separately editorial-transcribed texts may be visible but are not counted as source.
     editorial_entries=[]
     for p in sorted((ROOT/"readable"/"chat-poetry"/"_editorial").glob("*.txt")):
         editorial_entries.append({"title":p.stem,"path":rel(p),"status":"editorial_transcription_not_original","url":link(rel(p))})
-    existing_titles={canonic(r["title"]) for r in documents}
+    from artist_routing import inputs, norm
+    intake,_=inputs()
+    existing_titles={norm(intake.get(r["original"],{}).get("work_home_title",r["title"])) for r in documents}
     pending=[]
     for title in collect_refs():
         name=title.split(" — ")[0]
-        pending.append({"title":title,"status":"register_reference","possibly_in_sources":canonic(name) in existing_titles})
-    all_files=sorted([p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and not (p.parts and "docs" in p.parts and "data" in p.parts)])
+        pending.append({"title":title,"status":"register_reference","possibly_in_sources":norm(name) in existing_titles})
+    all_files=sorted([p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "__pycache__" not in p.parts and not (p.parts and "docs" in p.parts and "data" in p.parts)])
     inventory=[]
     for p in all_files:
         key=rel(p)
@@ -223,19 +236,19 @@ def main():
       "physical_text_files":unique_index["source_files"]+len(readable_paths),
       "detected_subworks_in_compilations":len(subworks),
       "potential_work_units":len(documents)+sum(max(0,r["container_segments"]-1) for r in documents),
-      "count_note":"The 117 canonical unique source texts are deduplicated. Subworks in collection files are not added to the main count. This is not a verified count of distinct literary works.",
+      "count_note":"Canonical unique source texts are deduplicated. Subworks in collection files are not added to the main count. This is not a verified count of distinct literary works.",
       "editorial_transcriptions":len(editorial_entries),"word_tokens":sum(r["tokens"] for r in documents),
       "distinct_wordforms":len(lexical),"duplicate_source_sets":[g["members"] for g in unique_index["groups"] if len(g["members"])>1],
       "source_genres":dict(genre),"theme_document_frequency":dict(themes),"subject_document_frequency":dict(subjects),
       "top_words":lexical.most_common(100),
       "top_content_words":[[w,n] for w,n in lexical.most_common() if w not in A.STOP and len(w)>2][:100],
-      "inventory_filenames":len(inventory),
+      "inventory_filenames":len(inventory),"inventory_scope":"Files present at build time excluding .git, __pycache__ and docs/data; not the final Git tree count.",
       "editorial_source_checked":sum(d["editorial_review_status"]=="source_checked_ai_interpretation" for d in documents),
       "editorial_unreviewed":sum(d["editorial_review_status"]=="requires_editorial_review" for d in documents),
       "provisional_artist_mentions":sum(bool(d["tentative_performer_ids"]) for d in documents),
       "segment_review_sources":sum(d["segment_audit"]["rule_applied"] for d in documents)}
     corpus={
-      "schema_version":"2.2","definitions":{"count_unit":"canonical unique source text, not physical file","aliases":"source title or header credits; body mentions separately; author identity still subject to confirmation",
+      "schema_version":"2.2","definitions":{"count_unit":"canonical unique source text, not physical file","aliases":"author-directed genre/language routing with historical source credits separate; ambiguous cases flagged",
       "automatic_themes":"2 distinct keyword markers and 3 hits","wordforms":"casefold exact tokens; no lemmatization",
       "subworks":"source-bounded text blocks with explicit confidence/status; not independent unique work count"},
       "summary":summary,"documents":documents,"subworks":subworks,

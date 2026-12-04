@@ -1,0 +1,5621 @@
+{
+  "method": "Exact editorial tags; multi-label, unharmonized, not population prevalence.",
+  "document_frequency": {
+    "Gemenskap": 26,
+    "Makt": 22,
+    "Musik": 17,
+    "Relationer": 17,
+    "Begär": 16,
+    "Ordlek": 16,
+    "Kunskap": 14,
+    "Språk": 14,
+    "Satir": 13,
+    "Tid": 13,
+    "Kärlek": 11,
+    "Humor": 10,
+    "Existens": 8,
+    "Identitet": 8,
+    "Krig": 8,
+    "Metapoetik": 8,
+    "Etik": 7,
+    "Förändring": 7,
+    "Kropp": 7,
+    "Soundclash": 7,
+    "Utkast": 7,
+    "Vardag": 7,
+    "Dans": 6,
+    "Formexperiment": 6,
+    "Historia": 6,
+    "Persona": 6,
+    "Scenpersona": 6,
+    "Artistidentitet": 5,
+    "Artistpersona": 5,
+    "Ensamhet": 5,
+    "Frihet": 5,
+    "Hopp": 5,
+    "Hyllning": 5,
+    "Omsorg": 5,
+    "Rytm": 5,
+    "Sensorik": 5,
+    "Absurdism": 4,
+    "Barn": 4,
+    "Battle": 4,
+    "Dialog": 4,
+    "Ekonomi": 4,
+    "Hantverk": 4,
+    "Intertextualitet": 4,
+    "Mat": 4,
+    "Natur": 4,
+    "Rasism": 4,
+    "Relation": 4,
+    "Samarbete": 4,
+    "Sorg": 4,
+    "Sårbarhet": 4,
+    "Teknik": 4,
+    "Tillhörighet": 4,
+    "Vänskap": 4,
+    "Byråkrati": 3,
+    "Civilisationskritik": 3,
+    "Digitalisering": 3,
+    "Erotik": 3,
+    "Fiktion": 3,
+    "Fragment": 3,
+    "Framträdande": 3,
+    "Kollektiv handling": 3,
+    "Konsumtion": 3,
+    "Ljud": 3,
+    "Längtan": 3,
+    "Ojämlikhet": 3,
+    "Osäkerhet": 3,
+    "Politik": 3,
+    "Prestige": 3,
+    "Självbild": 3,
+    "Självreflektion": 3,
+    "Solidaritet": 3,
+    "Spekulativ fiktion": 3,
+    "Språkexperiment": 3,
+    "Språklek": 3,
+    "Surrealism": 3,
+    "Tillit": 3,
+    "Tävling": 3,
+    "Värde": 3,
+    "Våld": 3,
+    "Battlelyrik": 2,
+    "Delaktighet": 2,
+    "Dramaturgi": 2,
+    "Ekologi": 2,
+    "Fattigdom": 2,
+    "Fred": 2,
+    "Förlöjligande": 2,
+    "Grime": 2,
+    "Hastighet": 2,
+    "Hämnd": 2,
+    "Inkludering": 2,
+    "Jul": 2,
+    "Jämlikhet": 2,
+    "Klubb": 2,
+    "Konflikt": 2,
+    "Läkning": 2,
+    "Minne": 2,
+    "Närhet": 2,
+    "Närvaro": 2,
+    "Perspektiv": 2,
+    "Resa": 2,
+    "Riddim": 2,
+    "Samlingsfil": 2,
+    "Stad": 2,
+    "Tempo": 2,
+    "Textvariant": 2,
+    "Uppvaktning": 2,
+    "Ömsesidighet": 2,
+    "Agens": 1,
+    "Aktiemarknad": 1,
+    "Andlighet": 1,
+    "Ansvar": 1,
+    "Antidiskriminering": 1,
+    "Antirasism": 1,
+    "Arbete": 1,
+    "Arbetsmoral": 1,
+    "Artighet": 1,
+    "Artistmanifest": 1,
+    "Autonomi": 1,
+    "Basgång": 1,
+    "Begreppsbildning": 1,
+    "Berättande": 1,
+    "Berättarröst": 1,
+    "Dancehall": 1,
+    "Drum and bass": 1,
+    "Dröm": 1,
+    "Dubplate": 1,
+    "Empati": 1,
+    "Erkännande": 1,
+    "Eskapism": 1,
+    "Familj": 1,
+    "Fast chat": 1,
+    "Film": 1,
+    "Form": 1,
+    "Fotboll": 1,
+    "Framtid": 1,
+    "Frågor": 1,
+    "Fåfänga": 1,
+    "Förgänglighet": 1,
+    "Förhör": 1,
+    "Förståelse": 1,
+    "Förväntan": 1,
+    "Föräldraskap": 1,
+    "Generationsminne": 1,
+    "Gruppidentitet": 1,
+    "Gränser": 1,
+    "Handling": 1,
+    "Handlingsförmåga": 1,
+    "Handlingskraft": 1,
+    "Hem": 1,
+    "Hemlighet": 1,
+    "Hushåll": 1,
+    "Hyperbol": 1,
+    "Hållbarhet": 1,
+    "Höjd": 1,
+    "Ilska": 1,
+    "Improvisation": 1,
+    "Infrastruktur": 1,
+    "Internalisering": 1,
+    "Jungle": 1,
+    "Kapital": 1,
+    "Kodväxling": 1,
+    "Kollektivt val": 1,
+    "Konfrontation": 1,
+    "Kontinuitet": 1,
+    "Kontrast": 1,
+    "Kosmos": 1,
+    "Kreativitet": 1,
+    "Kultur": 1,
+    "Kvinnobild": 1,
+    "Könsroller": 1,
+    "Livsvärde": 1,
+    "Ljus": 1,
+    "Lojalitet": 1,
+    "Lyrisk konfrontation": 1,
+    "Maskulinitet": 1,
+    "Materialism": 1,
+    "Medansvar": 1,
+    "Medier": 1,
+    "Melankoli": 1,
+    "Metapoesi": 1,
+    "Migration": 1,
+    "Miljö": 1,
+    "Missförstånd": 1,
+    "Moral": 1,
+    "Motgång": 1,
+    "Motstånd": 1,
+    "Motståndskraft": 1,
+    "Motsättning": 1,
+    "Musikhistoria": 1,
+    "Myter": 1,
+    "Mätbarhet": 1,
+    "Mångfald": 1,
+    "Möjlighet": 1,
+    "Nationalism": 1,
+    "Negativitet": 1,
+    "Nostalgi": 1,
+    "Perception": 1,
+    "Personifikation": 1,
+    "Politisk allegori": 1,
+    "Populärkultur": 1,
+    "Predikan": 1,
+    "Prestationskultur": 1,
+    "Propaganda": 1,
+    "Publik": 1,
+    "Refräng": 1,
+    "Regler": 1,
+    "Relationell orientering": 1,
+    "Resor": 1,
+    "Rim": 1,
+    "Rättigheter": 1,
+    "Rättvisa": 1,
+    "Rörelse": 1,
+    "Samhällskritik": 1,
+    "Samordning": 1,
+    "Scen": 1,
+    "Scenidentitet": 1,
+    "Science fiction": 1,
+    "Självbestämmande": 1,
+    "Självkontroll": 1,
+    "Självrannsakan": 1,
+    "Självständighet": 1,
+    "Skepsis": 1,
+    "Skräck": 1,
+    "Slump": 1,
+    "Smakmetafor": 1,
+    "Social gemenskap": 1,
+    "Sociala medier": 1,
+    "Sommar": 1,
+    "Sound-system": 1,
+    "Språkhybrid": 1,
+    "Studio": 1,
+    "Systemkritik": 1,
+    "Sång": 1,
+    "Sångutkast": 1,
+    "Sömn": 1,
+    "Tacksamhet": 1,
+    "Textåteranvändning": 1,
+    "Trauma": 1,
+    "Trohet": 1,
+    "Tryck": 1,
+    "Unga": 1,
+    "Ungdom": 1,
+    "Ursprung": 1,
+    "Uthållighet": 1,
+    "Utveckling": 1,
+    "Version": 1,
+    "Våldsbildspråk": 1,
+    "Äktenskap": 1,
+    "Äventyr": 1,
+    "Åldrande": 1,
+    "Årstider": 1,
+    "Återhållsamhet": 1,
+    "Återkomst": 1,
+    "Återvinning": 1,
+    "Önskan": 1,
+    "Öppenhet": 1,
+    "Överdrift": 1
+  },
+  "sources": {
+    "Kollektivt val": [
+      "originals/chat-poetry/Höströst - Höstrusk.txt"
+    ],
+    "Politisk allegori": [
+      "originals/chat-poetry/Höströst - Höstrusk.txt"
+    ],
+    "Satir": [
+      "originals/chat-poetry/Höströst - Höstrusk.txt",
+      "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "originals/other/Julen värmer vissa.txt",
+      "originals/poetry/AI models are less fun than models.txt",
+      "originals/poetry/Bromsmedicinen som försvann.txt",
+      "originals/poetry/En text till en youghurt (blåbär).txt",
+      "originals/poetry/En typis obelisk i arslet.txt",
+      "originals/poetry/Ironisk Yoga.txt",
+      "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "originals/poetry/Till Salu.txt",
+      "originals/poetry/Triumf för é allt. - dikt-visa.rtf",
+      "originals/poetry/Wondering Heights.txt",
+      "originals/recording/Daddy Ferma - Its all Santastic.rtf"
+    ],
+    "Förväntan": [
+      "originals/dubplates/Critical Hi-Fi - TXT.rtf"
+    ],
+    "Sound-system": [
+      "originals/dubplates/Critical Hi-Fi - TXT.rtf"
+    ],
+    "Konfrontation": [
+      "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf"
+    ],
+    "Soundclash": [
+      "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf",
+      "originals/dubplates/Oversize selecta dubplate cut.doc",
+      "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "originals/lyrics/Dubplate 80s.rtf",
+      "originals/lyrics/Ferma DJ - texter.doc",
+      "originals/lyrics/Ovasize selecta.doc",
+      "originals/lyrics/_unclassified/tyy.docx"
+    ],
+    "Gruppidentitet": [
+      "originals/dubplates/Oversize selecta dubplate cut.doc"
+    ],
+    "Hyllning": [
+      "originals/dubplates/Sir Maximus.rtf",
+      "originals/lyrics/Celebrating Bangaran & Club Killer.rtf",
+      "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+      "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "originals/poetry/Emmalj -  Så särsdeles.txt"
+    ],
+    "Utveckling": [
+      "originals/dubplates/Sir Maximus.rtf"
+    ],
+    "Gemenskap": [
+      "originals/dubplates/Tellus sound.rtf",
+      "originals/lyrics/Any Kind of.rtf",
+      "originals/lyrics/Blood first.rtf",
+      "originals/lyrics/Celebrating Bangaran & Club Killer.rtf",
+      "originals/lyrics/I am lyrically gifted.txt",
+      "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "originals/lyrics/Mr Gatcrasha.rtf",
+      "originals/lyrics/Ovastand.rtf",
+      "originals/lyrics/People dance again.rtf",
+      "originals/lyrics/Workmanlike.doc",
+      "originals/misc/Do somthing.rtf",
+      "originals/other/Till alla er som har grattt och kommer.txt",
+      "originals/other/We are the Fungi.txt",
+      "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "originals/poetry/Eventually.txt",
+      "originals/poetry/Gemener.txt",
+      "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "originals/poetry/Sjurätters matprosa.txt",
+      "originals/poetry/Tellusen & Terrängen.txt",
+      "originals/poetry/Tempura.txt",
+      "originals/poetry/We love when we be dancing.txt",
+      "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "originals/recording/Courtesy.rtf",
+      "originals/recording/Music is life.rtf",
+      "originals/songs/Daddy Ferma - Social Gravitation.rtf"
+    ],
+    "Musik": [
+      "originals/dubplates/Tellus sound.rtf",
+      "originals/lyrics/Aks mi bout lyrics.doc",
+      "originals/lyrics/Celebrating Bangaran & Club Killer.rtf",
+      "originals/lyrics/Como Nation.rtf",
+      "originals/lyrics/I am lyrically gifted.txt",
+      "originals/lyrics/I see lyrics seh anywhere.doc",
+      "originals/lyrics/It is such a bigga riddim.doc",
+      "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "originals/lyrics/Sound roam silence.rtf",
+      "originals/lyrics/Till studio session--.rtf",
+      "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "originals/lyrics/When inna di studio.txt",
+      "originals/lyrics/Workmanlike.doc",
+      "originals/poetry/Contemporary Killing Seasons.txt",
+      "originals/recording/Daddy Ferma - Devotion.rtf",
+      "originals/recording/Music is life.rtf",
+      "originals/recording/Nah leave mi sound.rtf"
+    ],
+    "Förlöjligande": [
+      "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "originals/lyrics/Ovasize selecta.doc"
+    ],
+    "Battle": [
+      "originals/grime/Dead manners, Blood banners.rtf",
+      "originals/lyrics/Bad bwy.doc",
+      "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "originals/songs/Daddy Ferma - What a ting.rtf"
+    ],
+    "Grime": [
+      "originals/grime/Dead manners, Blood banners.rtf",
+      "originals/lyrics/Wordz and tinker.doc"
+    ],
+    "Våldsbildspråk": [
+      "originals/grime/Dead manners, Blood banners.rtf"
+    ],
+    "Basgång": [
+      "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf"
+    ],
+    "Jungle": [
+      "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf"
+    ],
+    "Klubb": [
+      "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf",
+      "originals/lyrics/Como Nation.rtf"
+    ],
+    "Makt": [
+      "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf",
+      "originals/lyrics/Couteraction Housecleaning.txt",
+      "originals/lyrics/Crea.txt",
+      "originals/lyrics/In the eyes of power.rtf",
+      "originals/lyrics/Interrogation X.rtf",
+      "originals/other/Svensk text.txt",
+      "originals/poetry/Bakom orden intet nytt.txt",
+      "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "originals/poetry/Drift.txt",
+      "originals/poetry/En mittfältare mitt i livet.txt",
+      "originals/poetry/Eventually.txt",
+      "originals/poetry/Flätar och flätar.txt",
+      "originals/poetry/Folk-Mord-Slut.txt",
+      "originals/poetry/Illusionist varannan fredag.txt",
+      "originals/poetry/Ohm.txt",
+      "originals/poetry/Ovanför kansliet.txt",
+      "originals/poetry/Slöseriet.txt",
+      "originals/poetry/Spirulina from the Ironclad city.txt",
+      "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "originals/poetry/The Tilt.txt",
+      "originals/poetry/There is no benevolent benefits.txt",
+      "originals/poetry/Triumf för é allt. - dikt-visa.rtf"
+    ],
+    "Politik": [
+      "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf",
+      "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "originals/poetry/En typis obelisk i arslet.txt"
+    ],
+    "Propaganda": [
+      "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf"
+    ],
+    "Lyrisk konfrontation": [
+      "originals/lyrics/A bit of a tragedy.txt"
+    ],
+    "Predikan": [
+      "originals/lyrics/A bit of a tragedy.txt"
+    ],
+    "Artistpersona": [
+      "originals/lyrics/Aks mi bout lyrics.doc",
+      "originals/lyrics/Fast are my last name.doc",
+      "originals/lyrics/Fruitmasta.rtf",
+      "originals/lyrics/Mr Gatcrasha.rtf",
+      "originals/lyrics/Wordz and tinker.doc"
+    ],
+    "Improvisation": [
+      "originals/lyrics/Aks mi bout lyrics.doc"
+    ],
+    "Digitalisering": [
+      "originals/lyrics/All good is digital.doc",
+      "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "originals/lyrics/Whirlwind lovin.txt"
+    ],
+    "Teknik": [
+      "originals/lyrics/All good is digital.doc",
+      "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "originals/poetry/AI models are less fun than models.txt",
+      "originals/poetry/Däret Bort-anden.txt"
+    ],
+    "Utkast": [
+      "originals/lyrics/All good is digital.doc",
+      "originals/lyrics/Draftlyrics.rtf",
+      "originals/lyrics/Handbook for mercy.rtf",
+      "originals/lyrics/Sound roam silence.rtf",
+      "originals/lyrics/When inna di studio.txt",
+      "originals/lyrics/_unclassified/tyy.docx",
+      "originals/poetry/The lumnious haze is now upon.txt"
+    ],
+    "Dans": [
+      "originals/lyrics/Any Kind of.rtf",
+      "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "originals/lyrics/People dance again.rtf",
+      "originals/lyrics/slackness Lish.rtf",
+      "originals/poetry/We love when we be dancing.txt",
+      "originals/recording/Ital dutty.rtf"
+    ],
+    "Öppenhet": [
+      "originals/lyrics/Any Kind of.rtf"
+    ],
+    "Begär": [
+      "originals/lyrics/Atlas to di wap.txt",
+      "originals/lyrics/How aboy that.txt",
+      "originals/lyrics/Love Algebra.txt",
+      "originals/lyrics/Mr Mayhem.txt",
+      "originals/lyrics/Sippin on sin n juice.txt",
+      "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "originals/lyrics/The Awakening.txt",
+      "originals/lyrics/The Whisperer.txt",
+      "originals/lyrics/Wonder and get lost please.txt",
+      "originals/poetry/Angles of Licorice.txt",
+      "originals/poetry/Battle of two royales.txt",
+      "originals/poetry/Delicately addressing temptations.txt",
+      "originals/poetry/The Grace of it all.txt",
+      "originals/poetry/The Tilt.txt",
+      "originals/poetry/The graunlarity of you.txt",
+      "originals/poetry/Trance Europe Express.txt"
+    ],
+    "Relationell orientering": [
+      "originals/lyrics/Atlas to di wap.txt"
+    ],
+    "Dancehall": [
+      "originals/lyrics/Backseat mind.rtf"
+    ],
+    "Prestige": [
+      "originals/lyrics/Backseat mind.rtf",
+      "originals/lyrics/Dubplate 80s.rtf",
+      "originals/lyrics/_unclassified/tyy.docx"
+    ],
+    "Samarbete": [
+      "originals/lyrics/Backseat mind.rtf",
+      "originals/lyrics/CSI-Murder Thee.rtf",
+      "originals/lyrics/Como Nation.rtf",
+      "originals/lyrics/Till studio session--.rtf"
+    ],
+    "Konflikt": [
+      "originals/lyrics/Bad bwy.doc",
+      "originals/lyrics/Golddigga treaty.rtf"
+    ],
+    "Överdrift": [
+      "originals/lyrics/Bad bwy.doc"
+    ],
+    "Motsättning": [
+      "originals/lyrics/Blood first.rtf"
+    ],
+    "Negativitet": [
+      "originals/lyrics/Blood first.rtf"
+    ],
+    "Humor": [
+      "originals/lyrics/Burglary.rtf",
+      "originals/lyrics/Fruitmasta.rtf",
+      "originals/lyrics/Message from di yard.txt",
+      "originals/lyrics/Skrattkommitén.rtf",
+      "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "originals/poetry/Ett moment klockan 22.txt",
+      "originals/poetry/I do think….txt",
+      "originals/poetry/Illusionist varannan fredag.txt",
+      "originals/poetry/Reder ut oreda….txt",
+      "originals/recording/Daddy Ferma - Ice cold old friend.rtf"
+    ],
+    "Kärlek": [
+      "originals/lyrics/Burglary.rtf",
+      "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+      "originals/lyrics/Never never.rtf",
+      "originals/lyrics/Picknick rende vouz.doc",
+      "originals/lyrics/Shake dear.rtf",
+      "originals/other/Blickar möts.txt",
+      "originals/poetry/Pikant är livet.rtf",
+      "originals/recording/Daddy Ferma - Future passion.rtf",
+      "originals/recording/Watering my inner.rtf",
+      "originals/songs/Daddy Ferma  - Love is sky high.rtf",
+      "originals/songs/Daddy Ferma - Watering my inner.rtf"
+    ],
+    "Språklek": [
+      "originals/lyrics/Burglary.rtf",
+      "originals/other/Ton Load.txt",
+      "originals/poetry/Maka Löst dikt.doc"
+    ],
+    "Fiktion": [
+      "originals/lyrics/CSI-Murder Thee.rtf",
+      "originals/lyrics/Interrogation X.rtf",
+      "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt"
+    ],
+    "Skräck": [
+      "originals/lyrics/CSI-Murder Thee.rtf"
+    ],
+    "Frihet": [
+      "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+      "originals/lyrics/Summer breeze.doc",
+      "originals/poetry/Ashe: Hem.txt",
+      "originals/poetry/Drift.txt",
+      "originals/poetry/Hantverket: Nervlåtning.txt"
+    ],
+    "Förändring": [
+      "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+      "originals/lyrics/Glitch.txt",
+      "originals/lyrics/Never never.rtf",
+      "originals/lyrics/The Awakening.txt",
+      "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "originals/poetry/Nya tider är alltid här.txt"
+    ],
+    "Självbild": [
+      "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+      "originals/lyrics/How aboy that.txt",
+      "originals/lyrics/Trespassing my odds.txt"
+    ],
+    "Absurdism": [
+      "originals/lyrics/Cinemamurda.rtf",
+      "originals/poetry/It would actually have been resolved.txt",
+      "originals/poetry/Pikant är livet.rtf",
+      "originals/recording/Ital dutty.rtf"
+    ],
+    "Berättande": [
+      "originals/lyrics/Cinemamurda.rtf"
+    ],
+    "Film": [
+      "originals/lyrics/Cinemamurda.rtf"
+    ],
+    "Hyperbol": [
+      "originals/lyrics/Counteract Zoro låt.doc"
+    ],
+    "Riddim": [
+      "originals/lyrics/Counteract Zoro låt.doc",
+      "originals/lyrics/Draftlyrics.rtf"
+    ],
+    "Scenpersona": [
+      "originals/lyrics/Counteract Zoro låt.doc",
+      "originals/lyrics/Mr Dearhunter.rtf",
+      "originals/lyrics/Not a whisper.rtf",
+      "originals/lyrics/Two shoelace inna tangle.rtf",
+      "originals/recording/Daddy Ferma - Terra Nova.rtf",
+      "originals/songs/Daddy Ferma - What a ting.rtf"
+    ],
+    "Könsroller": [
+      "originals/lyrics/Couteraction Housecleaning.txt"
+    ],
+    "Omsorg": [
+      "originals/lyrics/Couteraction Housecleaning.txt",
+      "originals/poetry/A unused gun wins the battle.txt",
+      "originals/poetry/Alla sover sött.txt",
+      "originals/poetry/Pappa Panda Pilot.txt",
+      "originals/poetry/To a friend.txt"
+    ],
+    "Kollektiv handling": [
+      "originals/lyrics/Crea.txt",
+      "originals/lyrics/Glitch.txt",
+      "originals/poetry/Front Row Hideout.txt"
+    ],
+    "Krig": [
+      "originals/lyrics/Crea.txt",
+      "originals/lyrics/War end.rtf",
+      "originals/other/Dukat för längtan.txt",
+      "originals/other/Julen värmer vissa.txt",
+      "originals/poetry/Contemporary Killing Seasons.txt",
+      "originals/poetry/Folk-Mord-Slut.txt",
+      "originals/poetry/Länge sen tre.txt",
+      "originals/poetry/On Gaza – In Gaza – Being Gaza.txt"
+    ],
+    "Historia": [
+      "originals/lyrics/Daddy Ferma - Endless story.rtf",
+      "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "originals/poetry/En typis obelisk i arslet.txt",
+      "originals/poetry/Hämden röda tråd.txt",
+      "originals/recording/Daddy Ferma - Social we Social.rtf"
+    ],
+    "Kontinuitet": [
+      "originals/lyrics/Daddy Ferma - Endless story.rtf"
+    ],
+    "Åldrande": [
+      "originals/lyrics/Daddy Ferma - Endless story.rtf"
+    ],
+    "Kvinnobild": [
+      "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf"
+    ],
+    "Relationer": [
+      "originals/lyrics/Diamonds & Fruit.txt",
+      "originals/lyrics/Modern Angel.txt",
+      "originals/lyrics/Tremble.txt",
+      "originals/lyrics/Whirlwind lovin.txt",
+      "originals/other/An aboundance of love.txt",
+      "originals/other/To her - To hear - To here (to Jabou).txt",
+      "originals/other/Wealth inside.txt",
+      "originals/poetry/A woman who feeds from the shadow.txt",
+      "originals/poetry/Circles.txt",
+      "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "originals/poetry/Talar tillbaka.txt",
+      "originals/poetry/The C that is me.txt",
+      "originals/poetry/The graunlarity of you.txt",
+      "originals/poetry/Trance Europe Express.txt",
+      "originals/poetry/Trägen terräng.txt",
+      "originals/poetry/Vad betyder förlåt.txt",
+      "originals/poetry/Välkommen till dig.txt"
+    ],
+    "Tillit": [
+      "originals/lyrics/Diamonds & Fruit.txt",
+      "originals/poetry/A woman who feeds from the shadow.txt",
+      "originals/poetry/The Grace of it all.txt"
+    ],
+    "Värde": [
+      "originals/lyrics/Diamonds & Fruit.txt",
+      "originals/lyrics/Mr Gatcrasha.rtf",
+      "originals/other/Wealth inside.txt"
+    ],
+    "Drum and bass": [
+      "originals/lyrics/DnB Lyrics cuts each for .doc"
+    ],
+    "Framträdande": [
+      "originals/lyrics/DnB Lyrics cuts each for .doc",
+      "originals/lyrics/Fast chat stylee live.rtf",
+      "originals/lyrics/Two shoelace inna tangle.rtf"
+    ],
+    "Rytm": [
+      "originals/lyrics/DnB Lyrics cuts each for .doc",
+      "originals/lyrics/It is such a bigga riddim.doc",
+      "originals/lyrics/Shake dear.rtf",
+      "originals/lyrics/WC-WC 2010.rtf",
+      "originals/poetry/The Tilt.txt"
+    ],
+    "Textåteranvändning": [
+      "originals/lyrics/Draftlyrics.rtf"
+    ],
+    "Dubplate": [
+      "originals/lyrics/Dubplate 80s.rtf"
+    ],
+    "Hastighet": [
+      "originals/lyrics/Fast are my last name.doc",
+      "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf"
+    ],
+    "Språk": [
+      "originals/lyrics/Fast are my last name.doc",
+      "originals/lyrics/Wordz and tinker.doc",
+      "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "originals/poetry/Bakom orden intet nytt.txt",
+      "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "originals/poetry/Gemener.txt",
+      "originals/poetry/Rund smak & Tvärs kast.txt",
+      "originals/poetry/Talar tillbaka.txt",
+      "originals/poetry/Tempura.txt",
+      "originals/poetry/Vad betyder förlåt.txt",
+      "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "originals/recording/Watering my inner.rtf",
+      "originals/songs/Daddy Ferma - Watering my inner.rtf",
+      "originals/songs/Daddy Ferma - What a ting.rtf"
+    ],
+    "Ekonomi": [
+      "originals/lyrics/Fast chat stylee live.rtf",
+      "originals/lyrics/Golddigga treaty.rtf",
+      "originals/lyrics/Namnlöst.rtf",
+      "originals/lyrics/Stock Market.rtf"
+    ],
+    "Fast chat": [
+      "originals/lyrics/Fast chat stylee live.rtf"
+    ],
+    "Samlingsfil": [
+      "originals/lyrics/Ferma DJ - texter.doc",
+      "originals/lyrics/Lyrical Bonde Rhymes.doc"
+    ],
+    "Scenidentitet": [
+      "originals/lyrics/Ferma DJ - texter.doc"
+    ],
+    "Mat": [
+      "originals/lyrics/Fruitmasta.rtf",
+      "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "originals/poetry/Sjurätters matprosa.txt",
+      "originals/recording/Ital dutty.rtf"
+    ],
+    "Delaktighet": [
+      "originals/lyrics/Generation fo´.rtf",
+      "originals/songs/Daddy Ferma - To narrow.rtf"
+    ],
+    "Fred": [
+      "originals/lyrics/Generation fo´.rtf",
+      "originals/lyrics/War end.rtf"
+    ],
+    "Ungdom": [
+      "originals/lyrics/Generation fo´.rtf"
+    ],
+    "Rasism": [
+      "originals/lyrics/Glitch.txt",
+      "originals/poetry/Front Row Hideout.txt",
+      "originals/poetry/Till Salu.txt",
+      "originals/recording/Daddy Ferma - More than ever.rtf"
+    ],
+    "Relation": [
+      "originals/lyrics/Golddigga treaty.rtf",
+      "originals/lyrics/Wad is di meaning of lovin.doc",
+      "originals/poetry/You and Mr Pan.doc",
+      "originals/recording/Only one I need.rtf"
+    ],
+    "Moral": [
+      "originals/lyrics/Handbook for mercy.rtf"
+    ],
+    "Motgång": [
+      "originals/lyrics/Handbook for mercy.rtf"
+    ],
+    "Sårbarhet": [
+      "originals/lyrics/How aboy that.txt",
+      "originals/poetry/A warriors interior.txt",
+      "originals/poetry/Går på glas.txt",
+      "originals/poetry/The C that is me.txt"
+    ],
+    "Scen": [
+      "originals/lyrics/I am lyrically gifted.txt"
+    ],
+    "Kreativitet": [
+      "originals/lyrics/I see lyrics seh anywhere.doc"
+    ],
+    "Metapoesi": [
+      "originals/lyrics/I see lyrics seh anywhere.doc"
+    ],
+    "Fattigdom": [
+      "originals/lyrics/In the eyes of power.rtf",
+      "originals/recording/Tell soo.rtf"
+    ],
+    "Ojämlikhet": [
+      "originals/lyrics/In the eyes of power.rtf",
+      "originals/lyrics/Stock Market.rtf",
+      "originals/songs/Daddy Ferma - To narrow.rtf"
+    ],
+    "Förhör": [
+      "originals/lyrics/Interrogation X.rtf"
+    ],
+    "Nostalgi": [
+      "originals/lyrics/It is such a bigga riddim.doc"
+    ],
+    "Mätbarhet": [
+      "originals/lyrics/Love Algebra.txt"
+    ],
+    "Ordlek": [
+      "originals/lyrics/Love Algebra.txt",
+      "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "originals/lyrics/Tremble.txt",
+      "originals/lyrics/Trespassing my odds.txt",
+      "originals/lyrics/Wonder and get lost please.txt",
+      "originals/misc/Peter Pan-ta - Panta mera.rtf",
+      "originals/other/Till alla er som har grattt och kommer.txt",
+      "originals/poetry/Allt eller tinget.txt",
+      "originals/poetry/Battle of two royales.txt",
+      "originals/poetry/Den där.txt",
+      "originals/poetry/En text till en youghurt (blåbär).txt",
+      "originals/poetry/En tidafördriven lexikån.txt",
+      "originals/poetry/Ett medikament för is.txt",
+      "originals/poetry/Flätar och flätar.txt",
+      "originals/poetry/I do think….txt",
+      "originals/poetry/Trägen terräng.txt"
+    ],
+    "Artistidentitet": [
+      "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "originals/lyrics/The Hatter.rtf",
+      "originals/lyrics/refräng.doc",
+      "originals/other/Ton Load.txt",
+      "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf"
+    ],
+    "Språkhybrid": [
+      "originals/lyrics/Lyrical Bonde – Brand ny stil.txt"
+    ],
+    "Familj": [
+      "originals/lyrics/Message from di yard.txt"
+    ],
+    "Hem": [
+      "originals/lyrics/Message from di yard.txt"
+    ],
+    "Konsumtion": [
+      "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "originals/other/Julen värmer vissa.txt",
+      "originals/poetry/Till Salu.txt"
+    ],
+    "Ljus": [
+      "originals/lyrics/Modern Angel.txt"
+    ],
+    "Perspektiv": [
+      "originals/lyrics/Modern Angel.txt",
+      "originals/poetry/Angles of Licorice.txt"
+    ],
+    "Erotik": [
+      "originals/lyrics/Mr Dearhunter.rtf",
+      "originals/lyrics/slackness Lish.rtf",
+      "originals/recording/Daddy Ferma - Terra Nova.rtf"
+    ],
+    "Tempo": [
+      "originals/lyrics/Mr Dearhunter.rtf",
+      "originals/lyrics/refräng.doc"
+    ],
+    "Battlelyrik": [
+      "originals/lyrics/Mr Mayhem.txt",
+      "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt"
+    ],
+    "Persona": [
+      "originals/lyrics/Mr Mayhem.txt",
+      "originals/lyrics/Sippin on sin n juice.txt",
+      "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "originals/other/To her - To hear - To here (to Jabou).txt",
+      "originals/poetry/A unused gun wins the battle.txt",
+      "originals/poetry/En text till en youghurt (blåbär).txt"
+    ],
+    "Hopp": [
+      "originals/lyrics/Nah idle.rtf",
+      "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "originals/poetry/She made it  -  A girl and a boy.txt",
+      "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "originals/poetry/Önskar vitt och brett.txt"
+    ],
+    "Kunskap": [
+      "originals/lyrics/Nah idle.rtf",
+      "originals/poetry/En tidafördriven lexikån.txt",
+      "originals/poetry/Ett medikament för is.txt",
+      "originals/poetry/It would actually have been resolved.txt",
+      "originals/poetry/Now.txt",
+      "originals/poetry/Ohm.txt",
+      "originals/poetry/Oral quest.rtf",
+      "originals/poetry/Reder ut oreda….txt",
+      "originals/poetry/Rund smak & Tvärs kast.txt",
+      "originals/poetry/Spiller.txt",
+      "originals/poetry/Täljer & Yxar.txt",
+      "originals/poetry/Undran om var gränsen går -.txt",
+      "originals/poetry/We love when we be dancing.txt",
+      "originals/poetry/Önskar vitt och brett.txt"
+    ],
+    "Motståndskraft": [
+      "originals/lyrics/Nah idle.rtf"
+    ],
+    "Aktiemarknad": [
+      "originals/lyrics/Namnlöst.rtf"
+    ],
+    "Version": [
+      "originals/lyrics/Namnlöst.rtf"
+    ],
+    "Tid": [
+      "originals/lyrics/Never never.rtf",
+      "originals/other/Parentalhood in the stars.txt",
+      "originals/other/Till alla er som har grattt och kommer.txt",
+      "originals/poetry/Circles.txt",
+      "originals/poetry/Contemporary Killing Seasons.txt",
+      "originals/poetry/Däribland en smula stillhet.txt",
+      "originals/poetry/Eventually.txt",
+      "originals/poetry/Natten.txt",
+      "originals/poetry/Nya tider är alltid här.txt",
+      "originals/poetry/There is no benevolent benefits.txt",
+      "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "originals/poetry/Vårätt.txt",
+      "originals/poetry/Wondering Heights.txt"
+    ],
+    "Fåfänga": [
+      "originals/lyrics/Not a whisper.rtf"
+    ],
+    "Dialog": [
+      "originals/lyrics/Oh Girl.rtf",
+      "originals/lyrics/Wad is di meaning of lovin.doc",
+      "originals/lyrics/War end.rtf",
+      "originals/poetry/Tema -  Jag Vill Också Ha!.txt"
+    ],
+    "Missförstånd": [
+      "originals/lyrics/Oh Girl.rtf"
+    ],
+    "Uppvaktning": [
+      "originals/lyrics/Oh Girl.rtf",
+      "originals/recording/Black belt .rtf"
+    ],
+    "Textvariant": [
+      "originals/lyrics/Ovasize selecta.doc",
+      "originals/songs/Daddy Ferma - Watering my inner.rtf"
+    ],
+    "Förståelse": [
+      "originals/lyrics/Ovastand.rtf"
+    ],
+    "Samhällskritik": [
+      "originals/lyrics/Ovastand.rtf"
+    ],
+    "Generationsminne": [
+      "originals/lyrics/People dance again.rtf"
+    ],
+    "Natur": [
+      "originals/lyrics/Picknick rende vouz.doc",
+      "originals/lyrics/Trains show us!.txt",
+      "originals/other/We are the Fungi.txt",
+      "originals/poetry/Vårätt.txt"
+    ],
+    "Sångutkast": [
+      "originals/lyrics/Picknick rende vouz.doc"
+    ],
+    "Kontrast": [
+      "originals/lyrics/Shake dear.rtf"
+    ],
+    "Äktenskap": [
+      "originals/lyrics/Sippin on sin n juice.txt"
+    ],
+    "Identitet": [
+      "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "originals/poetry/Delicately addressing temptations.txt",
+      "originals/poetry/The C that is me.txt",
+      "originals/poetry/The Hy The Man the story.rtf",
+      "originals/poetry/Vårätt.txt",
+      "originals/recording/Daddy Ferma  - From one to another.rtf",
+      "originals/recording/No is no - permanently.rtf"
+    ],
+    "Social gemenskap": [
+      "originals/lyrics/Skrattkommitén.rtf"
+    ],
+    "Minne": [
+      "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "originals/poetry/Trägen terräng.txt"
+    ],
+    "Musikhistoria": [
+      "originals/lyrics/So they say  -  I been around since early one day.txt"
+    ],
+    "Vänskap": [
+      "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "originals/poetry/Flätar och flätar.txt",
+      "originals/poetry/To a friend.txt"
+    ],
+    "Antirasism": [
+      "originals/lyrics/Solid Scary.doc"
+    ],
+    "Rättigheter": [
+      "originals/lyrics/Solid Scary.doc"
+    ],
+    "Solidaritet": [
+      "originals/lyrics/Solid Scary.doc",
+      "originals/poetry/Spirulina from the Ironclad city.txt",
+      "originals/recording/Daddy Ferma - More than ever.rtf"
+    ],
+    "Publik": [
+      "originals/lyrics/Sound roam silence.rtf"
+    ],
+    "Kapital": [
+      "originals/lyrics/Stock Market.rtf"
+    ],
+    "Antidiskriminering": [
+      "originals/lyrics/Sudda bort.rtf"
+    ],
+    "Jämlikhet": [
+      "originals/lyrics/Sudda bort.rtf",
+      "originals/recording/Daddy Ferma - More than ever.rtf"
+    ],
+    "Sång": [
+      "originals/lyrics/Sudda bort.rtf"
+    ],
+    "Sommar": [
+      "originals/lyrics/Summer breeze.doc"
+    ],
+    "Årstider": [
+      "originals/lyrics/Summer breeze.doc"
+    ],
+    "Fragment": [
+      "originals/lyrics/Sweet dreams.rtf",
+      "originals/lyrics/Untitled-archive-01.rtf",
+      "originals/other/Svensk text.txt"
+    ],
+    "Längtan": [
+      "originals/lyrics/Sweet dreams.rtf",
+      "originals/lyrics/Whirlwind lovin.txt",
+      "originals/songs/Daddy Ferma  - Love is sky high.rtf"
+    ],
+    "Smakmetafor": [
+      "originals/lyrics/Sweet dreams.rtf"
+    ],
+    "Kropp": [
+      "originals/lyrics/The Awakening.txt",
+      "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "originals/poetry/Ashe: Hem.txt",
+      "originals/poetry/Hantverket: Nervlåtning.txt",
+      "originals/poetry/Länge sen tre.txt",
+      "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "originals/recording/No is no - permanently.rtf"
+    ],
+    "Nationalism": [
+      "originals/lyrics/The Hatter.rtf"
+    ],
+    "Tillhörighet": [
+      "originals/lyrics/The Hatter.rtf",
+      "originals/misc/Do somthing.rtf",
+      "originals/poetry/Ashe: Hem.txt",
+      "originals/poetry/Att vara tjenixen med Fenixen.txt"
+    ],
+    "Andlighet": [
+      "originals/lyrics/The Whisperer.txt"
+    ],
+    "Hantverk": [
+      "originals/lyrics/The Whisperer.txt",
+      "originals/poetry/Hantverket: Nervlåtning.txt",
+      "originals/poetry/Sjurätters matprosa.txt",
+      "originals/poetry/Täljer & Yxar.txt"
+    ],
+    "Förgänglighet": [
+      "originals/lyrics/The shine is able, the loss is stable.rtf"
+    ],
+    "Jul": [
+      "originals/lyrics/The shine is able, the loss is stable.rtf",
+      "originals/recording/Daddy Ferma - Its all Santastic.rtf"
+    ],
+    "Närhet": [
+      "originals/lyrics/The shine is able, the loss is stable.rtf",
+      "originals/other/Blickar möts.txt"
+    ],
+    "Resor": [
+      "originals/lyrics/Three Citys.doc"
+    ],
+    "Stad": [
+      "originals/lyrics/Three Citys.doc",
+      "originals/poetry/Travers -.txt"
+    ],
+    "Vardag": [
+      "originals/lyrics/Three Citys.doc",
+      "originals/lyrics/Wad is di meaning of lovin.doc",
+      "originals/poetry/Bed.rtf",
+      "originals/poetry/En mittfältare mitt i livet.txt",
+      "originals/poetry/En tidafördriven lexikån.txt",
+      "originals/poetry/Tempura.txt",
+      "originals/poetry/Undran om var gränsen går -.txt"
+    ],
+    "Studio": [
+      "originals/lyrics/Till studio session--.rtf"
+    ],
+    "Resa": [
+      "originals/lyrics/Trains show us!.txt",
+      "originals/poetry/Trance Europe Express.txt"
+    ],
+    "Språkexperiment": [
+      "originals/lyrics/Trains show us!.txt",
+      "originals/poetry/Banal et tu i (etui).rtf",
+      "originals/poetry/Cosy worms strapped around an odour.rtf"
+    ],
+    "Osäkerhet": [
+      "originals/lyrics/Tremble.txt",
+      "originals/poetry/Ett medikament för is.txt",
+      "originals/poetry/Just a….txt"
+    ],
+    "Slump": [
+      "originals/lyrics/Trespassing my odds.txt"
+    ],
+    "Återkomst": [
+      "originals/lyrics/Two shoelace inna tangle.rtf"
+    ],
+    "Metapoetik": [
+      "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "originals/lyrics/Wonder and get lost please.txt",
+      "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "originals/poetry/Allt eller tinget.txt",
+      "originals/poetry/Delicately addressing temptations.txt",
+      "originals/poetry/Gemener.txt",
+      "originals/poetry/I do think….txt",
+      "originals/poetry/Reder ut oreda….txt"
+    ],
+    "Systemkritik": [
+      "originals/lyrics/Untitled-archive-01.rtf"
+    ],
+    "Tryck": [
+      "originals/lyrics/Untitled-archive-01.rtf"
+    ],
+    "Fotboll": [
+      "originals/lyrics/WC-WC 2010.rtf"
+    ],
+    "Tävling": [
+      "originals/lyrics/WC-WC 2010.rtf",
+      "originals/poetry/The Hy The Man the story.rtf",
+      "originals/recording/Black belt .rtf"
+    ],
+    "Arbetsmoral": [
+      "originals/lyrics/Workmanlike.doc"
+    ],
+    "Refräng": [
+      "originals/lyrics/refräng.doc"
+    ],
+    "Berättarröst": [
+      "originals/lyrics/slackness Lish.rtf"
+    ],
+    "Handlingskraft": [
+      "originals/misc/Do somthing.rtf"
+    ],
+    "Miljö": [
+      "originals/misc/Peter Pan-ta - Panta mera.rtf"
+    ],
+    "Återvinning": [
+      "originals/misc/Peter Pan-ta - Panta mera.rtf"
+    ],
+    "Etik": [
+      "originals/other/An aboundance of love.txt",
+      "originals/other/Dukat för längtan.txt",
+      "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "originals/poetry/Folk-Mord-Slut.txt",
+      "originals/poetry/She made it  -  A girl and a boy.txt",
+      "originals/poetry/Undran om var gränsen går -.txt",
+      "originals/poetry/Vad betyder förlåt.txt"
+    ],
+    "Spekulativ fiktion": [
+      "originals/other/An aboundance of love.txt",
+      "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "originals/poetry/Now.txt"
+    ],
+    "Kosmos": [
+      "originals/other/Blickar möts.txt"
+    ],
+    "Byråkrati": [
+      "originals/other/Dukat för längtan.txt",
+      "originals/poetry/Allt eller tinget.txt",
+      "originals/poetry/Ovanför kansliet.txt"
+    ],
+    "Begreppsbildning": [
+      "originals/other/Etiqutour and the Empriciation Manifesto.txt"
+    ],
+    "Föräldraskap": [
+      "originals/other/Parentalhood in the stars.txt"
+    ],
+    "Science fiction": [
+      "originals/other/Parentalhood in the stars.txt"
+    ],
+    "Möjlighet": [
+      "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt"
+    ],
+    "Sensorik": [
+      "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "originals/poetry/Angles of Licorice.txt",
+      "originals/poetry/Rund smak & Tvärs kast.txt",
+      "originals/poetry/The graunlarity of you.txt",
+      "originals/poetry/Välkommen till dig.txt"
+    ],
+    "Infrastruktur": [
+      "originals/other/Svensk text.txt"
+    ],
+    "Autonomi": [
+      "originals/other/To her - To hear - To here (to Jabou).txt"
+    ],
+    "Ekologi": [
+      "originals/other/We are the Fungi.txt",
+      "originals/poetry/Tellusen & Terrängen.txt"
+    ],
+    "Självständighet": [
+      "originals/other/Wealth inside.txt"
+    ],
+    "Existens": [
+      "originals/poetry/A mans life is woeful.rtf",
+      "originals/poetry/En mittfältare mitt i livet.txt",
+      "originals/poetry/Ett moment klockan 22.txt",
+      "originals/poetry/Just a….txt",
+      "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "originals/poetry/Oral quest.rtf",
+      "originals/poetry/Pikant är livet.rtf",
+      "originals/poetry/Täljer & Yxar.txt"
+    ],
+    "Självrannsakan": [
+      "originals/poetry/A mans life is woeful.rtf"
+    ],
+    "Återhållsamhet": [
+      "originals/poetry/A unused gun wins the battle.txt"
+    ],
+    "Ensamhet": [
+      "originals/poetry/A warriors interior.txt",
+      "originals/poetry/Circles.txt",
+      "originals/poetry/Emberance.txt",
+      "originals/poetry/Går på glas.txt",
+      "originals/poetry/Slöseriet.txt"
+    ],
+    "Maskulinitet": [
+      "originals/poetry/A warriors interior.txt"
+    ],
+    "Hemlighet": [
+      "originals/poetry/A woman who feeds from the shadow.txt"
+    ],
+    "Ansvar": [
+      "originals/poetry/AI models are less fun than models.txt"
+    ],
+    "Barn": [
+      "originals/poetry/Alla sover sött.txt",
+      "originals/poetry/Däribland en smula stillhet.txt",
+      "originals/poetry/Illusionist varannan fredag.txt",
+      "originals/poetry/Pappa Panda Pilot.txt"
+    ],
+    "Dröm": [
+      "originals/poetry/Alla sover sött.txt"
+    ],
+    "Civilisationskritik": [
+      "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "originals/poetry/Now.txt",
+      "originals/poetry/The Homo Sapian involuntarily Arsonist.txt"
+    ],
+    "Inkludering": [
+      "originals/poetry/Bakom orden intet nytt.txt",
+      "originals/poetry/Tema -  Jag Vill Också Ha!.txt"
+    ],
+    "Surrealism": [
+      "originals/poetry/Banal et tu i (etui).rtf",
+      "originals/poetry/Cosy worms strapped around an odour.rtf",
+      "originals/poetry/Places ought to parade.rtf"
+    ],
+    "Ömsesidighet": [
+      "originals/poetry/Battle of two royales.txt",
+      "originals/poetry/Välkommen till dig.txt"
+    ],
+    "Personifikation": [
+      "originals/poetry/Bed.rtf"
+    ],
+    "Sömn": [
+      "originals/poetry/Bed.rtf"
+    ],
+    "Handlingsförmåga": [
+      "originals/poetry/Bromsmedicinen som försvann.txt"
+    ],
+    "Intertextualitet": [
+      "originals/poetry/Bromsmedicinen som försvann.txt",
+      "originals/poetry/She made it  -  A girl and a boy.txt",
+      "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "originals/poetry/Travers -.txt"
+    ],
+    "Sorg": [
+      "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "originals/poetry/Länge sen tre.txt",
+      "originals/poetry/Talar tillbaka.txt",
+      "originals/poetry/To a friend.txt"
+    ],
+    "Våld": [
+      "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "originals/poetry/Hämden röda tråd.txt",
+      "originals/poetry/The Homo Sapian involuntarily Arsonist.txt"
+    ],
+    "Kultur": [
+      "originals/poetry/Coura est un vent qui fait respirer le cœur.txt"
+    ],
+    "Formexperiment": [
+      "originals/poetry/Den där.txt",
+      "originals/poetry/Emberance.txt",
+      "originals/poetry/Just a….txt",
+      "originals/poetry/Natten.txt",
+      "originals/poetry/Spiller.txt",
+      "originals/poetry/Vårsådd  -  Höstsådd.txt"
+    ],
+    "Ilska": [
+      "originals/poetry/Draft by tenicious settings of raw .rtf"
+    ],
+    "Självkontroll": [
+      "originals/poetry/Draft by tenicious settings of raw .rtf"
+    ],
+    "Internalisering": [
+      "originals/poetry/Drift.txt"
+    ],
+    "Eskapism": [
+      "originals/poetry/Däret Bort-anden.txt"
+    ],
+    "Självbestämmande": [
+      "originals/poetry/Däret Bort-anden.txt"
+    ],
+    "Närvaro": [
+      "originals/poetry/Däribland en smula stillhet.txt",
+      "originals/poetry/Ironisk Yoga.txt"
+    ],
+    "Ljud": [
+      "originals/poetry/Emberance.txt",
+      "originals/poetry/Natten.txt",
+      "originals/poetry/The lumnious haze is now upon.txt"
+    ],
+    "Hållbarhet": [
+      "originals/poetry/Emmalj -  Så särsdeles.txt"
+    ],
+    "Självreflektion": [
+      "originals/poetry/Ett moment klockan 22.txt",
+      "originals/poetry/Not so much of anything-moment is now .rtf",
+      "originals/poetry/Varför äter vi ofta oss själva.txt"
+    ],
+    "Erkännande": [
+      "originals/poetry/Front Row Hideout.txt"
+    ],
+    "Uthållighet": [
+      "originals/poetry/Går på glas.txt"
+    ],
+    "Dramaturgi": [
+      "originals/poetry/Hrämndeologi.txt",
+      "originals/poetry/Ohm.txt"
+    ],
+    "Hämnd": [
+      "originals/poetry/Hrämndeologi.txt",
+      "originals/poetry/Hämden röda tråd.txt"
+    ],
+    "Läkning": [
+      "originals/poetry/Hrämndeologi.txt",
+      "originals/poetry/Spirulina from the Ironclad city.txt"
+    ],
+    "Prestationskultur": [
+      "originals/poetry/Ironisk Yoga.txt"
+    ],
+    "Samordning": [
+      "originals/poetry/It would actually have been resolved.txt"
+    ],
+    "Empati": [
+      "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt"
+    ],
+    "Rim": [
+      "originals/poetry/Maka Löst dikt.doc"
+    ],
+    "Melankoli": [
+      "originals/poetry/Not so much of anything-moment is now .rtf"
+    ],
+    "Tacksamhet": [
+      "originals/poetry/Nya tider är alltid här.txt"
+    ],
+    "Medansvar": [
+      "originals/poetry/On Gaza – In Gaza – Being Gaza.txt"
+    ],
+    "Frågor": [
+      "originals/poetry/Oral quest.rtf"
+    ],
+    "Handling": [
+      "originals/poetry/Ovanför kansliet.txt"
+    ],
+    "Äventyr": [
+      "originals/poetry/Pappa Panda Pilot.txt"
+    ],
+    "Arbete": [
+      "originals/poetry/Places ought to parade.rtf"
+    ],
+    "Livsvärde": [
+      "originals/poetry/Slöseriet.txt"
+    ],
+    "Mångfald": [
+      "originals/poetry/Tellusen & Terrängen.txt"
+    ],
+    "Kodväxling": [
+      "originals/poetry/The Grace of it all.txt"
+    ],
+    "Trauma": [
+      "originals/poetry/The Homo Sapian involuntarily Arsonist.txt"
+    ],
+    "Myter": [
+      "originals/poetry/The Hy The Man the story.rtf"
+    ],
+    "Önskan": [
+      "originals/poetry/The lumnious haze is now upon.txt"
+    ],
+    "Motstånd": [
+      "originals/poetry/There is no benevolent benefits.txt"
+    ],
+    "Rörelse": [
+      "originals/poetry/Travers -.txt"
+    ],
+    "Materialism": [
+      "originals/poetry/Triumf för é allt. - dikt-visa.rtf"
+    ],
+    "Agens": [
+      "originals/poetry/Varför äter vi ofta oss själva.txt"
+    ],
+    "Medier": [
+      "originals/poetry/Wondering Heights.txt"
+    ],
+    "Skepsis": [
+      "originals/poetry/You and Mr Pan.doc"
+    ],
+    "Perception": [
+      "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt"
+    ],
+    "Form": [
+      "originals/poetry/Önskar vitt och brett.txt"
+    ],
+    "Artighet": [
+      "originals/recording/Courtesy.rtf"
+    ],
+    "Ursprung": [
+      "originals/recording/Daddy Ferma  - From one to another.rtf"
+    ],
+    "Artistmanifest": [
+      "originals/recording/Daddy Ferma - Devotion.rtf"
+    ],
+    "Regler": [
+      "originals/recording/Daddy Ferma - Devotion.rtf"
+    ],
+    "Framtid": [
+      "originals/recording/Daddy Ferma - Future passion.rtf"
+    ],
+    "Hushåll": [
+      "originals/recording/Daddy Ferma - Ice cold old friend.rtf"
+    ],
+    "Populärkultur": [
+      "originals/recording/Daddy Ferma - Its all Santastic.rtf"
+    ],
+    "Sociala medier": [
+      "originals/recording/Daddy Ferma - Social we Social.rtf"
+    ],
+    "Lojalitet": [
+      "originals/recording/Nah leave mi sound.rtf"
+    ],
+    "Trohet": [
+      "originals/recording/Only one I need.rtf"
+    ],
+    "Rättvisa": [
+      "originals/recording/Tell soo.rtf"
+    ],
+    "Höjd": [
+      "originals/songs/Daddy Ferma  - Love is sky high.rtf"
+    ],
+    "Gränser": [
+      "originals/songs/Daddy Ferma - Social Gravitation.rtf"
+    ],
+    "Migration": [
+      "originals/songs/Daddy Ferma - Social Gravitation.rtf"
+    ],
+    "Unga": [
+      "originals/songs/Daddy Ferma - To narrow.rtf"
+    ]
+  },
+  "cooccurrence": [
+    {
+      "tags": [
+        "Gemenskap",
+        "Musik"
+      ],
+      "sources": 5
+    },
+    {
+      "tags": [
+        "Dans",
+        "Gemenskap"
+      ],
+      "sources": 4
+    },
+    {
+      "tags": [
+        "Begär",
+        "Ordlek"
+      ],
+      "sources": 4
+    },
+    {
+      "tags": [
+        "Konsumtion",
+        "Satir"
+      ],
+      "sources": 3
+    },
+    {
+      "tags": [
+        "Metapoetik",
+        "Ordlek"
+      ],
+      "sources": 3
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Språk"
+      ],
+      "sources": 3
+    },
+    {
+      "tags": [
+        "Förlöjligande",
+        "Soundclash"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Musik",
+        "Samarbete"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Krig",
+        "Makt"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Tillit"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Värde"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Prestige",
+        "Soundclash"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Språk"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kollektiv handling",
+        "Rasism"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Historia",
+        "Musik"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Politik",
+        "Satir"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Erotik",
+        "Scenpersona"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Begär",
+        "Persona"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Hopp",
+        "Kunskap"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Tid"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Begär",
+        "Identitet"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Musik",
+        "Utkast"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Osäkerhet"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Relationer"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Begär",
+        "Metapoetik"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Etik",
+        "Relationer"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Etik",
+        "Krig"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Tid"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Ekologi",
+        "Gemenskap"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Sårbarhet"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Barn",
+        "Omsorg"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Begär",
+        "Sensorik"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Civilisationskritik",
+        "Spekulativ fiktion"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Kropp"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Inkludering",
+        "Makt"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Makt",
+        "Språk"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Språkexperiment",
+        "Surrealism"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Intertextualitet",
+        "Satir"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Makt"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Ljud"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Ordlek"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Vardag"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Makt",
+        "Tid"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Humor",
+        "Metapoetik"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Hopp"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Tid"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Existens",
+        "Kunskap"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Språk"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Begär",
+        "Relationer"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Sensorik"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Språk"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kollektivt val",
+        "Politisk allegori"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kollektivt val",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Politisk allegori",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förväntan",
+        "Sound-system"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konfrontation",
+        "Soundclash"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gruppidentitet",
+        "Soundclash"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Utveckling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Grime"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Våldsbildspråk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Grime",
+        "Våldsbildspråk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Basgång",
+        "Jungle"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Basgång",
+        "Klubb"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jungle",
+        "Klubb"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Politik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Propaganda"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Politik",
+        "Propaganda"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Lyrisk konfrontation",
+        "Predikan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Improvisation"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Improvisation",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Digitalisering",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Digitalisering",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Teknik",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Öppenhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Öppenhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Relationell orientering"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dancehall",
+        "Prestige"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dancehall",
+        "Samarbete"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Prestige",
+        "Samarbete"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Konflikt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Överdrift"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konflikt",
+        "Överdrift"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Motsättning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Negativitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Motsättning",
+        "Negativitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Språklek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Språklek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Samarbete"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Skräck"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samarbete",
+        "Skräck"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Hyllning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Förändring"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Självbild"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Självbild"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Berättande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Film"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Berättande",
+        "Film"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Klubb",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Klubb",
+        "Samarbete"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyperbol",
+        "Riddim"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyperbol",
+        "Scenpersona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Riddim",
+        "Scenpersona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Könsroller",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Könsroller",
+        "Omsorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Omsorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kollektiv handling",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kollektiv handling",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Kontinuitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Åldrande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kontinuitet",
+        "Åldrande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Kvinnobild"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kvinnobild",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Tillit",
+        "Värde"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Drum and bass",
+        "Framträdande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Drum and bass",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Framträdande",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Riddim",
+        "Textåteranvändning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Riddim",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Textåteranvändning",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dubplate",
+        "Prestige"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dubplate",
+        "Soundclash"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Hastighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hastighet",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Fast chat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Framträdande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fast chat",
+        "Framträdande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samlingsfil",
+        "Scenidentitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samlingsfil",
+        "Soundclash"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Scenidentitet",
+        "Soundclash"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Humor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Delaktighet",
+        "Fred"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Delaktighet",
+        "Ungdom"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fred",
+        "Ungdom"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Kollektiv handling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Rasism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Konflikt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Relation"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konflikt",
+        "Relation"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Moral",
+        "Motgång"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Moral",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Motgång",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Självbild"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Sårbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Självbild",
+        "Sårbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Scen"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Scen"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kreativitet",
+        "Metapoesi"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kreativitet",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Metapoesi",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fattigdom",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fattigdom",
+        "Ojämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Ojämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Förhör"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förhör",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Nostalgi"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Nostalgi",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Mätbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Mätbarhet",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Battle"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Samlingsfil"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Samlingsfil"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Språkhybrid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Språkhybrid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Digitalisering"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Digitalisering",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Familj",
+        "Hem"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Familj",
+        "Humor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hem",
+        "Humor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konsumtion",
+        "Politik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ljus",
+        "Perspektiv"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ljus",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Perspektiv",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Erotik",
+        "Tempo"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Scenpersona",
+        "Tempo"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Värde"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Värde"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battlelyrik",
+        "Begär"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battlelyrik",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hopp",
+        "Motståndskraft"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Motståndskraft"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Aktiemarknad",
+        "Ekonomi"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Aktiemarknad",
+        "Version"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Version"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fåfänga",
+        "Scenpersona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Missförstånd"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Uppvaktning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Missförstånd",
+        "Uppvaktning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förlöjligande",
+        "Textvariant"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Soundclash",
+        "Textvariant"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förståelse",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förståelse",
+        "Samhällskritik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Samhällskritik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Generationsminne"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Generationsminne"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Natur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Sångutkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Natur",
+        "Sångutkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kontrast",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kontrast",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Äktenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Persona",
+        "Äktenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Social gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Minne",
+        "Musikhistoria"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Minne",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musikhistoria",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Antirasism",
+        "Rättigheter"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Antirasism",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rättigheter",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Publik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Publik",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Kapital"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekonomi",
+        "Ojämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kapital",
+        "Ojämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Antidiskriminering",
+        "Jämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Antidiskriminering",
+        "Sång"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jämlikhet",
+        "Sång"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Sommar"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Årstider"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sommar",
+        "Årstider"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Längtan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Smakmetafor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Längtan",
+        "Smakmetafor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Förändring"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Nationalism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Nationalism",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Andlighet",
+        "Begär"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Andlighet",
+        "Hantverk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Hantverk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förgänglighet",
+        "Jul"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förgänglighet",
+        "Närhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jul",
+        "Närhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Resor",
+        "Stad"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Resor",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Stad",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Studio"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samarbete",
+        "Studio"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Natur",
+        "Resa"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Natur",
+        "Språkexperiment"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Resa",
+        "Språkexperiment"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Osäkerhet",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Självbild"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Slump"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Självbild",
+        "Slump"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Framträdande",
+        "Scenpersona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Framträdande",
+        "Återkomst"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Scenpersona",
+        "Återkomst"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battlelyrik",
+        "Metapoetik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battlelyrik",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Metapoetik",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Systemkritik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Tryck"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Systemkritik",
+        "Tryck"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fotboll",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fotboll",
+        "Tävling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rytm",
+        "Tävling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Relation"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relation",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Fred"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fred",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Digitalisering",
+        "Längtan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Digitalisering",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Längtan",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistpersona",
+        "Grime"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Grime",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Arbetsmoral",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Arbetsmoral",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Prestige",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Soundclash",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Refräng"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Tempo"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Refräng",
+        "Tempo"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Berättarröst",
+        "Dans"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Berättarröst",
+        "Erotik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Erotik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Handlingskraft"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Handlingskraft",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Miljö",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Miljö",
+        "Återvinning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Återvinning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Spekulativ fiktion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Spekulativ fiktion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kosmos",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kosmos",
+        "Närhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Närhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Etik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begreppsbildning",
+        "Etik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begreppsbildning",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konsumtion",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Föräldraskap",
+        "Science fiction"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Föräldraskap",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Science fiction",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Metapoetik",
+        "Möjlighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Metapoetik",
+        "Sensorik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Möjlighet",
+        "Sensorik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Infrastruktur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fragment",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Infrastruktur",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Autonomi",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Autonomi",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Persona",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Språklek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekologi",
+        "Natur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Natur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Självständighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Självständighet",
+        "Värde"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Självrannsakan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Omsorg",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Omsorg",
+        "Återhållsamhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Persona",
+        "Återhållsamhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Maskulinitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Maskulinitet",
+        "Sårbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hemlighet",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hemlighet",
+        "Tillit"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ansvar",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ansvar",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Satir",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Dröm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dröm",
+        "Omsorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Metapoetik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Perspektiv"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Perspektiv",
+        "Sensorik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Civilisationskritik",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Spekulativ fiktion",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kropp",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Identitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Tillhörighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Inkludering",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Ömsesidighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Ömsesidighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Personifikation",
+        "Sömn"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Personifikation",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sömn",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Handlingsförmåga",
+        "Intertextualitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Handlingsförmåga",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Sorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sorg",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Kultur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kultur",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Metapoetik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ilska",
+        "Självkontroll"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Internalisering"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Internalisering",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Eskapism",
+        "Självbestämmande"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Eskapism",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Självbestämmande",
+        "Teknik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Närvaro"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Närvaro",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Formexperiment"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Ljud"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Hållbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hyllning",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hållbarhet",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Persona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Persona",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Politik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Osäkerhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Humor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Självreflektion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Självreflektion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ordlek",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Erkännande",
+        "Kollektiv handling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Erkännande",
+        "Rasism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Metapoetik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Metapoetik",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Uthållighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sårbarhet",
+        "Uthållighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frihet",
+        "Hantverk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hantverk",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dramaturgi",
+        "Hämnd"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dramaturgi",
+        "Läkning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hämnd",
+        "Läkning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Hämnd"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hämnd",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Humor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Hopp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Närvaro",
+        "Prestationskultur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Närvaro",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Prestationskultur",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Samordning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Samordning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Formexperiment"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Osäkerhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Osäkerhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Empati",
+        "Förändring"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Empati",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Sorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kropp",
+        "Sorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rim",
+        "Språklek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ljud",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Melankoli",
+        "Självreflektion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Civilisationskritik",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Spekulativ fiktion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Förändring",
+        "Tacksamhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Tacksamhet",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dramaturgi",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dramaturgi",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Krig"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Medansvar"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Krig",
+        "Medansvar"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Frågor"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Frågor",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Handling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Byråkrati",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Handling",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Barn",
+        "Äventyr"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Omsorg",
+        "Äventyr"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Existens"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Arbete",
+        "Surrealism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Metapoetik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Sensorik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kunskap",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sensorik",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Hopp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Intertextualitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hopp",
+        "Intertextualitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Hantverk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hantverk",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Livsvärde"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ensamhet",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Livsvärde",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Läkning",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Läkning",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Sorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sorg",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ekologi",
+        "Mångfald"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Mångfald"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Inkludering"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dialog",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Språk",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Sårbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Sårbarhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Intertextualitet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fiktion",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Kodväxling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Tillit"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kodväxling",
+        "Tillit"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Civilisationskritik",
+        "Trauma"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Civilisationskritik",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Trauma",
+        "Våld"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Myter"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Tävling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Myter",
+        "Tävling"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Makt"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Rytm"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ljud",
+        "Utkast"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ljud",
+        "Önskan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Utkast",
+        "Önskan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Motstånd"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Motstånd",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Konsumtion",
+        "Rasism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rasism",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Omsorg",
+        "Sorg"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Omsorg",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sorg",
+        "Vänskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Begär",
+        "Resa"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Resa"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Intertextualitet",
+        "Rörelse"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Intertextualitet",
+        "Stad"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rörelse",
+        "Stad"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Materialism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Makt",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Materialism",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Minne",
+        "Ordlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Minne",
+        "Relationer"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Existens",
+        "Hantverk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hantverk",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Vardag"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Etik",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Agens",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Agens",
+        "Självreflektion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kropp",
+        "Självreflektion"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relationer",
+        "Ömsesidighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Sensorik",
+        "Ömsesidighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Formexperiment",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Språk",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Natur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Natur",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Medier",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Medier",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Satir",
+        "Tid"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relation",
+        "Skepsis"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Perception"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Hopp",
+        "Perception"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Form",
+        "Hopp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Form",
+        "Kunskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Tävling",
+        "Uppvaktning"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artighet",
+        "Gemenskap"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Ursprung"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistmanifest",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistmanifest",
+        "Regler"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Musik",
+        "Regler"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Framtid",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Humor",
+        "Hushåll"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jul",
+        "Populärkultur"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jul",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Populärkultur",
+        "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jämlikhet",
+        "Rasism"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Jämlikhet",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Rasism",
+        "Solidaritet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Historia",
+        "Sociala medier"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Artistidentitet",
+        "Hastighet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Dans"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Absurdism",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Dans",
+        "Mat"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Lojalitet",
+        "Musik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Identitet",
+        "Kropp"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Relation",
+        "Trohet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Fattigdom",
+        "Rättvisa"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Höjd",
+        "Kärlek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Höjd",
+        "Längtan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Längtan"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Gränser"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gemenskap",
+        "Migration"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Gränser",
+        "Migration"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Delaktighet",
+        "Ojämlikhet"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Delaktighet",
+        "Unga"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Ojämlikhet",
+        "Unga"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Kärlek",
+        "Textvariant"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Språk",
+        "Textvariant"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Scenpersona"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Battle",
+        "Språk"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Scenpersona",
+        "Språk"
+      ],
+      "sources": 1
+    }
+  ]
+}

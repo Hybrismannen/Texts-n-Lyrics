@@ -1,6 +1,6 @@
 # Fast is my last name - Part 2 - The Seagull
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-831a6eef3c |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Inspelningslyrik (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Fast is my last name - Part 2 - The Seagull.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf) |
-| Läsbar text | [readable/recording/Fast is my last name - Part 2 - The Seagull.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf.txt) |
+| Original | [originals/recording/Fast is my last name - Part 2 - The Seagull.rtf](../../originals/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf) |
+| Läsbar text | [readable/recording/Fast is my last name - Part 2 - The Seagull.rtf.txt](../../readable/recording/Fast%20is%20my%20last%20name%20-%20Part%202%20-%20The%20Seagull.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| fast | 4 | 10 |
-| last | 4 | 15 |
-| neva | 4 | 35 |
-| name | 3 | 17 |
+| fast | 4 | 17 |
+| last | 4 | 22 |
+| neva | 4 | 45 |
+| name | 3 | 21 |
 | seagull | 3 | 1 |
-| dis | 3 | 52 |
-| call | 3 | 22 |
-| always | 3 | 24 |
-| human | 3 | 7 |
-| story | 3 | 23 |
-| way | 3 | 26 |
-| part | 2 | 5 |
+| dis | 3 | 60 |
+| call | 3 | 37 |
+| always | 3 | 38 |
+| human | 3 | 9 |
+| story | 3 | 27 |
+| way | 3 | 48 |
+| part | 2 | 9 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,7 +59,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | seagull | 3 | 1 |
-| stage | 2 | 3 |
 | lawer | 2 | 1 |
 
 
@@ -162,13 +161,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -181,11 +181,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [refräng](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md) | 0.146 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.143 |
-| [Fast chat stylee live](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.134 |
-| [Daddy Ferma - Endless story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-726ada876e-daddy-ferma-endless-story.md) | 0.124 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.114 |
+| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.153 |
+| [refräng](TXT-6c2a0c9164-refrang.md) | 0.152 |
+| [Fast chat stylee live](TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.14 |
+| [Daddy Ferma - Endless story](TXT-726ada876e-daddy-ferma-endless-story.md) | 0.134 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.122 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -222,4 +222,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Fast is my last name - Part 2 - The seagull
 > Yess now massive and crowd a people
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "reviewed_revision": "3fffc5fdc4466521e668af9aa1902e5ba2de5a0a",
+  "source_files": [
+    {
+      "name": "Texter från anteckningar.zip",
+      "sha256": "e3b0a77b1f65a6785986de5e31fcb4718342de9fff34197a64e3aeff43245079"
+    },
+    {
+      "name": "Etiqotour and the Empriciation Manifesto (2025).pdf",
+      "sha256": "f881fc0b3beb5236b3bc62981599c6ddc4d3816d6ade97b315df72652e62d3ad"
+    }
+  ],
+  "pdf_occurrences": 142,
+  "unique_pdf_sha256": 119,
+  "duplicate_byte_copies": 23,
+  "sorted_sha256_set_digest": "02fd7bf4bba3ddb5814614f4a7f8a614b56d448709cb4b78d1c44b22228b54cf",
+  "manifest_pdf_mapping_rows": 120,
+  "all_manifest_source_paths_exist": true,
+  "all_manifest_paths_in_lineage": true,
+  "all_manifest_paths_match_lock": true,
+  "text_comparison": {
+    "method": "pdftotext -layout; remove whitespace; FNV-1a 64-bit over Unicode codepoints; compare against atlas full text and actual alternative source files",
+    "ordinary_pdf_matches": 118,
+    "split_pdf_matches": 1,
+    "split_pdf_sha256": "047aa9deaed865209cef14ead1770c03f501b3bde061227df1c8caef93f4fcb3",
+    "split_version_fingerprints": [
+      "483ee65a8d1ce8d9",
+      "3fe8cf2fd846fdb3"
+    ],
+    "unmatched": 0,
+    "empty": 0,
+    "limitation": "Not binary PDF layout equivalence; no claims about embedded images, other historical sources or human authorship."
+  },
+  "source_action": "No duplicate text import; existing exact source representations retained.",
+  "unresolved_title_only": [
+    "Any many wanna know how we complete",
+    "Utter disregard for petulant subtleties"
+  ],
+  "unverified_editorial_transcriptions": [
+    "Nu är det så här!",
+    "Trubadur O – En kastanj faller sällan ensam"
+  ],
+  "refa": "HOLD"
+}

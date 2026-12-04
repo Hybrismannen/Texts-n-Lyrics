@@ -1,6 +1,6 @@
 # Not so much of anything-moment is now 
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-ffd6c0770a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Not so much of anything-moment is now .rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf) |
-| Läsbar text | [readable/poetry/Not so much of anything-moment is now .rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf.txt) |
+| Original | [originals/poetry/Not so much of anything-moment is now .rtf](../../originals/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf) |
+| Läsbar text | [readable/poetry/Not so much of anything-moment is now .rtf.txt](../../readable/poetry/Not%20so%20much%20of%20anything-moment%20is%20now%20.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,26 +41,24 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | don't | 3 | 16 |
-| something | 3 | 9 |
-| honesty | 2 | 2 |
+| something | 3 | 11 |
+| honesty | 2 | 4 |
 | normality | 2 | 1 |
-| argue | 2 | 2 |
-| anything | 1 | 6 |
-| moment | 1 | 5 |
-| please | 1 | 30 |
-| accept | 1 | 5 |
-| holiday | 1 | 1 |
+| argue | 2 | 4 |
+| anything | 1 | 12 |
+| moment | 1 | 12 |
+| please | 1 | 37 |
+| accept | 1 | 8 |
+| holiday | 1 | 2 |
 | melancholy | 1 | 1 |
-| hold | 1 | 22 |
+| hold | 1 | 43 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| honesty | 2 | 2 |
 | normality | 2 | 1 |
-| argue | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -149,7 +147,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -162,11 +160,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | 0.079 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.078 |
-| [Till studio session--](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f6db6fe4d8-till-studio-session.md) | 0.072 |
-| [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | 0.066 |
-| [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) | 0.059 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.08 |
+| [ChorusChanging the way of my life my life my life](TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | 0.08 |
+| [Till studio session--](TXT-f6db6fe4d8-till-studio-session.md) | 0.068 |
+| [Contemporary Killing Seasons](TXT-c734e2586a-contemporary-killing-seasons.md) | 0.066 |
+| [Daddy Ferma - Future passion](TXT-747a621e04-daddy-ferma-future-passion.md) | 0.063 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -203,4 +201,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Not so much of anything - moment is now
 > Please don't accept the holiday melancholy
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

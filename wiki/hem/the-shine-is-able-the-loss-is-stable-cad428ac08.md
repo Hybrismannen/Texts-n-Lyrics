@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-cad428ac08a2 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
+**Fulltext från:** [läskopia](../../readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) · [originalfil](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
 
 ````text
 
@@ -61,6 +61,22 @@ Please wake me up, when the snow is falling
 Let's stay here in bed, and watch together darlin
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -68,14 +84,20 @@ Let's stay here in bed, and watch together darlin
 | Verks-ID | W-cad428ac08a2 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | The shine is able, the loss is stable |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Ej fastställd |
+| Attribueringsregel | Ej tilldelad |
+| Attribueringsstatus | review_required |
+| Språk-/genrebasis | en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | manual_attribution_required |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) |
+| Källtext | [Original](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) |
 
 
 ## Om verket
@@ -91,7 +113,7 @@ Tematiska förslag: Jul, Närhet, Förgänglighet.
 **293 ord**, **140 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md)
+[Öppna fördjupad textanalys](../verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md)
 
 ## Taggar
 
@@ -99,6 +121,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/The shine is able, the loss is stable.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf).
+- Originalfil: [originals/lyrics/The shine is able, the loss is stable.rtf](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

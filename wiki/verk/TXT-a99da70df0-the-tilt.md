@@ -1,0 +1,213 @@
+# The Tilt
+
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/The%20Tilt.txt)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-a99da70df0 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Dikt och prosalyrik |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
+| Original | [originals/poetry/The Tilt.txt](../../originals/poetry/The%20Tilt.txt) |
+| Läsbar text | [originals/poetry/The Tilt.txt](../../originals/poetry/The%20Tilt.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 156 / 108 |
+| MATTR (50 ord) | 0.825 |
+| Hapax – unika engångsformer | 89 |
+| Icke-tomma textrader | 46 |
+| Median ord per textrad | 3.0 |
+| Längsta textrad | 7 ord |
+| Frågetecken / utropstecken | 0 / 0 |
+| Upprepade textrader | 0 |
+| Liknande slutändelse på intilliggande rader | 5 / 33 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| tilt | 3 | 1 |
+| back | 3 | 60 |
+| lasts | 2 | 1 |
+| way | 2 | 48 |
+| envious | 1 | 1 |
+| endevours | 1 | 1 |
+| spark | 1 | 4 |
+| eye | 1 | 9 |
+| staunch | 1 | 1 |
+| position | 1 | 11 |
+| naughtiness | 1 | 1 |
+| can’t | 1 | 8 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| tilt | 3 | 1 |
+| lasts | 2 | 1 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Engelska funktionsord | 12 | the, and, your |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+_Ingen identisk textrad med minst tre ord upprepas två gånger i det extraherade underlaget._
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: futile / hostile, tilt / built, dome / home, fiddle / middle, middle / riddle.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| you are | 5 |
+| the tilt | 2 |
+| when you | 2 |
+| are a | 2 |
+| like a | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Duposition – ordindikatorer | 13 | you, your |
+| Jagposition – ordindikatorer | 4 | mine, i |
+
+
+Negationsmarkörer: **2**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+_Inget sakområde passerade tröskeln._
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Kropp och sinnen | 1 | eye |
+| Ljud och musik | 1 | music |
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+_Ingen artistkredit återfanns i den definierade modellen._
+
+_Inga namn ur det begränsade referenslexikonet identifierades._
+Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Ton Load](TXT-5e8e6ad510-ton-load.md) | 0.067 |
+| [The Awakening](TXT-091db5a18d-the-awakening.md) | 0.056 |
+| [The Whisperer](TXT-45124a8221-the-whisperer.md) | 0.055 |
+| [Cinemamurda](TXT-75f315118a-cinemamurda.md) | 0.053 |
+| [It is such a bigga riddim](TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.052 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kontrollens erotiska röst.
+- Bild-/berättargrepp: Tilt och fiol.
+- Föreslagna teman: Begär, Makt, Rytm.
+- Redaktionell kommentar: De korta imperativen och enordsraderna iscensätter intensitet och kontroll i en erotisk dominansröst. Maktasymmetrin och frånvaron av en tydlig samtyckesram i texten är väsentliga tolkningsfrågor; inget kan utläsas om faktiska handlingar eller avtal..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hear that mental pin drop
+> Resistance is futile
+
+## 12. Kronologi och verkets dokumenterade utveckling
+
+Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> The Tilt
+> Envious endevours spark the eye
+
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

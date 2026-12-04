@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-2404c386d348 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf)
+**Fulltext från:** [läskopia](../../readable/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf.txt) · [originalfil](../../originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf)
 
 ````text
 
@@ -98,6 +98,22 @@ Chorus
 My aim is the same, as my locked gun barrel
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -105,14 +121,20 @@ My aim is the same, as my locked gun barrel
 | Verks-ID | W-2404c386d348 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi |
 | Arkivgrupp | Dubplate |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | author_rule_routed |
+| Språk-/genrebasis | en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | daddy-ferma |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) |
+| Källtext | [Original](../../originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) |
 
 
 ## Om verket
@@ -128,7 +150,7 @@ Tematiska förslag: Soundclash, Konfrontation.
 **375 ord**, **209 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md)
+[Öppna fördjupad textanalys](../verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md)
 
 ## Taggar
 
@@ -137,6 +159,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf).
+- Originalfil: [originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf](../../originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -1,6 +1,6 @@
 # Solid Scary
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Solid%20Scary.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Solid%20Scary.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-5e58245fcb |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Solid Scary.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Solid%20Scary.doc) |
-| Läsbar text | [readable/lyrics/Solid Scary.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Solid%20Scary.doc.txt) |
+| Original | [originals/lyrics/Solid Scary.doc](../../originals/lyrics/Solid%20Scary.doc) |
+| Läsbar text | [readable/lyrics/Solid Scary.doc.txt](../../readable/lyrics/Solid%20Scary.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,17 +40,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| bout | 4 | 28 |
-| scary | 3 | 2 |
-| kind | 3 | 21 |
-| ting | 2 | 31 |
+| bout | 4 | 46 |
+| scary | 3 | 3 |
+| kind | 3 | 28 |
+| ting | 2 | 48 |
 | solidary | 2 | 1 |
-| sumting | 2 | 9 |
-| sad | 2 | 2 |
-| diffrent | 2 | 2 |
-| friend | 2 | 6 |
+| sumting | 2 | 10 |
+| sad | 2 | 3 |
+| diffrent | 2 | 3 |
+| friend | 2 | 8 |
 | scared | 2 | 2 |
-| everybody | 2 | 14 |
+| everybody | 2 | 15 |
 | invoulantary | 2 | 1 |
 
 
@@ -58,13 +58,12 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| scary | 3 | 2 |
+| scary | 3 | 3 |
 | solidary | 2 | 1 |
-| diffrent | 2 | 2 |
+| diffrent | 2 | 3 |
 | scared | 2 | 2 |
 | invoulantary | 2 | 1 |
 | ason | 2 | 1 |
-| blend | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -159,11 +158,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -172,11 +174,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Fast chat stylee live](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.084 |
-| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.07 |
-| [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | 0.07 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.062 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.059 |
+| [Fast chat stylee live](TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.094 |
+| [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.087 |
+| [Any Kind of](TXT-f5d244d2cb-any-kind-of.md) | 0.074 |
+| [Wad is di meaning of lovin](TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.073 |
+| [Ovastand](TXT-16cce504b6-ovastand.md) | 0.064 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -213,4 +215,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Solid Scary – Mad Ting riddim – refrängen är lite taget från en jr reid låt
 > Solidary is sumting dat is so scary, sad for all a de he em, dem nuh waah nuh diffrent friend
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Three Citys
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Three%20Citys.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Three%20Citys.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-e43a1c5f19 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Three Citys.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Three%20Citys.doc) |
-| Läsbar text | [readable/lyrics/Three Citys.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Three%20Citys.doc.txt) |
+| Original | [originals/lyrics/Three Citys.doc](../../originals/lyrics/Three%20Citys.doc) |
+| Läsbar text | [readable/lyrics/Three Citys.doc.txt](../../readable/lyrics/Three%20Citys.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,34 +40,33 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| travel | 7 | 3 |
-| big | 7 | 29 |
-| keep | 6 | 14 |
-| neva | 6 | 35 |
-| three | 5 | 5 |
-| city | 5 | 4 |
+| travel | 7 | 6 |
+| big | 7 | 36 |
+| keep | 6 | 18 |
+| neva | 6 | 45 |
+| three | 5 | 8 |
+| city | 5 | 5 |
 | sweden | 5 | 4 |
-| dats | 5 | 8 |
+| dats | 5 | 10 |
 | cards | 5 | 1 |
-| need | 5 | 33 |
-| anywhere | 5 | 4 |
-| new | 5 | 16 |
+| need | 5 | 50 |
+| anywhere | 5 | 6 |
+| new | 5 | 22 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| travel | 7 | 3 |
 | cards | 5 | 1 |
 | pursuit | 5 | 1 |
 | comute | 5 | 1 |
 | verse | 2 | 1 |
 | gothenburg | 2 | 1 |
-| link | 2 | 3 |
 | goodie | 2 | 1 |
 | cary | 2 | 2 |
 | stocktown | 2 | 1 |
+| malmö | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -172,13 +171,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -191,11 +191,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.116 |
-| [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | 0.098 |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | 0.097 |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | 0.092 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.09 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.124 |
+| [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.106 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.1 |
+| [Wordz and tinker](TXT-22b752f2e1-wordz-and-tinker.md) | 0.099 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.097 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -232,4 +232,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Mi travel di three big city inna di Sweden
 > Dats why mi keep mi cards mi neva know seh when mi need dem
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

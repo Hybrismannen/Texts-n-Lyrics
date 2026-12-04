@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-81c84d459f61 · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -72,6 +72,22 @@ betta dat then mi new style so I go now
 Dosh is dead before it is even born....RIP
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -79,14 +95,17 @@ Dosh is dead before it is even born....RIP
 | Verks-ID | W-81c84d459f61 |
 | Källstatus | Deltext i samlingsdokument; avgränsning preliminär |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
 | Verkgräns | working_title_from_content |
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md) |
+| Delverksanalys | [Analys](../delverk/SEG-53585e573d-dosh-tidigt-utkast.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | lyrical-bonde |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket
@@ -97,7 +116,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **309 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md)
+[Öppna delverksanalys](../delverk/SEG-53585e573d-dosh-tidigt-utkast.md)
 
 ## Taggar
 
@@ -105,6 +124,16 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
+- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Självrefererande namngivning och kommersiella associationer vänder den vanliga MC-boasten till självironisk anti-boast.
+
+Textankare: ”mi have a new style mi tink fi call dosh”; ”Dosh is dead before it is even born”.

@@ -1,6 +1,6 @@
 # Jungelist massive - Live Lyrics bleeps
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-857d22aaab |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Grime / junglist |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/grime/Jungelist massive - Live Lyrics bleeps.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf) |
-| Läsbar text | [readable/grime/Jungelist massive - Live Lyrics bleeps.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf.txt) |
+| Original | [originals/grime/Jungelist massive - Live Lyrics bleeps.rtf](../../originals/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf) |
+| Läsbar text | [readable/grime/Jungelist massive - Live Lyrics bleeps.rtf.txt](../../readable/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,25 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| lyrics | 3 | 23 |
-| massive | 2 | 7 |
-| tek | 2 | 24 |
-| ting | 2 | 31 |
-| dis | 2 | 52 |
-| junglist | 2 | 2 |
-| since | 2 | 16 |
+| lyrics | 3 | 30 |
+| massive | 2 | 9 |
+| tek | 2 | 29 |
+| ting | 2 | 48 |
+| dis | 2 | 60 |
+| junglist | 2 | 3 |
+| since | 2 | 21 |
 | ties | 2 | 3 |
-| ova | 2 | 21 |
-| real | 2 | 21 |
-| night | 2 | 16 |
-| strong | 2 | 7 |
+| ova | 2 | 24 |
+| real | 2 | 35 |
+| night | 2 | 24 |
+| strong | 2 | 11 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| junglist | 2 | 2 |
+| junglist | 2 | 3 |
 | ties | 2 | 3 |
 
 
@@ -153,11 +153,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -166,11 +169,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.122 |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.108 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.103 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.103 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.102 |
+| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.128 |
+| [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.11 |
+| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.109 |
+| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.109 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.108 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -207,4 +210,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Jungelist massive - Live Lyrics bleeps
 > Mi huh like badman who come fi act bullish
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

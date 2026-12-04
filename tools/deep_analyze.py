@@ -16,6 +16,7 @@ import statistics
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 
 import analyze_archive as A
@@ -65,7 +66,7 @@ def markdown_link(label,url):
     return "["+plain(label).replace("[","(").replace("]",")")+"]("+url+")"
 
 def source_url(path):
-    return REPO+"/blob/main/"+quote(path,safe="/")
+    return REPO+"/blob/"+REF+"/"+quote(path,safe="/")
 
 def output_url(folder,name):
     return source_url("wiki/"+folder+"/"+name)
@@ -223,7 +224,7 @@ def tfidf_related(records,details):
 def source_page(doc,info,variants,similarities,lookups,df):
     title=doc["title"];origin=doc["original"];ident=doc["wiki_id"]
     words=info["words"];c=info["counts"];pairs=similarities.get(origin,[])
-    artist=", ".join(doc.get("performer_ids",[])) or "Ingen styrkt titel-/rubrikattribuering"
+    artist=doc.get("publication_credit_id") or "Ingen fastställd kreditering"
     tentative=", ".join(doc.get("tentative_performer_ids",[])) or "Inga"
     theme=doc.get("auto_themes",{})
     subject=doc.get("auto_subjects",{})
@@ -297,7 +298,7 @@ def source_page(doc,info,variants,similarities,lookups,df):
        stat_section("Känsloassocierade ordformer",info["emotive_markers"],"Inga av lexikonets ordformer identifierades."),
        "Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.","",
        "## 9. Figurer, röster och upphov","",
-       "Artist-/röstmarkör med titel- eller rubrikbelägg: **"+plain(artist)+"**.","",
+       "Artist-/röstmarkör enligt författarregel eller källkredit: **"+plain(artist)+"**.","",
        "Artistnamn som bara nämns eller vars koppling är osäker: **"+plain(tentative)+"**.","",
        md_table(["Artist","Källkoppling","Säkerhetsnivå","Påverkar artiststatistiken"],
            [[e["artist"],e["status"],e["confidence"],"Ja" if e["count_in_artist_profile"] else "Nej"]
@@ -371,6 +372,11 @@ def section_page(item,source):
         "[Till samlingsdokumentets analys]("+parent+") · [Analysmetod]("+source_url("wiki/Deep-Method.md")+")"])
 
 def pending_page(name,idx,source_lookup):
+    from artist_routing import inputs,norm
+    intake,_=inputs()
+    hits=[d for d in source_lookup.values() if norm(intake.get(d["original"],{}).get("work_home_title",d["title"]))==norm(name)]
+    if hits:
+        return "\n".join(["# "+name,"","> Historisk chattreferens; en fulltext finns i annan källbärare. Chattens exakta version är inte verifierad.","","## Källkoppling","",*[markdown_link(d["title"],output_url("verk",d["wiki_name"])) for d in hits],"","Ingen ordstatistik dubbelräknas på referenssidan. Identifierad källtext analyseras på sin egen sida.","","[Källregister]("+source_url("catalog/chat-register-2024-2026.md")+")"])
     return "\n".join(["# "+name,"",
     "> **Status: bibliografisk uppgift utan verifierad originalfulltext i denna korpus.** Titeln kommer från ett tidigare samtalsbaserat register. Den ska inte räknas som ett nytt unikt verk förrän originalet är åtkomligt och kontrollerat.","",
     "## Förteckningsuppgifter","",
@@ -393,7 +399,7 @@ def editorial_page(item):
     "## Arkivreferens","",
     "- Text: "+markdown_link(item["path"],source_url(item["path"])),
     "- Källstatus: "+plain(item["status"]),
-    "- Inkluderas i analysens 117 kanoniska källtexter: **Nej**.",
+    "- Inkluderas i analysens kanoniska källtexter: **Nej**.",
     "","## Vad som kan och inte kan dras","",
     "Transkriptionen kan läsas och jämföras redaktionellt, men ordmängd, stavning och radbrytningar kan ha påverkats av tidigare layoutarbete. Ingen säker kvantitativ jämförelse görs mot huvudkorpusen innan det ursprungliga materialet har verifierats.","",
     "[Korpusregister]("+source_url("wiki/Texts-Index.md")+")"])
@@ -465,7 +471,7 @@ def main():
     part_rows=[[markdown_link(x["title"],output_url("delverk",slug)),
                 markdown_link(bypath[x["source"]]["title"],output_url("verk",bypath[x["source"]]["wiki_name"])),
                 str(x["tokens"])] for x,slug in section_links]
-    ref_rows=[[markdown_link(x["title"],output_url("referenser",slug)),"Ingen verifierad fulltext"]
+    ref_rows=[[markdown_link(x["title"],output_url("referenser",slug)),"Annan källtext matchad; chattversion ej verifierad" if x.get("possibly_in_sources") else "Ingen verifierad fulltext i denna källa"]
               for x,slug in pending_links]
     ed_rows=[[markdown_link(x["title"],output_url("redaktionella",slug)),"Redaktionell transkription"]
              for x,slug in editorial_links]
@@ -476,14 +482,14 @@ def main():
         md_table(["Enhet","Antal","Betydelse"],[
         ["Kanoniskt unika textkällor",len(docs),"Individuella analyssidor; totalstatistik bygger enbart på dessa"],
         ["Identifierade delverk",len(section_links),"Separat analys men redan del av ett källdokument"],
-        ["Historiska chattreferenser",len(pending_links),"Bibliografi utan verifierad fulltext, ej nya korpusposter"],
+        ["Historiska chattreferenser",len(pending_links),"Bibliografiska chattbelägg, inte antal saknade verktexter"],
         ["Redaktionella transkriptioner",len(editorial_links),"Ej kanoniska original och ingår ej i totalsiffrorna"],
         ["Dubbelräknade originalversioner",canon["excluded_duplicate_or_version"],"Länkade till kanonisk analys; ingen fil raderad"],
         ]),"",
         "## Unika källtexter – individuell analys","",
         md_table(["Verk/källa","Arkivfamilj","Ord","Artistindikation","Versioner"],source_rows),"",
         "## Delverk i samlingsdokument","",md_table(["Identifierad deltext","Samlingsdokument","Ord"],part_rows),"",
-        "## Referenser utan fulltext","",md_table(["Identifierande titel","Status"],ref_rows),"",
+        "## Historiska chattreferenser","",md_table(["Identifierande titel","Status"],ref_rows),"",
         "## Redaktionellt transkriberade texter","",md_table(["Text","Status"],ed_rows),"",
         "## Begränsningar och utbyggnad","",
         "- Ett källdokument kan innehålla flera verk. Delverksidentifieringen är **ofullständig**.",
@@ -511,7 +517,7 @@ def main():
     by_artist={}
     for artist in atlas["artist_metadata"]:
         key=artist["id"]
-        group=docs if key=="linus-fast" else [d for d in docs if key in d.get("performer_ids",[])]
+        group=[d for d in docs if d.get("publication_credit_id")=="linus-fast"] if key=="linus-fast" else [d for d in docs if key in d.get("performer_ids",[])]
         if not group:
             s="Inga källor kan i nuvarande kanoniskt unika korpus beläggas med denna explicit angivna artistidentitet. Det är inte ett bevis för att inga sådana texter existerar."
         else:
@@ -528,7 +534,7 @@ def main():
                "Källor: "+canon_links(group))
         by_artist[key]="### "+artist["title"]+"\n\n"+s+"\n"
     write(WIKI/"Deep-Artists.md","# Artistidentiteter och författarnivå\n\n"+
-       "Författarnamnet **Linus Fast** representerar hela materialet och kan inte adderas till en artistpersona som om de vore oberoende personer. Artistindikationer baseras på explicit namn i dokument eller källfamilj; stor mängd omärkta texter återstår att redaktionellt tilldela.\n\n"+
+       "Författarskapet omfattar hela arkivet. Profilen Linus Fast avser här litterär kreditering; Daddy Ferma och Lyrical Bonde följer författarens genre- och språkregel. Se catalog/artist-routing-policy.json. Språkmarkörer är preliminära och konfliktfall granskas.\n\n"+
        "\n".join(by_artist.values())+"\n\n[Metod]("+source_url("wiki/Deep-Method.md")+")")
     writing = [
       "# Analysramverket – version "+VERSION,"",
@@ -554,7 +560,7 @@ def main():
        ["11. Stilistiska samband","TF–IDF-kosinus över innehållsord","Lexikal närhet är inte säkert tematisk närhet"],
        ["12. Utveckling över tid","Originaldatering/versioner när belagda","Ej körd där datering saknas"]]),"",
       "## Spårbarhet och status","",
-      "- Enheternas titel och fil härstammar direkt från " + markdown_link("originalarkivet",REPO+"/tree/main/originals")+".",
+      "- Enheternas titel och fil härstammar direkt från " + markdown_link("originalarkivet",REPO+"/tree/"+REF+"/originals")+".",
       "- Ordförekomster analyseras från kanoniska lästexter, inte både Wordfil och export.",
       "- _Ingen registrerad manuell närläsning_ är en tillåten slutsats. Den ersätts inte med ett genererat resonemang.",
       "- Allt som märks 'indikator' är mätbart inom den angivna ordlistan, inte litterär sanning.",
@@ -609,7 +615,7 @@ def main():
         raise SystemExit("FATAL: repeated Markdown basename – native wiki would overwrite content")
     output={"method_version":VERSION,
         "canonical":len(docs),"sections":len(section_links),
-        "references_without_fulltext":len(pending_links),"editorial_only":len(editorial_links),
+        "references_without_fulltext":len(pending_links),"reference_pages":len(pending_links),"reference_pages_without_matched_source":sum(not x.get("possibly_in_sources") for x,_ in pending_links),"editorial_only":len(editorial_links),
         "page_count":len(generated),"files":[str(x.relative_to(ROOT)) for x in generated],
         "source_pages":{d["original"]:str((WIKI/"verk"/d["wiki_name"]).relative_to(ROOT)) for d in docs},
         "section_pages":{x["id"]:str((WIKI/"delverk"/slug).relative_to(ROOT)) for x,slug in section_links},

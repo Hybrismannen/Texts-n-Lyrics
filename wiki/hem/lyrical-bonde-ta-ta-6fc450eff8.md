@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-6fc450eff8ad · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -82,6 +82,22 @@ drained in fuel for a later check on the rules I especk
 to be obeyed, I mind YOU, I can be shallow.
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -89,14 +105,17 @@ to be obeyed, I mind YOU, I can be shallow.
 | Verks-ID | W-6fc450eff8ad |
 | Källstatus | Deltext i samlingsdokument; avgränsning preliminär |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
 | Verkgräns | explicit_heading |
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) |
+| Delverksanalys | [Analys](../delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | lyrical-bonde |
+| Attribueringsregel | DF-EN-PAT-LYR |
 
 
 ## Om verket
@@ -107,7 +126,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **280 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md)
+[Öppna delverksanalys](../delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md)
 
 ## Taggar
 
@@ -115,6 +134,16 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
+- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Hålrummet, kontrollen och det metatextuella tilltalet bygger en grotesk persona. Namnreferensen i diktrösten bevisar inte utomtextliga händelser.
+
+Textankare: ”The hole can never be filled up”; ”so you figured, my real name is Linus”.

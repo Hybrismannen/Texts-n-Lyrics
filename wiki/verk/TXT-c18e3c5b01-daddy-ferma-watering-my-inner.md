@@ -1,6 +1,6 @@
 # Daddy Ferma - Watering my inner
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/songs/Daddy Ferma - Watering my inner.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf) |
-| Läsbar text | [readable/songs/Daddy Ferma - Watering my inner.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf.txt) |
+| Original | [originals/songs/Daddy Ferma - Watering my inner.rtf](../../originals/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf) |
+| Läsbar text | [readable/songs/Daddy Ferma - Watering my inner.rtf.txt](../../readable/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -41,17 +41,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | ohh | 7 | 6 |
-| girl | 6 | 7 |
-| soo | 6 | 27 |
-| fine | 6 | 7 |
-| right | 6 | 25 |
-| day | 6 | 16 |
-| dis | 4 | 52 |
-| body | 3 | 15 |
-| ways | 3 | 10 |
-| choose | 3 | 4 |
-| words | 3 | 6 |
-| walk | 3 | 26 |
+| girl | 6 | 9 |
+| soo | 6 | 29 |
+| fine | 6 | 9 |
+| right | 6 | 43 |
+| day | 6 | 27 |
+| dis | 4 | 60 |
+| body | 3 | 24 |
+| ways | 3 | 15 |
+| choose | 3 | 6 |
+| words | 3 | 16 |
+| walk | 3 | 31 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -63,10 +63,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | realm | 3 | 3 |
 | encompass | 3 | 1 |
 | slip | 3 | 3 |
-| note | 3 | 2 |
-| send | 3 | 3 |
-| standing | 3 | 3 |
-| hoping | 2 | 1 |
+| hoping | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -177,13 +174,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -196,11 +193,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | 0.674 |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.115 |
-| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 0.108 |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.106 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.098 |
+| [Watering my inner](TXT-a525a69118-watering-my-inner.md) | 0.674 |
+| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.12 |
+| [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.112 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.105 |
+| [Never never](TXT-a389d21127-never-never.md) | 0.104 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -237,4 +234,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Pick up the pices riddim, pitch 2.
 > Daddy Ferma - Watering my inner
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

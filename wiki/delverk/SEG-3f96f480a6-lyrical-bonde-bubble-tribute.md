@@ -9,10 +9,10 @@
 - Säkerhet i avgränsningen: high
 - Avgränsning i lästext (teckenpositioner): 5562–6753
 - Individuellt unikt verk verifierat: **Nej**
-- Kanonisk källa: [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
-- Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
+- Kanonisk källa: [Lyrical Bonde Rhymes](../verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
+- Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
 - Antal ord i deltext: 244
-- Artistindikation: lyrical-bonde
+- Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil
@@ -32,4 +32,32 @@ Den här texten är **inte separat tillagd till korpusens totalordantal**, efter
 > Lyrical Bonde – Bubble tribute
 > Majulaaaaaaa!!! ready hahah
 
-[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+[Till samlingsdokumentets analys](../verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) · [Analysmetod](../Deep-Method.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Duettens gemensamma stolthet och ömsesidiga erkännande ersätter den ensamma MC-personans dominans. Mytiska referenser och humor utvecklar relationen.
+
+Textankare: ”A we two a kick it seh wi double trouble”; ”a we di wickeda stage show pair”.

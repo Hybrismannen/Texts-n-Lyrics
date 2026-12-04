@@ -1,6 +1,6 @@
 # Tell soo
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Tell%20soo.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Tell%20soo.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-e65970e871 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Inspelningslyrik (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Tell soo.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Tell%20soo.rtf) |
-| Läsbar text | [readable/recording/Tell soo.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Tell%20soo.rtf.txt) |
+| Original | [originals/recording/Tell soo.rtf](../../originals/recording/Tell%20soo.rtf) |
+| Läsbar text | [readable/recording/Tell soo.rtf.txt](../../readable/recording/Tell%20soo.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| tell | 34 | 40 |
+| tell | 34 | 48 |
 | sooo | 8 | 6 |
-| cyaan | 6 | 11 |
-| nutting | 6 | 9 |
-| talk | 5 | 23 |
-| straight | 4 | 13 |
-| face | 4 | 9 |
-| right | 4 | 25 |
-| ting | 3 | 31 |
-| soo | 2 | 27 |
+| cyaan | 6 | 17 |
+| nutting | 6 | 13 |
+| talk | 5 | 40 |
+| straight | 4 | 16 |
+| face | 4 | 13 |
+| right | 4 | 43 |
+| ting | 3 | 48 |
+| soo | 2 | 29 |
 | hush | 2 | 1 |
-| blow | 2 | 7 |
+| blow | 2 | 10 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -159,11 +159,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -172,11 +175,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.109 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.105 |
-| [Fast chat stylee live](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.1 |
-| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.1 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.093 |
+| [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.131 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.114 |
+| [Fast chat stylee live](TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.109 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.106 |
+| [Nah leave mi sound](TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.105 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -213,4 +216,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Skateland killer
 > Tell you soo..
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

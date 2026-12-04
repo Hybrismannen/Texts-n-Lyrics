@@ -1,6 +1,6 @@
 # Stock Market
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Stock%20Market.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Stock%20Market.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-c72deaa8f5 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Stock Market.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Stock%20Market.rtf) |
-| Läsbar text | [readable/lyrics/Stock Market.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Stock%20Market.rtf.txt) |
+| Original | [originals/lyrics/Stock Market.rtf](../../originals/lyrics/Stock%20Market.rtf) |
+| Läsbar text | [readable/lyrics/Stock Market.rtf.txt](../../readable/lyrics/Stock%20Market.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| money | 9 | 14 |
+| money | 9 | 18 |
 | stock-market | 6 | 2 |
-| time | 6 | 35 |
-| old | 4 | 21 |
-| run | 4 | 36 |
-| outta | 4 | 19 |
+| time | 6 | 56 |
+| old | 4 | 26 |
+| run | 4 | 48 |
+| outta | 4 | 20 |
 | relate | 3 | 2 |
 | burst | 3 | 3 |
 | spider | 3 | 2 |
 | web | 3 | 3 |
-| rely | 3 | 3 |
-| upon | 3 | 9 |
+| rely | 3 | 4 |
+| upon | 3 | 14 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -62,11 +62,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | relate | 3 | 2 |
 | burst | 3 | 3 |
 | spider | 3 | 2 |
-| rely | 3 | 3 |
 | discussion | 3 | 3 |
 | worthwhile | 3 | 2 |
-| cred | 3 | 2 |
-| market | 2 | 2 |
+| cred | 3 | 3 |
+| market | 2 | 3 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -169,11 +168,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -182,11 +184,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Namnlöst](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6a2d96bc1-namnlost.md) | 0.783 |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.079 |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.068 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.066 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.065 |
+| [Namnlöst](TXT-d6a2d96bc1-namnlost.md) | 0.789 |
+| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.08 |
+| [Ovastand](TXT-16cce504b6-ovastand.md) | 0.069 |
+| [Fast is my last name - Part 2 - The Seagull](TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.068 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -224,4 +226,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Blue Hill riddim av DJ Paco
 > www.myspace.com/djpacobeats
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

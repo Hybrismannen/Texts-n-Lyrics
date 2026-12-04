@@ -1,2 +1,2 @@
-# Exclusive author review. Native branch protection must be activated.
+# Author ownership for routing; native owner-only merge ruleset is the acceptance gate.
 * @Hybrismannen

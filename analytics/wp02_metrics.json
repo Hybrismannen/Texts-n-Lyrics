@@ -1,0 +1,2078 @@
+{
+  "all": {
+    "sources": 242,
+    "atlas_tokens": 70884,
+    "analysis_tokens": 70884,
+    "analysis_types": 12478,
+    "hapax_types": 7605,
+    "median_source_tokens": 251.5,
+    "mattr50_median": 0.822,
+    "mattr50_eligible": 234,
+    "median_words_per_nonempty_line": 7.0,
+    "written_suffix_matches": 1131,
+    "eligible_suffix_pairs": 6289,
+    "written_suffix_match_rate": 0.1798,
+    "question_marks": 92,
+    "exclamations": 203,
+    "negation_markers": 1456,
+    "questions_per_1000": 1.3,
+    "forms": {
+      "poetry": 108,
+      "lyrics": 128,
+      "other_or_unknown": 6
+    },
+    "top_non_stop_forms": [
+      [
+        "inte",
+        216
+      ],
+      [
+        "man",
+        174
+      ],
+      [
+        "men",
+        169
+      ],
+      [
+        "life",
+        124
+      ],
+      [
+        "love",
+        122
+      ],
+      [
+        "tell",
+        122
+      ],
+      [
+        "never",
+        119
+      ],
+      [
+        "time",
+        113
+      ],
+      [
+        "dis",
+        110
+      ],
+      [
+        "neva",
+        102
+      ],
+      [
+        "back",
+        100
+      ],
+      [
+        "ting",
+        99
+      ],
+      [
+        "good",
+        99
+      ],
+      [
+        "bout",
+        89
+      ],
+      [
+        "right",
+        86
+      ],
+      [
+        "alla",
+        84
+      ],
+      [
+        "need",
+        84
+      ],
+      [
+        "sound",
+        83
+      ],
+      [
+        "look",
+        82
+      ],
+      [
+        "oss",
+        80
+      ]
+    ]
+  },
+  "artists": {
+    "daddy-ferma": {
+      "sources": 117,
+      "atlas_tokens": 38034,
+      "analysis_tokens": 38034,
+      "analysis_types": 5285,
+      "hapax_types": 2802,
+      "median_source_tokens": 297,
+      "mattr50_median": 0.804,
+      "mattr50_eligible": 115,
+      "median_words_per_nonempty_line": 8.0,
+      "written_suffix_matches": 685,
+      "eligible_suffix_pairs": 2943,
+      "written_suffix_match_rate": 0.2328,
+      "question_marks": 12,
+      "exclamations": 147,
+      "negation_markers": 904,
+      "questions_per_1000": 0.32,
+      "forms": {
+        "lyrics": 117
+      },
+      "top_non_stop_forms": [
+        [
+          "man",
+          149
+        ],
+        [
+          "tell",
+          113
+        ],
+        [
+          "dis",
+          108
+        ],
+        [
+          "neva",
+          102
+        ],
+        [
+          "love",
+          99
+        ],
+        [
+          "ting",
+          95
+        ],
+        [
+          "life",
+          88
+        ],
+        [
+          "good",
+          85
+        ],
+        [
+          "bout",
+          84
+        ],
+        [
+          "time",
+          82
+        ],
+        [
+          "sound",
+          80
+        ],
+        [
+          "ferma",
+          78
+        ],
+        [
+          "oversize",
+          75
+        ],
+        [
+          "run",
+          74
+        ],
+        [
+          "back",
+          72
+        ],
+        [
+          "lyrics",
+          70
+        ],
+        [
+          "nah",
+          68
+        ],
+        [
+          "kill",
+          68
+        ],
+        [
+          "walk",
+          66
+        ],
+        [
+          "big",
+          65
+        ]
+      ]
+    },
+    "hy-the-man": {
+      "sources": 1,
+      "atlas_tokens": 556,
+      "analysis_tokens": 556,
+      "analysis_types": 286,
+      "hapax_types": 217,
+      "median_source_tokens": 556,
+      "mattr50_median": 0.832,
+      "mattr50_eligible": 1,
+      "median_words_per_nonempty_line": 56.5,
+      "written_suffix_matches": 0,
+      "eligible_suffix_pairs": 4,
+      "written_suffix_match_rate": 0.0,
+      "question_marks": 1,
+      "exclamations": 5,
+      "negation_markers": 9,
+      "questions_per_1000": 1.8,
+      "forms": {
+        "poetry": 1
+      },
+      "top_non_stop_forms": [
+        [
+          "side",
+          5
+        ],
+        [
+          "pegasus",
+          4
+        ],
+        [
+          "faxizi",
+          4
+        ],
+        [
+          "never",
+          4
+        ],
+        [
+          "once",
+          3
+        ],
+        [
+          "race",
+          3
+        ],
+        [
+          "fine",
+          3
+        ],
+        [
+          "man",
+          2
+        ],
+        [
+          "story",
+          2
+        ],
+        [
+          "great",
+          2
+        ],
+        [
+          "anything",
+          2
+        ],
+        [
+          "chances",
+          2
+        ],
+        [
+          "races",
+          2
+        ],
+        [
+          "touch",
+          2
+        ],
+        [
+          "after",
+          2
+        ],
+        [
+          "name",
+          2
+        ],
+        [
+          "saw",
+          2
+        ],
+        [
+          "time",
+          2
+        ],
+        [
+          "sound",
+          2
+        ],
+        [
+          "way",
+          2
+        ]
+      ]
+    },
+    "linus-fast": {
+      "sources": 112,
+      "atlas_tokens": 29056,
+      "analysis_tokens": 29056,
+      "analysis_types": 8410,
+      "hapax_types": 5796,
+      "median_source_tokens": 226.5,
+      "mattr50_median": 0.843,
+      "mattr50_eligible": 106,
+      "median_words_per_nonempty_line": 6,
+      "written_suffix_matches": 399,
+      "eligible_suffix_pairs": 3129,
+      "written_suffix_match_rate": 0.1275,
+      "question_marks": 79,
+      "exclamations": 46,
+      "negation_markers": 489,
+      "questions_per_1000": 2.72,
+      "forms": {
+        "poetry": 106,
+        "other_or_unknown": 6
+      },
+      "top_non_stop_forms": [
+        [
+          "inte",
+          199
+        ],
+        [
+          "men",
+          144
+        ],
+        [
+          "oss",
+          73
+        ],
+        [
+          "hur",
+          64
+        ],
+        [
+          "mig",
+          59
+        ],
+        [
+          "från",
+          57
+        ],
+        [
+          "alla",
+          57
+        ],
+        [
+          "vad",
+          55
+        ],
+        [
+          "never",
+          50
+        ],
+        [
+          "varje",
+          48
+        ],
+        [
+          "dig",
+          48
+        ],
+        [
+          "eller",
+          45
+        ],
+        [
+          "något",
+          44
+        ],
+        [
+          "about",
+          43
+        ],
+        [
+          "upp",
+          42
+        ],
+        [
+          "min",
+          40
+        ],
+        [
+          "allt",
+          38
+        ],
+        [
+          "likt",
+          38
+        ],
+        [
+          "vara",
+          35
+        ],
+        [
+          "dess",
+          34
+        ]
+      ]
+    },
+    "lyrical-bonde": {
+      "sources": 2,
+      "atlas_tokens": 838,
+      "analysis_tokens": 838,
+      "analysis_types": 445,
+      "hapax_types": 341,
+      "median_source_tokens": 419.0,
+      "mattr50_median": 0.867,
+      "mattr50_eligible": 2,
+      "median_words_per_nonempty_line": 7.0,
+      "written_suffix_matches": 8,
+      "eligible_suffix_pairs": 60,
+      "written_suffix_match_rate": 0.1333,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 9,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 2
+      },
+      "top_non_stop_forms": [
+        [
+          "men",
+          11
+        ],
+        [
+          "tid",
+          8
+        ],
+        [
+          "inte",
+          7
+        ],
+        [
+          "vår",
+          6
+        ],
+        [
+          "vad",
+          6
+        ],
+        [
+          "alla",
+          6
+        ],
+        [
+          "stil",
+          6
+        ],
+        [
+          "eller",
+          5
+        ],
+        [
+          "samma",
+          5
+        ],
+        [
+          "folket",
+          5
+        ],
+        [
+          "dags",
+          5
+        ],
+        [
+          "kalla",
+          4
+        ],
+        [
+          "rädda",
+          4
+        ],
+        [
+          "andra",
+          4
+        ],
+        [
+          "många",
+          4
+        ],
+        [
+          "dom",
+          4
+        ],
+        [
+          "agrar-dancehall",
+          4
+        ],
+        [
+          "maktens",
+          3
+        ],
+        [
+          "kårar",
+          3
+        ],
+        [
+          "slingrar",
+          3
+        ]
+      ]
+    },
+    "unassigned": {
+      "sources": 10,
+      "atlas_tokens": 2400,
+      "analysis_tokens": 2400,
+      "analysis_types": 992,
+      "hapax_types": 696,
+      "median_source_tokens": 235.5,
+      "mattr50_median": 0.814,
+      "mattr50_eligible": 10,
+      "median_words_per_nonempty_line": 7,
+      "written_suffix_matches": 39,
+      "eligible_suffix_pairs": 153,
+      "written_suffix_match_rate": 0.2549,
+      "question_marks": 0,
+      "exclamations": 5,
+      "negation_markers": 45,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 9,
+        "poetry": 1
+      },
+      "top_non_stop_forms": [
+        [
+          "mera",
+          21
+        ],
+        [
+          "alla",
+          20
+        ],
+        [
+          "panta",
+          19
+        ],
+        [
+          "sudda",
+          14
+        ],
+        [
+          "vad",
+          11
+        ],
+        [
+          "thats",
+          10
+        ],
+        [
+          "inte",
+          10
+        ],
+        [
+          "right",
+          9
+        ],
+        [
+          "think",
+          8
+        ],
+        [
+          "thick",
+          8
+        ],
+        [
+          "cos",
+          8
+        ],
+        [
+          "stay",
+          8
+        ],
+        [
+          "time",
+          8
+        ],
+        [
+          "men",
+          8
+        ],
+        [
+          "laa",
+          8
+        ],
+        [
+          "bort",
+          8
+        ],
+        [
+          "man",
+          7
+        ],
+        [
+          "vara",
+          7
+        ],
+        [
+          "snow",
+          7
+        ],
+        [
+          "falling",
+          7
+        ]
+      ]
+    }
+  },
+  "language": {
+    "en": {
+      "sources": 152,
+      "atlas_tokens": 48242,
+      "analysis_tokens": 48242,
+      "analysis_types": 6893,
+      "hapax_types": 3772,
+      "median_source_tokens": 295.0,
+      "mattr50_median": 0.811,
+      "mattr50_eligible": 151,
+      "median_words_per_nonempty_line": 7.0,
+      "written_suffix_matches": 808,
+      "eligible_suffix_pairs": 4016,
+      "written_suffix_match_rate": 0.2012,
+      "question_marks": 25,
+      "exclamations": 133,
+      "negation_markers": 1070,
+      "questions_per_1000": 0.52,
+      "forms": {
+        "lyrics": 105,
+        "other_or_unknown": 3,
+        "poetry": 44
+      },
+      "top_non_stop_forms": [
+        [
+          "man",
+          153
+        ],
+        [
+          "love",
+          117
+        ],
+        [
+          "life",
+          116
+        ],
+        [
+          "never",
+          108
+        ],
+        [
+          "time",
+          107
+        ],
+        [
+          "dis",
+          103
+        ],
+        [
+          "neva",
+          93
+        ],
+        [
+          "good",
+          93
+        ],
+        [
+          "back",
+          90
+        ],
+        [
+          "ting",
+          87
+        ],
+        [
+          "tell",
+          84
+        ],
+        [
+          "sound",
+          81
+        ],
+        [
+          "bout",
+          80
+        ],
+        [
+          "right",
+          78
+        ],
+        [
+          "look",
+          77
+        ],
+        [
+          "walk",
+          75
+        ],
+        [
+          "oversize",
+          75
+        ],
+        [
+          "need",
+          75
+        ],
+        [
+          "feel",
+          73
+        ],
+        [
+          "ferma",
+          72
+        ]
+      ]
+    },
+    "mixed_or_undetermined": {
+      "sources": 1,
+      "atlas_tokens": 51,
+      "analysis_tokens": 51,
+      "analysis_types": 43,
+      "hapax_types": 39,
+      "median_source_tokens": 51,
+      "mattr50_median": 0.84,
+      "mattr50_eligible": 1,
+      "median_words_per_nonempty_line": 2,
+      "written_suffix_matches": 0,
+      "eligible_suffix_pairs": 1,
+      "written_suffix_match_rate": 0.0,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 1,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "poetry": 1
+      },
+      "top_non_stop_forms": [
+        [
+          "vårsådd",
+          1
+        ],
+        [
+          "höstsådd",
+          1
+        ],
+        [
+          "sedemera",
+          1
+        ],
+        [
+          "par",
+          1
+        ],
+        [
+          "älsk",
+          1
+        ],
+        [
+          "suktar",
+          1
+        ],
+        [
+          "värm",
+          1
+        ],
+        [
+          "bär",
+          1
+        ],
+        [
+          "promenad",
+          1
+        ],
+        [
+          "mod",
+          1
+        ],
+        [
+          "glänser",
+          1
+        ],
+        [
+          "våg",
+          1
+        ],
+        [
+          "åter",
+          1
+        ],
+        [
+          "kvälls",
+          1
+        ],
+        [
+          "sol",
+          1
+        ],
+        [
+          "dramat",
+          1
+        ],
+        [
+          "lugn",
+          1
+        ],
+        [
+          "häls",
+          1
+        ],
+        [
+          "borelia",
+          1
+        ],
+        [
+          "vikt",
+          1
+        ]
+      ]
+    },
+    "patwa_or_en": {
+      "sources": 17,
+      "atlas_tokens": 4525,
+      "analysis_tokens": 4525,
+      "analysis_types": 1420,
+      "hapax_types": 927,
+      "median_source_tokens": 174,
+      "mattr50_median": 0.775,
+      "mattr50_eligible": 15,
+      "median_words_per_nonempty_line": 8.0,
+      "written_suffix_matches": 71,
+      "eligible_suffix_pairs": 340,
+      "written_suffix_match_rate": 0.2088,
+      "question_marks": 4,
+      "exclamations": 41,
+      "negation_markers": 140,
+      "questions_per_1000": 0.88,
+      "forms": {
+        "lyrics": 17
+      },
+      "top_non_stop_forms": [
+        [
+          "tell",
+          38
+        ],
+        [
+          "let",
+          15
+        ],
+        [
+          "nah",
+          14
+        ],
+        [
+          "style",
+          13
+        ],
+        [
+          "again",
+          12
+        ],
+        [
+          "lyrics",
+          11
+        ],
+        [
+          "man",
+          11
+        ],
+        [
+          "never",
+          11
+        ],
+        [
+          "ting",
+          10
+        ],
+        [
+          "back",
+          10
+        ],
+        [
+          "bad",
+          10
+        ],
+        [
+          "load",
+          10
+        ],
+        [
+          "fungi",
+          10
+        ],
+        [
+          "bout",
+          9
+        ],
+        [
+          "neva",
+          9
+        ],
+        [
+          "need",
+          9
+        ],
+        [
+          "sooo",
+          9
+        ],
+        [
+          "ton",
+          9
+        ],
+        [
+          "ding",
+          9
+        ],
+        [
+          "straight",
+          8
+        ]
+      ]
+    },
+    "sv": {
+      "sources": 72,
+      "atlas_tokens": 18066,
+      "analysis_tokens": 18066,
+      "analysis_types": 5501,
+      "hapax_types": 3932,
+      "median_source_tokens": 228.0,
+      "mattr50_median": 0.853,
+      "mattr50_eligible": 67,
+      "median_words_per_nonempty_line": 6,
+      "written_suffix_matches": 252,
+      "eligible_suffix_pairs": 1932,
+      "written_suffix_match_rate": 0.1304,
+      "question_marks": 63,
+      "exclamations": 29,
+      "negation_markers": 245,
+      "questions_per_1000": 3.49,
+      "forms": {
+        "poetry": 63,
+        "lyrics": 6,
+        "other_or_unknown": 3
+      },
+      "top_non_stop_forms": [
+        [
+          "inte",
+          216
+        ],
+        [
+          "men",
+          161
+        ],
+        [
+          "alla",
+          83
+        ],
+        [
+          "oss",
+          79
+        ],
+        [
+          "vad",
+          72
+        ],
+        [
+          "hur",
+          70
+        ],
+        [
+          "från",
+          61
+        ],
+        [
+          "mig",
+          61
+        ],
+        [
+          "eller",
+          54
+        ],
+        [
+          "dig",
+          52
+        ],
+        [
+          "varje",
+          50
+        ],
+        [
+          "upp",
+          47
+        ],
+        [
+          "något",
+          46
+        ],
+        [
+          "min",
+          43
+        ],
+        [
+          "vara",
+          42
+        ],
+        [
+          "allt",
+          42
+        ],
+        [
+          "många",
+          40
+        ],
+        [
+          "likt",
+          39
+        ],
+        [
+          "ingen",
+          37
+        ],
+        [
+          "gör",
+          37
+        ]
+      ]
+    }
+  },
+  "genres": {
+    "Dikt i samtalsarkiv": {
+      "sources": 1,
+      "atlas_tokens": 351,
+      "analysis_tokens": 351,
+      "analysis_types": 230,
+      "hapax_types": 194,
+      "median_source_tokens": 351,
+      "mattr50_median": 0.848,
+      "mattr50_eligible": 1,
+      "median_words_per_nonempty_line": 6.5,
+      "written_suffix_matches": 6,
+      "eligible_suffix_pairs": 15,
+      "written_suffix_match_rate": 0.4,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 2,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "poetry": 1
+      },
+      "top_non_stop_forms": [
+        [
+          "oss",
+          4
+        ],
+        [
+          "men",
+          3
+        ],
+        [
+          "skogen",
+          3
+        ],
+        [
+          "svamp",
+          2
+        ],
+        [
+          "gula",
+          2
+        ],
+        [
+          "inte",
+          2
+        ],
+        [
+          "röda",
+          2
+        ],
+        [
+          "något",
+          2
+        ],
+        [
+          "toppslätskivling",
+          2
+        ],
+        [
+          "visar",
+          2
+        ],
+        [
+          "vara",
+          2
+        ],
+        [
+          "svampar",
+          2
+        ],
+        [
+          "foten",
+          2
+        ],
+        [
+          "finna",
+          2
+        ],
+        [
+          "känns",
+          2
+        ],
+        [
+          "höströst",
+          1
+        ],
+        [
+          "höstrusk",
+          1
+        ],
+        [
+          "dagens",
+          1
+        ],
+        [
+          "demokratiska",
+          1
+        ],
+        [
+          "baluns",
+          1
+        ]
+      ]
+    },
+    "Dikt och prosalyrik": {
+      "sources": 103,
+      "atlas_tokens": 25426,
+      "analysis_tokens": 25426,
+      "analysis_types": 7621,
+      "hapax_types": 5303,
+      "median_source_tokens": 221,
+      "mattr50_median": 0.84,
+      "mattr50_eligible": 98,
+      "median_words_per_nonempty_line": 6,
+      "written_suffix_matches": 355,
+      "eligible_suffix_pairs": 2792,
+      "written_suffix_match_rate": 0.1271,
+      "question_marks": 70,
+      "exclamations": 51,
+      "negation_markers": 431,
+      "questions_per_1000": 2.75,
+      "forms": {
+        "poetry": 103
+      },
+      "top_non_stop_forms": [
+        [
+          "inte",
+          176
+        ],
+        [
+          "men",
+          116
+        ],
+        [
+          "oss",
+          61
+        ],
+        [
+          "hur",
+          55
+        ],
+        [
+          "mig",
+          54
+        ],
+        [
+          "från",
+          53
+        ],
+        [
+          "alla",
+          48
+        ],
+        [
+          "dig",
+          46
+        ],
+        [
+          "varje",
+          44
+        ],
+        [
+          "vad",
+          43
+        ],
+        [
+          "never",
+          40
+        ],
+        [
+          "upp",
+          39
+        ],
+        [
+          "allt",
+          36
+        ],
+        [
+          "något",
+          36
+        ],
+        [
+          "about",
+          35
+        ],
+        [
+          "eller",
+          35
+        ],
+        [
+          "likt",
+          35
+        ],
+        [
+          "dess",
+          30
+        ],
+        [
+          "vara",
+          29
+        ],
+        [
+          "gör",
+          29
+        ]
+      ]
+    },
+    "Dubplate": {
+      "sources": 6,
+      "atlas_tokens": 2664,
+      "analysis_tokens": 2664,
+      "analysis_types": 620,
+      "hapax_types": 317,
+      "median_source_tokens": 414.0,
+      "mattr50_median": 0.754,
+      "mattr50_eligible": 6,
+      "median_words_per_nonempty_line": 8,
+      "written_suffix_matches": 36,
+      "eligible_suffix_pairs": 186,
+      "written_suffix_match_rate": 0.1935,
+      "question_marks": 2,
+      "exclamations": 13,
+      "negation_markers": 40,
+      "questions_per_1000": 0.75,
+      "forms": {
+        "lyrics": 6
+      },
+      "top_non_stop_forms": [
+        [
+          "oversize",
+          50
+        ],
+        [
+          "sound",
+          44
+        ],
+        [
+          "kill",
+          40
+        ],
+        [
+          "gonna",
+          24
+        ],
+        [
+          "selecta",
+          22
+        ],
+        [
+          "loose",
+          18
+        ],
+        [
+          "dance",
+          17
+        ],
+        [
+          "wolverine",
+          15
+        ],
+        [
+          "hi-fi",
+          14
+        ],
+        [
+          "betta",
+          14
+        ],
+        [
+          "don",
+          14
+        ],
+        [
+          "everybody",
+          13
+        ],
+        [
+          "waiting",
+          12
+        ],
+        [
+          "dis",
+          12
+        ],
+        [
+          "million",
+          12
+        ],
+        [
+          "vibes",
+          12
+        ],
+        [
+          "weight",
+          12
+        ],
+        [
+          "maybe",
+          12
+        ],
+        [
+          "select",
+          12
+        ],
+        [
+          "tellus",
+          12
+        ]
+      ]
+    },
+    "Fristående låtprojekt": {
+      "sources": 5,
+      "atlas_tokens": 2624,
+      "analysis_tokens": 2624,
+      "analysis_types": 801,
+      "hapax_types": 500,
+      "median_source_tokens": 545,
+      "mattr50_median": 0.784,
+      "mattr50_eligible": 5,
+      "median_words_per_nonempty_line": 8,
+      "written_suffix_matches": 61,
+      "eligible_suffix_pairs": 204,
+      "written_suffix_match_rate": 0.299,
+      "question_marks": 1,
+      "exclamations": 3,
+      "negation_markers": 37,
+      "questions_per_1000": 0.38,
+      "forms": {
+        "lyrics": 5
+      },
+      "top_non_stop_forms": [
+        [
+          "off",
+          21
+        ],
+        [
+          "tree",
+          20
+        ],
+        [
+          "top",
+          17
+        ],
+        [
+          "ease",
+          16
+        ],
+        [
+          "gonna",
+          15
+        ],
+        [
+          "watch",
+          13
+        ],
+        [
+          "lyrics",
+          13
+        ],
+        [
+          "live",
+          11
+        ],
+        [
+          "sky",
+          10
+        ],
+        [
+          "lie",
+          10
+        ],
+        [
+          "together",
+          10
+        ],
+        [
+          "ana",
+          10
+        ],
+        [
+          "love",
+          9
+        ],
+        [
+          "soo",
+          9
+        ],
+        [
+          "tek",
+          9
+        ],
+        [
+          "right",
+          9
+        ],
+        [
+          "dung",
+          8
+        ],
+        [
+          "anything",
+          8
+        ],
+        [
+          "stand",
+          8
+        ],
+        [
+          "ting",
+          8
+        ]
+      ]
+    },
+    "Fristående text": {
+      "sources": 13,
+      "atlas_tokens": 5329,
+      "analysis_tokens": 5329,
+      "analysis_types": 2088,
+      "hapax_types": 1495,
+      "median_source_tokens": 362,
+      "mattr50_median": 0.817,
+      "mattr50_eligible": 12,
+      "median_words_per_nonempty_line": 7,
+      "written_suffix_matches": 59,
+      "eligible_suffix_pairs": 448,
+      "written_suffix_match_rate": 0.1317,
+      "question_marks": 10,
+      "exclamations": 8,
+      "negation_markers": 100,
+      "questions_per_1000": 1.88,
+      "forms": {
+        "other_or_unknown": 6,
+        "poetry": 4,
+        "lyrics": 3
+      },
+      "top_non_stop_forms": [
+        [
+          "men",
+          27
+        ],
+        [
+          "inte",
+          21
+        ],
+        [
+          "never",
+          17
+        ],
+        [
+          "min",
+          13
+        ],
+        [
+          "tiden",
+          12
+        ],
+        [
+          "livet",
+          12
+        ],
+        [
+          "döden",
+          12
+        ],
+        [
+          "vad",
+          11
+        ],
+        [
+          "love",
+          10
+        ],
+        [
+          "through",
+          10
+        ],
+        [
+          "ton",
+          10
+        ],
+        [
+          "etiqutour",
+          10
+        ],
+        [
+          "full",
+          10
+        ],
+        [
+          "fungi",
+          10
+        ],
+        [
+          "about",
+          9
+        ],
+        [
+          "eller",
+          9
+        ],
+        [
+          "kommer",
+          9
+        ],
+        [
+          "alla",
+          9
+        ],
+        [
+          "read",
+          9
+        ],
+        [
+          "load",
+          9
+        ]
+      ]
+    },
+    "Grime / junglist": {
+      "sources": 2,
+      "atlas_tokens": 415,
+      "analysis_tokens": 415,
+      "analysis_types": 250,
+      "hapax_types": 186,
+      "median_source_tokens": 207.5,
+      "mattr50_median": 0.853,
+      "mattr50_eligible": 2,
+      "median_words_per_nonempty_line": 6,
+      "written_suffix_matches": 15,
+      "eligible_suffix_pairs": 41,
+      "written_suffix_match_rate": 0.3659,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 4,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 2
+      },
+      "top_non_stop_forms": [
+        [
+          "lyrics",
+          5
+        ],
+        [
+          "dead",
+          3
+        ],
+        [
+          "kill",
+          3
+        ],
+        [
+          "tek",
+          3
+        ],
+        [
+          "badman",
+          3
+        ],
+        [
+          "mental",
+          2
+        ],
+        [
+          "brain",
+          2
+        ],
+        [
+          "life",
+          2
+        ],
+        [
+          "bout",
+          2
+        ],
+        [
+          "reaper",
+          2
+        ],
+        [
+          "done",
+          2
+        ],
+        [
+          "lets",
+          2
+        ],
+        [
+          "tell",
+          2
+        ],
+        [
+          "massive",
+          2
+        ],
+        [
+          "ting",
+          2
+        ],
+        [
+          "dis",
+          2
+        ],
+        [
+          "junglist",
+          2
+        ],
+        [
+          "since",
+          2
+        ],
+        [
+          "ties",
+          2
+        ],
+        [
+          "ova",
+          2
+        ]
+      ]
+    },
+    "Inspelningslyrik (blandat)": {
+      "sources": 18,
+      "atlas_tokens": 6310,
+      "analysis_tokens": 6310,
+      "analysis_types": 1478,
+      "hapax_types": 844,
+      "median_source_tokens": 340.0,
+      "mattr50_median": 0.794,
+      "mattr50_eligible": 18,
+      "median_words_per_nonempty_line": 8,
+      "written_suffix_matches": 81,
+      "eligible_suffix_pairs": 432,
+      "written_suffix_match_rate": 0.1875,
+      "question_marks": 0,
+      "exclamations": 10,
+      "negation_markers": 152,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 18
+      },
+      "top_non_stop_forms": [
+        [
+          "tell",
+          54
+        ],
+        [
+          "good",
+          30
+        ],
+        [
+          "world",
+          30
+        ],
+        [
+          "santa",
+          29
+        ],
+        [
+          "love",
+          26
+        ],
+        [
+          "nah",
+          25
+        ],
+        [
+          "man",
+          24
+        ],
+        [
+          "moving",
+          24
+        ],
+        [
+          "freezer",
+          23
+        ],
+        [
+          "haf",
+          20
+        ],
+        [
+          "bout",
+          20
+        ],
+        [
+          "dis",
+          20
+        ],
+        [
+          "life",
+          19
+        ],
+        [
+          "ting",
+          19
+        ],
+        [
+          "day",
+          19
+        ],
+        [
+          "right",
+          17
+        ],
+        [
+          "bring",
+          17
+        ],
+        [
+          "neva",
+          17
+        ],
+        [
+          "run",
+          15
+        ],
+        [
+          "riddim",
+          15
+        ]
+      ]
+    },
+    "Musiklyrik / dancehall-reggae (blandat)": {
+      "sources": 91,
+      "atlas_tokens": 26569,
+      "analysis_tokens": 26569,
+      "analysis_types": 4868,
+      "hapax_types": 2811,
+      "median_source_tokens": 247,
+      "mattr50_median": 0.808,
+      "mattr50_eligible": 89,
+      "median_words_per_nonempty_line": 7.0,
+      "written_suffix_matches": 502,
+      "eligible_suffix_pairs": 2094,
+      "written_suffix_match_rate": 0.2397,
+      "question_marks": 9,
+      "exclamations": 118,
+      "negation_markers": 667,
+      "questions_per_1000": 0.34,
+      "forms": {
+        "lyrics": 91
+      },
+      "top_non_stop_forms": [
+        [
+          "man",
+          118
+        ],
+        [
+          "neva",
+          78
+        ],
+        [
+          "love",
+          64
+        ],
+        [
+          "life",
+          62
+        ],
+        [
+          "dis",
+          62
+        ],
+        [
+          "ting",
+          59
+        ],
+        [
+          "bout",
+          58
+        ],
+        [
+          "time",
+          56
+        ],
+        [
+          "look",
+          52
+        ],
+        [
+          "run",
+          52
+        ],
+        [
+          "back",
+          50
+        ],
+        [
+          "never",
+          48
+        ],
+        [
+          "ferma",
+          47
+        ],
+        [
+          "good",
+          47
+        ],
+        [
+          "want",
+          45
+        ],
+        [
+          "tell",
+          43
+        ],
+        [
+          "bring",
+          43
+        ],
+        [
+          "talk",
+          42
+        ],
+        [
+          "big",
+          41
+        ],
+        [
+          "lyrics",
+          40
+        ]
+      ]
+    },
+    "Svensk rap / visa": {
+      "sources": 1,
+      "atlas_tokens": 424,
+      "analysis_tokens": 424,
+      "analysis_types": 230,
+      "hapax_types": 163,
+      "median_source_tokens": 424,
+      "mattr50_median": 0.853,
+      "mattr50_eligible": 1,
+      "median_words_per_nonempty_line": 8,
+      "written_suffix_matches": 6,
+      "eligible_suffix_pairs": 27,
+      "written_suffix_match_rate": 0.2222,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 7,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 1
+      },
+      "top_non_stop_forms": [
+        [
+          "men",
+          8
+        ],
+        [
+          "inte",
+          7
+        ],
+        [
+          "tid",
+          6
+        ],
+        [
+          "vår",
+          6
+        ],
+        [
+          "vad",
+          4
+        ],
+        [
+          "kalla",
+          4
+        ],
+        [
+          "rädda",
+          4
+        ],
+        [
+          "dom",
+          4
+        ],
+        [
+          "eller",
+          3
+        ],
+        [
+          "samma",
+          3
+        ],
+        [
+          "maktens",
+          3
+        ],
+        [
+          "kårar",
+          3
+        ],
+        [
+          "slingrar",
+          3
+        ],
+        [
+          "ner",
+          3
+        ],
+        [
+          "längst",
+          3
+        ],
+        [
+          "ryggen",
+          3
+        ],
+        [
+          "folket",
+          3
+        ],
+        [
+          "skall",
+          3
+        ],
+        [
+          "finna",
+          3
+        ],
+        [
+          "tryggt",
+          3
+        ]
+      ]
+    },
+    "Övrig sångtext": {
+      "sources": 2,
+      "atlas_tokens": 772,
+      "analysis_tokens": 772,
+      "analysis_types": 334,
+      "hapax_types": 228,
+      "median_source_tokens": 386.0,
+      "mattr50_median": 0.762,
+      "mattr50_eligible": 2,
+      "median_words_per_nonempty_line": 7,
+      "written_suffix_matches": 10,
+      "eligible_suffix_pairs": 50,
+      "written_suffix_match_rate": 0.2,
+      "question_marks": 0,
+      "exclamations": 0,
+      "negation_markers": 16,
+      "questions_per_1000": 0.0,
+      "forms": {
+        "lyrics": 2
+      },
+      "top_non_stop_forms": [
+        [
+          "mera",
+          21
+        ],
+        [
+          "panta",
+          19
+        ],
+        [
+          "walk",
+          16
+        ],
+        [
+          "feel",
+          16
+        ],
+        [
+          "right",
+          9
+        ],
+        [
+          "home",
+          9
+        ],
+        [
+          "something",
+          8
+        ],
+        [
+          "alone",
+          8
+        ],
+        [
+          "alla",
+          8
+        ],
+        [
+          "peter",
+          7
+        ],
+        [
+          "pan-ta",
+          7
+        ],
+        [
+          "inte",
+          6
+        ],
+        [
+          "town",
+          4
+        ],
+        [
+          "never",
+          4
+        ],
+        [
+          "göra",
+          4
+        ],
+        [
+          "oss",
+          4
+        ],
+        [
+          "irie",
+          3
+        ],
+        [
+          "yah",
+          3
+        ],
+        [
+          "tell",
+          3
+        ],
+        [
+          "dis",
+          3
+        ]
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Höströst - Höstrusk
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-d440497706 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt i samtalsarkiv |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/chat-poetry/Höströst - Höstrusk.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) |
-| Läsbar text | [originals/chat-poetry/Höströst - Höstrusk.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) |
+| Original | [originals/chat-poetry/Höströst - Höstrusk.txt](../../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) |
+| Läsbar text | [originals/chat-poetry/Höströst - Höstrusk.txt](../../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,17 +40,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| oss | 4 | 5 |
-| men | 3 | 10 |
-| skogen | 3 | 1 |
-| svamp | 2 | 1 |
+| oss | 4 | 33 |
+| men | 3 | 60 |
+| skogen | 3 | 3 |
+| svamp | 2 | 2 |
 | gula | 2 | 1 |
-| inte | 2 | 6 |
-| röda | 2 | 1 |
-| något | 2 | 2 |
+| inte | 2 | 52 |
+| röda | 2 | 3 |
+| något | 2 | 27 |
 | toppslätskivling | 2 | 1 |
-| visar | 2 | 1 |
-| vara | 2 | 6 |
+| visar | 2 | 4 |
+| vara | 2 | 26 |
 | svampar | 2 | 1 |
 
 
@@ -58,16 +58,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| skogen | 3 | 1 |
-| svamp | 2 | 1 |
+| skogen | 3 | 3 |
+| svamp | 2 | 2 |
 | gula | 2 | 1 |
-| röda | 2 | 1 |
-| något | 2 | 2 |
+| röda | 2 | 3 |
 | toppslätskivling | 2 | 1 |
-| visar | 2 | 1 |
 | svampar | 2 | 1 |
-| foten | 2 | 1 |
-| finna | 2 | 2 |
+| foten | 2 | 2 |
+| finna | 2 | 3 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -152,7 +150,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -165,11 +163,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.102 |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.096 |
-| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.084 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.074 |
-| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.066 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.085 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.08 |
+| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.075 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.07 |
+| [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.067 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -207,4 +205,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Höströst / Höstrusk
 > Dagens demokratiska baluns
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

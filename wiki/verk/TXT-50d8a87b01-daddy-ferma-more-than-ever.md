@@ -1,6 +1,6 @@
 # Daddy Ferma - More than ever
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Daddy Ferma - More than ever.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf) |
-| Läsbar text | [readable/recording/Daddy Ferma - More than ever.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf.txt) |
+| Original | [originals/recording/Daddy Ferma - More than ever.rtf](../../originals/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf) |
+| Läsbar text | [readable/recording/Daddy Ferma - More than ever.rtf.txt](../../readable/recording/Daddy%20Ferma%20-%20More%20than%20ever.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| nah | 6 | 28 |
-| neva | 5 | 35 |
-| put | 4 | 28 |
+| nah | 6 | 40 |
+| neva | 5 | 45 |
+| put | 4 | 41 |
 | whooy | 4 | 1 |
-| world | 3 | 22 |
-| message | 3 | 2 |
-| back | 3 | 40 |
-| wall | 3 | 6 |
-| ova | 3 | 21 |
-| run | 3 | 36 |
-| deal | 3 | 19 |
-| daddy | 2 | 43 |
+| world | 3 | 32 |
+| message | 3 | 4 |
+| back | 3 | 60 |
+| wall | 3 | 8 |
+| ova | 3 | 24 |
+| run | 3 | 48 |
+| deal | 3 | 25 |
+| daddy | 2 | 49 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,13 +59,11 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | whooy | 4 | 1 |
-| message | 3 | 2 |
-| women | 2 | 1 |
-| against | 2 | 1 |
+| women | 2 | 2 |
+| against | 2 | 3 |
 | co-ome | 2 | 1 |
-| laugh | 2 | 3 |
 | brick | 2 | 2 |
-| climate | 2 | 1 |
+| climate | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -171,13 +169,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -190,11 +188,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.131 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.122 |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.116 |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.114 |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.113 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.137 |
+| [Daddy Ferma - Social we Social](TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.131 |
+| [Fast is my last name - Part 2 - The Seagull](TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.122 |
+| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.121 |
+| [Untitled-archive-01](TXT-69e058af61-untitled-archive-01.md) | 0.121 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -232,4 +230,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Diegjah Riddim
 > Daddy Ferma - More than ever
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

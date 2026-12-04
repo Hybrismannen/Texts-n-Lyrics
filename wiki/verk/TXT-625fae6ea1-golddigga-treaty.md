@@ -1,6 +1,6 @@
 # Golddigga treaty
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Golddigga%20treaty.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-625fae6ea1 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Golddigga treaty.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf) |
-| Läsbar text | [readable/lyrics/Golddigga treaty.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Golddigga%20treaty.rtf.txt) |
+| Original | [originals/lyrics/Golddigga treaty.rtf](../../originals/lyrics/Golddigga%20treaty.rtf) |
+| Läsbar text | [readable/lyrics/Golddigga treaty.rtf.txt](../../readable/lyrics/Golddigga%20treaty.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,17 +40,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| cyaan | 4 | 11 |
-| greedy | 2 | 2 |
-| pick | 2 | 13 |
-| off | 2 | 16 |
+| cyaan | 4 | 17 |
+| greedy | 2 | 3 |
+| pick | 2 | 15 |
+| off | 2 | 30 |
 | limb | 2 | 1 |
 | john | 2 | 1 |
 | crow | 2 | 3 |
-| live | 2 | 30 |
-| eat | 2 | 6 |
-| soo | 2 | 27 |
-| belive | 2 | 6 |
+| live | 2 | 44 |
+| eat | 2 | 13 |
+| soo | 2 | 29 |
+| belive | 2 | 9 |
 | sell | 2 | 3 |
 
 
@@ -58,7 +58,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| greedy | 2 | 2 |
+| greedy | 2 | 3 |
 | limb | 2 | 1 |
 | john | 2 | 1 |
 | crow | 2 | 3 |
@@ -66,8 +66,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | coffin | 2 | 1 |
 | condo | 2 | 1 |
 | garmend | 2 | 1 |
-| window | 2 | 3 |
-| satisfied | 2 | 2 |
+| satisfied | 2 | 3 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -167,11 +166,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -180,11 +182,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.098 |
-| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.091 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.081 |
-| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.078 |
-| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.078 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.101 |
+| [Daddy Ferma - To narrow](TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.093 |
+| [Sippin on sin n juice](TXT-82fe38c60d-sippin-on-sin-n-juice.md) | 0.09 |
+| [Cinemamurda](TXT-75f315118a-cinemamurda.md) | 0.083 |
+| [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.082 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -221,4 +223,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Gal yuh to greedy, pick off mi limb like john crow
 > How mi fi live, if mi nuh cyaan eat soo
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

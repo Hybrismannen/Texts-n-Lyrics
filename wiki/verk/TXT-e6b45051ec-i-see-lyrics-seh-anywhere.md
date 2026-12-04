@@ -1,6 +1,6 @@
 # I see lyrics seh anywhere
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/I%20see%20lyrics%20seh%20anywhere.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/I%20see%20lyrics%20seh%20anywhere.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-e6b45051ec |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/I see lyrics seh anywhere.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/I%20see%20lyrics%20seh%20anywhere.doc) |
-| Läsbar text | [readable/lyrics/I see lyrics seh anywhere.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/I%20see%20lyrics%20seh%20anywhere.doc.txt) |
+| Original | [originals/lyrics/I see lyrics seh anywhere.doc](../../originals/lyrics/I%20see%20lyrics%20seh%20anywhere.doc) |
+| Läsbar text | [readable/lyrics/I see lyrics seh anywhere.doc.txt](../../readable/lyrics/I%20see%20lyrics%20seh%20anywhere.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,15 +40,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| lyrics | 11 | 23 |
-| seen | 8 | 18 |
-| anywhere | 3 | 4 |
-| city | 2 | 4 |
-| town | 2 | 6 |
-| anyting | 2 | 8 |
-| look | 1 | 32 |
-| upon | 1 | 9 |
-| sky | 1 | 8 |
+| lyrics | 11 | 30 |
+| seen | 8 | 20 |
+| anywhere | 3 | 6 |
+| city | 2 | 5 |
+| town | 2 | 8 |
+| anyting | 2 | 9 |
+| look | 1 | 46 |
+| upon | 1 | 14 |
+| sky | 1 | 11 |
 | dung | 1 | 4 |
 | ground | 1 | 8 |
 | evywhere | 1 | 1 |
@@ -145,11 +145,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -158,11 +161,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | 0.098 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.071 |
-| [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | 0.071 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.068 |
-| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | 0.059 |
+| [Three Citys](TXT-e43a1c5f19-three-citys.md) | 0.097 |
+| [Modern Angel](TXT-6cdc109dd4-modern-angel.md) | 0.096 |
+| [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.076 |
+| [Aks mi bout lyrics](TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | 0.073 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.07 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -199,4 +202,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > I see lyrics seh anywhere mi deh inna di city inna di town
 > I see lyrics seh anywhere mi deh inna di city inna di town
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

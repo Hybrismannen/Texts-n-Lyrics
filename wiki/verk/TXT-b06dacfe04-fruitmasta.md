@@ -1,6 +1,6 @@
 # Fruitmasta
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fruitmasta.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Fruitmasta.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-b06dacfe04 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Fruitmasta.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fruitmasta.rtf) |
-| Läsbar text | [readable/lyrics/Fruitmasta.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Fruitmasta.rtf.txt) |
+| Original | [originals/lyrics/Fruitmasta.rtf](../../originals/lyrics/Fruitmasta.rtf) |
+| Läsbar text | [readable/lyrics/Fruitmasta.rtf.txt](../../readable/lyrics/Fruitmasta.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,28 +40,26 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| spice | 4 | 3 |
+| spice | 4 | 4 |
 | fruitmasta | 3 | 1 |
 | ceremony | 3 | 2 |
-| fruit | 3 | 3 |
-| need | 2 | 33 |
+| fruit | 3 | 6 |
+| need | 2 | 50 |
 | masta | 2 | 4 |
 | blasta | 2 | 1 |
-| serve | 2 | 7 |
+| serve | 2 | 8 |
 | sugar | 2 | 6 |
-| ride | 1 | 15 |
-| riddim | 1 | 44 |
-| unity | 1 | 3 |
+| ride | 1 | 18 |
+| riddim | 1 | 47 |
+| unity | 1 | 4 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| spice | 4 | 3 |
 | fruitmasta | 3 | 1 |
 | ceremony | 3 | 2 |
-| fruit | 3 | 3 |
 | blasta | 2 | 1 |
 
 
@@ -147,11 +145,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -160,11 +161,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ital dutty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4cb62b5152-ital-dutty.md) | 0.107 |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.086 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.063 |
-| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.062 |
-| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.062 |
+| [Ital dutty](TXT-4cb62b5152-ital-dutty.md) | 0.096 |
+| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.089 |
+| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.068 |
+| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.066 |
+| [Tellus sound](TXT-60d1964ad8-tellus-sound.md) | 0.065 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -201,4 +202,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Fruitmasta
 > Ride the riddim (unity sound)
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

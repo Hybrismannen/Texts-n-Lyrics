@@ -1,0 +1,1986 @@
+{
+  "app_year_cohorts": {
+    "2024": [
+      {
+        "work_id": "W-77847d83a044",
+        "title": "A unused gun wins the battle",
+        "source_path": "originals/poetry/A unused gun wins the battle.txt",
+        "dates": [
+          "2024-12-20"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-71eb2c4cef1f",
+        "title": "Att vara tjenixen med Fenixen",
+        "source_path": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+        "dates": [
+          "2024-09-13"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-173a46d93568",
+        "title": "Bakom orden intet nytt",
+        "source_path": "originals/poetry/Bakom orden intet nytt.txt",
+        "dates": [
+          "2024-08-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-637c2a4a960e",
+        "title": "Bromsmedicinen som försvann",
+        "source_path": "originals/poetry/Bromsmedicinen som försvann.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f7c419ba1f70",
+        "title": "Den där",
+        "source_path": "originals/poetry/Den där.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-08b489e6d0bc",
+        "title": "En mittfältare mitt i livet",
+        "source_path": "originals/poetry/En mittfältare mitt i livet.txt",
+        "dates": [
+          "2024-10-08"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-a7d8f8a8cf72",
+        "title": "En text till en youghurt (blåbär).",
+        "source_path": "originals/poetry/En text till en youghurt (blåbär).txt",
+        "dates": [
+          "2024-09-13"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f0eb0c3770cf",
+        "title": "Lyrics till Wolverine dans",
+        "source_path": "originals/lyrics/Lyrics till Wolverine dans.txt",
+        "dates": [
+          "2024-08-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-ed5eb9a37e2d",
+        "title": "Now",
+        "source_path": "originals/poetry/Now.txt",
+        "dates": [
+          "2024-11-24"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-6dacfc31bb5c",
+        "title": "Sippin on sin n juice",
+        "source_path": "originals/lyrics/Sippin on sin n juice.txt",
+        "dates": [
+          "2024-08-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-20709ea2d510",
+        "title": "Spiller",
+        "source_path": "originals/poetry/Spiller.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-e9951eacf7ae",
+        "title": "Spirulina from the Ironclad city",
+        "source_path": "originals/poetry/Spirulina from the Ironclad city.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-e80c89dfd5a6",
+        "title": "The Homo Sapian involuntarily Arsonist",
+        "source_path": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+        "dates": [
+          "2024-11-29"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-e5bac0d50712",
+        "title": "The Tilt",
+        "source_path": "originals/poetry/The Tilt.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-b71cd2bbb84b",
+        "title": "The Whisperer",
+        "source_path": "originals/lyrics/The Whisperer.txt",
+        "dates": [
+          "2024-09-18"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-dd9ec8b225c4",
+        "title": "To her - To hear - To here (to Jabou)",
+        "source_path": "originals/other/To her - To hear - To here (to Jabou).txt",
+        "dates": [
+          "2024-10-08"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f637f6dc5483",
+        "title": "Trance Europe Express",
+        "source_path": "originals/poetry/Trance Europe Express.txt",
+        "dates": [
+          "2024-12-11"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-5529da4daa70",
+        "title": "Trägen terräng",
+        "source_path": "originals/poetry/Trägen terräng.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-df7198286473",
+        "title": "Undran om var gränsen går?",
+        "source_path": "originals/poetry/Undran om var gränsen går -.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f78a6547ac8c",
+        "title": "Vad betyder förlåt",
+        "source_path": "originals/poetry/Vad betyder förlåt.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f499d5d88a5d",
+        "title": "Waking up to the sound of the ancient",
+        "source_path": "originals/lyrics/Waking up to the sound of the ancient.txt",
+        "dates": [
+          "2024-10-22"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-64b5719cf87c",
+        "title": "When inna di studio",
+        "source_path": "originals/lyrics/When inna di studio.txt",
+        "dates": [
+          "2024-12-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-82de8a7bdda4",
+        "title": "Whirlwind lovin",
+        "source_path": "originals/lyrics/Whirlwind lovin.txt",
+        "dates": [
+          "2024-08-12"
+        ],
+        "composition_date": null
+      }
+    ],
+    "2025": [
+      {
+        "work_id": "W-4006c7d6b7ea",
+        "title": "A bit of a tragedy",
+        "source_path": "originals/lyrics/A bit of a tragedy.txt",
+        "dates": [
+          "2025-02-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-8fe5df222e7a",
+        "title": "A woman who feeds from the shadow",
+        "source_path": "originals/poetry/A woman who feeds from the shadow.txt",
+        "dates": [
+          "2025-09-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-f1042d188e81",
+        "title": "Allt eller tinget",
+        "source_path": "originals/poetry/Allt eller tinget.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-8726bca729a3",
+        "title": "Crea",
+        "source_path": "originals/lyrics/Crea.txt",
+        "dates": [
+          "2025-03-07"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-55be00a0e461",
+        "title": "Det bästa är / Blodigeln distanslöpning",
+        "source_path": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+        "dates": [
+          "2025-05-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-33d4b6ef6e5a",
+        "title": "Emberance",
+        "source_path": "originals/poetry/Emberance.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-123245f286a6",
+        "title": "Emmalj: Så särsdeles",
+        "source_path": "originals/poetry/Emmalj -  Så särsdeles.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-b3dba2772c71",
+        "title": "En tidafördriven lexikån",
+        "source_path": "originals/poetry/En tidafördriven lexikån.txt",
+        "dates": [
+          "2025-10-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-3561cb047607",
+        "title": "Ett moment klockan 22",
+        "source_path": "originals/poetry/Ett moment klockan 22.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-6a4764a7f560",
+        "title": "Flätar och flätar",
+        "source_path": "originals/poetry/Flätar och flätar.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-125bdfbc6c65",
+        "title": "Folk-Mord-Slut",
+        "source_path": "originals/poetry/Folk-Mord-Slut.txt",
+        "dates": [
+          "2025-09-28"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-9d5fb9cbc41a",
+        "title": "Går på glas",
+        "source_path": "originals/poetry/Går på glas.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-e3208bf6043d",
+        "title": "Ironisk Yoga",
+        "source_path": "originals/poetry/Ironisk Yoga.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-015ba4c24b54",
+        "title": "Julen värmer vissa",
+        "source_path": "originals/other/Julen värmer vissa.txt",
+        "dates": [
+          "2025-12-24"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-4f005a71d886",
+        "title": "Lyrical Bonde – Brand ny stil",
+        "source_path": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+        "dates": [
+          "2025-09-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-23556fe16c11",
+        "title": "Länge sen tre",
+        "source_path": "originals/poetry/Länge sen tre.txt",
+        "dates": [
+          "2025-05-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-e47056e2c462",
+        "title": "Modern Angel",
+        "source_path": "originals/lyrics/Modern Angel.txt",
+        "dates": [
+          "2025-12-19"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-751a272d2965",
+        "title": "Mr Mayhem",
+        "source_path": "originals/lyrics/Mr Mayhem.txt",
+        "dates": [
+          "2025-07-03"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-775b6bcb563e",
+        "title": "Ovanför kansliet",
+        "source_path": "originals/poetry/Ovanför kansliet.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-cd207eed9a4c",
+        "title": "Pappa Panda Pilot",
+        "source_path": "originals/poetry/Pappa Panda Pilot.txt",
+        "dates": [
+          "2025-08-30"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-3d7b89683382",
+        "title": "Slöseriet",
+        "source_path": "originals/poetry/Slöseriet.txt",
+        "dates": [
+          "2025-05-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-1596a0ec41b3",
+        "title": "Talar tillbaka",
+        "source_path": "originals/poetry/Talar tillbaka.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-82caa08c4187",
+        "title": "Tellusen & Terrängen",
+        "source_path": "originals/poetry/Tellusen & Terrängen.txt",
+        "dates": [
+          "2025-09-30"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-964664d103b7",
+        "title": "Tema: Jag Vill Också Ha!",
+        "source_path": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-4eb8a7962e5d",
+        "title": "The Awakening",
+        "source_path": "originals/lyrics/The Awakening.txt",
+        "dates": [
+          "2025-05-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-a74f9acc9ecd",
+        "title": "The Grace of it all",
+        "source_path": "originals/poetry/The Grace of it all.txt",
+        "dates": [
+          "2025-06-08"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-0aa816a85a3d",
+        "title": "Till alla er som har grattt och kommer...",
+        "source_path": "originals/other/Till alla er som har grattt och kommer.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-0f91657395fa",
+        "title": "Till Salu",
+        "source_path": "originals/poetry/Till Salu.txt",
+        "dates": [
+          "2025-05-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-af23992f41c3",
+        "title": "Travers:",
+        "source_path": "originals/poetry/Travers -.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-1542bf9fa235",
+        "title": "Täljer & Yxar",
+        "source_path": "originals/poetry/Täljer & Yxar.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-d264785efee9",
+        "title": "Wonder and get lost please",
+        "source_path": "originals/lyrics/Wonder and get lost please.txt",
+        "dates": [
+          "2025-05-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-4a2224c3159c",
+        "title": "Ögon som fryser / Blickar som värmer",
+        "source_path": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+        "dates": [
+          "2025-02-11"
+        ],
+        "composition_date": null
+      }
+    ],
+    "2026": [
+      {
+        "work_id": "W-c5f29532fccb",
+        "title": "A warriors interior",
+        "source_path": "originals/poetry/A warriors interior.txt",
+        "dates": [
+          "2026-06-01"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-d0ab858a4eeb",
+        "title": "AI models are less fun than models",
+        "source_path": "originals/poetry/AI models are less fun than models.txt",
+        "dates": [
+          "2026-06-09"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-bcb65bdb0eab",
+        "title": "Angles of Licorice",
+        "source_path": "originals/poetry/Angles of Licorice.txt",
+        "dates": [
+          "2026-01-17"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-5093794dd06e",
+        "title": "Anywhere we go there is a story to be heard / Volver mere atoma",
+        "source_path": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+        "dates": [
+          "2026-05-07"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-4104f6b12040",
+        "title": "Atlas to di wap",
+        "source_path": "originals/lyrics/Atlas to di wap.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-816bb50f07c5",
+        "title": "Circles",
+        "source_path": "originals/poetry/Circles.txt",
+        "dates": [
+          "2026-10-01"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-9806bede808c",
+        "title": "Diamonds & Fruit",
+        "source_path": "originals/lyrics/Diamonds & Fruit.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-c8deb9d9aab6",
+        "title": "Däret Bort-anden",
+        "source_path": "originals/poetry/Däret Bort-anden.txt",
+        "dates": [
+          "2026-05-07"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-a367cd6af9c1",
+        "title": "Däribland en smula stillhet",
+        "source_path": "originals/poetry/Däribland en smula stillhet.txt",
+        "dates": [
+          "2026-06-02"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-580913a01f6e",
+        "title": "En typis obelisk i arslet",
+        "source_path": "originals/poetry/En typis obelisk i arslet.txt",
+        "dates": [
+          "2026-09-22"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-c8bf82c2cbf5",
+        "title": "Eventually",
+        "source_path": "originals/poetry/Eventually.txt",
+        "dates": [
+          "2026-10-10"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-64aac4add68a",
+        "title": "Glitch",
+        "source_path": "originals/lyrics/Glitch.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-df8a5df30641",
+        "title": "I am lyrically gifted",
+        "source_path": "originals/lyrics/I am lyrically gifted.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-89c706418543",
+        "title": "I do think…",
+        "source_path": "originals/poetry/I do think….txt",
+        "dates": [
+          "2026-08-12"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-62eb627f39eb",
+        "title": "Kärlekens plasticitet - i en tid av åderl...",
+        "source_path": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+        "dates": [
+          "2026-03-17"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-33c771ff13a6",
+        "title": "Love Algebra",
+        "source_path": "originals/lyrics/Love Algebra.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-9953295ec026",
+        "title": "On Gaza – In Gaza – Being Gaza",
+        "source_path": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+        "dates": [
+          "2026-05-31"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-8e9307d815ee",
+        "title": "Rund smak & Tvärs kast",
+        "source_path": "originals/poetry/Rund smak & Tvärs kast.txt",
+        "dates": [
+          "2026-08-03"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-0f38952febd7",
+        "title": "She made it / A girl and a boy",
+        "source_path": "originals/poetry/She made it  -  A girl and a boy.txt",
+        "dates": [
+          "2026-03-17"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-c11db6c43122",
+        "title": "Strength of a QCMBR / A poem about a Poem",
+        "source_path": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+        "dates": [
+          "2026-06-04"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-0588eb0b6426",
+        "title": "The C that is me",
+        "source_path": "originals/poetry/The C that is me.txt",
+        "dates": [
+          "2026-02-01"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-7cb84cb1dd6c",
+        "title": "The graunlarity of you",
+        "source_path": "originals/poetry/The graunlarity of you.txt",
+        "dates": [
+          "2026-09-30"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-b1eb42640b61",
+        "title": "There is no benevolent benefits",
+        "source_path": "originals/poetry/There is no benevolent benefits.txt",
+        "dates": [
+          "2026-01-30"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-c87dbe2c00da",
+        "title": "Trespassing my odds",
+        "source_path": "originals/lyrics/Trespassing my odds.txt",
+        "dates": [
+          "2026-01-26"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-96c5e6ff8abc",
+        "title": "Varför äter vi ofta oss själva",
+        "source_path": "originals/poetry/Varför äter vi ofta oss själva.txt",
+        "dates": [
+          "2026-05-07"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-235178360cc5",
+        "title": "Välkommen till dig",
+        "source_path": "originals/poetry/Välkommen till dig.txt",
+        "dates": [
+          "2026-09-24"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-28e519a847db",
+        "title": "We love when we be dancing",
+        "source_path": "originals/poetry/We love when we be dancing.txt",
+        "dates": [
+          "2026-01-17"
+        ],
+        "composition_date": null
+      },
+      {
+        "work_id": "W-867f671fca8e",
+        "title": "Önskar vitt och brett",
+        "source_path": "originals/poetry/Önskar vitt och brett.txt",
+        "dates": [
+          "2026-05-29"
+        ],
+        "composition_date": null
+      }
+    ]
+  },
+  "multiple_year_observations": [],
+  "no_exact_app_date": [
+    {
+      "work_id": "W-ff8a8b730947",
+      "title": "[Pre-Sens]",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2c1dfb33f0ab",
+      "title": "A mans life is woeful",
+      "source_path": "originals/poetry/A mans life is woeful.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d75e8e348c7e",
+      "title": "Aks mi bout lyrics",
+      "source_path": "originals/lyrics/Aks mi bout lyrics.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-125510cdf992",
+      "title": "All good is digital",
+      "source_path": "originals/lyrics/All good is digital.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6b3bb4feeafb",
+      "title": "Alla sover sött",
+      "source_path": "originals/poetry/Alla sover sött.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9364b9c862f6",
+      "title": "An aboundance of love",
+      "source_path": "originals/other/An aboundance of love.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-553c3da81ae7",
+      "title": "Any Kind of",
+      "source_path": "originals/lyrics/Any Kind of.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ecf752f25f22",
+      "title": "Any many wanna know how we complete",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-8d201c88a982",
+      "title": "Ashe: Hem",
+      "source_path": "originals/poetry/Ashe: Hem.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-f00d4be3563b",
+      "title": "Backseat mind",
+      "source_path": "originals/lyrics/Backseat mind.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-16cea51db8b2",
+      "title": "Bad bwy",
+      "source_path": "originals/lyrics/Bad bwy.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a0065b80ba7c",
+      "title": "Banal et tu i (etui)",
+      "source_path": "originals/poetry/Banal et tu i (etui).rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-88d1cd27aef6",
+      "title": "Battle of two royales",
+      "source_path": "originals/poetry/Battle of two royales.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c5052532c220",
+      "title": "Bed",
+      "source_path": "originals/poetry/Bed.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d79c13b3f7e7",
+      "title": "Black belt ",
+      "source_path": "originals/recording/Black belt .rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-30655e41ea6c",
+      "title": "Blickar möts",
+      "source_path": "originals/other/Blickar möts.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-abaeee421df4",
+      "title": "Blood first",
+      "source_path": "originals/lyrics/Blood first.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d75a29e4995e",
+      "title": "Burglary",
+      "source_path": "originals/lyrics/Burglary.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-5fbf26eaec99",
+      "title": "Bygg en bro till vår mentala Ö",
+      "source_path": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9574bdf7783a",
+      "title": "Celebrating Bangaran & Club Killer",
+      "source_path": "originals/lyrics/Celebrating Bangaran & Club Killer.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-952366afa2e0",
+      "title": "ChorusChanging the way of my life my life my life",
+      "source_path": "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c46e414339f2",
+      "title": "Cinemamurda",
+      "source_path": "originals/lyrics/Cinemamurda.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-62a94194f300",
+      "title": "Como Nation",
+      "source_path": "originals/lyrics/Como Nation.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2701c37df46d",
+      "title": "Contemporary Killing Seasons",
+      "source_path": "originals/poetry/Contemporary Killing Seasons.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-8a4fe47a1fff",
+      "title": "Cosy worms strapped around an odour",
+      "source_path": "originals/poetry/Cosy worms strapped around an odour.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-5f5a4dfb61df",
+      "title": "Counteract Zoro låt",
+      "source_path": "originals/lyrics/Counteract Zoro låt.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-eadc8039786c",
+      "title": "Coura est un vent qui fait respirer le cœur",
+      "source_path": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ae8e0e940a94",
+      "title": "Courtesy",
+      "source_path": "originals/recording/Courtesy.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e872fef8c513",
+      "title": "Couteraction Housecleaning",
+      "source_path": "originals/lyrics/Couteraction Housecleaning.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2264247b886c",
+      "title": "Critical Hi-Fi - TXT",
+      "source_path": "originals/dubplates/Critical Hi-Fi - TXT.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-fb83d49ff4fc",
+      "title": "CSI-Murder Thee",
+      "source_path": "originals/lyrics/CSI-Murder Thee.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c77174b4a1d2",
+      "title": "Daddy Ferma  - From one to another",
+      "source_path": "originals/recording/Daddy Ferma  - From one to another.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d16d39fcf3c1",
+      "title": "Daddy Ferma  - Love is sky high",
+      "source_path": "originals/songs/Daddy Ferma  - Love is sky high.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-506c4dea7f05",
+      "title": "Daddy Ferma - Devotion",
+      "source_path": "originals/recording/Daddy Ferma - Devotion.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-f4597c55d242",
+      "title": "Daddy Ferma - Endless story",
+      "source_path": "originals/lyrics/Daddy Ferma - Endless story.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-69b8ba9fe993",
+      "title": "Daddy Ferma - Future passion",
+      "source_path": "originals/recording/Daddy Ferma - Future passion.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-883c4f2c117e",
+      "title": "Daddy Ferma - Ice cold old friend",
+      "source_path": "originals/recording/Daddy Ferma - Ice cold old friend.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-50ef94d25004",
+      "title": "Daddy Ferma - Its all Santastic",
+      "source_path": "originals/recording/Daddy Ferma - Its all Santastic.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0951a0bd5907",
+      "title": "Daddy Ferma - More than ever",
+      "source_path": "originals/recording/Daddy Ferma - More than ever.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-f4ece4c68a03",
+      "title": "Daddy Ferma - Social Gravitation",
+      "source_path": "originals/songs/Daddy Ferma - Social Gravitation.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-51f913102c49",
+      "title": "Daddy Ferma - Social we Social",
+      "source_path": "originals/recording/Daddy Ferma - Social we Social.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6bec49a18e8f",
+      "title": "Daddy Ferma - Terra Nova",
+      "source_path": "originals/recording/Daddy Ferma - Terra Nova.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-74865d28f6d7",
+      "title": "Daddy Ferma - To narrow",
+      "source_path": "originals/songs/Daddy Ferma - To narrow.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c047a1df55f1",
+      "title": "Daddy Ferma - Tribute to di woman",
+      "source_path": "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-3812fff64f73",
+      "title": "Daddy Ferma - Watering my inner",
+      "source_path": "originals/songs/Daddy Ferma - Watering my inner.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6494670420fb",
+      "title": "Daddy Ferma - What a ting",
+      "source_path": "originals/songs/Daddy Ferma - What a ting.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-45c1a9f337bb",
+      "title": "Dancehall hart – soundkilla tune (samlingsblock)",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e6aa61912b72",
+      "title": "Dead manners, Blood banners",
+      "source_path": "originals/grime/Dead manners, Blood banners.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e42760c786a5",
+      "title": "Delicately addressing temptations",
+      "source_path": "originals/poetry/Delicately addressing temptations.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-77259096d365",
+      "title": "DnB Lyrics cuts each for ",
+      "source_path": "originals/lyrics/DnB Lyrics cuts each for .doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-091c2144aae2",
+      "title": "Do somthing",
+      "source_path": "originals/misc/Do somthing.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-81c84d459f61",
+      "title": "Dosh (tidigt utkast)",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-beb14afe0056",
+      "title": "Draft by tenicious settings of raw ",
+      "source_path": "originals/poetry/Draft by tenicious settings of raw .rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b540ad0de3b4",
+      "title": "Draftlyrics",
+      "source_path": "originals/lyrics/Draftlyrics.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0b7a461fefbb",
+      "title": "Drift",
+      "source_path": "originals/poetry/Drift.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-7be63a36bbf8",
+      "title": "Dubplate 80s",
+      "source_path": "originals/lyrics/Dubplate 80s.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-dcbe23aa3fa6",
+      "title": "Dukat för längtan",
+      "source_path": "originals/other/Dukat för längtan.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ebb5d277260f",
+      "title": "Etiqutour and the Empriciation Manifesto",
+      "source_path": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-711ee3e76246",
+      "title": "Ett medikament för is",
+      "source_path": "originals/poetry/Ett medikament för is.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0df4fcc411d5",
+      "title": "Fast are my last name",
+      "source_path": "originals/lyrics/Fast are my last name.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-cfbe992bb2a9",
+      "title": "Fast chat stylee live",
+      "source_path": "originals/lyrics/Fast chat stylee live.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-1808bf7aaeaf",
+      "title": "Fast is my last name - Part 2 - The Seagull",
+      "source_path": "originals/recording/Fast is my last name - Part 2 - The Seagull.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d3ad7a88d084",
+      "title": "Ferma DJ - texter",
+      "source_path": "originals/lyrics/Ferma DJ - texter.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-955f2231acc8",
+      "title": "Front Row Hideout",
+      "source_path": "originals/poetry/Front Row Hideout.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a10bc2f4e4b1",
+      "title": "Fruitmasta",
+      "source_path": "originals/lyrics/Fruitmasta.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-16c9a125cbce",
+      "title": "Gemener",
+      "source_path": "originals/poetry/Gemener.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-da12b55a8d23",
+      "title": "Generation fo´",
+      "source_path": "originals/lyrics/Generation fo´.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9115790de870",
+      "title": "Golddigga treaty",
+      "source_path": "originals/lyrics/Golddigga treaty.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2404c386d348",
+      "title": "Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi",
+      "source_path": "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-73cef0eb7840",
+      "title": "Handbook for mercery – utkastvariant",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-8494917160e4",
+      "title": "Handbook for mercy",
+      "source_path": "originals/lyrics/Handbook for mercy.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-95a7ebc2c414",
+      "title": "Hantverket: Nervlåtning",
+      "source_path": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b2fdfd1c5267",
+      "title": "Homo reggae (arbetsrubrik)",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e5e7ece9ba60",
+      "title": "How aboy that",
+      "source_path": "originals/lyrics/How aboy that.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b1c3fd7fab4e",
+      "title": "Hrämndeologi",
+      "source_path": "originals/poetry/Hrämndeologi.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-1399961b2670",
+      "title": "Hämden röda tråd",
+      "source_path": "originals/poetry/Hämden röda tråd.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-50182f105a07",
+      "title": "Höströst - Höstrusk",
+      "source_path": "originals/chat-poetry/Höströst - Höstrusk.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-3b200005fa31",
+      "title": "I see lyrics seh anywhere",
+      "source_path": "originals/lyrics/I see lyrics seh anywhere.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-7dcd350b1f85",
+      "title": "Illusionist varannan fredag",
+      "source_path": "originals/poetry/Illusionist varannan fredag.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-cc008c3bfc08",
+      "title": "In the eyes of power",
+      "source_path": "originals/lyrics/In the eyes of power.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9a82f57d9bed",
+      "title": "Ingen blöt filt vid bästfronten",
+      "source_path": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-962b7b92c05b",
+      "title": "Interrogation X",
+      "source_path": "originals/lyrics/Interrogation X.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-72d2a3225585",
+      "title": "It is such a bigga riddim",
+      "source_path": "originals/lyrics/It is such a bigga riddim.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ae74d5ffa761",
+      "title": "It would actually have been resolved",
+      "source_path": "originals/poetry/It would actually have been resolved.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-810c678013b5",
+      "title": "Ital dutty",
+      "source_path": "originals/recording/Ital dutty.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-eef49c09e35d",
+      "title": "Jungelist massive - Live Lyrics bleeps",
+      "source_path": "originals/grime/Jungelist massive - Live Lyrics bleeps.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d374dd725221",
+      "title": "Just a…",
+      "source_path": "originals/poetry/Just a….txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b5c71890a84c",
+      "title": "Lyrical Bonde - Periodiska systemfel",
+      "source_path": "originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a6fcf3905b46",
+      "title": "Lyrical Bonde Rhymes",
+      "source_path": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9c3365c67ddc",
+      "title": "Lyrical Bonde – Bubble tribute",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-26efdadf33bf",
+      "title": "Lyrical Bonde – Första battlen",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ab89913a7880",
+      "title": "Lyrical Bonde – Killa",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6fc450eff8ad",
+      "title": "Lyrical Bonde – Ta Ta",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2f891260b4ac",
+      "title": "Maka Löst dikt",
+      "source_path": "originals/poetry/Maka Löst dikt.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-38bc220bf83a",
+      "title": "Message from di yard",
+      "source_path": "originals/lyrics/Message from di yard.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-06e62edcfda3",
+      "title": "Million Vibes Story (samlingsblock)",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-cd7c51e6833d",
+      "title": "Min första punk-text (typ) om julen",
+      "source_path": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2954db1d1558",
+      "title": "Mr Dearhunter",
+      "source_path": "originals/lyrics/Mr Dearhunter.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-447b89325f24",
+      "title": "Mr Gatcrasha",
+      "source_path": "originals/lyrics/Mr Gatcrasha.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-279325ce009f",
+      "title": "Music is life",
+      "source_path": "originals/recording/Music is life.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-bbc3624bcb56",
+      "title": "Nah idle",
+      "source_path": "originals/lyrics/Nah idle.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-9e3025647ae3",
+      "title": "Nah leave mi sound",
+      "source_path": "originals/recording/Nah leave mi sound.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b38f89c5c907",
+      "title": "Namnlöst",
+      "source_path": "originals/lyrics/Namnlöst.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-97cb2bdc5319",
+      "title": "Natten",
+      "source_path": "originals/poetry/Natten.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-7b1c687e46f0",
+      "title": "Never never",
+      "source_path": "originals/lyrics/Never never.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-bc7d98064993",
+      "title": "No is no - permanently",
+      "source_path": "originals/recording/No is no - permanently.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-affce7da0afe",
+      "title": "Not a whisper",
+      "source_path": "originals/lyrics/Not a whisper.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a7e88c125dab",
+      "title": "Not so much of anything-moment is now ",
+      "source_path": "originals/poetry/Not so much of anything-moment is now .rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c82a4475373b",
+      "title": "Nu är det så här!",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0a3726d2db94",
+      "title": "Nya tider är alltid här",
+      "source_path": "originals/poetry/Nya tider är alltid här.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a1cb80d2bd7c",
+      "title": "Oh Girl",
+      "source_path": "originals/lyrics/Oh Girl.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a165701f7028",
+      "title": "Ohm",
+      "source_path": "originals/poetry/Ohm.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-8b55b8adf317",
+      "title": "Only one I need",
+      "source_path": "originals/recording/Only one I need.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c62ebc1133a0",
+      "title": "Oral quest",
+      "source_path": "originals/poetry/Oral quest.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-fe3dcdfc801a",
+      "title": "Ovasize selecta",
+      "source_path": "originals/lyrics/Ovasize selecta.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a13ea1a8b1a9",
+      "title": "Ovastand",
+      "source_path": "originals/lyrics/Ovastand.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-927f33ba76ef",
+      "title": "Oversize selecta dubplate cut",
+      "source_path": "originals/dubplates/Oversize selecta dubplate cut.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-48fe818a60bd",
+      "title": "Oversize selecta och scenfragment (textblock)",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0745c846ca44",
+      "title": "Parentalhood in the stars",
+      "source_path": "originals/other/Parentalhood in the stars.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-5da609a36b79",
+      "title": "People dance again",
+      "source_path": "originals/lyrics/People dance again.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-65a416a0d752",
+      "title": "Peter Pan-ta - Panta mera",
+      "source_path": "originals/misc/Peter Pan-ta - Panta mera.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0d172f15cdf9",
+      "title": "Picknick rende vouz",
+      "source_path": "originals/lyrics/Picknick rende vouz.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-3bc979ebece1",
+      "title": "Pikant är livet",
+      "source_path": "originals/poetry/Pikant är livet.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d9cad2ff3079",
+      "title": "Places ought to parade",
+      "source_path": "originals/poetry/Places ought to parade.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-1f4f8182f684",
+      "title": "Reder ut oreda…",
+      "source_path": "originals/poetry/Reder ut oreda….txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-7daa717d238c",
+      "title": "refräng",
+      "source_path": "originals/lyrics/refräng.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-98670cfc447c",
+      "title": "Shake dear",
+      "source_path": "originals/lyrics/Shake dear.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-60c56179f086",
+      "title": "Sir Maximus",
+      "source_path": "originals/dubplates/Sir Maximus.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6cb4dfe24feb",
+      "title": "Sit dun pon di riddm introduce dynamite",
+      "source_path": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-b1a05bbff1ac",
+      "title": "Sjurätters matprosa",
+      "source_path": "originals/poetry/Sjurätters matprosa.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-6c5511de51a6",
+      "title": "Skrattkommitén",
+      "source_path": "originals/lyrics/Skrattkommitén.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-850d55bb8c5d",
+      "title": "slackness Lish",
+      "source_path": "originals/lyrics/slackness Lish.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-1cda94b15856",
+      "title": "So they say / I been around since early one day",
+      "source_path": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-fb3f69476d17",
+      "title": "Solid Scary",
+      "source_path": "originals/lyrics/Solid Scary.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-0d6be17b0a55",
+      "title": "Sound roam silence",
+      "source_path": "originals/lyrics/Sound roam silence.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-22275945af23",
+      "title": "Stock Market",
+      "source_path": "originals/lyrics/Stock Market.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-1dab480adc07",
+      "title": "Sudda bort",
+      "source_path": "originals/lyrics/Sudda bort.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-eea9a1cb46b1",
+      "title": "Summer breeze",
+      "source_path": "originals/lyrics/Summer breeze.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-eb8b34d30e2f",
+      "title": "Svensk text",
+      "source_path": "originals/other/Svensk text.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-3a53b17acd60",
+      "title": "Sweet dreams",
+      "source_path": "originals/lyrics/Sweet dreams.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-d752e9cb392c",
+      "title": "Tell soo",
+      "source_path": "originals/recording/Tell soo.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e3ee7735dc0a",
+      "title": "Tellus sound",
+      "source_path": "originals/dubplates/Tellus sound.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-eb145320a47a",
+      "title": "Tempura",
+      "source_path": "originals/poetry/Tempura.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-27b6c00098d4",
+      "title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "source_path": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-03b0d191d0f2",
+      "title": "The Hatter",
+      "source_path": "originals/lyrics/The Hatter.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-f0ef90b37141",
+      "title": "The Hy The Man the story",
+      "source_path": "originals/poetry/The Hy The Man the story.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-8393d06f2faa",
+      "title": "The lumnious haze is now upon",
+      "source_path": "originals/poetry/The lumnious haze is now upon.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-cad428ac08a2",
+      "title": "The shine is able, the loss is stable",
+      "source_path": "originals/lyrics/The shine is able, the loss is stable.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c03498d37b02",
+      "title": "Three Citys",
+      "source_path": "originals/lyrics/Three Citys.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-cc0a5d7eb62a",
+      "title": "Till studio session--",
+      "source_path": "originals/lyrics/Till studio session--.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-db20e2d7e7b8",
+      "title": "To a friend",
+      "source_path": "originals/poetry/To a friend.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-bf6715093c14",
+      "title": "Ton Load",
+      "source_path": "originals/other/Ton Load.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-40b43820da63",
+      "title": "Trains show us!",
+      "source_path": "originals/lyrics/Trains show us!.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-a0a2a7470c13",
+      "title": "Tremble",
+      "source_path": "originals/lyrics/Tremble.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2ea7a0726ea2",
+      "title": "Triumf för é allt. - dikt-visa",
+      "source_path": "originals/poetry/Triumf för é allt. - dikt-visa.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-e56397495026",
+      "title": "Trubadur O – En kastanj faller sällan ensam",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c3915884415c",
+      "title": "Two shoelace inna tangle",
+      "source_path": "originals/lyrics/Two shoelace inna tangle.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-774ea90095e4",
+      "title": "tyy",
+      "source_path": "originals/lyrics/_unclassified/tyy.docx",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-144aa22a0309",
+      "title": "Unboxing heist, a cypher wid a far out schematic",
+      "source_path": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-42cb86be3800",
+      "title": "Untitled-archive-01",
+      "source_path": "originals/lyrics/Untitled-archive-01.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-64c4b28481bb",
+      "title": "Utter disregard for petulant subtleties",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-261161f4a87b",
+      "title": "Vårsådd / Höstsådd",
+      "source_path": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-12f342791da9",
+      "title": "Vårätt",
+      "source_path": "originals/poetry/Vårätt.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-5be228ac0e7d",
+      "title": "Wad is di meaning of lovin",
+      "source_path": "originals/lyrics/Wad is di meaning of lovin.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-56cba836ed73",
+      "title": "War end",
+      "source_path": "originals/lyrics/War end.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-533e96177dac",
+      "title": "Ward 21 – kort lyrikutkast",
+      "source_path": null,
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-ea9cffca4206",
+      "title": "Watering my inner",
+      "source_path": "originals/recording/Watering my inner.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c7cfbad81873",
+      "title": "WC-WC 2010",
+      "source_path": "originals/lyrics/WC-WC 2010.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-fd064c6dc248",
+      "title": "We are the Fungi",
+      "source_path": "originals/other/We are the Fungi.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-75cfd3a6a6b1",
+      "title": "Wealth inside",
+      "source_path": "originals/other/Wealth inside.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2f389b59c630",
+      "title": "Wolverine Hi-Fi - Oversize Selecta vs Big Belly",
+      "source_path": "originals/dubplates/Wolverine Hi-Fi - Oversize Selecta vs Big Belly.rtf",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-85f6c659d0f7",
+      "title": "Wondering Heights",
+      "source_path": "originals/poetry/Wondering Heights.txt",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-5a42cbbc2fd9",
+      "title": "Wordz and tinker",
+      "source_path": "originals/lyrics/Wordz and tinker.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-2e395577ec02",
+      "title": "Workmanlike",
+      "source_path": "originals/lyrics/Workmanlike.doc",
+      "dates": [],
+      "composition_date": null
+    },
+    {
+      "work_id": "W-c94e8af352bb",
+      "title": "You and Mr Pan",
+      "source_path": "originals/poetry/You and Mr Pan.doc",
+      "dates": [],
+      "composition_date": null
+    }
+  ],
+  "verified_composition_date_count": 0
+}

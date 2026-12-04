@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-2c1dfb33f0ab · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf)
+**Fulltext från:** [läskopia](../../readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt) · [originalfil](../../originals/poetry/A%20mans%20life%20is%20woeful.rtf)
 
 ````text
 
@@ -59,9 +59,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -71,14 +71,20 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Verks-ID | W-2c1dfb33f0ab |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | A mans life is woeful |
 | Arkivgrupp | Dikt och prosalyrik |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Linus Fast |
+| Attribueringsregel | existing_literary_scope |
+| Attribueringsstatus | provisional_source_routed |
+| Språk-/genrebasis | en / poetry |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md) |
+| Källtext | [Original](../../originals/poetry/A%20mans%20life%20is%20woeful.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-3afd022d49-a-mans-life-is-woeful.md) |
 
 
 ## Om verket
@@ -94,7 +100,7 @@ Tematiska förslag: Existens, Självrannsakan.
 **228 ord**, **162 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md)
+[Öppna fördjupad textanalys](../verk/TXT-3afd022d49-a-mans-life-is-woeful.md)
 
 ## Taggar
 
@@ -102,6 +108,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/poetry/A mans life is woeful.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf).
+- Originalfil: [originals/poetry/A mans life is woeful.rtf](../../originals/poetry/A%20mans%20life%20is%20woeful.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

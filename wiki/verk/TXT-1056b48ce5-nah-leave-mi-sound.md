@@ -1,6 +1,6 @@
 # Nah leave mi sound
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Nah%20leave%20mi%20sound.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Nah%20leave%20mi%20sound.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-1056b48ce5 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Inspelningslyrik (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Nah leave mi sound.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Nah%20leave%20mi%20sound.rtf) |
-| Läsbar text | [readable/recording/Nah leave mi sound.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Nah%20leave%20mi%20sound.rtf.txt) |
+| Original | [originals/recording/Nah leave mi sound.rtf](../../originals/recording/Nah%20leave%20mi%20sound.rtf) |
+| Läsbar text | [readable/recording/Nah leave mi sound.rtf.txt](../../readable/recording/Nah%20leave%20mi%20sound.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| sound | 5 | 17 |
+| sound | 5 | 22 |
 | soundbwy | 4 | 7 |
-| dis | 3 | 52 |
-| leave | 2 | 18 |
-| neva | 2 | 35 |
+| dis | 3 | 60 |
+| leave | 2 | 24 |
+| neva | 2 | 45 |
 | deem | 2 | 6 |
 | worries | 2 | 3 |
-| hold | 2 | 22 |
-| manners | 2 | 5 |
+| hold | 2 | 43 |
+| manners | 2 | 6 |
 | lease | 2 | 1 |
-| betta | 2 | 14 |
-| chorus | 1 | 14 |
+| betta | 2 | 16 |
+| chorus | 1 | 17 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -140,11 +140,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -153,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5fed7d636c-dubplate-80s.md) | 0.116 |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.115 |
-| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.111 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.1 |
-| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.094 |
+| [Dubplate 80s](TXT-5fed7d636c-dubplate-80s.md) | 0.125 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.124 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.122 |
+| [Tell soo](TXT-e65970e871-tell-soo.md) | 0.105 |
+| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.101 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -194,4 +197,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > chorus fugues intro
 > Nah leave mi sound
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

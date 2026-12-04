@@ -2,7 +2,9 @@
 
 **Status: ofullständig.** Detta är ett granskningsregister, inte en uppskattning av det totala antalet unika litterära verk.
 
-## Vad som har verifierats
+**Aktuell förslagsrevision, 2026-12-04:** 242 kanoniska källtexter, 258 verkshem, två saknade fulltexter och två separat redaktionella transkriptioner. 117-siffrorna nedan är historisk baslinje, inte aktuell korpus. Se [WP01-kvitto](../analytics/wp01_integrity.json) och [WP02 statusanalys](../reports/WP02/STATUS-AUDIT-2026-12-04.md). Main och extern publicering kvarstår HOLD.
+
+## Historisk inventering (117-baslinjen; före fulltextintaget)
 
 | Samling | Observerat antal | Vad antalet betyder | Ingår i nuvarande 117? |
 | --- | ---: | --- | --- |
@@ -66,3 +68,19 @@ Håll följande separata i UI och API:
 ## Drive: BLÄCK 2024 (2026-12-02)
 
 Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egna verkshem med extern källstatus. Det sammansatta verket samt den offentligt verifierade medverkan dokumenteras separat i [Publika verk och medverkanden](../wiki/Publika-verk.md). Ingen privat manusfulltext har återpublicerats eller räknats som importerad korpus. Den ursprungliga kompositionen omfattar fem deltexter. Hrämndeologi utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren och framfördes aldrig inom BLÄCK 2024 (författarens egen uppgift 2026-12-02). Cue-manuset omfattar fyra deltexter.
+
+## Fulltextinhämtning 2026-12-04
+
+Författarens beslut: om en text finns och kan läsas ska den införas i arkivet. 13 textrepresentationer och en patoisversion har säkrats från Drive och filbiblioteket, med [källspårning](fulltext_intake_2026-12-04.json). De fem BLÄCK-texterna ingår i importen. Chattretrieval gav belägg för ytterligare titlar men inte de kompletta ordagranna meddelandena; dessa får inte rekonstrueras. Innehållet i Apple Anteckningar är inte direkt åtkomligt via skärmbilderna. Author Lock kräver författarens exakta PR-godkännande innan förslaget får bli auktoriserat.
+
+## Apple Anteckningar – ZIP 2026-12-04
+
+95 PDF-exporter (172 sidor) har extraherats och avstämts. 94 befintliga verkshem får fulltextkälla eller separat version; Wealth inside är nytillkommen. Fem Notes-versioner har avstämts mot Productive Planet. En tidigare skärmbildstitel saknar export: Kärlekens plasticitet - i en tid av åderl... . [Importöversikt](APPLE-NOTES-INTAKE-2026-12-04.md) · [Källmanifest](fulltext_intake_2026-12-04.json). Inga äldre skyddade källfiler ändrade. Föreslagen import, inte auktoriserad main. Den kanoniska korpusen och analysregistret måste omgenereras och valideras.
+
+## Kompletterande PDF-import 2026-12-04
+
+20 av de 22 kvarvarande titelposterna har matchats mot nya källtexter. Två återstår; se [kompletterande import](PDF-INTAKE-2026-12-04.md). Två tidigare redaktionella transkriptioner kvarstår för separat kontroll. Totalt 132 föreslagna källfiler (inklusive versioner); två identiska nya PDF-textbelägg bevaras som metadata. Föreslagen korpus och verksidor ska omgenereras och valideras före författargodkännande.
+
+## WP01 källkontroll — 2026-12-04
+
+Riktad ny sökning efter återstående chattoriginal genomförd. Any many wanna know how we complete är belagd i tidigare samtal 21 maj 2026 och en redaktionell assistentversion finns, men den kompletta författarskrivna källan kunde inte återvinnas ordagrant. Utter disregard for petulant subtleties kvarstår som identifierande fragment/titel. De två redaktionella transkriptionerna är fortsatt separat märkta. Ingen rekonstruerad text har importerats. Författaren har inte levererat de saknade originalversionerna i de aktuella ZIP-filerna.

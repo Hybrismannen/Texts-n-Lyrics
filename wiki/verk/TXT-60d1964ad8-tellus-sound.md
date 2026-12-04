@@ -1,6 +1,6 @@
 # Tellus sound
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Tellus%20sound.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/dubplates/Tellus%20sound.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-60d1964ad8 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/dubplates/Tellus sound.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Tellus%20sound.rtf) |
-| Läsbar text | [readable/dubplates/Tellus sound.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Tellus%20sound.rtf.txt) |
+| Original | [originals/dubplates/Tellus sound.rtf](../../originals/dubplates/Tellus%20sound.rtf) |
+| Läsbar text | [readable/dubplates/Tellus sound.rtf.txt](../../readable/dubplates/Tellus%20sound.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,25 +40,24 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| sound | 14 | 17 |
-| tellus | 12 | 3 |
-| everybody | 8 | 14 |
-| whole | 7 | 17 |
-| dance | 7 | 22 |
-| along | 7 | 10 |
-| don | 6 | 12 |
+| sound | 14 | 22 |
+| tellus | 12 | 5 |
+| everybody | 8 | 15 |
+| whole | 7 | 23 |
+| dance | 7 | 27 |
+| along | 7 | 12 |
+| don | 6 | 14 |
 | wooorld | 6 | 1 |
-| hand | 6 | 17 |
+| hand | 6 | 26 |
 | champion | 6 | 2 |
 | mastaplan | 6 | 1 |
-| live | 3 | 30 |
+| live | 3 | 44 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| tellus | 12 | 3 |
 | wooorld | 6 | 1 |
 | champion | 6 | 2 |
 | mastaplan | 6 | 1 |
@@ -169,11 +168,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -182,11 +184,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.13 |
-| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.104 |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.1 |
-| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.094 |
-| [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.092 |
+| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.14 |
+| [The shine is able, the loss is stable](TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.105 |
+| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.104 |
+| [Nah leave mi sound](TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.1 |
+| [Sir Maximus](TXT-66d9137804-sir-maximus.md) | 0.1 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -223,4 +225,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Tellus sound
 > leave it to me riddim
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

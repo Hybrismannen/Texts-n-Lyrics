@@ -1,6 +1,6 @@
 # In the eyes of power
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/In%20the%20eyes%20of%20power.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/In%20the%20eyes%20of%20power.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-ec6fb04b6e |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/In the eyes of power.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/In%20the%20eyes%20of%20power.rtf) |
-| Läsbar text | [readable/lyrics/In the eyes of power.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/In%20the%20eyes%20of%20power.rtf.txt) |
+| Original | [originals/lyrics/In the eyes of power.rtf](../../originals/lyrics/In%20the%20eyes%20of%20power.rtf) |
+| Läsbar text | [readable/lyrics/In the eyes of power.rtf.txt](../../readable/lyrics/In%20the%20eyes%20of%20power.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| eyes | 2 | 9 |
-| need | 2 | 33 |
-| poor | 2 | 8 |
-| power | 1 | 6 |
-| roots | 1 | 1 |
+| eyes | 2 | 15 |
+| need | 2 | 50 |
+| poor | 2 | 10 |
+| power | 1 | 10 |
+| roots | 1 | 2 |
 | powaaaha | 1 | 1 |
 | lowahahah | 1 | 1 |
 | it's | 1 | 20 |
-| way | 1 | 26 |
+| way | 1 | 48 |
 | define | 1 | 2 |
-| self | 1 | 11 |
-| nobody | 1 | 9 |
+| self | 1 | 17 |
+| nobody | 1 | 14 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -138,11 +138,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -151,11 +154,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.095 |
-| [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | 0.066 |
-| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.055 |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.052 |
-| [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.052 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.101 |
+| [We love when we be dancing](TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.072 |
+| [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.071 |
+| [Black belt](TXT-c13b677b6e-black-belt.md) | 0.07 |
+| [Love Algebra](TXT-2802354c93-love-algebra.md) | 0.067 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -192,4 +195,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > In the eyes of power
 > roots
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

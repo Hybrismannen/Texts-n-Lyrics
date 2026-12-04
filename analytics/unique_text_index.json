@@ -1,9 +1,9 @@
 {
   "definition": "One canonical, non-empty original text per normalized textual identity. Strong near-identical sources and explicit backups/versions collapse into canonical. Unreadable sources remain uncounted and visible. Editorial-only copies are excluded.",
-  "source_files": 120,
+  "source_files": 252,
   "readable_files": 116,
-  "canonical_unique_texts": 117,
-  "excluded_duplicate_or_version": 3,
+  "canonical_unique_texts": 242,
+  "excluded_duplicate_or_version": 10,
   "unreadable_or_too_short": 0,
   "editorial_only_files": 2,
   "other_readable_file_count": 114,
@@ -129,6 +129,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/A bit of a tragedy.txt",
+      "readable": "originals/lyrics/A bit of a tragedy.txt",
+      "text_hash": "c191c94ab430190c3fba2bf4a798c066643c607f87109359fad48a3ce57c6940",
+      "tokens": 28,
+      "is_version": false,
+      "title_key": "abitofatragedy",
+      "status": "canonical",
+      "canonical": "originals/lyrics/A bit of a tragedy.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Aks mi bout lyrics.doc",
       "readable": "readable/lyrics/Aks mi bout lyrics.doc.txt",
       "text_hash": "9236f49b71d959e9017568c245aef5d0a7800f616eb466610d00033af5ddf5f3",
@@ -161,6 +173,18 @@
       "title_key": "anykindof",
       "status": "canonical",
       "canonical": "originals/lyrics/Any Kind of.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Atlas to di wap.txt",
+      "readable": "originals/lyrics/Atlas to di wap.txt",
+      "text_hash": "b520bc637174379c2fdf099d2119f3894f98c42e03d5e1a733ee689e35ef9d08",
+      "tokens": 285,
+      "is_version": false,
+      "title_key": "atlastodiwap",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Atlas to di wap.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -285,6 +309,30 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Couteraction Housecleaning.txt",
+      "readable": "originals/lyrics/Couteraction Housecleaning.txt",
+      "text_hash": "4c0f7a42f9aa378b4317b6589fe24d8dd75e6acc32122b2ecbd54400f5cf10b3",
+      "tokens": 357,
+      "is_version": false,
+      "title_key": "couteractionhousecleaning",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Couteraction Housecleaning.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Crea.txt",
+      "readable": "originals/lyrics/Crea.txt",
+      "text_hash": "fd7d1ebc88ecbb872f67137a2bfd212e43a06143db522334b86e1c3c3adaa9e1",
+      "tokens": 240,
+      "is_version": false,
+      "title_key": "crea",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Crea.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Daddy Ferma - Endless story.rtf",
       "readable": "readable/lyrics/Daddy Ferma - Endless story.rtf.txt",
       "text_hash": "0d39f7b768a6fdca0be7adf7f0d6f8acc72e7d3003dc9f5be29cb7c7ee345f01",
@@ -305,6 +353,18 @@
       "title_key": "daddyfermatributetodiwoman",
       "status": "canonical",
       "canonical": "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Diamonds & Fruit.txt",
+      "readable": "originals/lyrics/Diamonds & Fruit.txt",
+      "text_hash": "62f3b83c59b52e288a042e6bd1c4628188e33f2d8dd9930b021448c94ded1a5e",
+      "tokens": 329,
+      "is_version": false,
+      "title_key": "diamondsfruit",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Diamonds & Fruit.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -405,6 +465,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Glitch.txt",
+      "readable": "originals/lyrics/Glitch.txt",
+      "text_hash": "16cbb10e421230bd772fd5cf38505b49d0d99c8221a743c88454c4a0116867d8",
+      "tokens": 454,
+      "is_version": false,
+      "title_key": "glitch",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Glitch.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Golddigga treaty.rtf",
       "readable": "readable/lyrics/Golddigga treaty.rtf.txt",
       "text_hash": "c2f3a26166a9718d6f48969d4e6bafe9d957334c8f162a7809381f9b7b396356",
@@ -425,6 +497,30 @@
       "title_key": "handbookformercy",
       "status": "canonical",
       "canonical": "originals/lyrics/Handbook for mercy.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/How aboy that.txt",
+      "readable": "originals/lyrics/How aboy that.txt",
+      "text_hash": "79fc2fc178b1c8e5aca2c734d25d07c8f48d763b4f06e402b7634bed73ec3615",
+      "tokens": 244,
+      "is_version": false,
+      "title_key": "howaboythat",
+      "status": "canonical",
+      "canonical": "originals/lyrics/How aboy that.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/I am lyrically gifted.txt",
+      "readable": "originals/lyrics/I am lyrically gifted.txt",
+      "text_hash": "50351a523c6db4b0589c3279626a5e0cae565d2c97437fed1f80df2f1dfe4941",
+      "tokens": 171,
+      "is_version": false,
+      "title_key": "iamlyricallygifted",
+      "status": "canonical",
+      "canonical": "originals/lyrics/I am lyrically gifted.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -477,6 +573,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Love Algebra.txt",
+      "readable": "originals/lyrics/Love Algebra.txt",
+      "text_hash": "fa7006775834a13df128efdd4543c436daef8f4faf9648cefa9e30a7dd2e6f56",
+      "tokens": 203,
+      "is_version": false,
+      "title_key": "lovealgebra",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Love Algebra.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Lyrical Bonde Rhymes.doc",
       "readable": "readable/lyrics/Lyrical Bonde Rhymes.doc.txt",
       "text_hash": "cd2b3327a98b539a13e0e5b6a337e37bd0896dd1f764fc858f86d527d7717145",
@@ -485,6 +593,66 @@
       "title_key": "lyricalbonderhymes",
       "status": "canonical",
       "canonical": "originals/lyrics/Lyrical Bonde Rhymes.doc",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "readable": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "text_hash": "774ed2092a2f6b1eeefb32e7a036b498bf52e1d9fdf5d87008a39d3dd990eed5",
+      "tokens": 414,
+      "is_version": false,
+      "title_key": "lyricalbondebrandnystil",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "readable": "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "text_hash": "c65f82ff353917078b7fbff6c4ebdc5f52359fa479ac1b98750359e1b800742c",
+      "tokens": 304,
+      "is_version": false,
+      "title_key": "lyricstillwolverinedans",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Message from di yard.txt",
+      "readable": "originals/lyrics/Message from di yard.txt",
+      "text_hash": "7f0fb4cf5250ad2af784076dfff02bf20f747c1ddea26272965086411355440c",
+      "tokens": 196,
+      "is_version": false,
+      "title_key": "messagefromdiyard",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Message from di yard.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "readable": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "text_hash": "c58fc653bca595cf8792866171d5182f5b16a39c3f2f086672601a5866aed15b",
+      "tokens": 213,
+      "is_version": false,
+      "title_key": "minforstapunktexttypomjulen",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Modern Angel.txt",
+      "readable": "originals/lyrics/Modern Angel.txt",
+      "text_hash": "c9fdb1d9cbf417e7d1b238334361fe3f1a66063253a4f05284213811b8df3b02",
+      "tokens": 209,
+      "is_version": false,
+      "title_key": "modernangel",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Modern Angel.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -509,6 +677,18 @@
       "title_key": "mrgatcrasha",
       "status": "canonical",
       "canonical": "originals/lyrics/Mr Gatcrasha.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Mr Mayhem.txt",
+      "readable": "originals/lyrics/Mr Mayhem.txt",
+      "text_hash": "c7bb481cd84e516b0770b2d92495add74e9c5c54aefc487ce03d3dfd4b8671fc",
+      "tokens": 129,
+      "is_version": false,
+      "title_key": "mrmayhem",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Mr Mayhem.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -633,6 +813,30 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Sippin on sin n juice.txt",
+      "readable": "originals/lyrics/Sippin on sin n juice.txt",
+      "text_hash": "bef402f16711b20434b6fb47a145d246c1ffb8c2c43b8ea1766945da6e34561b",
+      "tokens": 487,
+      "is_version": false,
+      "title_key": "sippinonsinnjuice",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Sippin on sin n juice.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "readable": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "text_hash": "a967fdf4f28d13a6c522bbc81fcb92134410e282b2aa9fed025677e7823d6811",
+      "tokens": 226,
+      "is_version": false,
+      "title_key": "sitdunpondiriddmintroducedynamite",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Skrattkommitén.rtf",
       "readable": "readable/lyrics/Skrattkommitén.rtf.txt",
       "text_hash": "3953f679523ae1c290e3e29f36dedce9e4ec124d7152c803992c249ca78f74c1",
@@ -641,6 +845,18 @@
       "title_key": "skrattkommiten",
       "status": "canonical",
       "canonical": "originals/lyrics/Skrattkommitén.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "readable": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "text_hash": "1d939644c07bf682bd7a97ea89bf1b646f5343520f651f067916b3209c96680e",
+      "tokens": 411,
+      "is_version": false,
+      "title_key": "sotheysayibeenaroundsinceearlyoneday",
+      "status": "canonical",
+      "canonical": "originals/lyrics/So they say  -  I been around since early one day.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -717,6 +933,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/The Awakening.txt",
+      "readable": "originals/lyrics/The Awakening.txt",
+      "text_hash": "0a3762ba4e6036fa57bcb1ebef86520d32e37b2d923a7bfd00cb6dfb42c34eb5",
+      "tokens": 249,
+      "is_version": false,
+      "title_key": "theawakening",
+      "status": "canonical",
+      "canonical": "originals/lyrics/The Awakening.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/The Hatter.rtf",
       "readable": "readable/lyrics/The Hatter.rtf.txt",
       "text_hash": "5dcdd4854daf55cab7f6fdebda2a723d2037bda74c1167f1620331d6de4f278f",
@@ -725,6 +953,18 @@
       "title_key": "thehatter",
       "status": "canonical",
       "canonical": "originals/lyrics/The Hatter.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/The Whisperer.txt",
+      "readable": "originals/lyrics/The Whisperer.txt",
+      "text_hash": "c3fbe5d6044b8ac812f66c3df9a99123a46cc16dcaca5620ce7304d30d675308",
+      "tokens": 245,
+      "is_version": false,
+      "title_key": "thewhisperer",
+      "status": "canonical",
+      "canonical": "originals/lyrics/The Whisperer.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -777,6 +1017,30 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Tremble.txt",
+      "readable": "originals/lyrics/Tremble.txt",
+      "text_hash": "d82dab3ff262141ae4a084773dc7c8ab07daedb7d2b641630ed5c7a5496f1d68",
+      "tokens": 240,
+      "is_version": false,
+      "title_key": "tremble",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Tremble.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Trespassing my odds.txt",
+      "readable": "originals/lyrics/Trespassing my odds.txt",
+      "text_hash": "618aeae1e8ef64fd01ea96a9f98754fc6b50645b390fce7cd7a4a14387894211",
+      "tokens": 482,
+      "is_version": false,
+      "title_key": "trespassingmyodds",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Trespassing my odds.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/Two shoelace inna tangle.rtf",
       "readable": "readable/lyrics/Two shoelace inna tangle.rtf.txt",
       "text_hash": "702401f75ded96f005d81a3472058d4320b55beefa2507f0fe298d86fa4a4daa",
@@ -785,6 +1049,18 @@
       "title_key": "twoshoelaceinnatangle",
       "status": "canonical",
       "canonical": "originals/lyrics/Two shoelace inna tangle.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "readable": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "text_hash": "33eef297c2713ce11eae3e528ca19256278727a998faa5ce9b6f4393ce691513",
+      "tokens": 246,
+      "is_version": false,
+      "title_key": "unboxingheistacypherwidafaroutschematic",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -825,6 +1101,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "readable": "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "text_hash": "4c281856b1b742d12b4139e7c6b7ace558a29e25e8518169e9f9ce1f049b6ec2",
+      "tokens": 241,
+      "is_version": false,
+      "title_key": "wakinguptothesoundoftheancient",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/lyrics/War end.rtf",
       "readable": "readable/lyrics/War end.rtf.txt",
       "text_hash": "fc3fbd0fdaf40cafd16d7f8fb3cfa67db208fb6dec9afc9b727f7412e2dad170",
@@ -833,6 +1121,42 @@
       "title_key": "warend",
       "status": "canonical",
       "canonical": "originals/lyrics/War end.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/When inna di studio.txt",
+      "readable": "originals/lyrics/When inna di studio.txt",
+      "text_hash": "41bd3254fdf520e04375d9f76f5a1ad7623d4d4c1c4527a78c9924be1e446fca",
+      "tokens": 23,
+      "is_version": false,
+      "title_key": "wheninnadistudio",
+      "status": "canonical",
+      "canonical": "originals/lyrics/When inna di studio.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Whirlwind lovin.txt",
+      "readable": "originals/lyrics/Whirlwind lovin.txt",
+      "text_hash": "f0c823f1dc8f33f9a7d50ddcb73143a5dd9aeb5b1da3c411276a624ab4a8d483",
+      "tokens": 97,
+      "is_version": false,
+      "title_key": "whirlwindlovin",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Whirlwind lovin.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/lyrics/Wonder and get lost please.txt",
+      "readable": "originals/lyrics/Wonder and get lost please.txt",
+      "text_hash": "db0ebe885f04f457863c43b090d33e7a21eab86fb446c4c03f0372de7ecf7e0c",
+      "tokens": 300,
+      "is_version": false,
+      "title_key": "wonderandgetlostplease",
+      "status": "canonical",
+      "canonical": "originals/lyrics/Wonder and get lost please.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -883,6 +1207,18 @@
       "canonical": "originals/lyrics/Wordz and tinker.doc",
       "similarity": 0.975,
       "reason": "near_identical_text"
+    },
+    {
+      "original": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "readable": "originals/lyrics/_versions/Message from di yard - version 2.txt",
+      "text_hash": "30fe166019b46cb853aef3a0eb450def46bc9ce3bd40f07c9baf96a8a0fd6ebd",
+      "tokens": 203,
+      "is_version": true,
+      "title_key": "messagefromdiyard",
+      "status": "duplicate_or_version",
+      "canonical": "originals/lyrics/Message from di yard.txt",
+      "similarity": 0.8531,
+      "reason": "explicit_source_version"
     },
     {
       "original": "originals/lyrics/_versions/Summer breeze - alternate.docx",
@@ -945,6 +1281,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/other/An aboundance of love.txt",
+      "readable": "originals/other/An aboundance of love.txt",
+      "text_hash": "bd7023ff86e652223c543941c71f58265fc14573ecf2f8868453d96126503b45",
+      "tokens": 362,
+      "is_version": false,
+      "title_key": "anaboundanceoflove",
+      "status": "canonical",
+      "canonical": "originals/other/An aboundance of love.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/other/Blickar möts.txt",
       "readable": "originals/other/Blickar möts.txt",
       "text_hash": "4c963f03b8268e8c41ef7acc3394175e0bf90838014e46ba3ef521e2b99bd208",
@@ -953,6 +1301,42 @@
       "title_key": "blickarmots",
       "status": "canonical",
       "canonical": "originals/other/Blickar möts.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/other/Dukat för längtan.txt",
+      "readable": "originals/other/Dukat för längtan.txt",
+      "text_hash": "17c4ca7bf0145c574368d671e42c180f5300c827025c28124eddc8026a39bc42",
+      "tokens": 831,
+      "is_version": false,
+      "title_key": "dukatforlangtan",
+      "status": "canonical",
+      "canonical": "originals/other/Dukat för längtan.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "readable": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "text_hash": "36f6030a3df242a30ae54022aba01f71f4a989d1ca524483e58bcfb4d12092c5",
+      "tokens": 914,
+      "is_version": false,
+      "title_key": "etiqutourandtheempriciationmanifesto",
+      "status": "canonical",
+      "canonical": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/other/Julen värmer vissa.txt",
+      "readable": "originals/other/Julen värmer vissa.txt",
+      "text_hash": "9b5a85d89effe104fa5a5cae68dd97c52da2e2850d48369b60bacfb202fc232b",
+      "tokens": 535,
+      "is_version": false,
+      "title_key": "julenvarmervissa",
+      "status": "canonical",
+      "canonical": "originals/other/Julen värmer vissa.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -969,6 +1353,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "readable": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "text_hash": "14d9aa986bc3868821723cbbb7a8f2bee55d27f40569b219ccf1a8305922a5fb",
+      "tokens": 276,
+      "is_version": false,
+      "title_key": "strengthofaqcmbrapoemaboutapoem",
+      "status": "canonical",
+      "canonical": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/other/Svensk text.txt",
       "readable": "originals/other/Svensk text.txt",
       "text_hash": "afe68cbd8a12a4bff67a1953b9f1e7a8d8c85a1ab4ef8865f0b63cad13fdc553",
@@ -977,6 +1373,30 @@
       "title_key": "svensktext",
       "status": "canonical",
       "canonical": "originals/other/Svensk text.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/other/Till alla er som har grattt och kommer.txt",
+      "readable": "originals/other/Till alla er som har grattt och kommer.txt",
+      "text_hash": "3f135a25f8fd222f3d11495dfbb44c575995f422df958570e2990978106b9b45",
+      "tokens": 148,
+      "is_version": false,
+      "title_key": "tillallaersomhargratttochkommer",
+      "status": "canonical",
+      "canonical": "originals/other/Till alla er som har grattt och kommer.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/other/To her - To hear - To here (to Jabou).txt",
+      "readable": "originals/other/To her - To hear - To here (to Jabou).txt",
+      "text_hash": "83f2e33b2e80bd3e94aff1ed4554d9a6ffafce62c6ad014f71cb7b0b8ad5b5a8",
+      "tokens": 379,
+      "is_version": false,
+      "title_key": "tohertoheartoheretojabou",
+      "status": "canonical",
+      "canonical": "originals/other/To her - To hear - To here (to Jabou).txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1005,6 +1425,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/other/Wealth inside.txt",
+      "readable": "originals/other/Wealth inside.txt",
+      "text_hash": "0e733176f37cffbc2c9e1366a73f59dd47497842da6f028d992cab68fe8a3100",
+      "tokens": 202,
+      "is_version": false,
+      "title_key": "wealthinside",
+      "status": "canonical",
+      "canonical": "originals/other/Wealth inside.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/A mans life is woeful.rtf",
       "readable": "readable/poetry/A mans life is woeful.rtf.txt",
       "text_hash": "d29492be373698fe567dabd4b12e1f5f2c640ea92265b46dd46453d58a897abf",
@@ -1013,6 +1445,138 @@
       "title_key": "amanslifeiswoeful",
       "status": "canonical",
       "canonical": "originals/poetry/A mans life is woeful.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/A unused gun wins the battle.txt",
+      "readable": "originals/poetry/A unused gun wins the battle.txt",
+      "text_hash": "f9dab611a56e9f449d444c644d11af5583e7f0b2dc3071c54f530678b24c1581",
+      "tokens": 340,
+      "is_version": false,
+      "title_key": "aunusedgunwinsthebattle",
+      "status": "canonical",
+      "canonical": "originals/poetry/A unused gun wins the battle.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/A warriors interior.txt",
+      "readable": "originals/poetry/A warriors interior.txt",
+      "text_hash": "80c2a050f737a2beadff604d3720197c1e21e28d895887d672bd1295d8352a94",
+      "tokens": 184,
+      "is_version": false,
+      "title_key": "awarriorsinterior",
+      "status": "canonical",
+      "canonical": "originals/poetry/A warriors interior.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/A woman who feeds from the shadow.txt",
+      "readable": "originals/poetry/A woman who feeds from the shadow.txt",
+      "text_hash": "c970bb6328132d1f7f13256620a120c449951b56102ad2100e77740a9ce0fed7",
+      "tokens": 139,
+      "is_version": false,
+      "title_key": "awomanwhofeedsfromtheshadow",
+      "status": "canonical",
+      "canonical": "originals/poetry/A woman who feeds from the shadow.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/AI models are less fun than models.txt",
+      "readable": "originals/poetry/AI models are less fun than models.txt",
+      "text_hash": "4c8537f3de44cdbebb667d1120b56e855e43f6c9b16dc7786f2c4640b8f85b8d",
+      "tokens": 552,
+      "is_version": false,
+      "title_key": "aimodelsarelessfunthanmodels",
+      "status": "canonical",
+      "canonical": "originals/poetry/AI models are less fun than models.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Alla sover sött.txt",
+      "readable": "originals/poetry/Alla sover sött.txt",
+      "text_hash": "3501b210b5dd1114da911777a6061adbaa90beaf0d684f4ce5f3c518d1d3b612",
+      "tokens": 306,
+      "is_version": false,
+      "title_key": "allasoversott",
+      "status": "canonical",
+      "canonical": "originals/poetry/Alla sover sött.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Allt eller tinget.txt",
+      "readable": "originals/poetry/Allt eller tinget.txt",
+      "text_hash": "50915316114f420db1f1b3f074740715101a7e051501b2344a8fe36ed2ea6d30",
+      "tokens": 150,
+      "is_version": false,
+      "title_key": "alltellertinget",
+      "status": "canonical",
+      "canonical": "originals/poetry/Allt eller tinget.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Angles of Licorice.txt",
+      "readable": "originals/poetry/Angles of Licorice.txt",
+      "text_hash": "d7f64965a22eb35ac9226e747977478cc493dcfbd3c5b61d712e42e50cccdbd3",
+      "tokens": 107,
+      "is_version": false,
+      "title_key": "anglesoflicorice",
+      "status": "canonical",
+      "canonical": "originals/poetry/Angles of Licorice.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "readable": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "text_hash": "f519bbee63c9c613d5e6d2c774744e785670dc6ca568684fe929700d051ce8ff",
+      "tokens": 596,
+      "is_version": false,
+      "title_key": "anywherewegothereisastorytobeheardvolvermereatoma",
+      "status": "canonical",
+      "canonical": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ashe: Hem.txt",
+      "readable": "originals/poetry/Ashe: Hem.txt",
+      "text_hash": "b764fccddc5ba7cfc8b15206e899767b81f44bd4ad8085302589efc54ac1ed5e",
+      "tokens": 111,
+      "is_version": false,
+      "title_key": "ashehem",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ashe: Hem.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "readable": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "text_hash": "0090f0124d39e1c39b798894c31154a3778e4b24dc60af2078502bc241cea624",
+      "tokens": 318,
+      "is_version": false,
+      "title_key": "attvaratjenixenmedfenixen",
+      "status": "canonical",
+      "canonical": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Bakom orden intet nytt.txt",
+      "readable": "originals/poetry/Bakom orden intet nytt.txt",
+      "text_hash": "6768b00e15b05aeb8dfdf166b941a565e22e1c25638142131e68c87d12e26e44",
+      "tokens": 422,
+      "is_version": false,
+      "title_key": "bakomordenintetnytt",
+      "status": "canonical",
+      "canonical": "originals/poetry/Bakom orden intet nytt.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1029,6 +1593,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Battle of two royales.txt",
+      "readable": "originals/poetry/Battle of two royales.txt",
+      "text_hash": "981558a96f604e65d00b577b1f7db5cdecc41c589249b5cf0bc8c7c6eed9b995",
+      "tokens": 94,
+      "is_version": false,
+      "title_key": "battleoftworoyales",
+      "status": "canonical",
+      "canonical": "originals/poetry/Battle of two royales.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/Bed.rtf",
       "readable": "readable/poetry/Bed.rtf.txt",
       "text_hash": "296dfeb34e05669ae10d11c68026ece56edddb0f94291577e9779ed14424b010",
@@ -1037,6 +1613,54 @@
       "title_key": "bed",
       "status": "canonical",
       "canonical": "originals/poetry/Bed.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Bromsmedicinen som försvann.txt",
+      "readable": "originals/poetry/Bromsmedicinen som försvann.txt",
+      "text_hash": "10d0cc435ec19606953ac7a1d333c39ca037bffc4205bff0cde5f373fe603596",
+      "tokens": 299,
+      "is_version": false,
+      "title_key": "bromsmedicinensomforsvann",
+      "status": "canonical",
+      "canonical": "originals/poetry/Bromsmedicinen som försvann.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "readable": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "text_hash": "023579424ebd2f2c147bc043b92bb66ca3e63f8a1d5f9e06234007456b78cbae",
+      "tokens": 264,
+      "is_version": false,
+      "title_key": "byggenbrotillvarmentalao",
+      "status": "canonical",
+      "canonical": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Circles.txt",
+      "readable": "originals/poetry/Circles.txt",
+      "text_hash": "be959d5d58177c6a1dab4272398242ba3bba1ed9123f55e44d514b5033cc70f9",
+      "tokens": 88,
+      "is_version": false,
+      "title_key": "circles",
+      "status": "canonical",
+      "canonical": "originals/poetry/Circles.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Contemporary Killing Seasons.txt",
+      "readable": "originals/poetry/Contemporary Killing Seasons.txt",
+      "text_hash": "b89816189958367c1579e6a91286cadff5e1441190efcd34c8282ed25e0b25cd",
+      "tokens": 382,
+      "is_version": false,
+      "title_key": "contemporarykillingseasons",
+      "status": "canonical",
+      "canonical": "originals/poetry/Contemporary Killing Seasons.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1053,6 +1677,54 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "readable": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "text_hash": "fff41f2e6256083a483eaccfb698d846722660b84ea9ec41ec29bf0f7c0e0ef9",
+      "tokens": 106,
+      "is_version": false,
+      "title_key": "couraestunventquifaitrespirerlecur",
+      "status": "canonical",
+      "canonical": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Delicately addressing temptations.txt",
+      "readable": "originals/poetry/Delicately addressing temptations.txt",
+      "text_hash": "153fd1ba57cd6befff364e1575b7daf398b64e920617cd0bc316dc6fab717203",
+      "tokens": 211,
+      "is_version": false,
+      "title_key": "delicatelyaddressingtemptations",
+      "status": "canonical",
+      "canonical": "originals/poetry/Delicately addressing temptations.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Den där.txt",
+      "readable": "originals/poetry/Den där.txt",
+      "text_hash": "1eb77dc33c0c43c603490ba352cdab835a1a5e7a18aff78a8ef8980c0a10fb38",
+      "tokens": 67,
+      "is_version": false,
+      "title_key": "dendar",
+      "status": "canonical",
+      "canonical": "originals/poetry/Den där.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "readable": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "text_hash": "711b42faee61530d9d27d5843dfaa03b81afcd87fcc10b146351f323e5c2ce63",
+      "tokens": 257,
+      "is_version": false,
+      "title_key": "detbastaarblodigelndistanslopning",
+      "status": "canonical",
+      "canonical": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/Draft by tenicious settings of raw .rtf",
       "readable": "readable/poetry/Draft by tenicious settings of raw .rtf.txt",
       "text_hash": "9a2ab0e336b9ad12e52f78a9cd83d921c10b684c3910cd24f4d87ee1bbbbabb0",
@@ -1061,6 +1733,342 @@
       "title_key": "draftbytenicioussettingsofraw",
       "status": "canonical",
       "canonical": "originals/poetry/Draft by tenicious settings of raw .rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Drift.txt",
+      "readable": "originals/poetry/Drift.txt",
+      "text_hash": "4aa0e08ce2ef7ac694b05f6071e9069612d7dfd460a70e0764eeb2d71c1a910a",
+      "tokens": 124,
+      "is_version": false,
+      "title_key": "drift",
+      "status": "canonical",
+      "canonical": "originals/poetry/Drift.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Däret Bort-anden.txt",
+      "readable": "originals/poetry/Däret Bort-anden.txt",
+      "text_hash": "4e2a376d5b4e3e899e5cfd45ba4f6384d4ec7b52f802ea48a4f2649e0ba6c930",
+      "tokens": 542,
+      "is_version": false,
+      "title_key": "daretbortanden",
+      "status": "canonical",
+      "canonical": "originals/poetry/Däret Bort-anden.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Däribland en smula stillhet.txt",
+      "readable": "originals/poetry/Däribland en smula stillhet.txt",
+      "text_hash": "ecd488426fc4931a8084693c8fe7dc2ced39575978e9010e11552f813c5366bd",
+      "tokens": 254,
+      "is_version": false,
+      "title_key": "dariblandensmulastillhet",
+      "status": "canonical",
+      "canonical": "originals/poetry/Däribland en smula stillhet.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Emberance.txt",
+      "readable": "originals/poetry/Emberance.txt",
+      "text_hash": "8a751372a4b956ead9159e9caaa6404252861b7cb82ad3618caea77d003b1743",
+      "tokens": 93,
+      "is_version": false,
+      "title_key": "emberance",
+      "status": "canonical",
+      "canonical": "originals/poetry/Emberance.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "readable": "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "text_hash": "464e83338376914670246be787ccf023e84774e3c40ceadafc86548433b93600",
+      "tokens": 240,
+      "is_version": false,
+      "title_key": "emmaljsasarsdeles",
+      "status": "canonical",
+      "canonical": "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/En mittfältare mitt i livet.txt",
+      "readable": "originals/poetry/En mittfältare mitt i livet.txt",
+      "text_hash": "d2954bf349df41d198d6ef7b58a72edb9a3d3e8492950aeb142884574ae59493",
+      "tokens": 464,
+      "is_version": false,
+      "title_key": "enmittfaltaremittilivet",
+      "status": "canonical",
+      "canonical": "originals/poetry/En mittfältare mitt i livet.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/En text till en youghurt (blåbär).txt",
+      "readable": "originals/poetry/En text till en youghurt (blåbär).txt",
+      "text_hash": "5de0293923aa3c3779acd7156e26f9b65e75df5a91b8d21f316dafe536fb192c",
+      "tokens": 332,
+      "is_version": false,
+      "title_key": "entexttillenyoughurtblabar",
+      "status": "canonical",
+      "canonical": "originals/poetry/En text till en youghurt (blåbär).txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/En tidafördriven lexikån.txt",
+      "readable": "originals/poetry/En tidafördriven lexikån.txt",
+      "text_hash": "44a391a8504b770fef53c6302dd298bd87fbb525c9e33a6262c22465d8cbd26a",
+      "tokens": 298,
+      "is_version": false,
+      "title_key": "entidafordrivenlexikan",
+      "status": "canonical",
+      "canonical": "originals/poetry/En tidafördriven lexikån.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/En typis obelisk i arslet.txt",
+      "readable": "originals/poetry/En typis obelisk i arslet.txt",
+      "text_hash": "27615b312a04cdcfa0aaa6cdb443de02db6a23ea4bf218cb841b75f20d8e24f3",
+      "tokens": 475,
+      "is_version": false,
+      "title_key": "entypisobeliskiarslet",
+      "status": "canonical",
+      "canonical": "originals/poetry/En typis obelisk i arslet.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ett medikament för is.txt",
+      "readable": "originals/poetry/Ett medikament för is.txt",
+      "text_hash": "4ea6c3815d049b699605b253785034ebbe3f70e26ce6a1f4f34be3a8e6ac253b",
+      "tokens": 177,
+      "is_version": false,
+      "title_key": "ettmedikamentforis",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ett medikament för is.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ett moment klockan 22.txt",
+      "readable": "originals/poetry/Ett moment klockan 22.txt",
+      "text_hash": "41463a14ab07e4f4e11e2525dc123138d083a89bb59012c684786b9deac30c12",
+      "tokens": 318,
+      "is_version": false,
+      "title_key": "ettmomentklockan22",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ett moment klockan 22.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Eventually.txt",
+      "readable": "originals/poetry/Eventually.txt",
+      "text_hash": "9d1879541bf6f26e022ff430e7b00ed08cc557cd21a7f0ddbf12527fa3486758",
+      "tokens": 188,
+      "is_version": false,
+      "title_key": "eventually",
+      "status": "canonical",
+      "canonical": "originals/poetry/Eventually.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Flätar och flätar.txt",
+      "readable": "originals/poetry/Flätar och flätar.txt",
+      "text_hash": "979cf748b9dd515f418eb87b6f6a3ca735b42a828b1caf4420521c57730972fc",
+      "tokens": 114,
+      "is_version": false,
+      "title_key": "flatarochflatar",
+      "status": "canonical",
+      "canonical": "originals/poetry/Flätar och flätar.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Folk-Mord-Slut.txt",
+      "readable": "originals/poetry/Folk-Mord-Slut.txt",
+      "text_hash": "dc0132c8583a40fb899abb2512c1f60ac173dbbb6b570e7a9f04ae4987a673fa",
+      "tokens": 209,
+      "is_version": false,
+      "title_key": "folkmordslut",
+      "status": "canonical",
+      "canonical": "originals/poetry/Folk-Mord-Slut.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Front Row Hideout.txt",
+      "readable": "originals/poetry/Front Row Hideout.txt",
+      "text_hash": "819c6e9d089ef16dba2071359b1ce9891e37b9b126aa72b55112c675f922eb56",
+      "tokens": 478,
+      "is_version": false,
+      "title_key": "frontrowhideout",
+      "status": "canonical",
+      "canonical": "originals/poetry/Front Row Hideout.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Gemener.txt",
+      "readable": "originals/poetry/Gemener.txt",
+      "text_hash": "412ca0a053391a41d641d0c9c24e5722c3750738e00031d1411e78c5b98f75cd",
+      "tokens": 200,
+      "is_version": false,
+      "title_key": "gemener",
+      "status": "canonical",
+      "canonical": "originals/poetry/Gemener.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Går på glas.txt",
+      "readable": "originals/poetry/Går på glas.txt",
+      "text_hash": "5d6b3489e39fffd49cf2b4f7004282d6fe6409f5b121805e672725464044d9bc",
+      "tokens": 202,
+      "is_version": false,
+      "title_key": "garpaglas",
+      "status": "canonical",
+      "canonical": "originals/poetry/Går på glas.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "readable": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "text_hash": "43afe429dd7c8d463250ccd9a3ff6e306583b3c0f1d54e954afc7a28a0b1f275",
+      "tokens": 194,
+      "is_version": false,
+      "title_key": "hantverketnervlatning",
+      "status": "canonical",
+      "canonical": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Hrämndeologi.txt",
+      "readable": "originals/poetry/Hrämndeologi.txt",
+      "text_hash": "99d0c464f756a630905fc8185c6d164a41f1cd2a3f4808387611cd6d4e3105f5",
+      "tokens": 178,
+      "is_version": false,
+      "title_key": "hramndeologi",
+      "status": "canonical",
+      "canonical": "originals/poetry/Hrämndeologi.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Hämden röda tråd.txt",
+      "readable": "originals/poetry/Hämden röda tråd.txt",
+      "text_hash": "3253fe4d47381bba79e75e36a629483137dd6a49d7c7b4465aef353169fa83e9",
+      "tokens": 1043,
+      "is_version": false,
+      "title_key": "hamdenrodatrad",
+      "status": "canonical",
+      "canonical": "originals/poetry/Hämden röda tråd.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/I do think….txt",
+      "readable": "originals/poetry/I do think….txt",
+      "text_hash": "205a8ad5dad4358c31716c241dccad311ece2299cb1b9be7c3e946440228a0be",
+      "tokens": 177,
+      "is_version": false,
+      "title_key": "idothink",
+      "status": "canonical",
+      "canonical": "originals/poetry/I do think….txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Illusionist varannan fredag.txt",
+      "readable": "originals/poetry/Illusionist varannan fredag.txt",
+      "text_hash": "c022aa43af7de5753c758e0735c534364208b8ddcdfed39733d755cdc7b9ca96",
+      "tokens": 324,
+      "is_version": false,
+      "title_key": "illusionistvarannanfredag",
+      "status": "canonical",
+      "canonical": "originals/poetry/Illusionist varannan fredag.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "readable": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "text_hash": "47be58c9ea864aa4691eb682d76266bb8a38646b9eed8871eaa1bb15ce807649",
+      "tokens": 221,
+      "is_version": false,
+      "title_key": "ingenblotfiltvidbastfronten",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ironisk Yoga.txt",
+      "readable": "originals/poetry/Ironisk Yoga.txt",
+      "text_hash": "b74be000ab9f656b23adcacc6ad24085cef1704daf991c90819a6aca3be3695a",
+      "tokens": 166,
+      "is_version": false,
+      "title_key": "ironiskyoga",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ironisk Yoga.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/It would actually have been resolved.txt",
+      "readable": "originals/poetry/It would actually have been resolved.txt",
+      "text_hash": "4bca69326d10f6b9755d2746462b3e1acb02d42e90b216302ed039081bc61b93",
+      "tokens": 329,
+      "is_version": false,
+      "title_key": "itwouldactuallyhavebeenresolved",
+      "status": "canonical",
+      "canonical": "originals/poetry/It would actually have been resolved.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Just a….txt",
+      "readable": "originals/poetry/Just a….txt",
+      "text_hash": "f3d0440728d5f05e09c0f8e4a10e383b7dd1395c16bac8c2409c221443648fc4",
+      "tokens": 108,
+      "is_version": false,
+      "title_key": "justa",
+      "status": "canonical",
+      "canonical": "originals/poetry/Just a….txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "readable": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "text_hash": "b9fd5f6cc42e4fdb5904fc54e7a25aea5324e76136259c667e31148b7d52a707",
+      "tokens": 266,
+      "is_version": false,
+      "title_key": "karlekensplasticitetientidavaderl",
+      "status": "canonical",
+      "canonical": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Länge sen tre.txt",
+      "readable": "originals/poetry/Länge sen tre.txt",
+      "text_hash": "8fa2585c173ce138e44b6d90f0e74f1641247fa85da864150f1ad212e7cd2495",
+      "tokens": 364,
+      "is_version": false,
+      "title_key": "langesentre",
+      "status": "canonical",
+      "canonical": "originals/poetry/Länge sen tre.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1077,6 +2085,18 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Natten.txt",
+      "readable": "originals/poetry/Natten.txt",
+      "text_hash": "ef920e93b9a73bac2866c436efff1a261762e6d0d7c1bd088f418c67316110a5",
+      "tokens": 73,
+      "is_version": false,
+      "title_key": "natten",
+      "status": "canonical",
+      "canonical": "originals/poetry/Natten.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/Not so much of anything-moment is now .rtf",
       "readable": "readable/poetry/Not so much of anything-moment is now .rtf.txt",
       "text_hash": "dd37b6c05f96141fd19fb990427653ce17bc5b0f7473884df8dbf8ebb4e7b106",
@@ -1089,6 +2109,54 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Now.txt",
+      "readable": "originals/poetry/Now.txt",
+      "text_hash": "b65045eb35555a928e0f687995b2721cf912e24e56d8e4817bef5e3c00259c97",
+      "tokens": 225,
+      "is_version": false,
+      "title_key": "now",
+      "status": "canonical",
+      "canonical": "originals/poetry/Now.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Nya tider är alltid här.txt",
+      "readable": "originals/poetry/Nya tider är alltid här.txt",
+      "text_hash": "b4eb3c43244d1b6e095e818b8a0a83856c70aa6ce2d883f017888c6f2cd7929f",
+      "tokens": 238,
+      "is_version": false,
+      "title_key": "nyatideraralltidhar",
+      "status": "canonical",
+      "canonical": "originals/poetry/Nya tider är alltid här.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ohm.txt",
+      "readable": "originals/poetry/Ohm.txt",
+      "text_hash": "6576ef93220b906c97da102ad4e349a75a9cc5e1ea4b2d0eaea69b2cbb32516a",
+      "tokens": 116,
+      "is_version": false,
+      "title_key": "ohm",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ohm.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "readable": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "text_hash": "8e93a4c8c70bafe74de511a5aec4eeaeebf49a3414a31206211fc758cdd635a2",
+      "tokens": 345,
+      "is_version": false,
+      "title_key": "ongazaingazabeinggaza",
+      "status": "canonical",
+      "canonical": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/Oral quest.rtf",
       "readable": "readable/poetry/Oral quest.rtf.txt",
       "text_hash": "2970e19ac1678d266fe41fb63e12c190c92b20c126268435f32712947db5ddf9",
@@ -1097,6 +2165,30 @@
       "title_key": "oralquest",
       "status": "canonical",
       "canonical": "originals/poetry/Oral quest.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Ovanför kansliet.txt",
+      "readable": "originals/poetry/Ovanför kansliet.txt",
+      "text_hash": "5b358974bb8a6381d68cb526620099fac2334f5534f46a86de824bf89899cff4",
+      "tokens": 352,
+      "is_version": false,
+      "title_key": "ovanforkansliet",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ovanför kansliet.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Pappa Panda Pilot.txt",
+      "readable": "originals/poetry/Pappa Panda Pilot.txt",
+      "text_hash": "bd4c72c074f94065c1c3297238ca2fb746667396cc17e690b575a1710e71a4cd",
+      "tokens": 159,
+      "is_version": false,
+      "title_key": "pappapandapilot",
+      "status": "canonical",
+      "canonical": "originals/poetry/Pappa Panda Pilot.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1125,6 +2217,186 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Reder ut oreda….txt",
+      "readable": "originals/poetry/Reder ut oreda….txt",
+      "text_hash": "fbc25e5abd2dddc848ef10f70a287edff45525dbbb96b08ef0ef5fd7a04e5027",
+      "tokens": 294,
+      "is_version": false,
+      "title_key": "rederutoreda",
+      "status": "canonical",
+      "canonical": "originals/poetry/Reder ut oreda….txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Rund smak & Tvärs kast.txt",
+      "readable": "originals/poetry/Rund smak & Tvärs kast.txt",
+      "text_hash": "be75c78eddee71f9a7b19c1e0e5bd49ecab27bdde048d919b12ee8b211abfa9a",
+      "tokens": 245,
+      "is_version": false,
+      "title_key": "rundsmaktvarskast",
+      "status": "canonical",
+      "canonical": "originals/poetry/Rund smak & Tvärs kast.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/She made it  -  A girl and a boy.txt",
+      "readable": "originals/poetry/She made it  -  A girl and a boy.txt",
+      "text_hash": "aa881fba7b2fe0db97221c20c01f6a376c70147715ab99c5240b80631f3121a0",
+      "tokens": 370,
+      "is_version": false,
+      "title_key": "shemadeitagirlandaboy",
+      "status": "canonical",
+      "canonical": "originals/poetry/She made it  -  A girl and a boy.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Sjurätters matprosa.txt",
+      "readable": "originals/poetry/Sjurätters matprosa.txt",
+      "text_hash": "13c93b994e20f20a2db9b6266e95999a3ddd20aa47fec8b99dcb6d23c13587dd",
+      "tokens": 349,
+      "is_version": false,
+      "title_key": "sjurattersmatprosa",
+      "status": "canonical",
+      "canonical": "originals/poetry/Sjurätters matprosa.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Slöseriet.txt",
+      "readable": "originals/poetry/Slöseriet.txt",
+      "text_hash": "34a5341b49dea551e3c79db4429c9b5bbf2cf55b746f3905fd12601d7db1cf72",
+      "tokens": 242,
+      "is_version": false,
+      "title_key": "sloseriet",
+      "status": "canonical",
+      "canonical": "originals/poetry/Slöseriet.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Spiller.txt",
+      "readable": "originals/poetry/Spiller.txt",
+      "text_hash": "bdbe0f17ad48c6b73e9e02188079c0599f7e727bef69455bb1a48da077560f28",
+      "tokens": 17,
+      "is_version": false,
+      "title_key": "spiller",
+      "status": "canonical",
+      "canonical": "originals/poetry/Spiller.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Spirulina from the Ironclad city.txt",
+      "readable": "originals/poetry/Spirulina from the Ironclad city.txt",
+      "text_hash": "1c777cc61fa4775115bb6853ae1aa49c34926db3469215f107b09d2e98024933",
+      "tokens": 176,
+      "is_version": false,
+      "title_key": "spirulinafromtheironcladcity",
+      "status": "canonical",
+      "canonical": "originals/poetry/Spirulina from the Ironclad city.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Talar tillbaka.txt",
+      "readable": "originals/poetry/Talar tillbaka.txt",
+      "text_hash": "86d4438109fdcc9bd40789a18d3520e7d9583c11cbf02ac6c2122a99b2ea1746",
+      "tokens": 36,
+      "is_version": false,
+      "title_key": "talartillbaka",
+      "status": "canonical",
+      "canonical": "originals/poetry/Talar tillbaka.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Tellusen & Terrängen.txt",
+      "readable": "originals/poetry/Tellusen & Terrängen.txt",
+      "text_hash": "336fc5e2a107fed575b4ff269e274b75ef29cd94af82d6334b3f2ff63bfff873",
+      "tokens": 142,
+      "is_version": false,
+      "title_key": "tellusenterrangen",
+      "status": "canonical",
+      "canonical": "originals/poetry/Tellusen & Terrängen.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "readable": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "text_hash": "7a843b176de3f8a753ad96a1ab879593e5db7d0256286be71f5e82921f6722cd",
+      "tokens": 116,
+      "is_version": false,
+      "title_key": "temajagvillocksaha",
+      "status": "canonical",
+      "canonical": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Tempura.txt",
+      "readable": "originals/poetry/Tempura.txt",
+      "text_hash": "2b325e32e1c8dc05fbdc56eb5ed469ce352f9e79cb6c5710d2170b177e245494",
+      "tokens": 40,
+      "is_version": false,
+      "title_key": "tempura",
+      "status": "canonical",
+      "canonical": "originals/poetry/Tempura.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The C that is me.txt",
+      "readable": "originals/poetry/The C that is me.txt",
+      "text_hash": "23d0f85307572635acde684bb8f79997e123deb280713fc1f72a4baab877986f",
+      "tokens": 355,
+      "is_version": false,
+      "title_key": "thecthatisme",
+      "status": "canonical",
+      "canonical": "originals/poetry/The C that is me.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "readable": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "text_hash": "d8fb9b48995d454bfef08e0fd95332864169db28dc07b55cc4c73c95648c5a47",
+      "tokens": 523,
+      "is_version": false,
+      "title_key": "thedeathofthegoldentoothfairythedentalplague",
+      "status": "canonical",
+      "canonical": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The Grace of it all.txt",
+      "readable": "originals/poetry/The Grace of it all.txt",
+      "text_hash": "c51be88d689cf6925f18cb0d8e1bb1e9ed29647c61320b857fdea01dcebf0af4",
+      "tokens": 376,
+      "is_version": false,
+      "title_key": "thegraceofitall",
+      "status": "canonical",
+      "canonical": "originals/poetry/The Grace of it all.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+      "readable": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+      "text_hash": "4c6b18e3a0069b2830c988a779ea67c87fda3df0d318bf89fa2cf892b5c77780",
+      "tokens": 463,
+      "is_version": false,
+      "title_key": "thehomosapianinvoluntarilyarsonist",
+      "status": "canonical",
+      "canonical": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/The Hy The Man the story.rtf",
       "readable": "readable/poetry/The Hy The Man the story.rtf.txt",
       "text_hash": "0362350321b61ac21f39ce2e6565afd86f43bce28c88dac4178d4999a3ea4903",
@@ -1133,6 +2405,102 @@
       "title_key": "thehythemanthestory",
       "status": "canonical",
       "canonical": "originals/poetry/The Hy The Man the story.rtf",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The Tilt.txt",
+      "readable": "originals/poetry/The Tilt.txt",
+      "text_hash": "72e872882c20a6abd86a8fb4482274556fc5da88ae04c6efdd49412fd9bbcabf",
+      "tokens": 156,
+      "is_version": false,
+      "title_key": "thetilt",
+      "status": "canonical",
+      "canonical": "originals/poetry/The Tilt.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The graunlarity of you.txt",
+      "readable": "originals/poetry/The graunlarity of you.txt",
+      "text_hash": "af7aaa384dca93cddf3e754984bdaaacc10d72ccf17b9c4f7eba78cc61cf3e61",
+      "tokens": 141,
+      "is_version": false,
+      "title_key": "thegraunlarityofyou",
+      "status": "canonical",
+      "canonical": "originals/poetry/The graunlarity of you.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/The lumnious haze is now upon.txt",
+      "readable": "originals/poetry/The lumnious haze is now upon.txt",
+      "text_hash": "4a6ee058cc8115447710b173373db79e2ecb56a7829ac09027dc953c0ea78587",
+      "tokens": 47,
+      "is_version": false,
+      "title_key": "thelumnioushazeisnowupon",
+      "status": "canonical",
+      "canonical": "originals/poetry/The lumnious haze is now upon.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/There is no benevolent benefits.txt",
+      "readable": "originals/poetry/There is no benevolent benefits.txt",
+      "text_hash": "89f3b3c4c425d4f28915684b8d69fd18c504631c609cb27e14fc80185ae13578",
+      "tokens": 195,
+      "is_version": false,
+      "title_key": "thereisnobenevolentbenefits",
+      "status": "canonical",
+      "canonical": "originals/poetry/There is no benevolent benefits.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Till Salu.txt",
+      "readable": "originals/poetry/Till Salu.txt",
+      "text_hash": "1baf9f592385e2fe281b1b644bfbb171885077e3c663fa8f603122e350bc7433",
+      "tokens": 207,
+      "is_version": false,
+      "title_key": "tillsalu",
+      "status": "canonical",
+      "canonical": "originals/poetry/Till Salu.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/To a friend.txt",
+      "readable": "originals/poetry/To a friend.txt",
+      "text_hash": "42732b5bad485b7203a55c606dabe5e9ee70c3587572a39073862dcb6005e3f4",
+      "tokens": 314,
+      "is_version": false,
+      "title_key": "toafriend",
+      "status": "canonical",
+      "canonical": "originals/poetry/To a friend.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Trance Europe Express.txt",
+      "readable": "originals/poetry/Trance Europe Express.txt",
+      "text_hash": "640908dfb113d7935b5e674381c9b590c3caf1820bf8df2700cdbf6bd1209998",
+      "tokens": 155,
+      "is_version": false,
+      "title_key": "tranceeuropeexpress",
+      "status": "canonical",
+      "canonical": "originals/poetry/Trance Europe Express.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Travers -.txt",
+      "readable": "originals/poetry/Travers -.txt",
+      "text_hash": "993672a9f92f7dd8832ac6bf7f3a66c2972392f91ec1f7a65883f3a6e332b854",
+      "tokens": 260,
+      "is_version": false,
+      "title_key": "travers",
+      "status": "canonical",
+      "canonical": "originals/poetry/Travers -.txt",
       "similarity": 1.0,
       "reason": "unique_source_text"
     },
@@ -1149,6 +2517,126 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/Trägen terräng.txt",
+      "readable": "originals/poetry/Trägen terräng.txt",
+      "text_hash": "5717832fcc41b698578cc01e5a1201a902df587152a5da3db7796b26dc0dd00d",
+      "tokens": 29,
+      "is_version": false,
+      "title_key": "tragenterrang",
+      "status": "canonical",
+      "canonical": "originals/poetry/Trägen terräng.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Täljer & Yxar.txt",
+      "readable": "originals/poetry/Täljer & Yxar.txt",
+      "text_hash": "3654ef543126410a30545a072fda697b35a916236dad8818ea8c724500fbd239",
+      "tokens": 148,
+      "is_version": false,
+      "title_key": "taljeryxar",
+      "status": "canonical",
+      "canonical": "originals/poetry/Täljer & Yxar.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Undran om var gränsen går -.txt",
+      "readable": "originals/poetry/Undran om var gränsen går -.txt",
+      "text_hash": "0f7139971b1acb83dd8aa16fc5007a66f5e3c8ead283193f8952842217f75c28",
+      "tokens": 118,
+      "is_version": false,
+      "title_key": "undranomvargransengar",
+      "status": "canonical",
+      "canonical": "originals/poetry/Undran om var gränsen går -.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Vad betyder förlåt.txt",
+      "readable": "originals/poetry/Vad betyder förlåt.txt",
+      "text_hash": "5f5ddb8b37266ca86ad5f7ff0d9b2e074db6cc102f9189ffc6ffdce3c948e6fe",
+      "tokens": 234,
+      "is_version": false,
+      "title_key": "vadbetyderforlat",
+      "status": "canonical",
+      "canonical": "originals/poetry/Vad betyder förlåt.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "readable": "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "text_hash": "81310f9bafc3c63629d5bc5e58a8517052bfe8bd717d7fc0af702d95ed8298b4",
+      "tokens": 267,
+      "is_version": false,
+      "title_key": "varforatervioftaosssjalva",
+      "status": "canonical",
+      "canonical": "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Välkommen till dig.txt",
+      "readable": "originals/poetry/Välkommen till dig.txt",
+      "text_hash": "8aa86b07b5e50be4ba0889fe0acd7e8bacee774440e6ffb4ea872ddf41bb063d",
+      "tokens": 110,
+      "is_version": false,
+      "title_key": "valkommentilldig",
+      "status": "canonical",
+      "canonical": "originals/poetry/Välkommen till dig.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "readable": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "text_hash": "00abe28c93ae0184563046b606eae5cbda36ef42c81b6e7ad291d0af34a779a5",
+      "tokens": 51,
+      "is_version": false,
+      "title_key": "varsaddhostsadd",
+      "status": "canonical",
+      "canonical": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Vårätt.txt",
+      "readable": "originals/poetry/Vårätt.txt",
+      "text_hash": "685a4b92690b0ea952ccd02f2c3c3bd5ac50d0b6e284311772dcf262787cccf7",
+      "tokens": 128,
+      "is_version": false,
+      "title_key": "varatt",
+      "status": "canonical",
+      "canonical": "originals/poetry/Vårätt.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/We love when we be dancing.txt",
+      "readable": "originals/poetry/We love when we be dancing.txt",
+      "text_hash": "7c8fd9ed471c6afd5c35f5fa2288c109c0ef4eb08179b1a0f425885c6202d9c1",
+      "tokens": 214,
+      "is_version": false,
+      "title_key": "welovewhenwebedancing",
+      "status": "canonical",
+      "canonical": "originals/poetry/We love when we be dancing.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Wondering Heights.txt",
+      "readable": "originals/poetry/Wondering Heights.txt",
+      "text_hash": "de2669463ed311d3d6826643ab3c5cadd5c0efd8876e353e430140e5566d1b48",
+      "tokens": 559,
+      "is_version": false,
+      "title_key": "wonderingheights",
+      "status": "canonical",
+      "canonical": "originals/poetry/Wondering Heights.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
       "original": "originals/poetry/You and Mr Pan.doc",
       "readable": "readable/poetry/You and Mr Pan.doc.txt",
       "text_hash": "b1e10ac078a611bebdceac6cc0cf1ea6376a55bb761c1728d6711e3c58c29e33",
@@ -1161,6 +2649,42 @@
       "reason": "unique_source_text"
     },
     {
+      "original": "originals/poetry/_versions/Gemener - version 2.txt",
+      "readable": "originals/poetry/_versions/Gemener - version 2.txt",
+      "text_hash": "2dacfebbaed5ff27b8e010b3016006ff2b05f532eb187aa60baf573640ef49ae",
+      "tokens": 195,
+      "is_version": true,
+      "title_key": "gemener",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/Gemener.txt",
+      "similarity": 0.9643,
+      "reason": "explicit_source_version"
+    },
+    {
+      "original": "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt",
+      "readable": "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt",
+      "text_hash": "281f97ce1c13506592206997669fd04c37eb37f5a636e19d411cebb8a0a9422f",
+      "tokens": 219,
+      "is_version": true,
+      "title_key": "ingenblotfiltvidbastfronten",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "similarity": 0.9286,
+      "reason": "explicit_source_version"
+    },
+    {
+      "original": "originals/poetry/_versions/Sjurätters matprosa - version 2.txt",
+      "readable": "originals/poetry/_versions/Sjurätters matprosa - version 2.txt",
+      "text_hash": "7d795179f2550f8c6c4532e58eb2fc717a0810b4b81f1e7ec9efccabb2301591",
+      "tokens": 344,
+      "is_version": true,
+      "title_key": "sjurattersmatprosa",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/Sjurätters matprosa.txt",
+      "similarity": 0.9741,
+      "reason": "explicit_source_version"
+    },
+    {
       "original": "originals/poetry/_versions/Säkerhetskopia avMaka Löst dikt.doc",
       "readable": "readable/poetry/Säkerhetskopia avMaka Löst dikt.doc.txt",
       "text_hash": "ea4a0c6c985a27fc6be8b44cbb56f466759bafbc4637543b88bca4e429dce7fa",
@@ -1171,6 +2695,66 @@
       "canonical": "originals/poetry/Maka Löst dikt.doc",
       "similarity": 0.9429,
       "reason": "near_identical_text"
+    },
+    {
+      "original": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "readable": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "text_hash": "4ebd3a9f5a4bbec67fa2f07c3c9896b520efcb713d1a9d3fb1d9c88d13338931",
+      "tokens": 474,
+      "is_version": true,
+      "title_key": "thedeathofthegoldentoothfairythedentalplague",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "similarity": 0.0313,
+      "reason": "explicit_source_version"
+    },
+    {
+      "original": "originals/poetry/_versions/Vårätt - version 2.txt",
+      "readable": "originals/poetry/_versions/Vårätt - version 2.txt",
+      "text_hash": "572968bf74b17c326ad07e02523ed476f677ae3b1aa869abc55c3050b4d484f1",
+      "tokens": 123,
+      "is_version": true,
+      "title_key": "varatt",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/Vårätt.txt",
+      "similarity": 0.9435,
+      "reason": "explicit_source_version"
+    },
+    {
+      "original": "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "readable": "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "text_hash": "0b5cbe69347332d0ea2a0f8b7d4c635a5ff912de8585c6ba9a51179326a19b7c",
+      "tokens": 229,
+      "is_version": true,
+      "title_key": "onskarvittochbrett",
+      "status": "duplicate_or_version",
+      "canonical": "originals/poetry/Önskar vitt och brett.txt",
+      "similarity": 0.9231,
+      "reason": "explicit_source_version"
+    },
+    {
+      "original": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "readable": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "text_hash": "5db6a62af2998fa7bf585cbf62cadb74d14a8d1952f68525e6e99ad37f264f78",
+      "tokens": 382,
+      "is_version": false,
+      "title_key": "ogonsomfryserblickarsomvarmer",
+      "status": "canonical",
+      "canonical": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
+    {
+      "original": "originals/poetry/Önskar vitt och brett.txt",
+      "readable": "originals/poetry/Önskar vitt och brett.txt",
+      "text_hash": "00fb23f39118a90f6166e60c8b2e0773f3eb287a169536c9c8b9110bda84667e",
+      "tokens": 229,
+      "is_version": false,
+      "title_key": "onskarvittochbrett",
+      "status": "canonical",
+      "canonical": "originals/poetry/Önskar vitt och brett.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
     },
     {
       "original": "originals/recording/Black belt .rtf",
@@ -1511,6 +3095,12 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/A bit of a tragedy.txt",
+      "members": [
+        "originals/lyrics/A bit of a tragedy.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Aks mi bout lyrics.doc",
       "members": [
         "originals/lyrics/Aks mi bout lyrics.doc"
@@ -1526,6 +3116,12 @@
       "canonical": "originals/lyrics/Any Kind of.rtf",
       "members": [
         "originals/lyrics/Any Kind of.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Atlas to di wap.txt",
+      "members": [
+        "originals/lyrics/Atlas to di wap.txt"
       ]
     },
     {
@@ -1589,6 +3185,18 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Couteraction Housecleaning.txt",
+      "members": [
+        "originals/lyrics/Couteraction Housecleaning.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Crea.txt",
+      "members": [
+        "originals/lyrics/Crea.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Daddy Ferma - Endless story.rtf",
       "members": [
         "originals/lyrics/Daddy Ferma - Endless story.rtf"
@@ -1598,6 +3206,12 @@
       "canonical": "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf",
       "members": [
         "originals/lyrics/Daddy Ferma - Tribute to di woman.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Diamonds & Fruit.txt",
+      "members": [
+        "originals/lyrics/Diamonds & Fruit.txt"
       ]
     },
     {
@@ -1649,6 +3263,12 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Glitch.txt",
+      "members": [
+        "originals/lyrics/Glitch.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Golddigga treaty.rtf",
       "members": [
         "originals/lyrics/Golddigga treaty.rtf"
@@ -1658,6 +3278,18 @@
       "canonical": "originals/lyrics/Handbook for mercy.rtf",
       "members": [
         "originals/lyrics/Handbook for mercy.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/How aboy that.txt",
+      "members": [
+        "originals/lyrics/How aboy that.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/I am lyrically gifted.txt",
+      "members": [
+        "originals/lyrics/I am lyrically gifted.txt"
       ]
     },
     {
@@ -1685,9 +3317,46 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Love Algebra.txt",
+      "members": [
+        "originals/lyrics/Love Algebra.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Lyrical Bonde Rhymes.doc",
       "members": [
         "originals/lyrics/Lyrical Bonde Rhymes.doc"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Lyrical Bonde – Brand ny stil.txt",
+      "members": [
+        "originals/lyrics/Lyrical Bonde – Brand ny stil.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Lyrics till Wolverine dans.txt",
+      "members": [
+        "originals/lyrics/Lyrics till Wolverine dans.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Message from di yard.txt",
+      "members": [
+        "originals/lyrics/Message from di yard.txt",
+        "originals/lyrics/_versions/Message from di yard - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Min första punk-text (typ) om julen.txt",
+      "members": [
+        "originals/lyrics/Min första punk-text (typ) om julen.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Modern Angel.txt",
+      "members": [
+        "originals/lyrics/Modern Angel.txt"
       ]
     },
     {
@@ -1700,6 +3369,12 @@
       "canonical": "originals/lyrics/Mr Gatcrasha.rtf",
       "members": [
         "originals/lyrics/Mr Gatcrasha.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Mr Mayhem.txt",
+      "members": [
+        "originals/lyrics/Mr Mayhem.txt"
       ]
     },
     {
@@ -1763,9 +3438,27 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Sippin on sin n juice.txt",
+      "members": [
+        "originals/lyrics/Sippin on sin n juice.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "members": [
+        "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Skrattkommitén.rtf",
       "members": [
         "originals/lyrics/Skrattkommitén.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "members": [
+        "originals/lyrics/So they say  -  I been around since early one day.txt"
       ]
     },
     {
@@ -1806,9 +3499,21 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/The Awakening.txt",
+      "members": [
+        "originals/lyrics/The Awakening.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/The Hatter.rtf",
       "members": [
         "originals/lyrics/The Hatter.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/The Whisperer.txt",
+      "members": [
+        "originals/lyrics/The Whisperer.txt"
       ]
     },
     {
@@ -1836,9 +3541,27 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Tremble.txt",
+      "members": [
+        "originals/lyrics/Tremble.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Trespassing my odds.txt",
+      "members": [
+        "originals/lyrics/Trespassing my odds.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/Two shoelace inna tangle.rtf",
       "members": [
         "originals/lyrics/Two shoelace inna tangle.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "members": [
+        "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt"
       ]
     },
     {
@@ -1860,9 +3583,33 @@
       ]
     },
     {
+      "canonical": "originals/lyrics/Waking up to the sound of the ancient.txt",
+      "members": [
+        "originals/lyrics/Waking up to the sound of the ancient.txt"
+      ]
+    },
+    {
       "canonical": "originals/lyrics/War end.rtf",
       "members": [
         "originals/lyrics/War end.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/When inna di studio.txt",
+      "members": [
+        "originals/lyrics/When inna di studio.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Whirlwind lovin.txt",
+      "members": [
+        "originals/lyrics/Whirlwind lovin.txt"
+      ]
+    },
+    {
+      "canonical": "originals/lyrics/Wonder and get lost please.txt",
+      "members": [
+        "originals/lyrics/Wonder and get lost please.txt"
       ]
     },
     {
@@ -1909,9 +3656,33 @@
       ]
     },
     {
+      "canonical": "originals/other/An aboundance of love.txt",
+      "members": [
+        "originals/other/An aboundance of love.txt"
+      ]
+    },
+    {
       "canonical": "originals/other/Blickar möts.txt",
       "members": [
         "originals/other/Blickar möts.txt"
+      ]
+    },
+    {
+      "canonical": "originals/other/Dukat för längtan.txt",
+      "members": [
+        "originals/other/Dukat för längtan.txt"
+      ]
+    },
+    {
+      "canonical": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "members": [
+        "originals/other/Etiqutour and the Empriciation Manifesto.txt"
+      ]
+    },
+    {
+      "canonical": "originals/other/Julen värmer vissa.txt",
+      "members": [
+        "originals/other/Julen värmer vissa.txt"
       ]
     },
     {
@@ -1921,9 +3692,27 @@
       ]
     },
     {
+      "canonical": "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt",
+      "members": [
+        "originals/other/Strength of a QCMBR  -  A poem about a Poem.txt"
+      ]
+    },
+    {
       "canonical": "originals/other/Svensk text.txt",
       "members": [
         "originals/other/Svensk text.txt"
+      ]
+    },
+    {
+      "canonical": "originals/other/Till alla er som har grattt och kommer.txt",
+      "members": [
+        "originals/other/Till alla er som har grattt och kommer.txt"
+      ]
+    },
+    {
+      "canonical": "originals/other/To her - To hear - To here (to Jabou).txt",
+      "members": [
+        "originals/other/To her - To hear - To here (to Jabou).txt"
       ]
     },
     {
@@ -1939,9 +3728,81 @@
       ]
     },
     {
+      "canonical": "originals/other/Wealth inside.txt",
+      "members": [
+        "originals/other/Wealth inside.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/A mans life is woeful.rtf",
       "members": [
         "originals/poetry/A mans life is woeful.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/A unused gun wins the battle.txt",
+      "members": [
+        "originals/poetry/A unused gun wins the battle.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/A warriors interior.txt",
+      "members": [
+        "originals/poetry/A warriors interior.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/A woman who feeds from the shadow.txt",
+      "members": [
+        "originals/poetry/A woman who feeds from the shadow.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/AI models are less fun than models.txt",
+      "members": [
+        "originals/poetry/AI models are less fun than models.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Alla sover sött.txt",
+      "members": [
+        "originals/poetry/Alla sover sött.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Allt eller tinget.txt",
+      "members": [
+        "originals/poetry/Allt eller tinget.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Angles of Licorice.txt",
+      "members": [
+        "originals/poetry/Angles of Licorice.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt",
+      "members": [
+        "originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ashe: Hem.txt",
+      "members": [
+        "originals/poetry/Ashe: Hem.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Att vara tjenixen med Fenixen.txt",
+      "members": [
+        "originals/poetry/Att vara tjenixen med Fenixen.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Bakom orden intet nytt.txt",
+      "members": [
+        "originals/poetry/Bakom orden intet nytt.txt"
       ]
     },
     {
@@ -1951,9 +3812,39 @@
       ]
     },
     {
+      "canonical": "originals/poetry/Battle of two royales.txt",
+      "members": [
+        "originals/poetry/Battle of two royales.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/Bed.rtf",
       "members": [
         "originals/poetry/Bed.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Bromsmedicinen som försvann.txt",
+      "members": [
+        "originals/poetry/Bromsmedicinen som försvann.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Bygg en bro till vår mentala Ö.txt",
+      "members": [
+        "originals/poetry/Bygg en bro till vår mentala Ö.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Circles.txt",
+      "members": [
+        "originals/poetry/Circles.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Contemporary Killing Seasons.txt",
+      "members": [
+        "originals/poetry/Contemporary Killing Seasons.txt"
       ]
     },
     {
@@ -1963,9 +3854,203 @@
       ]
     },
     {
+      "canonical": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "members": [
+        "originals/poetry/Coura est un vent qui fait respirer le cœur.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Delicately addressing temptations.txt",
+      "members": [
+        "originals/poetry/Delicately addressing temptations.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Den där.txt",
+      "members": [
+        "originals/poetry/Den där.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
+      "members": [
+        "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/Draft by tenicious settings of raw .rtf",
       "members": [
         "originals/poetry/Draft by tenicious settings of raw .rtf"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Drift.txt",
+      "members": [
+        "originals/poetry/Drift.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Däret Bort-anden.txt",
+      "members": [
+        "originals/poetry/Däret Bort-anden.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Däribland en smula stillhet.txt",
+      "members": [
+        "originals/poetry/Däribland en smula stillhet.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Emberance.txt",
+      "members": [
+        "originals/poetry/Emberance.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Emmalj -  Så särsdeles.txt",
+      "members": [
+        "originals/poetry/Emmalj -  Så särsdeles.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/En mittfältare mitt i livet.txt",
+      "members": [
+        "originals/poetry/En mittfältare mitt i livet.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/En text till en youghurt (blåbär).txt",
+      "members": [
+        "originals/poetry/En text till en youghurt (blåbär).txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/En tidafördriven lexikån.txt",
+      "members": [
+        "originals/poetry/En tidafördriven lexikån.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/En typis obelisk i arslet.txt",
+      "members": [
+        "originals/poetry/En typis obelisk i arslet.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ett medikament för is.txt",
+      "members": [
+        "originals/poetry/Ett medikament för is.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ett moment klockan 22.txt",
+      "members": [
+        "originals/poetry/Ett moment klockan 22.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Eventually.txt",
+      "members": [
+        "originals/poetry/Eventually.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Flätar och flätar.txt",
+      "members": [
+        "originals/poetry/Flätar och flätar.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Folk-Mord-Slut.txt",
+      "members": [
+        "originals/poetry/Folk-Mord-Slut.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Front Row Hideout.txt",
+      "members": [
+        "originals/poetry/Front Row Hideout.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Gemener.txt",
+      "members": [
+        "originals/poetry/Gemener.txt",
+        "originals/poetry/_versions/Gemener - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Går på glas.txt",
+      "members": [
+        "originals/poetry/Går på glas.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Hantverket: Nervlåtning.txt",
+      "members": [
+        "originals/poetry/Hantverket: Nervlåtning.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Hrämndeologi.txt",
+      "members": [
+        "originals/poetry/Hrämndeologi.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Hämden röda tråd.txt",
+      "members": [
+        "originals/poetry/Hämden röda tråd.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/I do think….txt",
+      "members": [
+        "originals/poetry/I do think….txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Illusionist varannan fredag.txt",
+      "members": [
+        "originals/poetry/Illusionist varannan fredag.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "members": [
+        "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+        "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ironisk Yoga.txt",
+      "members": [
+        "originals/poetry/Ironisk Yoga.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/It would actually have been resolved.txt",
+      "members": [
+        "originals/poetry/It would actually have been resolved.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Just a….txt",
+      "members": [
+        "originals/poetry/Just a….txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "members": [
+        "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Länge sen tre.txt",
+      "members": [
+        "originals/poetry/Länge sen tre.txt"
       ]
     },
     {
@@ -1976,15 +4061,57 @@
       ]
     },
     {
+      "canonical": "originals/poetry/Natten.txt",
+      "members": [
+        "originals/poetry/Natten.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/Not so much of anything-moment is now .rtf",
       "members": [
         "originals/poetry/Not so much of anything-moment is now .rtf"
       ]
     },
     {
+      "canonical": "originals/poetry/Now.txt",
+      "members": [
+        "originals/poetry/Now.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Nya tider är alltid här.txt",
+      "members": [
+        "originals/poetry/Nya tider är alltid här.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ohm.txt",
+      "members": [
+        "originals/poetry/Ohm.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/On Gaza – In Gaza – Being Gaza.txt",
+      "members": [
+        "originals/poetry/On Gaza – In Gaza – Being Gaza.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/Oral quest.rtf",
       "members": [
         "originals/poetry/Oral quest.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ovanför kansliet.txt",
+      "members": [
+        "originals/poetry/Ovanför kansliet.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Pappa Panda Pilot.txt",
+      "members": [
+        "originals/poetry/Pappa Panda Pilot.txt"
       ]
     },
     {
@@ -2000,9 +4127,149 @@
       ]
     },
     {
+      "canonical": "originals/poetry/Reder ut oreda….txt",
+      "members": [
+        "originals/poetry/Reder ut oreda….txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Rund smak & Tvärs kast.txt",
+      "members": [
+        "originals/poetry/Rund smak & Tvärs kast.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/She made it  -  A girl and a boy.txt",
+      "members": [
+        "originals/poetry/She made it  -  A girl and a boy.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Sjurätters matprosa.txt",
+      "members": [
+        "originals/poetry/Sjurätters matprosa.txt",
+        "originals/poetry/_versions/Sjurätters matprosa - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Slöseriet.txt",
+      "members": [
+        "originals/poetry/Slöseriet.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Spiller.txt",
+      "members": [
+        "originals/poetry/Spiller.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Spirulina from the Ironclad city.txt",
+      "members": [
+        "originals/poetry/Spirulina from the Ironclad city.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Talar tillbaka.txt",
+      "members": [
+        "originals/poetry/Talar tillbaka.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Tellusen & Terrängen.txt",
+      "members": [
+        "originals/poetry/Tellusen & Terrängen.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Tema -  Jag Vill Också Ha!.txt",
+      "members": [
+        "originals/poetry/Tema -  Jag Vill Också Ha!.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Tempura.txt",
+      "members": [
+        "originals/poetry/Tempura.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The C that is me.txt",
+      "members": [
+        "originals/poetry/The C that is me.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "members": [
+        "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+        "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The Grace of it all.txt",
+      "members": [
+        "originals/poetry/The Grace of it all.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The Homo Sapian involuntarily Arsonist.txt",
+      "members": [
+        "originals/poetry/The Homo Sapian involuntarily Arsonist.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/The Hy The Man the story.rtf",
       "members": [
         "originals/poetry/The Hy The Man the story.rtf"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The Tilt.txt",
+      "members": [
+        "originals/poetry/The Tilt.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The graunlarity of you.txt",
+      "members": [
+        "originals/poetry/The graunlarity of you.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/The lumnious haze is now upon.txt",
+      "members": [
+        "originals/poetry/The lumnious haze is now upon.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/There is no benevolent benefits.txt",
+      "members": [
+        "originals/poetry/There is no benevolent benefits.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Till Salu.txt",
+      "members": [
+        "originals/poetry/Till Salu.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/To a friend.txt",
+      "members": [
+        "originals/poetry/To a friend.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Trance Europe Express.txt",
+      "members": [
+        "originals/poetry/Trance Europe Express.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Travers -.txt",
+      "members": [
+        "originals/poetry/Travers -.txt"
       ]
     },
     {
@@ -2012,9 +4279,83 @@
       ]
     },
     {
+      "canonical": "originals/poetry/Trägen terräng.txt",
+      "members": [
+        "originals/poetry/Trägen terräng.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Täljer & Yxar.txt",
+      "members": [
+        "originals/poetry/Täljer & Yxar.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Undran om var gränsen går -.txt",
+      "members": [
+        "originals/poetry/Undran om var gränsen går -.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Vad betyder förlåt.txt",
+      "members": [
+        "originals/poetry/Vad betyder förlåt.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Varför äter vi ofta oss själva.txt",
+      "members": [
+        "originals/poetry/Varför äter vi ofta oss själva.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Välkommen till dig.txt",
+      "members": [
+        "originals/poetry/Välkommen till dig.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "members": [
+        "originals/poetry/Vårsådd  -  Höstsådd.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Vårätt.txt",
+      "members": [
+        "originals/poetry/Vårätt.txt",
+        "originals/poetry/_versions/Vårätt - version 2.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/We love when we be dancing.txt",
+      "members": [
+        "originals/poetry/We love when we be dancing.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Wondering Heights.txt",
+      "members": [
+        "originals/poetry/Wondering Heights.txt"
+      ]
+    },
+    {
       "canonical": "originals/poetry/You and Mr Pan.doc",
       "members": [
         "originals/poetry/You and Mr Pan.doc"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt",
+      "members": [
+        "originals/poetry/Ögon som fryser  -  Blickar som värmer.txt"
+      ]
+    },
+    {
+      "canonical": "originals/poetry/Önskar vitt och brett.txt",
+      "members": [
+        "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+        "originals/poetry/Önskar vitt och brett.txt"
       ]
     },
     {

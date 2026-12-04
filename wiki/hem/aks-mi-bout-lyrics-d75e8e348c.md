@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-d75e8e348c7e · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Aks%20mi%20bout%20lyrics.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Aks%20mi%20bout%20lyrics.doc)
+**Fulltext från:** [läskopia](../../readable/lyrics/Aks%20mi%20bout%20lyrics.doc.txt) · [originalfil](../../originals/lyrics/Aks%20mi%20bout%20lyrics.doc)
 
 ````text
 
@@ -76,7 +76,13 @@ Cut  thru anyting
 
 Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -86,14 +92,20 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 | Verks-ID | W-d75e8e348c7e |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Aks mi bout lyrics |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | source_checked_author_rule |
+| Språk-/genrebasis | patwa_or_en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | daddy-ferma |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Aks%20mi%20bout%20lyrics.doc) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) |
+| Källtext | [Original](../../originals/lyrics/Aks%20mi%20bout%20lyrics.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) |
 
 
 ## Om verket
@@ -109,7 +121,7 @@ Tematiska förslag: Musik, Artistpersona, Improvisation.
 **236 ord**, **114 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md)
+[Öppna fördjupad textanalys](../verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md)
 
 ## Taggar
 
@@ -117,6 +129,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/Aks mi bout lyrics.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Aks%20mi%20bout%20lyrics.doc).
+- Originalfil: [originals/lyrics/Aks mi bout lyrics.doc](../../originals/lyrics/Aks%20mi%20bout%20lyrics.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

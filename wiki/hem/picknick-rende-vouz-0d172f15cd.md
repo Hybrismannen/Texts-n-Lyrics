@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-0d172f15cdf9 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Picknick%20rende%20vouz.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Picknick%20rende%20vouz.doc)
+**Fulltext från:** [läskopia](../../readable/lyrics/Picknick%20rende%20vouz.doc.txt) · [originalfil](../../originals/lyrics/Picknick%20rende%20vouz.doc)
 
 ````text
 
@@ -139,6 +139,22 @@ Let us get on the way
 Full of you…K
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -146,14 +162,20 @@ Full of you…K
 | Verks-ID | W-0d172f15cdf9 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Picknick rende vouz |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Ej fastställd |
+| Attribueringsregel | Ej tilldelad |
+| Attribueringsstatus | review_required |
+| Språk-/genrebasis | en / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | manual_attribution_required |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Picknick%20rende%20vouz.doc) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3e25471c6a-picknick-rende-vouz.md) |
+| Källtext | [Original](../../originals/lyrics/Picknick%20rende%20vouz.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-3e25471c6a-picknick-rende-vouz.md) |
 
 
 ## Om verket
@@ -169,7 +191,7 @@ Tematiska förslag: Kärlek, Natur, Sångutkast.
 **247 ord**, **139 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3e25471c6a-picknick-rende-vouz.md)
+[Öppna fördjupad textanalys](../verk/TXT-3e25471c6a-picknick-rende-vouz.md)
 
 ## Taggar
 
@@ -177,6 +199,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/Picknick rende vouz.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Picknick%20rende%20vouz.doc).
+- Originalfil: [originals/lyrics/Picknick rende vouz.doc](../../originals/lyrics/Picknick%20rende%20vouz.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

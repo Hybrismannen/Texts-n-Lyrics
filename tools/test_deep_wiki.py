@@ -3,6 +3,7 @@
 import json
 import re
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from unique_texts import build as build_index
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -23,7 +24,7 @@ for p in paths:
     raw=f.read_text(encoding="utf-8")
     assert raw.startswith("# "),f"Missing title {p}"
     assert len(raw)>250,f"Empty stub {p}"
-    for m in re.findall(r"https://github\.com/Hybrismannen/Texts-n-Lyrics/blob/main/(wiki/(?:verk|delverk|referenser|redaktionella)/[^\)\s]+)",raw):
+    for m in re.findall(re.escape(BLOB_BASE)+r"(wiki/(?:verk|delverk|referenser|redaktionella)/[^\)\s]+)",raw):
         from urllib.parse import unquote
         path=unquote(m)
         assert (ROOT/path).exists(),f"Broken generated wiki link {p} -> {path}"
@@ -39,7 +40,7 @@ for id,page in coverage["section_pages"].items():
     assert "Delverk från samlingsdokument" in (ROOT/page).read_text(encoding="utf-8")
 for id,page in coverage["pending_pages"].items():
     text=(ROOT/page).read_text(encoding="utf-8")
-    assert "utan verifierad originalfulltext" in text
+    assert "utan verifierad originalfulltext" in text or "Chattens exakta version är inte verifierad" in text
     assert "Ingen ordstatistik" in text
 assert coverage["page_count"]==coverage["canonical"]+coverage["sections"]+coverage["references_without_fulltext"]+coverage["editorial_only"]
 for req in ("wiki/Texts-Index.md","wiki/Deep-Method.md","wiki/Deep-Genres.md","wiki/Deep-Artists.md","wiki/_Sidebar.md"):

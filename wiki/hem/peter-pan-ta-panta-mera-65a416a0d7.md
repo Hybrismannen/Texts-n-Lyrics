@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-65a416a0d752 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf)
+**Fulltext från:** [läskopia](../../readable/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf.txt) · [originalfil](../../originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf)
 
 ````text
 
@@ -89,6 +89,22 @@ Panta Mera, och väx i din själ
 Att Panta Mera är att vilja oss väl
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -96,14 +112,20 @@ Att Panta Mera är att vilja oss väl
 | Verks-ID | W-65a416a0d752 |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Peter Pan-ta - Panta mera |
 | Arkivgrupp | Övrig sångtext |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Ej fastställd |
+| Attribueringsregel | Ej tilldelad |
+| Attribueringsstatus | review_required |
+| Språk-/genrebasis | sv / lyrics |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | manual_attribution_required, swedish_lyric_tag_not_verified |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) |
+| Källtext | [Original](../../originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) |
 
 
 ## Om verket
@@ -119,7 +141,7 @@ Tematiska förslag: Miljö, Återvinning, Ordlek.
 **398 ord**, **188 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md)
+[Öppna fördjupad textanalys](../verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md)
 
 ## Taggar
 
@@ -127,6 +149,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/misc/Peter Pan-ta - Panta mera.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf).
+- Originalfil: [originals/misc/Peter Pan-ta - Panta mera.rtf](../../originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

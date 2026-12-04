@@ -7,6 +7,7 @@ import re
 import hashlib
 from html import escape as xml_escape
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
@@ -84,7 +85,7 @@ GROUPS = {
 def tokens(s: str) -> list[str]:
     return TOKEN.findall(s.casefold())
 def link(path: str) -> str:
-    return REPO + "/blob/main/" + quote(path, safe="/")
+    return REPO + "/blob/"+REF+"/" + quote(path, safe="/")
 def table(rows: list[list]) -> str:
     if not rows: return ""
     def fmt(row): return "| " + " | ".join(str(x).replace("|", "/").replace("\n", " ") for x in row) + " |"
@@ -293,13 +294,13 @@ def main():
       ("Hem","Home"),("Unika texter","Unika-texter"),("Verkindex","Verkindex"),("Genre och form","Genre-och-form"),("Teman och motiv","Teman-och-motiv"),
       ("Ämnen och fokus","Amnen-och-fokus"),("Figurer","Figurer"),("Semantik","Semantik"),("Redaktionell analys","Redaktionell-analys"),("Korpus och metod","Korpus-och-metod")]]])+"\n")
 # source count on wiki: only canonical texts
-    write(WIKI/"Home.md", "# Texts-n-Lyrics – verk och språklig atlas\n\n"+nav+"\n\n"+     "> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Separata träffar på #poesi i Apple Anteckningar (72 poster i en skärmbild) och osäkrade chatt- och Drive-original ingår inte. [Källluckor](../catalog/COVERAGE_GAPS.md).\n\n"+
+    write(WIKI/"Home.md", "# Texts-n-Lyrics – verk och språklig atlas\n\n"+nav+"\n\n"+     "> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext räknas inte. Aktuell källtäckning redovisas i verksregistret. [Källluckor](../catalog/COVERAGE_GAPS.md).\n\n"+
 
-     "## Översikt\n\n"+table([["Mått","Verdi"],["Unika källtexter",len(rows)],["Fysiska originalfiler",unique_index["source_files"]],["Dubbletter eller versioner (ej räknade)",unique_index["excluded_duplicate_or_version"]],["Läskopior (räknas ej separat)",unique_index["readable_files"]],
+     "## Översikt\n\n"+table([["Mått","Värde"],["Unika källtexter",len(rows)],["Fysiska originalfiler",unique_index["source_files"]],["Dubbletter eller versioner (ej räknade)",unique_index["excluded_duplicate_or_version"]],["Läskopior (räknas ej separat)",unique_index["readable_files"]],
      ["Ordförekomster (inklusive upprepade refränger)",f"{occurrences:,}"],["Ordförekomster efter upprepade rader tagits bort",f"{nr_words:,}"],
      ["Distinkta ordformer",f"{len(allwords):,}"],["Sammanslagna textfamiljer",len(duplicates)]])+
-     "\n## Genre och ursprunglig form\n\n![Arkivfördelning](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/main/analytics/charts/source_families.svg)\n\n"+table([["Form/källfamilj","Filer","Andel"],*family_rows])+
-     "\n## Tematiska signaler\n\n![Temamarkörer](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/main/analytics/charts/themes.svg)\n\n"+table([["Tematisk dimension","Filer","Andel","Fördelning"],*theme_rows])+
+     "\n## Genre och ursprunglig form\n\n![Arkivfördelning](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/"+REF+"/analytics/charts/source_families.svg)\n\n"+table([["Form/källfamilj","Filer","Andel"],*family_rows])+
+     "\n## Tematiska signaler\n\n![Temamarkörer](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/"+REF+"/analytics/charts/themes.svg)\n\n"+table([["Tematisk dimension","Filer","Andel","Fördelning"],*theme_rows])+
      "\n## Vidare analys\n\n- [Säkrade unika texter och borttagna dubbelräkningar](Unika-texter.md)\n- [Läs direkt ur verkindex](Verkindex.md)\n- [Ämne respektive retoriskt fokus](Amnen-och-fokus.md)\n- [Figurer, karaktärer och artistpersonae](Figurer.md)\n- [Ordformer, innehållsord, dialekt, n-gram och konkordans](Semantik.md)\n- [Korpus, osäkerhet, urval och metod](Korpus-och-metod.md)\n\n"+
      "> Kategorierna ovan är **lexikala indikatorer**, inte fastställda litteraturvetenskapliga tolkningar. Ett verk kan matcha flera teman. Dokument/fil är inte detsamma som unikt litterärt verk. \n")
     write(WIKI/"Genre-och-form.md","# Genre, form och källfamiljer\n\n"+nav+"\n\n"+
@@ -322,8 +323,8 @@ def main():
       "\n## Samförekomst mellan teman\n\n"+
       table([["Tema 1","Tema 2","Gemensamma filer"],*[
         [a,b,n] for (a,b),n in theme_pairs.most_common(18)]])+
-      "\nMer data: [tema per källfamilj]("+REPO+"/blob/main/analytics/theme_by_genre.csv) och [temapar]("+
-      REPO+"/blob/main/analytics/theme_pairs.csv).\n\n"+
+      "\nMer data: [tema per källfamilj]("+REPO+"/blob/"+REF+"/analytics/theme_by_genre.csv) och [temapar]("+
+      REPO+"/blob/"+REF+"/analytics/theme_pairs.csv).\n\n"+
       "\n".join(f"\n### {name} — {n} filer\n\n"+", ".join(ref(r["path"],r["title"]) for r in rows if name in r["themes"])+"\n" for name,n in themes.most_common()))
     write(WIKI/"Amnen-och-fokus.md","# Ämnen och textens fokus\n\n"+nav+"\n\n"+
       "Ämne avser konkret behandlad sakfråga. Tema avser återkommande motiv. Fokus är en **provisorisk enkelklassning** genom prioriterade lexikala regler; det är inte säkerställd författaravsikt.\n\n## Ämnen\n\n"+
@@ -357,15 +358,15 @@ def main():
         "\n".join("- "+ref(pth,excerpt[:170]) for w,pth,excerpt in concordance if w==kw)[:800]+"\n"
         for kw in ["love","life","people","music","power","time","world"]) +
       "\n## Underliggande rådata\n\n"+
-      "\n".join(["- [Alla ordformer och dokumentfrekvens]("+REPO+"/blob/main/analytics/words.csv)",
-      "- [Bigrams]("+REPO+"/blob/main/analytics/bigrams.csv)",
-      "- [Trigrams]("+REPO+"/blob/main/analytics/trigrams.csv)",
-      "- [Konkordans – exempelrader med källor]("+REPO+"/blob/main/analytics/concordance.csv)",
-      "- [Ordgrannar inom tre token]("+REPO+"/blob/main/analytics/semantic_neighbors.csv)",
-      "- [Dokument och tematiska etiketter]("+REPO+"/blob/main/analytics/document_tags.csv)",
-      "- [Ordfrekvens per källfamilj]("+REPO+"/blob/main/analytics/words_by_genre.csv)",
-      "- [Ordfrekvens på verknivå]("+REPO+"/blob/main/analytics/top_words_by_work.csv)",
-      "- [Ämnen per genre]("+REPO+"/blob/main/analytics/topic_by_genre.csv)"])+
+      "\n".join(["- [Alla ordformer och dokumentfrekvens]("+REPO+"/blob/"+REF+"/analytics/words.csv)",
+      "- [Bigrams]("+REPO+"/blob/"+REF+"/analytics/bigrams.csv)",
+      "- [Trigrams]("+REPO+"/blob/"+REF+"/analytics/trigrams.csv)",
+      "- [Konkordans – exempelrader med källor]("+REPO+"/blob/"+REF+"/analytics/concordance.csv)",
+      "- [Ordgrannar inom tre token]("+REPO+"/blob/"+REF+"/analytics/semantic_neighbors.csv)",
+      "- [Dokument och tematiska etiketter]("+REPO+"/blob/"+REF+"/analytics/document_tags.csv)",
+      "- [Ordfrekvens per källfamilj]("+REPO+"/blob/"+REF+"/analytics/words_by_genre.csv)",
+      "- [Ordfrekvens på verknivå]("+REPO+"/blob/"+REF+"/analytics/top_words_by_work.csv)",
+      "- [Ämnen per genre]("+REPO+"/blob/"+REF+"/analytics/topic_by_genre.csv)"])+
       "\n\n**Viktigt:** 'Semantisk analys' betyder här spårbar, regelbaserad betydelse- och kontextindexering, inte en språkmodells djupsemantiska klassning. Ord utan uppenbar synonymi har inte automatiskt slagits ihop. Fullständiga lemmatiseringar för svenska, engelska och jamaicansk patois skulle kräva separat språkvetenskaplig validering.\n")
     write(WIKI/"Korpus-och-metod.md","# Korpus och metod\n\n"+nav+"\n\n"+
       "## Analysenhet och täckning\n\n- Enheten är **en kanoniskt unik källtext**, inte ett fysiskt filobjekt eller säkert ett litterärt verk.\n"+
@@ -386,10 +387,10 @@ def main():
       "- **Konkordans:** upp till tre autentiska textrader per sökord och källfil, med länk till källa.\n"+
       "- **Ordgrannar:** ord inom högst tre positioner i samma matchade rad; frekvens visar närhet, inte nödvändigtvis verklig semantisk relation.\n\n"+
       "## Kvalitetsbegränsningar\n\nRefränger driver upp frekvenser. Källornas stavningsvariation och flerspråkighet gör att närliggande former ofta räknas separat. Arkivmappar kan innehålla genreblandade texter. Namngivna historiska och fiktiva figurer är inte automatiskt huvudpersoner. Automatisk kategorisering kan ge både falska positiva och negativa träffar. Kategorier behöver senare kontrolleras av författaren.\n\n"+
-      "## Reproducerbarhet\n\n- [Fullt analysprogram]("+REPO+"/blob/main/tools/analyze_archive.py)\n"+
-      "- [Maskinläsbar sammanfattning]("+REPO+"/blob/main/analytics/summary.json)\n"+
-      "- [Fullständig dokumentmatris]("+REPO+"/blob/main/analytics/documents.csv)\n"+
-      "- [Källmanifest med Git-hashar]("+REPO+"/blob/main/catalog/SOURCE_MANIFEST.md)\n\n"+
+      "## Reproducerbarhet\n\n- [Fullt analysprogram]("+REPO+"/blob/"+REF+"/tools/analyze_archive.py)\n"+
+      "- [Maskinläsbar sammanfattning]("+REPO+"/blob/"+REF+"/analytics/summary.json)\n"+
+      "- [Fullständig dokumentmatris]("+REPO+"/blob/"+REF+"/analytics/documents.csv)\n"+
+      "- [Källmanifest med Git-hashar]("+REPO+"/blob/"+REF+"/catalog/SOURCE_MANIFEST.md)\n\n"+
       "Det går att köra analysen lokalt med kommandot 'python3 tools/analyze_archive.py'.\n")
     write(WIKI/"Verkindex.md","# Verkindex\n\n"+nav+"\n\n"+
       f"**{len(rows)} unika källtexter** med spårbara länkar till själva texten. Original, alternativa versioner och läskopia räknas inte flera gånger. Ett samlingsdokument kan däremot innehålla flera verk.\n\n"+
@@ -418,10 +419,12 @@ def main():
       "[Ladda ned hela spårbarhetsregistret](../analytics/unique_text_index.csv) · [JSON med detaljer](../analytics/unique_text_index.json)\n")
     # Non-wiki GitHub README (generated)
     readme=("# Texts-n-Lyrics · Linus Fast\n\n"
-      "> **Täckning – ofullständig:** 117 är antalet kanoniska källtexter i nuvarande GitHub-import, inte antalet skrivna verk. Apple Anteckningar visar 72 sökträffar på #poesi (2 bäst träffar + 70 anteckningar), som ännu inte importerats eller stämts av. Historiska chattoriginal och ytterligare Drive-innehåll återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\n"
+      "**© Linus Fast – [Alla rättigheter förbehållna](COPYRIGHT.md).** [Author Lock](AUTHOR-LOCK.md) · [HARP](harp/README.md) · [Publika verk och medverkanden](wiki/Publika-verk.md) · [WP01](reports/WP01-CORPUS-INTEGRITY.md) · [Artistregel](catalog/artist-routing-policy.json).\n\n"
+      "## Litterära utvecklingsprojekt\n\n- [An aboundance of love](wiki/hem/an-aboundance-of-love.md) · [Production Home](production/an-aboundance-of-love/README.md).\n\n"
+      "> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext hålls separata. Se aktuell inventering. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\n"
 
       "Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.\n\n"
-      "## Arkivet i siffror – unika källtexter\n\n"+table([["Unika textkällor","Ordförekomster","Distinkta ordformer","Upprepade rader borttagna (ord)"],
+      "## Arkivet i siffror – unika källtexter\n\n"+table([["Unika textkällor","Ordförekomster","Distinkta ordformer","Ordförekomster efter borttagna upprepade rader"],
       [str(len(rows)),f"{occurrences:,}",f"{len(allwords):,}",f"{nr_words:,}"]])+
       f"**Deduplicering:** {unique_index['source_files']} fysiska original → **{len(rows)} unika källtexter**; {unique_index['excluded_duplicate_or_version']} dubbletter/versioner exkluderade. {unique_index['readable_files']} läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.\n\n"
       "## Utforska samlingen\n\n"

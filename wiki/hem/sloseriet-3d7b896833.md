@@ -1,23 +1,119 @@
 # Slöseriet
 
-> Eget verkshem · W-3d7b89683382 · **Titeln belagd; fulltext ännu ej inhämtad**
+> Eget verkshem · W-3d7b89683382 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._
+**Fulltext från:** [läskopia](../../originals/poetry/Sl%C3%B6seriet.txt) · [originalfil](../../originals/poetry/Sl%C3%B6seriet.txt)
+
+````text
+Slöseriet
+Balanserar på äggen
+Krossat dom innan jag ens kommit upp
+Varenda höna varenda tupp
+Är nu mer besviken och skeptiskt lagd
+Till min förmåga att balansera livets dagg
+Dyker ner
+Skimrar mig
+Daggens blöta prisma
+Ser framtiden växlas in
+
+Gömmer mig för att slippa glömmas
+Tittar fram, sopbilens baksida skönjas
+Inte ens där står jag högt i rang
+Inte ens där - väntas en famn
+Stretar emot osynlig ensamhet
+Strävsamma frenetiska blickar
+Faller genom öglorna
+Allt jag ser är ödlorna
+De som betalar bödlarna
+
+En kultur som lärt sig förädla döden
+En lucifiers smed
+Blöden
+Bloden
+Skörden
+Himlen
+Varken bekant eller nära
+Där vi lever finns allt långt borta
+Det normala är att komma till korta
+Synen på livets värde
+Inte ens minnen blotta
+Tankarna tuggar fradga men kan inte spotta
+Alla väderstreck har upphört
+Upphört att vara streck
+Endimensionella linjer
+Allt är olyckligt
+Allt är obemästrat
+Alla är befläckade
+Feldimensionerade linjer staplas
+Likt döda fiskar i solen
+Ruttnar bort och namnen med varje glans
+
+Gräver ner tills senare
+
+För mer bör vi vara menade
+Ser trötta ögon leta fokus
+Pupiller som elever, pupils
+Vill lära sig
+Inte döda sig
+Livet är inneboende mer värt allt
+Rikedomens andemening är dräktig
+Glöm bort tanken att leva är taktisk
+Inget bräserar likt ögon som ser faktiskt
+Balanserar där kulor tappar sin velocitet
+Aurans skinn för tjockt
+Den gåva vi fått
+Rikedomen i oss, dock
+Slöseriet
+Kan ta på slöseriet
+Organiskt bortfall accepterad
+Aldrig slöserier
+````
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
 
 ## Metadata
 
 | Fält | Uppgift |
 | --- | --- |
 | Verks-ID | W-3d7b89683382 |
-| Källstatus | Titeln belagd; fulltext ännu ej inhämtad |
+| Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Slöseriet |
+| Arkivgrupp | Dikt och prosalyrik |
+| Artist-/författarkreditering | Linus Fast |
+| Attribueringsregel | LF-POESI-PAT |
+| Attribueringsstatus | author_rule_routed |
+| Språk-/genrebasis | sv / poetry |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
+| Obestyrkta artistomnämnanden | Inga registrerade |
+| Källtext | [Original](../../originals/poetry/Sl%C3%B6seriet.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-d62c9a848f-sloseriet.md) |
+| Källbärare | Apple Anteckningar — PDF-export |
+| Källtitel | Slöseriet |
+| Källfil | Slöseriet.pdf |
+| Extraktionsstatus | PDF-textutdrag; layout och sidbrytningar kan avvika från originalet |
 | Titel i Anteckningar | Slöseriet |
 | Sökning i Anteckningar | #poesi |
 | Visade datum/tider per bild | notes-poesi-08: 2025-05-09 |
@@ -32,13 +128,20 @@ _Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriv
 
 ## Om verket
 
-Verkets titel är belagd. Utan inhämtad fulltext går det inte att slå fast vad det handlar om, vilket språk det använder eller hur det förhåller sig till andra verk.
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den paradoxala gömmandebilden och bräckliga ägg öppnar en dikt om förlust av livsvärde. Bildkedjan går från osynlighet och död till lärande och rikedom i livet; slöseri blir en etisk fråga om förbrukad möjlighet.
+
+Tematiska förslag: Livsvärde, Ensamhet, Makt.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 
 ## Analys
 
-_Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, rim, tematik och metaforik._
+**242 ord**, **176 ordformer** i källtexten.
+Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
+
+[Öppna fördjupad textanalys](../verk/TXT-d62c9a848f-sloseriet.md)
 
 ## Taggar
 
@@ -46,7 +149,9 @@ _Ej beräkningsbar utan inhämtad författartext: ordstatistik, berättarröst, 
 
 ## Källor och versionsrelationer
 
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Slöseriet.txt](../../originals/poetry/Sl%C3%B6seriet.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

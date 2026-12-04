@@ -1,6 +1,6 @@
 # Draft by tenicious settings of raw 
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-aec5d1092a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Draft by tenicious settings of raw .rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf) |
-| Läsbar text | [readable/poetry/Draft by tenicious settings of raw .rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf.txt) |
+| Original | [originals/poetry/Draft by tenicious settings of raw .rtf](../../originals/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf) |
+| Läsbar text | [readable/poetry/Draft by tenicious settings of raw .rtf.txt](../../readable/poetry/Draft%20by%20tenicious%20settings%20of%20raw%20.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| sentence | 2 | 9 |
+| sentence | 2 | 11 |
 | draft | 1 | 2 |
 | tenacious | 1 | 1 |
 | settings | 1 | 1 |
-| raw | 1 | 2 |
+| raw | 1 | 5 |
 | subdue | 1 | 1 |
-| anger | 1 | 3 |
+| anger | 1 | 5 |
 | farther | 1 | 3 |
-| cause | 1 | 9 |
+| cause | 1 | 10 |
 | i've | 1 | 3 |
-| gone | 1 | 13 |
-| mere | 1 | 1 |
+| gone | 1 | 21 |
+| mere | 1 | 3 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -130,7 +130,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -143,11 +143,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [A mans life is woeful](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md) | 0.062 |
-| [Places ought to parade](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-790944307e-places-ought-to-parade.md) | 0.054 |
-| [WC-WC 2010](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3450c5e8e0-wc-wc-2010.md) | 0.054 |
-| [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | 0.045 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.045 |
+| [A mans life is woeful](TXT-3afd022d49-a-mans-life-is-woeful.md) | 0.064 |
+| [Wondering Heights](TXT-a6b5cc5415-wondering-heights.md) | 0.06 |
+| [WC-WC 2010](TXT-3450c5e8e0-wc-wc-2010.md) | 0.056 |
+| [Places ought to parade](TXT-790944307e-places-ought-to-parade.md) | 0.055 |
+| [Tell soo](TXT-e65970e871-tell-soo.md) | 0.05 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -184,4 +184,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Draft by tenacious settings of raw
 > I would not subdue to anger
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

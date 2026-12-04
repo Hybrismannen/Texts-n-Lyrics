@@ -1,31 +1,27 @@
 # Texts-n-Lyrics – drift, release och källtäckning
 
+[Aktuell repostatistik](reports/REPOSITORY-STATUS.md) · [PDF-källavstämning](catalog/upload_reconciliation_2026-12-04.json).
+
+**Versionsprincip:** navigera inom samma revision; kandidatens länkning får inte växla till äldre main. `tools/reconcile_repo.py` körs sist efter WP02.
+
 **Källprincip (författarbeslut 2026-12-02):** En text som författaren själv skriver i en chatt är en primärkälla på samma nivå som Apple Anteckningar, Word, RTF, TXT eller en text i en samlingsfil. Ett separat originaldokument krävs inte. Varje identifierad text får ett eget verkshem, oberoende av källbärare. Källstatus beskriver åtkomst till texten, inte dess litterära status. AI-bearbetningar märks separat.
 
-## Status per 2026-12-02
+## Author Lock – ägarlås
 
-| Kontrollenhet | Verifierat mått | Källa |
-| --- | ---: | --- |
-| Fysiska originalfiler i GitHub-importen | 120 | `analytics/unique_text_index.json` |
-| Kanoniskt unika källtexter | 117 | `analytics/unique_text_index.json` |
-| Sammanförda dubbletter/versioner | 3 | `analytics/unique_text_index.csv` |
-| Individuella källanalyssidor | 117 | `analytics/deep_analysis_coverage.json` |
-| Segmenterade deltextblock i tre källor | 11 | `docs/data/atlas.json` |
-| AI-källkontrollerade litterära närläsningar | 117 | `analytics/editorial_quality_audit.json` |
-| Mänskligt godkända litterära tolkningar | 0 | `analytics/editorial_quality_audit.json` |
-| Katalogposter med individuella verkshem | 252 | `docs/data/work_homes.json` |
-| Verkshem med original/fulltext | 117 | `docs/data/work_homes.json` |
-| Verkshem med provisoriska deltexter | 11 | `docs/data/work_homes.json` |
-| Verkshem med enbart redaktionell transkription | 2 | `docs/data/work_homes.json` |
-| Verkshem med extern läst fulltext (ej återpublicerad) | 5 | `docs/data/work_homes.json` |
-| Sammansatta verk | 1 | `docs/data/work_homes.json` |
-| Verkshem som väntar på inhämtning av fulltext | 116 | `docs/data/work_homes.json` |
-| Historiska chattitlar i register | 62 | `docs/data/atlas.json` |
-| Titelobservationer från Apple Anteckningar | 94 | `catalog/apple_notes_screenshots.json` |
-| Observerade träffar i appens sökning #poesi | 72 | Skärmbildsmetadata; EJ antal unika verk |
-| Synliga titlar i appens sökning #lyrics | 22 | 20 under Anteckningar och två överst; EJ antal unika verk |
+[Ägarstyrd merge](AUTHOR-LOCK.md) · [Engångsinställning](governance/OWNER-LOCK-SETUP.md). Författaren behöver inte ett andra konto. AI får föreslå; endast författaren får personligen acceptera exakt granskad PR-revision och sammanfoga. Native ruleset migrerad och verifierad aktiv 2026-12-04; anslutningens PR-bypass visar att exklusiv mänsklig behörighet ännu inte är säkerställd. Ingen automatisk merge.
 
-**OBS:** 117, 252, 94, 72, 22 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
+## Aktuell datastatus
+
+| Mätetal | Antal |
+| --- | --- |
+| Kanoniska källtexter | 242 |
+| Verkshem | 258 |
+| Fulltextluckor | 2 |
+| Redaktionella transkriptioner | 2 |
+| Källfiler och läskopior med verifierad hash | 368 |
+| Källankrade AI-närläsningar | 242 |
+
+[WP01-kontrollrapport](reports/WP01-CORPUS-INTEGRITY.md) · [Datakvitto](analytics/wp01_integrity.json).
 
 ## Kanonisk arkitektur
 
@@ -33,13 +29,13 @@
 2. `readable/` – extraktioner för läsning och mätning; inte nya källor.
 3. `catalog/` – bibliografiska belägg, granskningsankare, skärmbildsobservationer och olösta luckor.
 4. `analytics/` – primärstatistik och kontrollrapporter, baserade på en unik källa per text.
-5. `docs/data/` – data till webbdashboarden, inklusive 252 verkshem.
+5. `docs/data/` – data till webbdashboarden, inklusive samtliga registrerade verkshem.
 6. `wiki/verk/` – källbaserad textanalys per kanonisk källa.
 7. `wiki/delverk/` – preliminära segment ur samlingsdokument; aldrig dubbelräknade.
 8. `wiki/referenser/`, `wiki/redaktionella/` – källkontroll för osäkrade original.
 9. `wiki/hem/` – textens centrala sida (fulltext där den finns, metadata, om verket, analys och taggar).
 
-10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Externa privata fulltexter läses utan att automatiskt publiceras i öppet repo.
+10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Fem BLÄCK-deltexter har importerats i PR #11 enligt författarens källbeslut. Manus och publikt framförande är separata belägg; RefA och Author Lock kvarstår.
 
 11. `production/` – separata produktionshem för pågående litterära projekt: utvecklingsplanering, forskningsfrågor, redaktionella förslag och beslut; inte originaltext eller korpusunderlag. [An aboundance of love – Production Home](production/an-aboundance-of-love/README.md).
 
@@ -49,13 +45,13 @@ Källkod: [webbdashboard](docs/index.html) · [alla verkshem i webbgränssnittet
 
 **Publiceringsstatus vid baslinjen:** HTML, JavaScript och verkshemsdata kan byggas och valideras. GitHub Pages är **inte aktiverat**; en lyckad byggkörning utan körda `Setup Pages`, `Upload site artifact` och `Deploy GitHub Pages` är **inte** en publicerad webbplats.
 
-**Engångsåtgärd för ägaren:** Öppna repository **Settings → Pages → Build and deployment → Source: GitHub Actions**. Spara. Öppna sedan [Publish Texts-n-Lyrics Dashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/deploy-dashboard.yml) och välj **Run workflow**. Verifiera att även **deploy**-jobbet har genomförts och att GitHub visar en riktig `page_url` innan någon publik webbplatsadress kommuniceras.
+**Publiceringsgrind:** [BDH output review](reports/BDH-OUTPUT-REVIEW-2026-12-04.md) är lokal granskning, inte publiceringsklarering. Pages körs endast manuellt från main efter separat Director-beslut, RefA PASS och BDH SEO-releasebevis. Ingen automatisk Pages-publicering vid merge. När dessa grindar är uppfyllda kan ägaren aktivera Settings → Pages → Source: GitHub Actions och köra [Publish Texts-n-Lyrics Dashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/deploy-dashboard.yml).
 
 ## Separat GitHub Wiki
 
 Alla Markdown-sidor fungerar direkt i repoets `wiki/`-mapp. Den separata GitHub Wiki-fliken kräver ett initialt `Home` i Wiki-UI innan GitHub skapar `Texts-n-Lyrics.wiki.git`.
 
-**Engångsåtgärd:** Öppna [Wiki](https://github.com/Hybrismannen/Texts-n-Lyrics/wiki) och skapa/initialisera startsidan `Home`, om detta ännu inte har gjorts. Kör sedan [Corpus statistics and literary wiki source](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/corpus-statistics.yml). Granska loggen **Mirror generated pages to the native GitHub Wiki if initialized** för en verklig push och kontrollera att textenheterna syns. Grön CI-körning i sig kan betyda att Wiki-speglingen hoppades över.
+**Separat publiceringsbeslut:** Native Wiki initialiseras av ägaren och speglas endast genom manuellt godkänd [Wiki-workflow](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/publish-native-wiki.yml) från main när RefA är PASS. Korpus-workflowen speglar inte till native Wiki. Markdown-wikin i repot är den kanoniska källan.
 
 ## Omkörning av alla analyser
 
@@ -73,18 +69,26 @@ python3 tools/test_versions.py
 python3 tools/test_deep_wiki.py
 python3 tools/test_site.py
 node --check docs/assets/app.js
+python3 tools/author_lock.py
+python3 tools/wp01_integrity.py
+python3 tools/wp02_reports.py
+python3 tools/author_lock.py
+python3 tools/validate_harp.py
+python3 tools/reconcile_repo.py
+python3 tools/rights_notice.py --check
+python3 tools/author_lock.py
 ```
 
-GitHub Actions `corpus-statistics.yml` kör om motsvarande pipeline och skriver uppdaterade index och Markdown-sidor. Källfiler får aldrig raderas eller slås ihop automatiskt enbart på grund av lexikala likheter.
+GitHub Actions `corpus-statistics.yml` bygger och validerar motsvarande pipeline; endast förslagsbranchen får automatiskt incheckade härledda data. Main uppdateras genom godkänd PR. Källfiler får aldrig raderas eller slås ihop automatiskt enbart på grund av lexikala likheter.
 
 ## Inhämtning som ännu återstår
 
-- Apple Anteckningar: 72 observerade `#poesi`-träffar har inte exporterats till källfiler. Samtliga 72 observerade titlar finns dokumenterade från tio skärmbilder i katalogen och har individuella verkshem. Ytterligare 22 synliga #lyrics-titlar från tre skärmbilder är registrerade, med 14 nya verkshem och åtta tidigare registrerade. Fulltext är ännu inte inhämtad från Anteckningar.
-- Tidigare ChatGPT-chattar: 62 bibliografiska titlar kräver originaltext och versionskontroll. De ska inte räknas in som 62 nya självständiga verk.
-- Ytterligare Drive-källor: ingen fullständig traversering verifierad.
-- Samlingsdokument: elva preliminära textblock har avgränsats; fullständig verifiering av individuella verk saknas.
-- Mänsklig granskning och originaldatering: 117 källankrade AI-närläsningar har inte godkänts av författaren och datum måste verifieras från originalmetadata.
-- Artistattribuering: skilj titelkreditering från omnämnande i låttext och från upphov.
+- Any many wanna know how we complete
+- Utter disregard for petulant subtleties
+- Nu är det så här!
+- Trubadur O – En kastanj faller sällan ensam
+
+Övriga källversioner och samlingsgränser kan behöva ytterligare kontroll. Se källmanifest och WP01-rapport.
 
 ### Auktoritetsprincip
 

@@ -1,6 +1,6 @@
 # CSI-Murder Thee
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/CSI-Murder%20Thee.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/CSI-Murder%20Thee.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-aa0063352d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/CSI-Murder Thee.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/CSI-Murder%20Thee.rtf) |
-| Läsbar text | [readable/lyrics/CSI-Murder Thee.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/CSI-Murder%20Thee.rtf.txt) |
+| Original | [originals/lyrics/CSI-Murder Thee.rtf](../../originals/lyrics/CSI-Murder%20Thee.rtf) |
+| Läsbar text | [readable/lyrics/CSI-Murder Thee.rtf.txt](../../readable/lyrics/CSI-Murder%20Thee.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,33 +40,29 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| murder | 5 | 3 |
-| hold | 4 | 22 |
-| dis | 4 | 52 |
-| mad | 4 | 5 |
+| murder | 5 | 4 |
+| hold | 4 | 43 |
+| dis | 4 | 60 |
+| mad | 4 | 6 |
 | agents | 3 | 1 |
 | unno | 3 | 6 |
-| hand | 3 | 17 |
-| join | 3 | 10 |
-| forces | 3 | 4 |
-| bridge | 3 | 1 |
+| hand | 3 | 26 |
+| join | 3 | 11 |
+| forces | 3 | 5 |
+| bridge | 3 | 4 |
 | template | 3 | 1 |
-| gone | 3 | 13 |
+| gone | 3 | 21 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| murder | 5 | 3 |
 | agents | 3 | 1 |
-| bridge | 3 | 1 |
 | template | 3 | 1 |
 | madderrr | 3 | 1 |
 | vampire | 3 | 1 |
-| commit | 3 | 2 |
-| subject | 2 | 3 |
-| bullit | 2 | 3 |
+| commit | 3 | 3 |
 | stature | 2 | 2 |
 
 
@@ -161,11 +157,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -174,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.078 |
-| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | 0.071 |
-| [Namnlöst](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6a2d96bc1-namnlost.md) | 0.069 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.067 |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | 0.065 |
+| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.076 |
+| [Interrogation X](TXT-fe77c291ca-interrogation-x.md) | 0.075 |
+| [Namnlöst](TXT-d6a2d96bc1-namnlost.md) | 0.074 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.073 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.07 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -215,4 +214,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Cosa nostra riddim
 > CSI - Murder Thee
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

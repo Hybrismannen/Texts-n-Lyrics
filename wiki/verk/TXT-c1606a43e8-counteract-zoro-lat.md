@@ -1,6 +1,6 @@
 # Counteract Zoro låt
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Counteract%20Zoro%20l%C3%A5t.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Counteract%20Zoro%20l%C3%A5t.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-c1606a43e8 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Counteract Zoro låt.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Counteract%20Zoro%20l%C3%A5t.doc) |
-| Läsbar text | [readable/lyrics/Counteract Zoro låt.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Counteract%20Zoro%20l%C3%A5t.doc.txt) |
+| Original | [originals/lyrics/Counteract Zoro låt.doc](../../originals/lyrics/Counteract%20Zoro%20l%C3%A5t.doc) |
+| Läsbar text | [readable/lyrics/Counteract Zoro låt.doc.txt](../../readable/lyrics/Counteract%20Zoro%20l%C3%A5t.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| weight | 6 | 9 |
+| weight | 6 | 10 |
 | weights | 4 | 1 |
-| dis | 4 | 52 |
-| bring | 4 | 27 |
-| talk | 4 | 23 |
-| bout | 4 | 28 |
+| dis | 4 | 60 |
+| bring | 4 | 36 |
+| talk | 4 | 40 |
+| bout | 4 | 46 |
 | ive | 4 | 1 |
 | colis | 4 | 1 |
 | contemplate | 3 | 2 |
 | nuttin | 3 | 11 |
 | ganja | 3 | 2 |
-| man | 3 | 53 |
+| man | 3 | 72 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -62,8 +62,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | colis | 4 | 1 |
 | contemplate | 3 | 2 |
 | ganja | 3 | 2 |
-| hello | 2 | 3 |
-| crew | 2 | 3 |
 | counteraction | 2 | 2 |
 | attac | 2 | 1 |
 | zoro | 2 | 1 |
@@ -162,11 +160,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -175,11 +176,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.09 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.077 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.071 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.067 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.067 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.096 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.081 |
+| [Daddy Ferma - Social we Social](TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.074 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.072 |
+| [Ovastand](TXT-16cce504b6-ovastand.md) | 0.071 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -216,4 +217,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > hello posse n crew counteraction time seh suh
 > hello posse n crew counteraction time seh suh
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

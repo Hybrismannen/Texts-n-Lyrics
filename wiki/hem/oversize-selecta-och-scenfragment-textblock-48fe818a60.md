@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-48fe818a60bd · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -129,6 +129,22 @@ Gal in nuff garnish and man in proper hat
 Follow my direction and nuh second dat
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -136,14 +152,17 @@ Follow my direction and nuh second dat
 | Verks-ID | W-48fe818a60bd |
 | Källstatus | Deltext i samlingsdokument; avgränsning preliminär |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
 | Verkgräns | inferred_start_from_lyric |
 | Avgränsningssäkerhet | low |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) |
+| Delverksanalys | [Analys](../delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | daddy-ferma |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket
@@ -154,7 +173,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **475 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md)
+[Öppna delverksanalys](../delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md)
 
 ## Taggar
 
@@ -162,6 +181,16 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc).
+- Del av: [originals/lyrics/Ferma DJ - texter.doc](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Rivaladress övergår i publikledning och upprepad självintroduktion. Svenska tempoanteckningar och flera lyrikblock talar för sceniskt samlingsmaterial.
+
+Textankare: ”One an two an three an four”; ”Mi neat mi sweet mi know how fi dweet”.

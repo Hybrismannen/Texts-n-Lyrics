@@ -1,6 +1,6 @@
 # Daddy Ferma - Ice cold old friend
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Daddy Ferma - Ice cold old friend.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf) |
-| Läsbar text | [readable/recording/Daddy Ferma - Ice cold old friend.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf.txt) |
+| Original | [originals/recording/Daddy Ferma - Ice cold old friend.rtf](../../originals/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf) |
+| Läsbar text | [readable/recording/Daddy Ferma - Ice cold old friend.rtf.txt](../../readable/recording/Daddy%20Ferma%20-%20Ice%20cold%20old%20friend.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,34 +40,34 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| freezer | 23 | 2 |
+| freezer | 23 | 3 |
 | fridge | 14 | 1 |
-| tell | 13 | 40 |
-| bout | 12 | 28 |
+| tell | 13 | 48 |
+| bout | 12 | 46 |
 | can't | 11 | 4 |
 | teef | 11 | 3 |
-| less | 8 | 16 |
-| famous | 7 | 4 |
+| less | 8 | 18 |
+| famous | 7 | 5 |
 | cyaah | 6 | 2 |
-| tek | 6 | 24 |
+| tek | 6 | 29 |
 | twin | 6 | 1 |
-| haf | 5 | 20 |
+| haf | 5 | 21 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| freezer | 23 | 2 |
+| freezer | 23 | 3 |
 | fridge | 14 | 1 |
 | teef | 11 | 3 |
 | cyaah | 6 | 2 |
 | twin | 6 | 1 |
 | storage | 5 | 1 |
-| joke | 2 | 3 |
 | everywhere | 2 | 3 |
 | twins | 2 | 1 |
 | mummy | 2 | 1 |
+| equality | 2 | 1 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -164,13 +164,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -183,11 +183,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.113 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.098 |
-| [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | 0.096 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.092 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.091 |
+| [Daddy Ferma - Its all Santastic](TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.119 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.097 |
+| [Ovastand](TXT-16cce504b6-ovastand.md) | 0.096 |
+| [Summer breeze](TXT-c798cb72e2-summer-breeze.md) | 0.094 |
+| [Daddy Ferma - Social we Social](TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.094 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -224,4 +224,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Daddy Ferma - Ice cold old friend
 > Now listen people mi a go tell you seh, DJ a DJ and joke a joke
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

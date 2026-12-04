@@ -1,6 +1,6 @@
 # Parentalhood in the stars
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/other/Parentalhood%20in%20the%20stars.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -11,11 +11,11 @@
 | Enhet | TXT-3c7a54be89 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående text |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/other/Parentalhood in the stars.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) |
-| Läsbar text | [originals/other/Parentalhood in the stars.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) |
+| Original | [originals/other/Parentalhood in the stars.txt](../../originals/other/Parentalhood%20in%20the%20stars.txt) |
+| Läsbar text | [originals/other/Parentalhood in the stars.txt](../../originals/other/Parentalhood%20in%20the%20stars.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| don’t | 4 | 7 |
-| mind | 4 | 17 |
-| stars | 3 | 4 |
-| same | 3 | 24 |
-| need | 3 | 33 |
+| don’t | 4 | 16 |
+| mind | 4 | 28 |
+| stars | 3 | 7 |
+| same | 3 | 31 |
+| need | 3 | 50 |
 | parenting | 2 | 1 |
-| times | 2 | 5 |
-| goes | 2 | 10 |
-| years | 2 | 10 |
-| everyday | 2 | 9 |
-| i’m | 2 | 2 |
-| lost | 2 | 4 |
+| times | 2 | 12 |
+| goes | 2 | 13 |
+| years | 2 | 13 |
+| everyday | 2 | 11 |
+| i’m | 2 | 5 |
+| lost | 2 | 14 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -163,7 +163,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -179,11 +179,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.085 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.08 |
-| [Blood first](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3980c3ffeb-blood-first.md) | 0.072 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.07 |
-| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.069 |
+| [The C that is me](TXT-bd6808c5eb-the-c-that-is-me.md) | 0.094 |
+| [Ton Load](TXT-5e8e6ad510-ton-load.md) | 0.084 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.082 |
+| [Contemporary Killing Seasons](TXT-c734e2586a-contemporary-killing-seasons.md) | 0.078 |
+| [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.076 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -220,4 +220,22 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > PARENTHOOD IN THE STARS
 > Parenting, times that goes down in history
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

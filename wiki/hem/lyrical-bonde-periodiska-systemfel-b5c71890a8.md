@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-b5c71890a84c · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf)
+**Fulltext från:** [läskopia](../../readable/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf.txt) · [originalfil](../../originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf)
 
 ````text
 
@@ -89,6 +89,22 @@ Underbart med en historisk sommar då vi börjar lyssna och inte härma...
 Ref 2x
 ````
 
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
+<!-- /rights-notice -->
+
 ## Metadata
 
 | Fält | Uppgift |
@@ -96,14 +112,20 @@ Ref 2x
 | Verks-ID | W-b5c71890a84c |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | Lyrical Bonde - Periodiska systemfel |
 | Arkivgrupp | Svensk rap / visa |
-| Artistkreditering | lyrical-bonde |
+| Artist-/författarkreditering | Lyrical Bonde |
+| Attribueringsregel | explicit_source_credit |
+| Attribueringsstatus | provisional_source_routed |
+| Språk-/genrebasis | sv / lyrics |
+| Historisk källkreditering | lyrical-bonde |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) |
+| Källtext | [Original](../../originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) |
 
 
 ## Om verket
@@ -119,7 +141,7 @@ Tematiska förslag: Makt, Propaganda, Politik.
 **424 ord**, **230 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md)
+[Öppna fördjupad textanalys](../verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md)
 
 ## Taggar
 
@@ -127,6 +149,6 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf).
+- Originalfil: [originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf](../../originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

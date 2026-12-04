@@ -1,5 +1,7 @@
 # Arkivregister och källkritik
 
+**Aktuell källinventering:** 252 fysiska källtextfiler (242 kanoniska + 10 versioner/dubbletter), 116 läsrepresentationer, 258 verkshem. [PDF-avstämning](upload_reconciliation_2026-12-04.json) · [Aktuell statistik](../reports/REPOSITORY-STATUS.md). De äldre arkivdelarna och undantagen nedan är historisk proveniens, inte en aktuell lista över saknade texter.
+
 ## Arkivdelar
 
 | Placering | Typ | Källfamilj |

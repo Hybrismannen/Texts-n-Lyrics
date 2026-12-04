@@ -1,17 +1,21 @@
 {
-  "updated_at": "2026-12-02T18:03:39Z",
+  "updated_at": "2026-12-04T04:28:58Z",
   "scope": "Canonical unique source texts only; readable copies and versions excluded. A collection file may still hold multiple works.",
-  "physical_original_files": 120,
+  "physical_original_files": 252,
   "readable_copy_files": 116,
-  "canonical_unique_texts": 117,
-  "copies_or_versions_excluded": 3,
+  "canonical_unique_texts": 242,
+  "copies_or_versions_excluded": 10,
   "unreadable_originals_excluded": 0,
-  "documents": 117,
-  "primary_documents": 117,
-  "tokens_including_refrains": 37971,
-  "tokens_without_repeated_lines": 32091,
-  "distinct_wordforms": 5941,
+  "documents": 242,
+  "primary_documents": 242,
+  "tokens_including_refrains": 70884,
+  "tokens_without_repeated_lines": 64403,
+  "distinct_wordforms": 12478,
   "exact_duplicate_groups": [
+    [
+      "originals/lyrics/Message from di yard.txt",
+      "originals/lyrics/_versions/Message from di yard - version 2.txt"
+    ],
     [
       "originals/lyrics/Summer breeze.doc",
       "originals/lyrics/_versions/Summer breeze - alternate.docx"
@@ -21,16 +25,40 @@
       "originals/lyrics/_versions/Backup of Wordz and tinker.doc"
     ],
     [
+      "originals/poetry/Gemener.txt",
+      "originals/poetry/_versions/Gemener - version 2.txt"
+    ],
+    [
+      "originals/poetry/Ingen blöt filt vid bästfronten.txt",
+      "originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt"
+    ],
+    [
       "originals/poetry/Maka Löst dikt.doc",
       "originals/poetry/_versions/Säkerhetskopia avMaka Löst dikt.doc"
+    ],
+    [
+      "originals/poetry/Sjurätters matprosa.txt",
+      "originals/poetry/_versions/Sjurätters matprosa - version 2.txt"
+    ],
+    [
+      "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt"
+    ],
+    [
+      "originals/poetry/Vårätt.txt",
+      "originals/poetry/_versions/Vårätt - version 2.txt"
+    ],
+    [
+      "originals/poetry/_versions/Önskar vitt och brett - version 2.txt",
+      "originals/poetry/Önskar vitt och brett.txt"
     ]
   ],
   "source_families": {
-    "Musiklyrik / dancehall-reggae (blandat)": 64,
+    "Dikt och prosalyrik": 103,
+    "Musiklyrik / dancehall-reggae (blandat)": 91,
     "Inspelningslyrik (blandat)": 18,
-    "Dikt och prosalyrik": 13,
+    "Fristående text": 13,
     "Dubplate": 6,
-    "Fristående text": 5,
     "Fristående låtprojekt": 5,
     "Grime / junglist": 2,
     "Övrig sångtext": 2,
@@ -38,37 +66,37 @@
     "Svensk rap / visa": 1
   },
   "themes_document_frequency": {
-    "Musik, ljud och dans": 43,
-    "Liv, existens och identitet": 37,
-    "Tid, minne och förändring": 28,
-    "Språk, kunskap och tänkande": 28,
-    "Vardag, hem och arbete": 15,
-    "Konflikt, hot och våld": 14,
-    "Natur, rum och kosmos": 13,
-    "Kärlek och relationer": 13,
-    "Solidaritet och gemenskap": 8,
-    "Politik, makt och ojämlikhet": 5
+    "Liv, existens och identitet": 60,
+    "Musik, ljud och dans": 51,
+    "Tid, minne och förändring": 40,
+    "Språk, kunskap och tänkande": 40,
+    "Konflikt, hot och våld": 21,
+    "Kärlek och relationer": 19,
+    "Vardag, hem och arbete": 18,
+    "Natur, rum och kosmos": 15,
+    "Solidaritet och gemenskap": 9,
+    "Politik, makt och ojämlikhet": 6
   },
   "subjects_document_frequency": {
-    "Musik, scen och ljud": 40,
-    "Kärlek och partnerskap": 12,
-    "Krig och våld": 10,
-    "Natur, väder och årstider": 9,
-    "Ekonomi, marknad och klass": 9,
-    "Resor och geografi": 4,
-    "Barn, familj och föräldraskap": 2,
+    "Musik, scen och ljud": 47,
+    "Krig och våld": 17,
+    "Kärlek och partnerskap": 17,
+    "Natur, väder och årstider": 11,
+    "Ekonomi, marknad och klass": 11,
+    "Resor och geografi": 6,
+    "Barn, familj och föräldraskap": 3,
     "Teknik och digitalisering": 2,
     "Rättvisa och välfärd": 1
   },
   "focus_document_frequency": {
-    "Ej fastställt": 52,
-    "Musik och scen": 35,
-    "Kärlek och relation": 13,
-    "Språk och reflektion": 12,
-    "Samhällskritik": 5
+    "Ej fastställt": 153,
+    "Musik och scen": 42,
+    "Språk och reflektion": 22,
+    "Kärlek och relation": 19,
+    "Samhällskritik": 6
   },
   "figures_document_frequency": {
-    "Daddy Ferma": 37,
+    "Daddy Ferma": 41,
     "Klara": 3,
     "Jah Cure": 2,
     "Santa": 2,
@@ -87,200 +115,272 @@
   "most_frequent_words": [
     [
       "a",
-      1595
-    ],
-    [
-      "di",
-      927
-    ],
-    [
-      "mi",
-      748
-    ],
-    [
-      "to",
-      616
+      2177
     ],
     [
       "i",
-      606
-    ],
-    [
-      "and",
-      550
+      1197
     ],
     [
       "the",
-      466
+      1102
+    ],
+    [
+      "di",
+      1048
+    ],
+    [
+      "to",
+      1039
+    ],
+    [
+      "mi",
+      819
+    ],
+    [
+      "and",
+      754
     ],
     [
       "is",
-      438
-    ],
-    [
-      "fi",
-      427
+      738
     ],
     [
       "it",
-      412
+      710
     ],
     [
       "you",
-      394
-    ],
-    [
-      "dem",
-      382
-    ],
-    [
-      "we",
-      365
-    ],
-    [
-      "yuh",
-      365
-    ],
-    [
-      "in",
-      321
+      641
     ],
     [
       "of",
-      298
+      580
     ],
     [
-      "nuh",
-      243
+      "in",
+      555
     ],
     [
-      "when",
-      242
+      "we",
+      551
     ],
     [
-      "up",
-      224
+      "är",
+      504
     ],
     [
-      "dat",
-      219
+      "det",
+      484
     ],
     [
-      "for",
-      211
+      "en",
+      471
+    ],
+    [
+      "fi",
+      457
+    ],
+    [
+      "dem",
+      447
+    ],
+    [
+      "yuh",
+      419
     ],
     [
       "like",
-      210
+      349
     ],
     [
-      "come",
-      208
-    ],
-    [
-      "so",
-      204
+      "att",
+      345
     ],
     [
       "on",
-      204
+      326
+    ],
+    [
+      "som",
+      323
+    ],
+    [
+      "when",
+      321
     ],
     [
       "my",
-      193
+      311
     ],
     [
-      "me",
-      187
+      "for",
+      299
+    ],
+    [
+      "up",
+      296
+    ],
+    [
+      "och",
+      295
     ],
     [
       "all",
-      184
+      293
     ],
     [
-      "how",
-      172
+      "på",
+      281
     ],
     [
-      "do",
-      165
+      "that",
+      280
     ],
     [
-      "out",
-      165
+      "dat",
+      276
     ],
     [
-      "inna",
-      160
-    ],
-    [
-      "if",
-      151
-    ],
-    [
-      "now",
-      150
-    ],
-    [
-      "be",
-      144
-    ],
-    [
-      "from",
-      138
+      "me",
+      275
     ],
     [
       "not",
-      133
+      273
     ],
     [
-      "say",
-      132
+      "how",
+      270
     ],
     [
-      "your",
-      129
+      "nuh",
+      269
     ],
     [
-      "but",
-      127
+      "so",
+      265
+    ],
+    [
+      "be",
+      259
+    ],
+    [
+      "come",
+      256
+    ],
+    [
+      "no",
+      253
     ]
   ],
   "most_frequent_content_words": [
     [
+      "inte",
+      216
+    ],
+    [
       "man",
-      119
+      174
     ],
     [
-      "tell",
-      112
-    ],
-    [
-      "dis",
-      100
-    ],
-    [
-      "love",
-      87
+      "men",
+      169
     ],
     [
       "life",
-      85
+      124
     ],
     [
-      "neva",
-      84
+      "tell",
+      122
+    ],
+    [
+      "love",
+      122
+    ],
+    [
+      "never",
+      119
     ],
     [
       "time",
-      81
+      113
+    ],
+    [
+      "dis",
+      110
+    ],
+    [
+      "neva",
+      102
+    ],
+    [
+      "back",
+      100
+    ],
+    [
+      "ting",
+      99
     ],
     [
       "good",
-      77
+      99
+    ],
+    [
+      "bout",
+      89
+    ],
+    [
+      "right",
+      86
+    ],
+    [
+      "need",
+      84
+    ],
+    [
+      "alla",
+      84
     ],
     [
       "sound",
+      83
+    ],
+    [
+      "look",
+      82
+    ],
+    [
+      "oss",
+      80
+    ],
+    [
+      "feel",
+      79
+    ],
+    [
+      "run",
+      78
+    ],
+    [
+      "ferma",
+      78
+    ],
+    [
+      "way",
+      77
+    ],
+    [
+      "about",
+      77
+    ],
+    [
+      "kill",
+      75
+    ],
+    [
+      "walk",
       75
     ],
     [
@@ -288,400 +388,328 @@
       75
     ],
     [
-      "ferma",
-      73
+      "talk",
+      74
     ],
     [
-      "walk",
-      69
+      "vad",
+      72
     ],
     [
-      "ting",
-      67
-    ],
-    [
-      "back",
-      66
-    ],
-    [
-      "need",
-      63
-    ],
-    [
-      "look",
-      62
-    ],
-    [
-      "run",
-      62
-    ],
-    [
-      "big",
-      62
-    ],
-    [
-      "lyrics",
-      62
-    ],
-    [
-      "bout",
-      61
-    ],
-    [
-      "riddim",
-      60
-    ],
-    [
-      "kill",
-      59
-    ],
-    [
-      "soo",
-      58
-    ],
-    [
-      "daddy",
-      57
-    ],
-    [
-      "nah",
-      56
-    ],
-    [
-      "right",
-      54
-    ],
-    [
-      "nuff",
-      52
-    ],
-    [
-      "feel",
-      51
-    ],
-    [
-      "never",
-      51
-    ],
-    [
-      "gonna",
-      50
+      "hur",
+      70
     ],
     [
       "live",
-      49
+      70
     ],
     [
-      "tek",
-      49
+      "nah",
+      70
     ],
     [
-      "bring",
-      49
+      "lyrics",
+      70
     ],
     [
-      "please",
-      48
-    ],
-    [
-      "way",
-      48
-    ],
-    [
-      "world",
-      47
-    ],
-    [
-      "dance",
-      47
+      "big",
+      69
     ],
     [
       "want",
-      45
+      69
     ],
     [
-      "hear",
-      45
+      "daddy",
+      69
     ],
     [
-      "talk",
-      45
+      "ask",
+      66
+    ],
+    [
+      "bring",
+      65
+    ],
+    [
+      "från",
+      63
     ]
   ],
   "most_frequent_nonrepeated_words": [
     [
       "a",
-      1344
-    ],
-    [
-      "di",
-      772
-    ],
-    [
-      "mi",
-      571
-    ],
-    [
-      "to",
-      542
+      1914
     ],
     [
       "i",
-      516
-    ],
-    [
-      "and",
-      465
+      1089
     ],
     [
       "the",
-      401
+      1033
+    ],
+    [
+      "to",
+      963
+    ],
+    [
+      "di",
+      893
     ],
     [
       "is",
-      368
+      666
+    ],
+    [
+      "and",
+      666
     ],
     [
       "it",
-      367
+      659
     ],
     [
-      "dem",
-      344
-    ],
-    [
-      "fi",
-      340
-    ],
-    [
-      "in",
-      283
-    ],
-    [
-      "we",
-      277
-    ],
-    [
-      "yuh",
-      267
+      "mi",
+      642
     ],
     [
       "of",
-      263
+      543
+    ],
+    [
+      "in",
+      516
+    ],
+    [
+      "är",
+      489
     ],
     [
       "you",
-      256
+      484
     ],
     [
-      "nuh",
-      216
+      "det",
+      471
     ],
     [
-      "up",
-      197
+      "we",
+      461
     ],
     [
-      "when",
-      193
+      "en",
+      457
     ],
     [
-      "dat",
-      189
+      "dem",
+      407
+    ],
+    [
+      "fi",
+      368
+    ],
+    [
+      "att",
+      334
     ],
     [
       "like",
-      185
+      321
     ],
     [
-      "for",
-      174
+      "som",
+      318
+    ],
+    [
+      "yuh",
+      313
+    ],
+    [
+      "och",
+      292
     ],
     [
       "my",
-      172
-    ],
-    [
-      "so",
-      171
-    ],
-    [
-      "come",
-      164
-    ],
-    [
-      "all",
-      159
+      285
     ],
     [
       "on",
-      154
+      275
     ],
     [
-      "out",
-      142
+      "when",
+      272
     ],
     [
-      "inna",
-      139
+      "that",
+      270
     ],
     [
-      "now",
-      129
+      "på",
+      268
     ],
     [
-      "how",
-      128
+      "all",
+      266
     ],
     [
-      "me",
-      126
+      "up",
+      264
     ],
     [
-      "do",
-      125
-    ],
-    [
-      "be",
-      123
-    ],
-    [
-      "say",
-      121
+      "for",
+      262
     ],
     [
       "not",
-      120
+      259
     ],
     [
-      "if",
-      117
+      "dat",
+      246
     ],
     [
-      "from",
-      115
+      "no",
+      241
     ],
     [
-      "but",
-      113
+      "nuh",
+      240
     ],
     [
-      "wid",
-      112
+      "be",
+      235
+    ],
+    [
+      "so",
+      231
+    ],
+    [
+      "how",
+      223
+    ],
+    [
+      "inte",
+      215
+    ],
+    [
+      "me",
+      213
     ]
   ],
   "dialect_markers": [
     [
       "di",
-      927
+      1048
     ],
     [
       "mi",
-      748
+      819
     ],
     [
       "fi",
-      427
+      457
     ],
     [
       "dem",
-      382
+      447
     ],
     [
       "yuh",
-      365
-    ],
-    [
-      "nuh",
-      243
+      419
     ],
     [
       "dat",
-      219
+      276
+    ],
+    [
+      "nuh",
+      269
     ],
     [
       "inna",
-      160
+      191
     ],
     [
       "wid",
-      123
+      149
     ],
     [
       "pon",
+      126
+    ],
+    [
+      "waah",
       114
     ],
     [
       "seh",
-      110
-    ],
-    [
-      "waah",
-      103
-    ],
-    [
-      "gwaan",
-      85
+      114
     ],
     [
       "neva",
-      84
-    ],
-    [
-      "caw",
-      79
+      102
     ],
     [
       "gal",
-      69
+      102
+    ],
+    [
+      "gwaan",
+      90
+    ],
+    [
+      "caw",
+      83
     ],
     [
       "riddim",
-      60
+      63
     ],
     [
       "mek",
-      46
+      55
     ],
     [
       "selecta",
-      38
+      40
     ],
     [
       "likkle",
-      33
-    ],
-    [
-      "bwy",
-      31
-    ],
-    [
-      "tink",
-      31
-    ],
-    [
-      "haffi",
-      29
-    ],
-    [
-      "deh",
-      29
-    ],
-    [
-      "uno",
-      26
+      39
     ],
     [
       "cyaan",
-      22
+      35
+    ],
+    [
+      "tink",
+      35
+    ],
+    [
+      "deh",
+      34
+    ],
+    [
+      "bwy",
+      33
+    ],
+    [
+      "haffi",
+      33
+    ],
+    [
+      "uno",
+      32
     ],
     [
       "gyal",
-      9
+      12
     ],
     [
       "bredda",
-      8
+      9
     ],
     [
       "duppy",
@@ -689,249 +717,249 @@
     ],
     [
       "wah",
-      1
+      4
     ]
   ],
   "bigrams": [
     [
+      "to be",
+      103
+    ],
+    [
+      "det är",
+      101
+    ],
+    [
+      "in the",
+      91
+    ],
+    [
+      "like a",
+      82
+    ],
+    [
+      "it is",
+      80
+    ],
+    [
       "a di",
-      76
+      79
     ],
     [
       "mi a",
-      68
+      69
     ],
     [
-      "to be",
-      61
+      "is a",
+      65
     ],
     [
-      "daddy ferma",
-      49
+      "is the",
+      65
+    ],
+    [
+      "i am",
+      65
+    ],
+    [
+      "of the",
+      63
+    ],
+    [
+      "if you",
+      60
     ],
     [
       "it a",
-      49
-    ],
-    [
-      "dem a",
-      49
+      58
     ],
     [
       "pon di",
-      49
+      55
+    ],
+    [
+      "daddy ferma",
+      54
+    ],
+    [
+      "in a",
+      54
+    ],
+    [
+      "dem a",
+      53
+    ],
+    [
+      "on the",
+      50
+    ],
+    [
+      "man a",
+      48
+    ],
+    [
+      "inna di",
+      48
+    ],
+    [
+      "är det",
+      48
     ],
     [
       "oversize oversize",
       48
     ],
     [
-      "in the",
-      46
-    ],
-    [
-      "like a",
-      43
-    ],
-    [
-      "inna di",
-      43
-    ],
-    [
-      "is a",
-      42
+      "to the",
+      47
     ],
     [
       "a mi",
-      42
-    ],
-    [
-      "we a",
-      40
-    ],
-    [
-      "man a",
-      38
-    ],
-    [
-      "if you",
-      36
-    ],
-    [
-      "you a",
-      36
-    ],
-    [
-      "in a",
-      34
-    ],
-    [
-      "it is",
-      34
-    ],
-    [
-      "yuh a",
-      34
+      46
     ],
     [
       "i do",
-      33
+      46
     ],
     [
-      "seh mi",
-      33
+      "we a",
+      44
     ],
     [
       "for the",
-      32
+      42
     ],
     [
-      "is the",
-      32
-    ],
-    [
-      "when mi",
-      31
-    ],
-    [
-      "a go",
-      31
-    ],
-    [
-      "wid di",
-      30
-    ],
-    [
-      "million vibes",
-      29
+      "of a",
+      38
     ],
     [
       "as a",
-      28
+      38
+    ],
+    [
+      "you a",
+      38
+    ],
+    [
+      "for a",
+      38
+    ],
+    [
+      "yuh a",
+      37
+    ],
+    [
+      "that is",
+      36
+    ],
+    [
+      "a go",
+      35
+    ],
+    [
+      "seh mi",
+      34
+    ],
+    [
+      "för att",
+      33
     ],
     [
       "and di",
-      28
+      33
+    ],
+    [
+      "do not",
+      33
+    ],
+    [
+      "when you",
+      33
+    ],
+    [
+      "when mi",
+      33
     ],
     [
       "fi di",
-      28
+      33
+    ],
+    [
+      "you are",
+      33
+    ],
+    [
+      "in di",
+      32
+    ],
+    [
+      "it all",
+      32
+    ],
+    [
+      "what is",
+      32
+    ],
+    [
+      "wid di",
+      32
+    ],
+    [
+      "är en",
+      31
     ],
     [
       "know how",
+      31
+    ],
+    [
+      "million vibes",
+      30
+    ],
+    [
+      "är inte",
+      29
+    ],
+    [
+      "is not",
+      29
+    ],
+    [
+      "this is",
       28
+    ],
+    [
+      "so much",
+      28
+    ],
+    [
+      "mi nuh",
+      28
+    ],
+    [
+      "when i",
+      27
+    ],
+    [
+      "as it",
+      27
+    ],
+    [
+      "want to",
+      27
+    ],
+    [
+      "dat mi",
+      27
     ],
     [
       "oversize selecta",
       27
     ],
     [
-      "i am",
-      27
-    ],
-    [
-      "is di",
+      "gal a",
       26
-    ],
-    [
-      "dat mi",
-      26
-    ],
-    [
-      "in di",
-      26
-    ],
-    [
-      "come fi",
-      25
-    ],
-    [
-      "mi nuh",
-      24
-    ],
-    [
-      "of the",
-      24
-    ],
-    [
-      "a run",
-      24
-    ],
-    [
-      "a gonna",
-      24
-    ],
-    [
-      "gonna kill",
-      24
-    ],
-    [
-      "when i",
-      24
-    ],
-    [
-      "moving on",
-      24
-    ],
-    [
-      "tell tell",
-      24
-    ],
-    [
-      "so much",
-      23
-    ],
-    [
-      "how fi",
-      23
-    ],
-    [
-      "dat is",
-      23
-    ],
-    [
-      "want to",
-      23
-    ],
-    [
-      "when di",
-      22
-    ],
-    [
-      "tell you",
-      22
-    ],
-    [
-      "what is",
-      22
-    ],
-    [
-      "and i",
-      22
-    ],
-    [
-      "waah fi",
-      22
-    ],
-    [
-      "on the",
-      21
-    ],
-    [
-      "when you",
-      21
-    ],
-    [
-      "all a",
-      21
-    ],
-    [
-      "di whole",
-      21
-    ],
-    [
-      "for a",
-      21
     ]
   ],
   "trigrams": [
@@ -1016,6 +1044,10 @@
       14
     ],
     [
+      "i am di",
+      13
+    ],
+    [
       "digital we digita",
       13
     ],
@@ -1080,6 +1112,10 @@
       12
     ],
     [
+      "det är inte",
+      11
+    ],
+    [
       "nuh need fi",
       11
     ],
@@ -1108,31 +1144,23 @@
       11
     ],
     [
-      "million vibes a",
+      "it is a",
       10
     ],
     [
-      "gwaan like hotsteppa",
+      "i man a",
       10
     ],
     [
-      "have class and",
+      "what is the",
       10
     ],
     [
-      "class and also",
+      "i do not",
       10
     ],
     [
-      "and also superpowa",
-      10
-    ],
-    [
-      "come fi tell",
-      10
-    ],
-    [
-      "i am di",
+      "det är en",
       10
     ]
   ]
