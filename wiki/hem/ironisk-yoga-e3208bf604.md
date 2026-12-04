@@ -109,7 +109,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Paradoxen att pressa fram lugn gör prestationsorienterad närvaro till satir. Utsagorna om ironi fungerar som metakommentarer; slutupprepningen lämnar fenomenet som ett öppet diagnosförslag, inte medicinsk klassning.
+
+Tematiska förslag: Satir, Närvaro, Prestationskultur.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

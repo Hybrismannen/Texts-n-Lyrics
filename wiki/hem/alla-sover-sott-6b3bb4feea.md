@@ -116,7 +116,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Drömmen fungerar som en fantasifull bearbetningsplats för barnens möte med världen. Ordlekar och surrealistiska förskjutningar ger form åt detta skydd; vuxnas etik och barns lekfullhet förs samman utan psykologisk diagnos.
+
+Tematiska förslag: Barn, Dröm, Omsorg.
 
 ## Analys
 

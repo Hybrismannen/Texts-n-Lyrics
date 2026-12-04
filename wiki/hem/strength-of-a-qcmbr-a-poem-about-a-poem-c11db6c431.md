@@ -126,7 +126,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Metadikten förvandlar QCMBR till ett öppet föremål för värdering genom sensorik, måltid och flera talare. Funktionsdeklarationen bryter den associativa rytmen; fönstret blir en möjlighet snarare än en slutlig definition.
+
+Tematiska förslag: Metapoetik, Möjlighet, Sensorik.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

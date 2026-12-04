@@ -179,7 +179,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Eskapism och delegerat ansvar.
+- Bild-/berättargrepp: Försummad trädgård.
+- Föreslagna teman: Teknik, Ansvar, Satir.
+- Redaktionell kommentar: Modellordleken och trädgårdsbilden leder till en avsiktligt provocerande sjukdomsmetafor. Den egentliga faran förläggs till mänsklig likgiltighet och delegerad handlingsförmåga; medicin- och teknikutsagorna är satir, inte sakdiagnostik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> But we got bored and just stopped caring
+> AI is STD
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

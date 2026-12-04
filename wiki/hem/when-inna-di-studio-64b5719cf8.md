@@ -73,7 +73,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Fyra täta rader fogar studioproduktion till publikadress. Kontrasten mellan tung bas och låg substans kan läsas som självironi eller en arbetsanteckning; det avslutande ordet förblir oklart.
+
+Tematiska förslag: Musik, Utkast.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

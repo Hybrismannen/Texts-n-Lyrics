@@ -160,7 +160,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den första delens upprepade tillitsfråga och Grace-ordlek bygger ett relationellt tilltal. Efter dedikation och avskiljare följer ett annat, mer skrytsamt och kroppsligt Patwa-register. Källans tvådelning bör granskas som möjlig verk- eller versionsgräns; analysen avser hela källfilen.
+
+Tematiska förslag: Tillit, Begär, Kodväxling.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

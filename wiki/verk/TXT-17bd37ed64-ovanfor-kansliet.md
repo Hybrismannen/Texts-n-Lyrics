@@ -173,7 +173,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Från administrativ ordning till aktion.
+- Bild-/berättargrepp: Ruptur och sutur.
+- Föreslagna teman: Byråkrati, Makt, Handling.
+- Redaktionell kommentar: Kansliet blir symbol för ett samtal och en förvaltning som nått sin gräns. Marknadens tid, den kastade lagboken och suturen förskjuter texten från bedömning mot föreställningsförmåga och handling..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Begär riktning - men inte svar!
+> fäst sutur efter sutur
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

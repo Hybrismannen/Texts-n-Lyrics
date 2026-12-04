@@ -171,7 +171,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Frigörelse genom förkroppsligat hem.
+- Bild-/berättargrepp: Ärr som rötter.
+- Föreslagna teman: Frihet, Kropp, Tillhörighet.
+- Redaktionell kommentar: Karnevalens kroppslighet övergår i imperativ om frihet; rotmetaforen omvandlar ärr till stabiliserande erfarenhet. Kättingens återkomst binder finalen till Drift och gör hemmet till existentiell snarare än bara geografisk tillhörighet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Ärr som inte blöder är rötter
+> Kättingen förlorar kraften
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

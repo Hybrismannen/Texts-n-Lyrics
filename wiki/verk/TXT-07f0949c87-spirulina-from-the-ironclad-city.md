@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Näring som motkraft till destruktion.
+- Bild-/berättargrepp: Spirulina och fikon.
+- Föreslagna teman: Läkning, Solidaritet, Makt.
+- Redaktionell kommentar: Spirulina personifieras som närande motkraft till den hårda stadens separering. Omvandlingen av vapen till föda och den explicita vägran av messiasrollen förbinder solidaritet med regenerering snarare än frälsarkult..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Turn bullets into fresh figs
+> No messiah just inspired bleed
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

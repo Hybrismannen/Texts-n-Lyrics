@@ -164,7 +164,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Familjens resa till vila.
+- Bild-/berättargrepp: Pandaklanens kanot.
+- Föreslagna teman: Barn, Äventyr, Omsorg.
+- Redaktionell kommentar: Den barnnära berättelsen bärs av allittererande namn, enkla rim och en farsartad paddlingsresa med familjen. Kvällsritualen ger trygg slutpunkt. Källans byline Pan de Mi Mucho är ett separat kreditbelägg som bör registreras, inte gissas som alias..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> En kanot byggd helt i skrot
+> dags att somna
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

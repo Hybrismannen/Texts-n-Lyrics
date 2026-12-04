@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Självhävdelsens absurda överdrift.
+- Bild-/berättargrepp: Yoghurt och glasyr.
+- Föreslagna teman: Satir, Persona, Ordlek.
+- Redaktionell kommentar: En grandios jagröst drivs till komisk överlast genom rim, makt- och matbilder. Den senare självkommentaren bryter röstens auktoritet; titeln och slutets puss öppnar för satir snarare än självdiagnostik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Jag är både de 1 procenten och de 99 monumenten
+> Vad är det här för dravel
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

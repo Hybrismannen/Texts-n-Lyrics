@@ -219,7 +219,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Hämnden beskrivs som reproducerande, inte avslutad av en enskild vedergällning. Soppans överkokning och det inre barnets brunnar knyter historien till emotionella processer. Den kausala historieberättelsen är textens tes, inte verifierad historieskrivning.
+
+Tematiska förslag: Hämnd, Historia, Våld.
 
 ## Analys
 

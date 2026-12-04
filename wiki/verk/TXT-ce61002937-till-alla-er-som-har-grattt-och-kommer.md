@@ -158,7 +158,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Födelsedagens gemensamma liv.
+- Bild-/berättargrepp: Virkning.
+- Föreslagna teman: Tid, Gemenskap, Ordlek.
+- Redaktionell kommentar: Födelsedagens korta treradiga grupper bygger genom fonetiska kedjor från biologiskt liv till vänskap och kollektiv frihet. Humorn i ordens egna associationer gör tacket till en formlek snarare än en biografisk redovisning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Virkar tillsammans ett Vi
+> En dag till: Ett kåseri
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

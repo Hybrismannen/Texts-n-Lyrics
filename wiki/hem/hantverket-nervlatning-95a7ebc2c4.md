@@ -105,9 +105,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-Det individuella hantverket att förändra och återskapa sig själv.
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
 
-Beskrivning grundad i författarens koncept; ingen författargodkänd litterär närläsning ännu.
+Kompendiets verkstadsmodell blir en poetik för aktivt självskapande. Gravyr och nervlåtning skiljer bearbetande smärta från skadande våld i bildvärlden; myelinbilden är inte en medicinsk instruktion eller behandling.
+
+Tematiska förslag: Frihet, Hantverk, Kropp.
 
 ## Analys
 

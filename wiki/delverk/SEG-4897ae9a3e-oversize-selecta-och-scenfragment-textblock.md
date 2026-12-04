@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Rivaladress övergår i publikledning och upprepad självintroduktion. Svenska tempoanteckningar och flera lyrikblock talar för sceniskt samlingsmaterial.
+
+Textankare: ”One an two an three an four”; ”Mi neat mi sweet mi know how fi dweet”.

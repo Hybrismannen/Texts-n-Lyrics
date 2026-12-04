@@ -161,7 +161,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Modellordleken och trädgårdsbilden leder till en avsiktligt provocerande sjukdomsmetafor. Den egentliga faran förläggs till mänsklig likgiltighet och delegerad handlingsförmåga; medicin- och teknikutsagorna är satir, inte sakdiagnostik.
+
+Tematiska förslag: Teknik, Ansvar, Satir.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

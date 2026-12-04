@@ -137,7 +137,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Paradoxen att gömma sig mitt framför betraktaren organiserar en kollektiv röst om rasifierad osynlighet och kulturellt arbete. Bro- och byggnadsbilder förskjuter berättelsen mot agens; historiska utsagor behöver egen källprövning.
+
+Tematiska förslag: Rasism, Erkännande, Kollektiv handling.
 
 ## Analys
 

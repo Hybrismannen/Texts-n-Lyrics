@@ -146,7 +146,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Rytmisk växling mellan tanke och motstånd.
+- Bild-/berättargrepp: Fas.
+- Föreslagna teman: Formexperiment, Kunskap.
+- Redaktionell kommentar: Det korta fyrradiga fragmentet bygger på omtagning och ljudkopplingar mellan förstånd, motstånd och fas. Den avslutande CAS-referensen lämnas odefinierad i källan; dess specifika innebörd kan inte fastställas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Växelvis förstånd
+> Emfas på en fas
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -171,7 +171,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Ovillkorat erbjudande och självframställning.
+- Bild-/berättargrepp: Ström.
+- Föreslagna teman: Relationer, Autonomi, Persona.
+- Redaktionell kommentar: Ljudleken her/hear/here formar en adress där närvaro och autonomi ställs mot villkorad intimitet. Samtidigt gör Force Majeure-rösten starka anspråk på den egna betydelsen; spänningen mellan erbjudande och självhävdelse är central..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> In my house, pleasure is not for sale
+> You do you
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Refrängen gestaltar hämmad handlingsförmåga; berättandet och skapandet fungerar som motrörelse. Utkastrelation till den längre lyriken förblir separat.
+
+Textankare: ”Hard times are coming by the knock”; ”Operating wid hands in a handcuff”.

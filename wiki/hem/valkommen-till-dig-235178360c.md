@@ -101,7 +101,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ömsesidiga gåvor, parallella rader och segelbilden etablerar tvåsamhet som stöd för varandras rörelse. Apostrof och hjortron förflyttar tilltalet mellan språk och smak; den konkreta preferensen i slutet bevarar skillnaden mellan subjekten.
+
+Tematiska förslag: Relationer, Ömsesidighet, Sensorik.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

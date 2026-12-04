@@ -1,5 +1,7 @@
 # Texts-n-Lyrics · Linus Fast
 
+- [WP02 – författarskapsanalys och tio rapporter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/README.md)
+
 - [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
 
 - [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.

@@ -94,7 +94,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Julens vardagsföremål blir en satirisk refräng som omringar kritik av konsumtion, klimat och politik. Grov diktion och täta ändrim ger punkartad polemik utan att faktiskt framförande antas.
+
+Tematiska förslag: Satir, Konsumtion, Politik.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

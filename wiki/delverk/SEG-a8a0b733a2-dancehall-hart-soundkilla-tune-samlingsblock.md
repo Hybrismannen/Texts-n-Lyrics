@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Soundclashens kampmetaforik används för kollektiv stolthet och tävlingspositionering. Texten belägger inte verkligt våld.
+
+Textankare: ”A sound dat gets straight to your soul”; ”million vibes nuh bow fi any sound plenty”.

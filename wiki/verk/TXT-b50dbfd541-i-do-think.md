@@ -163,7 +163,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Associativt tänkande som komik.
+- Bild-/berättargrepp: Narr.
+- Föreslagna teman: Humor, Metapoetik, Ordlek.
+- Redaktionell kommentar: Ljudassociationer mellan namn och närliggande ord driver en självreferentiell komisk monolog. Narrens avstånd till jaget och den slutliga viljan att ryckas med ger den kringvandrande formen metapoetisk funktion..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Cartwrights Brothers
+> the jester, seldom close impersonator of me.
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

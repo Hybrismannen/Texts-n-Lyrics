@@ -171,7 +171,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Skillnaden mellan sken och hållbar relation.
+- Bild-/berättargrepp: Glasdiamant.
+- Föreslagna teman: Tillit, Relationer, Värde.
+- Redaktionell kommentar: Värdeteorin i diamantbilden överförs till relationer: glitter utan ömsesidighet saknar hållbarhet. Hydraulik och korsord ger vardagsmekanik åt en annars konfrontativ röst..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Diamonds shimmy, but worth nutting
+> Diamonds made of glass breaks like peanut
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

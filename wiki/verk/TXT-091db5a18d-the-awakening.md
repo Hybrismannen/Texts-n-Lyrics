@@ -166,7 +166,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Uppvaknande genom aktiv närvaro.
+- Bild-/berättargrepp: Medicin och gardin.
+- Föreslagna teman: Begär, Förändring, Kropp.
+- Redaktionell kommentar: Uppvaknandet personifieras, sedan binds kroppslig energi till kartor, medicin och procedurer. De skiftande bilderna kan läsas som erotisk initiation eller som bredare aktivering av närvaro..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> The awakening enters the room
+> Raw medicine with no supplement
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

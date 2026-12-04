@@ -31,3 +31,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egen ursprungliga text, inte en obestyrkt redaktionell transkription eller AI-genererat tillägg._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**editorial_transcription_ai_reading_not_original_verified · ej författargodkänd**
+
+Aforistisk, politiskt oraklande röst med bildväxlingar mellan rum, sjöfart och eld; slutets återtagning ger cirkulär komposition.
+
+Textankare: ”rummet är folkets”; ”livets låga”.

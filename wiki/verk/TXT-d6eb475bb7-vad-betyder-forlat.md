@@ -169,7 +169,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Ursäktens handling och tomhet.
+- Bild-/berättargrepp: Brand.
+- Föreslagna teman: Språk, Etik, Relationer.
+- Redaktionell kommentar: Repetitionen av förlåt tömmer ordet på självklar reparativ kraft. Sköld- och brandbilderna gör skillnaden mellan yttrande och ansvarstagande konkret; det är inte nödvändigtvis en vägran av all försoning utan en kritik av ord utan förändring..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Tomma ord utan besinning
+> Ja, inte släcker ett förlåt
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

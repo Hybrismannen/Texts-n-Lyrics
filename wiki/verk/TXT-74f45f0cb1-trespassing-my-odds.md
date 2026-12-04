@@ -191,7 +191,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Egen väg genom osäkerhet.
+- Bild-/berättargrepp: Vägbygge och spel.
+- Föreslagna teman: Självbild, Slump, Ordlek.
+- Redaktionell kommentar: Återkommande förundran ramar in självhävdelse, mat, sport och slump. Vägar och spelmetaforer gör den egna handlingsförmågan till motvikt mot oddsen; slutrosen återför en lekfullt skrytsam röst till önskan..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I build roads, own a lane
+> I wonder about that
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

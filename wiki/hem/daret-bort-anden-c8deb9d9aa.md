@@ -149,7 +149,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Frågan om platsbyte utvecklas till en lång AI-anafor där maskinen gradvis övertar människans egen tolknings- och handlingsförmåga. Kastrullbilden och ordleken kring vetande gestaltar självavhändelse; det är en spekulativ satir, inte en verifierad teknisk prognos.
+
+Tematiska förslag: Teknik, Självbestämmande, Eskapism.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

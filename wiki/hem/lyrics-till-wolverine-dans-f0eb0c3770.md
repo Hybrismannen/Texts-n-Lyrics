@@ -129,7 +129,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Två tydligt rubricerade låtblock: första kontrasterar digital kontakt med kroppslig närvaro, andra bygger deltagande genom en publikuppmaning. Samlingsfilens separata verkgränser bör granskas utan att ord dubbelräknas.
+
+Tematiska förslag: Digitalisering, Dans, Gemenskap.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

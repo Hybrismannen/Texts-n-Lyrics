@@ -150,7 +150,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Julens ritualer och politisk samtidskritik monteras mot varandra; omsvängningen i slutets inbjudan till värme synliggör vem som faktiskt har tillgång till trygghet. Samtidsreferenser är textens utsagor, inte här faktagranskade.
+
+Tematiska förslag: Satir, Krig, Konsumtion.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

@@ -175,7 +175,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kropp som karta.
+- Bild-/berättargrepp: Energilinjer och bergsrutt.
+- Föreslagna teman: Begär, Relationell orientering.
+- Redaktionell kommentar: Kartografi och kosmologi förbinder den kvinnliga kroppen med orientering i livet. Refrängens hyllning möter en aktivt tolkande manlig blick; både beroende och kontroll är möjliga läsningar..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Woman a mi lifeline
+> read those energy lines
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

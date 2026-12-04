@@ -93,7 +93,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Texten kopplar kroppslig närhet till övergången från älskare till partner. Granularitet och blandarbild möter storm och tidvatten; den sista du-rösten ger relationen en dialogisk dimension trots det dominerande jagperspektivet.
+
+Tematiska förslag: Begär, Relationer, Sensorik.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

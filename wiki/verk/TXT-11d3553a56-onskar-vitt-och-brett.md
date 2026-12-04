@@ -166,7 +166,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Önskans öppna meningsskapande.
+- Bild-/berättargrepp: Ponton.
+- Föreslagna teman: Hopp, Kunskap, Form.
+- Redaktionell kommentar: Anaforen gör önskan till ett självständigt, nästan tilltalat subjekt. Sensoriska bilder och frågor om varför skiljer dess öppna möjlighet från ett instrumentellt mål; pontonen visualiserar hur tanken kan bäras utan att avslutas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> En önskan
+> Du oändliga ponton i tankeströmmar
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

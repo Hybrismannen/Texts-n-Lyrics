@@ -22,11 +22,11 @@
 | source_checked_artist_adjudications | 18 |
 | missing_titles | ["Any many wanna know how we complete", "Utter disregard for petulant subtleties"] |
 | editorial_only | ["Nu är det så här!", "Trubadur O – En kastanj faller sällan ensam"] |
-| ai_close_readings | 117 |
-| new_close_readings_required | 125 |
+| ai_close_readings | 242 |
+| new_close_readings_required | 0 |
 | author_approved | 0 |
 | refa | HOLD |
-| wp02 | machine baseline ready; source approval and qualitative work pending |
+| wp02 | all canonical readings recorded |
 
 ## Källprincip och avgränsning
 

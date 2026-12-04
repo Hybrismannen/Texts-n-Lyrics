@@ -133,7 +133,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Kartans linjer ställs mot suturens förmåga att läka. High Contour/Haute Couture och remixen av ordspråket bildar en konsekvent kritisk vokabulär för imperialistisk distans och en gemenskap utan mätning.
+
+Tematiska förslag: Makt, Gemenskap, Språk.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

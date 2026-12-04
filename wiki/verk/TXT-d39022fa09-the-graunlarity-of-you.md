@@ -157,7 +157,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Partnerskapets kroppsliga närhet.
+- Bild-/berättargrepp: Tidvatten.
+- Föreslagna teman: Begär, Relationer, Sensorik.
+- Redaktionell kommentar: Texten kopplar kroppslig närhet till övergången från älskare till partner. Granularitet och blandarbild möter storm och tidvatten; den sista du-rösten ger relationen en dialogisk dimension trots det dominerande jagperspektivet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> How I went to partner from lover
+> You did say you brought the tide
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

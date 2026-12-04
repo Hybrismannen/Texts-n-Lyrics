@@ -71,3 +71,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kroppslig autenticitet ställs mot medierad prestation. Två täta lyrikrader med riddim-anteckning.
+
+Textankare: ”I draw lyrics straight from mi belly”; ”not from di telly”.

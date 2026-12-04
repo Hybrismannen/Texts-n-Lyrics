@@ -107,3 +107,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Soundclashens kampmetaforik används för kollektiv stolthet och tävlingspositionering. Texten belägger inte verkligt våld.
+
+Textankare: ”A sound dat gets straight to your soul”; ”million vibes nuh bow fi any sound plenty”.

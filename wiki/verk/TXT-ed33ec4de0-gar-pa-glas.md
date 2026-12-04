@@ -181,7 +181,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Överlevnadens kostnad.
+- Bild-/berättargrepp: Glas och aska.
+- Föreslagna teman: Sårbarhet, Uthållighet, Ensamhet.
+- Redaktionell kommentar: Glasrefrängen ger de hotfulla bildsekvenserna kroppsligt underlag. Självintervjuer, eld och fjäll förbinder uthållighet med ensamhet; slutfrågan utmanar överlevnad som ensamt ideal..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hör hur det krasar
+> Vad vinner du om du är ensam på fjället
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

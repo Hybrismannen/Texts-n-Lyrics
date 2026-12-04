@@ -150,7 +150,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Predikan som språklig kraft.
+- Bild-/berättargrepp: Seremonin.
+- Föreslagna teman: Predikan, Lyrisk konfrontation.
+- Redaktionell kommentar: Predikans auktoritet byggs upp genom upprepning av one; sista raden bryter den till ett våldsamt stridsregister. Kort introduktion snarare än sluten berättelse..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> preach dat one
+> That is a sermon
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

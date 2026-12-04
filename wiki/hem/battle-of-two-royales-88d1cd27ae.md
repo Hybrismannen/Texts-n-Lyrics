@@ -83,7 +83,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Historiska och monarkiska titlar omformas till en erotisk duett; det gemensamma epistemiska anspråket bryter mot den höga kungliga retoriken. Ellipsen gör texten öppen snarare än färdig.
+
+Tematiska förslag: Begär, Ordlek, Ömsesidighet.
 
 ## Analys
 

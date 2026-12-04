@@ -173,7 +173,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Tillitsfrågan och registerbrottet.
+- Bild-/berättargrepp: Stygnen.
+- Föreslagna teman: Tillit, Begär, Kodväxling.
+- Redaktionell kommentar: Den första delens upprepade tillitsfråga och Grace-ordlek bygger ett relationellt tilltal. Efter dedikation och avskiljare följer ett annat, mer skrytsamt och kroppsligt Patwa-register. Källans tvådelning bör granskas som möjlig verk- eller versionsgräns; analysen avser hela källfilen..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> What trust is needed
+> Unruly… shesh
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

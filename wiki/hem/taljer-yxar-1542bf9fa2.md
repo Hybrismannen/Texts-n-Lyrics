@@ -100,7 +100,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Täljningen blir en konkret modell för handling, försiktighet och förlust. Den avslutande frågan om vad som ger formen öppnar en ontologisk läsning: verket skapas både genom det bevarade och det avlägsnade.
+
+Tematiska förslag: Hantverk, Kunskap, Existens.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

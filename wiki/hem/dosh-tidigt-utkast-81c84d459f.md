@@ -127,3 +127,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Självrefererande namngivning och kommersiella associationer vänder den vanliga MC-boasten till självironisk anti-boast.
+
+Textankare: ”mi have a new style mi tink fi call dosh”; ”Dosh is dead before it is even born”.

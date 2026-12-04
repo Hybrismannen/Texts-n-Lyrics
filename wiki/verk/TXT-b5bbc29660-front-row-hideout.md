@@ -168,7 +168,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Synlighet utan erkännande.
+- Bild-/berättargrepp: Front row/hideout.
+- Föreslagna teman: Rasism, Erkännande, Kollektiv handling.
+- Redaktionell kommentar: Paradoxen att gömma sig mitt framför betraktaren organiserar en kollektiv röst om rasifierad osynlighet och kulturellt arbete. Bro- och byggnadsbilder förskjuter berättelsen mot agens; historiska utsagor behöver egen källprövning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Front Row Hideout, the space infront of you
+> You build a swamp, we built bridges
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

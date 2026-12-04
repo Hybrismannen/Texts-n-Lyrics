@@ -173,7 +173,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att kunna snarare än vara hantverket.
+- Bild-/berättargrepp: Gravyr och nervlåtning.
+- Föreslagna teman: Frihet, Hantverk, Kropp.
+- Redaktionell kommentar: Kompendiets verkstadsmodell blir en poetik för aktivt självskapande. Gravyr och nervlåtning skiljer bearbetande smärta från skadande våld i bildvärlden; myelinbilden är inte en medicinsk instruktion eller behandling..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Vill inte vara hantverket
+> Det är skillnad på handgemäng och hantverket
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

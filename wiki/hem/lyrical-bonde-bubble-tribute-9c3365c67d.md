@@ -113,3 +113,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Duettens gemensamma stolthet och ömsesidiga erkännande ersätter den ensamma MC-personans dominans. Mytiska referenser och humor utvecklar relationen.
+
+Textankare: ”A we two a kick it seh wi double trouble”; ”a we di wickeda stage show pair”.

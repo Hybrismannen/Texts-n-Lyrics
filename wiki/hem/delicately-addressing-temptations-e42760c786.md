@@ -103,7 +103,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Teatermetaforen om att få tillträde till en annan människa växlar till en metapoetisk redogörelse för orden som livsmaterial. Den återkommande manlighetsdeklarationen kan läsas som självkonstruktion i mötet med sårbarhet.
+
+Tematiska förslag: Begär, Metapoetik, Identitet.
 
 ## Analys
 

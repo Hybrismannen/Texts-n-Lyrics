@@ -174,7 +174,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Handlingsutrymme i ett ofärdigt liv.
+- Bild-/berättargrepp: Halvfärdigt hus.
+- Föreslagna teman: Existens, Vardag, Makt.
+- Redaktionell kommentar: Det halvfärdiga huset ger ingång till livets obestämda riktning. Fotboll, tåg och sjöfart modellerar handlingsutrymme; diskningen återför de kungliga och revolutionära tankefigurerna till vardagens praktik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Halvt färdigt eller halvt rasat
+> Dags att diska
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

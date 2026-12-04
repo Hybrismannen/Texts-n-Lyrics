@@ -116,7 +116,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Angel/angle-ordleken växlar mellan idealisering och perspektivförändring. Ljus och optik visualiserar kärlekens omorientering; det avbrutna sista versblocket visar ett pågående utkast.
+
+Tematiska förslag: Relationer, Ljus, Perspektiv.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

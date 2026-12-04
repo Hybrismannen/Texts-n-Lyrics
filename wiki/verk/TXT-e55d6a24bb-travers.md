@@ -166,7 +166,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Pendling som perception och tanke.
+- Bild-/berättargrepp: Pendeln.
+- Föreslagna teman: Stad, Rörelse, Intertextualitet.
+- Redaktionell kommentar: Den växelvisa jag- och det-pendlar-refrängen organiserar staden som rörelse mellan sociala observationer och inre omprövning. Pendang-ordleken och den explicita hyllningen till Pendelparanoia ger stöd åt en musikalisk intertext; faktisk påverkan utöver källans uppgift antas inte..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Jag pendlar
+> Hommage till Timbaktus
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

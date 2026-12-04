@@ -96,7 +96,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den barnnära berättelsen bärs av allittererande namn, enkla rim och en farsartad paddlingsresa med familjen. Kvällsritualen ger trygg slutpunkt. Källans byline Pan de Mi Mucho är ett separat kreditbelägg som bör registreras, inte gissas som alias.
+
+Tematiska förslag: Barn, Äventyr, Omsorg.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

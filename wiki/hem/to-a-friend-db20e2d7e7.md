@@ -129,7 +129,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Solens bränna och månens kyla gör flykt från smärta till ett byte av problem. Tvätt- och handelsbilder konkretiserar sorgens vardag; slutets närvaro erbjuder stöd utan att lova att lidandet försvinner.
+
+Tematiska förslag: Vänskap, Sorg, Omsorg.
 
 ## Analys
 

@@ -137,7 +137,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Anaforen gör platsnamnet till etiskt och existentiellt centrum. Inledningens vägran att tala bryts mot intensivt tal om medansvar och tidens kollaps; hyperbolerna är diktens moraliska röst, inte fakta om varje individ.
+
+Tematiska förslag: Krig, Medansvar, Existens.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

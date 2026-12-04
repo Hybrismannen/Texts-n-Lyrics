@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kroppslig autenticitet ställs mot medierad prestation. Två täta lyrikrader med riddim-anteckning.
+
+Textankare: ”I draw lyrics straight from mi belly”; ”not from di telly”.

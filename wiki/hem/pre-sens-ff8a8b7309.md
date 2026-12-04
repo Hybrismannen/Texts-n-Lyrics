@@ -69,3 +69,11 @@ _Inga verifierade innehållstaggar._
 - Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – sammansatt litterär komposition
+
+Kompositionen kan läsas som en rörelse från historiskt och internaliserat tvång, via frågans och handlingsmöjlighetens villkor, till emotionell metabolism, individuellt hantverk och existentiell hemhörighet. Drift etablerar kättingen; Ohm prövar frågans villkor; Hrämndeologi formulerar en egen transformationsmodell; Hantverket skiljer destruktiv påverkan från medvetet arbete; Ashe: Hem återför friheten till kropp, minne och tillhörighet. Femdelad litterär komposition, inte belagd ordningsföljd i framförandet. Hrämndeologi framfördes inte i BLÄCK 2024 enligt författaren; de övriga fyra ingår i cue-manuset men faktiskt framförd version är inte oberoende verifierad.
+
+[Källa: publik- och kompositionsregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a/catalog/public_works.json)

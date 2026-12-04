@@ -6,7 +6,7 @@ path,role,bytes,github_url
 .github/workflows/author-lock.yml,site_or_code,2181,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/author-lock.yml
 .github/workflows/bdh-guard.yml,site_or_code,938,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/bdh-guard.yml
 .github/workflows/cdx-anchor-audit.yml,site_or_code,3289,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/cdx-anchor-audit.yml
-.github/workflows/corpus-statistics.yml,site_or_code,3075,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
+.github/workflows/corpus-statistics.yml,site_or_code,3253,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/corpus-statistics.yml
 .github/workflows/deploy-dashboard.yml,site_or_code,2007,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/deploy-dashboard.yml
 .github/workflows/publication-intelligence.yml,site_or_code,837,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publication-intelligence.yml
 .github/workflows/publish-native-wiki.yml,site_or_code,2650,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/.github/workflows/publish-native-wiki.yml
@@ -39,6 +39,7 @@ analytics/version_candidates.csv,analysis_data,1172,https://github.com/Hybrisman
 analytics/version_candidates.json,analysis_data,4512,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/version_candidates.json
 analytics/words.csv,analysis_data,411406,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words.csv
 analytics/words_by_genre.csv,analysis_data,804274,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words_by_genre.csv
+analytics/wp01_harp_delta.json,analysis_data,859,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/wp01_harp_delta.json
 analytics/wp01_integrity.json,analysis_data,1315,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/wp01_integrity.json
 catalog/APPLE-NOTES-INTAKE-2026-12-04.md,catalog_or_wiki,14121,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/APPLE-NOTES-INTAKE-2026-12-04.md
 catalog/COVERAGE_GAPS.md,catalog_or_wiki,7945,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/COVERAGE_GAPS.md
@@ -50,10 +51,11 @@ catalog/apple_notes_screenshots.json,catalog_or_wiki,50643,https://github.com/Hy
 catalog/artist-routing-adjudications.json,catalog_or_wiki,12855,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/artist-routing-adjudications.json
 catalog/artist-routing-policy.json,catalog_or_wiki,1643,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/artist-routing-policy.json
 catalog/chat-register-2024-2026.md,catalog_or_wiki,3178,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md
-catalog/editorial_validation.json,catalog_or_wiki,75387,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
+catalog/editorial_validation.json,catalog_or_wiki,178502,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/editorial_validation.json
 catalog/fulltext_intake_2026-12-04.json,catalog_or_wiki,109781,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json
 catalog/public_works.json,catalog_or_wiki,6745,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/public_works.json
 catalog/repository-metadata.json,catalog_or_wiki,798,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/repository-metadata.json
+catalog/wp02_additional_readings.json,catalog_or_wiki,14683,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/wp02_additional_readings.json
 docs/README.md,site_or_code,2119,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/README.md
 docs/artists/abnocal.html,site_or_code,954,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/abnocal.html
 docs/artists/daddy-ferma.html,site_or_code,966,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/daddy-ferma.html
@@ -64,7 +66,7 @@ docs/artists/senor-dia-y-noche.html,site_or_code,988,https://github.com/Hybrisma
 docs/artists/sublime-groove.html,site_or_code,975,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/sublime-groove.html
 docs/artists/trubadur-o.html,site_or_code,963,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists/trubadur-o.html
 docs/artists.html,site_or_code,937,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/artists.html
-docs/assets/app.js,site_or_code,34077,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
+docs/assets/app.js,site_or_code,35538,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/app.js
 docs/assets/style.css,site_or_code,11430,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/assets/style.css
 docs/figures.html,site_or_code,951,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/figures.html
 docs/genres.html,site_or_code,946,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/genres.html
@@ -75,6 +77,7 @@ docs/quality.html,site_or_code,953,https://github.com/Hybrismannen/Texts-n-Lyric
 docs/themes.html,site_or_code,944,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/themes.html
 docs/words.html,site_or_code,943,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/words.html
 docs/works.html,site_or_code,1100,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/works.html
+docs/wp02.html,site_or_code,469,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/docs/wp02.html
 harp/AUTHOR-LOCK-MANIFEST.json,site_or_code,35641,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHOR-LOCK-MANIFEST.json
 harp/AUTHORSHIP-AND-RIGHTS.json,site_or_code,1327,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json
 harp/CLAIMS.md,site_or_code,180994,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/CLAIMS.md
@@ -528,8 +531,9 @@ tools/test_versions.py,site_or_code,878,https://github.com/Hybrismannen/Texts-n-
 tools/test_work_homes.py,site_or_code,3845,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/test_work_homes.py
 tools/unique_texts.py,site_or_code,9972,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/unique_texts.py
 tools/validate_harp.py,site_or_code,2542,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/validate_harp.py
-tools/wp01_integrity.py,site_or_code,9231,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/wp01_integrity.py
+tools/wp01_integrity.py,site_or_code,9293,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/wp01_integrity.py
 tools/wp01_metadata.py,site_or_code,6482,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/wp01_metadata.py
+tools/wp02_reports.py,site_or_code,40206,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/wp02_reports.py
 wiki/Amnen-och-fokus.md,catalog_or_wiki,16815,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Amnen-och-fokus.md
 wiki/Artist-Routing.md,catalog_or_wiki,15060,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md
 wiki/Attribution-Review.md,catalog_or_wiki,27289,https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md

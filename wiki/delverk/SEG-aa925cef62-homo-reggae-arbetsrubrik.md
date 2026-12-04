@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Provokation byggd kring hypotetiska andrapersonsscenarier; stereotypiserande sexualitets- och könsspråk kräver kritisk kontextualisering. Ingen tillskrivning av författarens faktiska övertygelser.
+
+Textankare: ”Homo reggae!!! controversal”; ”How would you feel”.

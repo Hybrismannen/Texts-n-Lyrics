@@ -177,7 +177,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Delegerad epistemisk och existentiell kontroll.
+- Bild-/berättargrepp: Kastrull.
+- Föreslagna teman: Teknik, Självbestämmande, Eskapism.
+- Redaktionell kommentar: Frågan om platsbyte utvecklas till en lång AI-anafor där maskinen gradvis övertar människans egen tolknings- och handlingsförmåga. Kastrullbilden och ordleken kring vetande gestaltar självavhändelse; det är en spekulativ satir, inte en verifierad teknisk prognos..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> När byter ni plats?
+> För du slutade äga dig själv.
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

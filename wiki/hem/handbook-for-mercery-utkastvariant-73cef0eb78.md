@@ -98,3 +98,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Refrängen gestaltar hämmad handlingsförmåga; berättandet och skapandet fungerar som motrörelse. Utkastrelation till den längre lyriken förblir separat.
+
+Textankare: ”Hard times are coming by the knock”; ”Operating wid hands in a handcuff”.

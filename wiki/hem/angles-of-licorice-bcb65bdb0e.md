@@ -108,7 +108,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Vinklar, frekvens och lakritsens doft konstruerar en synestetisk, erotisk perception. De korta interjektionerna skapar pauser; angles/angels kan läsas som en avsiktlig ljudlig och bildmässig förskjutning.
+
+Tematiska förslag: Sensorik, Begär, Perspektiv.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

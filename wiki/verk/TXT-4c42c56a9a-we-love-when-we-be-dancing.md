@@ -178,7 +178,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Självkännedom som villkor för samspel.
+- Bild-/berättargrepp: Dansgolv.
+- Föreslagna teman: Dans, Gemenskap, Kunskap.
+- Redaktionell kommentar: Den återkommande frågan om att dansa med sig själv föregår möjligheten att dansa med andra. Dansgolvet blir en existentiell modell för kroppslig egenart och gemensam rörelse; texten låter praktisk kunskap ersätta anspråk på full visshet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Would you dance with you
+> Life is our dancefloor
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

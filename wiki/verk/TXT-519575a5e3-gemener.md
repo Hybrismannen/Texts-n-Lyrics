@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Ords sociala cirkulation.
+- Bild-/berättargrepp: Centrifugalkraft.
+- Föreslagna teman: Metapoetik, Språk, Gemenskap.
+- Redaktionell kommentar: Orden uppträder som cirkulerande socialt material. Raden av vardagsfrågor förbinder språksynen med en kollektiv samtid; höstens viner återför teorin till sensorik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Varje ord är långa energiflöden
+> Ord lever i en social centrifugalkraft
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -113,7 +113,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Korta, växlande rader etablerar MC:ns kompetens i samspel med selectan och publiken. Religiösa verb om tillbedjan gör dansgolvet till en kollektiv ceremoni.
+
+Tematiska förslag: Musik, Scen, Gemenskap.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

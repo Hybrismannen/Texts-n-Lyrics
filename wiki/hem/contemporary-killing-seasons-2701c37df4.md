@@ -118,7 +118,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Sommarens rörelse och röstens lyriska självhävdelse bryts av en krigskritik där årstiden blir ett varaktigt politiskt tillstånd. D-day/Darkness förbinder språkleken med skiftet i ton; genren förblir oavgjord.
+
+Tematiska förslag: Krig, Tid, Musik.
 
 ## Analys
 

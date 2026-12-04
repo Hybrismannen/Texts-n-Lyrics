@@ -157,7 +157,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Ofärdig tanke som formprincip.
+- Bild-/berättargrepp: Ägghinna.
+- Föreslagna teman: Metapoetik, Kunskap, Humor.
+- Redaktionell kommentar: Äggbilden ger ofullbordad tanke en bräcklig kropp. Associativa rim och medvetet felaktiga associationer demonstrerar den oreda som titeln vill reda ut; avslutningen gör ofärdigheten till en metapoetisk poäng..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Spröd är tanken om tanken innan
+> en tanke som aldrig blev klar
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

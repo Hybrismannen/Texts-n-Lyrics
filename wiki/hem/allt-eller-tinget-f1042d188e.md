@@ -96,7 +96,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+En byråkratisk utredning av en borttappad bokstav visar sig vara en språklig lek kring panelens egen form. Det administrativa allvaret förstärker absurditeten och slutets bokstavering fungerar som en gåtliknande upplösning.
+
+Tematiska förslag: Ordlek, Byråkrati, Metapoetik.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

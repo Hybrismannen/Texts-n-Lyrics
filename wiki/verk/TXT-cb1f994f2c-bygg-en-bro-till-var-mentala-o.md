@@ -176,7 +176,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Från maskering till kollektiv återanknytning.
+- Bild-/berättargrepp: Mental ö och bro.
+- Föreslagna teman: Våld, Sorg, Gemenskap.
+- Redaktionell kommentar: Anaforerna om fermentering och masker förvandlar våldets idébakgrund till bilder av felaktig bearbetning och isolering. Bron i slutet är ett kollektivt reparationsförslag; specifika våldshändelser bör inte identifieras utan belägg..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Fermenterade tankar med fel Ph-värde
+> Låt oss bygga en bro till vår mentala ö
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -180,7 +180,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Klockan, Tiden, Livet och Döden möts som arbetskollegor. Konsultspråk gör våldets normalisering absurd, medan Döden själv protesterar mot människors beställningar. Allegorin vänder ansvar från personifikationen till beställaren.
+
+Tematiska förslag: Krig, Byråkrati, Etik.
 
 ## Analys
 

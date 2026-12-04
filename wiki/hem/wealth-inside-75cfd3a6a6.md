@@ -99,7 +99,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Refrängen om inre rikedom använder guld och Aksum för att värdera relationell närvaro. Verserna tillför självständighet och fysisk vitalitet; kvinnans handlingsförmåga är både uppskattad och beskriven genom talarens förväntningar.
+
+Tematiska förslag: Relationer, Värde, Självständighet.
 
 ## Analys
 

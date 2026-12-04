@@ -124,7 +124,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+En hyllningslyrik med namn, musikminnen och tidsmarkörer där skryt övergår i tacksamhet. Årtal och tre decennier är interna utsagor, inte verifierad skriv- eller utgivningsdatering.
+
+Tematiska förslag: Musikhistoria, Vänskap, Minne.
 
 ## Analys
 

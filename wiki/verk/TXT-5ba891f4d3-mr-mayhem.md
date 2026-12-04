@@ -165,7 +165,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Överlägsenhet som språklig konstruktion.
+- Bild-/berättargrepp: Flodstockar och åska.
+- Föreslagna teman: Battlelyrik, Persona, Begär.
+- Redaktionell kommentar: Mayhem/Mayweather och naturkrafter bygger MC-personans överlägsenhet. Skrytrösten kopplar lyrisk skicklighet till erotisk attraktionskraft; den abrupta slutraden lämnar kompositionen öppen..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I float bars like logs in the river
+> Box man KO like mi, Mr Mayweather
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -114,7 +114,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ordleken William Tell och den personifierade väderleken leder till ett scenario där Mars inte löser civilisationens problem. Paraplyet blir ett kollektivt skyddsbehov; spekulativa bilder är inte teknikprognoser.
+
+Tematiska förslag: Civilisationskritik, Kunskap, Spekulativ fiktion.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

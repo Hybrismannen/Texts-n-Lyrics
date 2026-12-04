@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Självrefererande namngivning och kommersiella associationer vänder den vanliga MC-boasten till självironisk anti-boast.
+
+Textankare: ”mi have a new style mi tink fi call dosh”; ”Dosh is dead before it is even born”.

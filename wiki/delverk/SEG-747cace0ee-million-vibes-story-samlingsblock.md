@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kollektiv krönika och humoristiska selectaporträtt övergår i MC-personans självhävdelse och erotisk refräng. Flera möjliga kompositionsgränser.
+
+Textankare: ”Million Vibes story in a flash of a light”; ”Di crowd a mi family”.

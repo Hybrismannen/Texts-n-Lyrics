@@ -183,7 +183,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att stanna kvar i svårighet.
+- Bild-/berättargrepp: Sol och måne.
+- Föreslagna teman: Vänskap, Sorg, Omsorg.
+- Redaktionell kommentar: Solens bränna och månens kyla gör flykt från smärta till ett byte av problem. Tvätt- och handelsbilder konkretiserar sorgens vardag; slutets närvaro erbjuder stöd utan att lova att lidandet försvinner..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I’ve been sitting on the sun
+> Always with you
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

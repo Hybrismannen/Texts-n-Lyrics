@@ -130,7 +130,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ett analogiskt system: empati som grundämne och kärlek som förening och odling. Den brända marken återöppnar möjligheten till anknytning. Kemiska och neurobiologiska termer är metaforer här, inte vetenskaplig teori.
+
+Tematiska förslag: Relationer, Empati, Förändring.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

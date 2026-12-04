@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Duettens gemensamma stolthet och ömsesidiga erkännande ersätter den ensamma MC-personans dominans. Mytiska referenser och humor utvecklar relationen.
+
+Textankare: ”A we two a kick it seh wi double trouble”; ”a we di wickeda stage show pair”.

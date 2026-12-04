@@ -108,7 +108,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Tröjärmens teknik konkretiserar små förändringar och bumerangen organiserar rörelsen mellan handling och reflektion. Odds och gemensam vinst ställer individuellt vågande mot kollektivt stöd; forskningshänvisningen är ospecificerad.
+
+Tematiska förslag: Förändring, Hopp, Gemenskap.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi, #svensk. Skärmbilden räcker inte för en analys av textens innehåll.
 

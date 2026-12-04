@@ -170,7 +170,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Avsikt och skicklighet som social praktik.
+- Bild-/berättargrepp: Dynamit och ljus.
+- Föreslagna teman: Identitet, Begär, Ordlek.
+- Redaktionell kommentar: Ljudlek mellan dynamite/might/light öppnar en rap om identitet, uppvaktning och avsikt. Akademisk och ekonomisk vokabulär bryter av mot den skrytsamma MC-rösten..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> You see mi as black but mi name means light
+> How you approach beauty is academic
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

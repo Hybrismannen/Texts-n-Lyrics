@@ -179,7 +179,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att inte förbruka det egna handlingsutrymmet.
+- Bild-/berättargrepp: Kretslopp.
+- Föreslagna teman: Självreflektion, Agens, Kropp.
+- Redaktionell kommentar: Refrängen förenar kroppsliga småvanor med inre självförbrukning och begränsat handlingsutrymme. Kretsloppsbilden förbinder självreflektion med social agens; självätandet används som metafor, inte instruktion..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Kannibalisera inte ditt sinne
+> Där du slutar börjar andra välja
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

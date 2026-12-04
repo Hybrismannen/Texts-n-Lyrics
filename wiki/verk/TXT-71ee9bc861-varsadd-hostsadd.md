@@ -146,7 +146,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Orden som sådda och omformade delar.
+- Bild-/berättargrepp: Kolon.
+- Föreslagna teman: Formexperiment, Språk, Tid.
+- Redaktionell kommentar: Kolon inne i orden gör morfem och ordled till synligt material. De små grupperna och årstidsramen erbjuder en associationskomposition snarare än löpande berättelse; ett fast semantiskt facit vore missvisande..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Par:et
+> Vand:ra
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -109,7 +109,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Refrängen om hushåll och barnomsorg svarar mot machoideal; burbilden gör maskuliniteten till ett hinder även för mannen. Kritiken är en position i en counteraction, inte en biografisk bekännelse.
+
+Tematiska förslag: Könsroller, Omsorg, Makt.
 
 ## Analys
 

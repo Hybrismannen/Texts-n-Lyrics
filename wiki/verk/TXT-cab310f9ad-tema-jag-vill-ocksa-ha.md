@@ -154,7 +154,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Osynliga villkor för tillgång.
+- Bild-/berättargrepp: Prisma.
+- Föreslagna teman: Makt, Inkludering, Dialog.
+- Redaktionell kommentar: Dialogen mellan E och D gör ett osynligt prisma till villkor för deltagande. Marknadens återkommande namn och den avslutande tillståndsdeklarationen kan läsas som kritik av strukturell exkludering; rollerna förblir inte entydigt identifierade..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Mercado negro
+> Ni är en del av den, men ni ser det inte så
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

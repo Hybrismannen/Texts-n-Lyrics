@@ -161,7 +161,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Förbrukning av mänskligt liv.
+- Bild-/berättargrepp: Ägg och döda fiskar.
+- Föreslagna teman: Livsvärde, Ensamhet, Makt.
+- Redaktionell kommentar: Den paradoxala gömmandebilden och bräckliga ägg öppnar en dikt om förlust av livsvärde. Bildkedjan går från osynlighet och död till lärande och rikedom i livet; slöseri blir en etisk fråga om förbrukad möjlighet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Gömmer mig för att slippa glömmas
+> Livet är inneboende mer värt allt
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

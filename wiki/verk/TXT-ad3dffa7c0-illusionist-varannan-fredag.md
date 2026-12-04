@@ -174,7 +174,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Pedagogisk illusion och rättvisa.
+- Bild-/berättargrepp: Olika tallrikar.
+- Föreslagna teman: Barn, Makt, Humor.
+- Redaktionell kommentar: Fredagsmyset gör portionering till en lektion om upplevd och faktisk rättvisa. Barnens repliker prövar den vuxna illusionistens makt; kodväxling och självironi håller det pedagogiska och humoristiska tillsammans..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Det ge ojämlikhet en illustration
+> jag är en fredagsmys Grinch
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

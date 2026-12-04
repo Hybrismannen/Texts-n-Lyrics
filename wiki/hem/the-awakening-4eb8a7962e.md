@@ -115,7 +115,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Uppvaknandet personifieras, sedan binds kroppslig energi till kartor, medicin och procedurer. De skiftande bilderna kan läsas som erotisk initiation eller som bredare aktivering av närvaro.
+
+Tematiska förslag: Begär, Förändring, Kropp.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

@@ -171,7 +171,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Jungle som ljudlig orientering.
+- Bild-/berättargrepp: Kompass.
+- Föreslagna teman: Musik, Historia, Persona.
+- Redaktionell kommentar: Inledande ljudanafor förbinder musik med historia och de tystade. Den snabbt växlande bildvärlden och geografiska referenserna etablerar junglist-personans rörlighet; framföranderösten är inte ljudverifierad..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Waking up to the sound of the ancient
+> Drum and di bass centrality
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

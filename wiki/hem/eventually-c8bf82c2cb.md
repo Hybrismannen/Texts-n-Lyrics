@@ -117,7 +117,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+De två rubricerade delarna växlar mellan gästabudets sällskap och en senare värld av troner, konflikt och utebliven humor. Kontrasten ger minnet och gemenskapen politisk resonans utan entydig historisk datering.
+
+Tematiska förslag: Tid, Gemenskap, Makt.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

@@ -183,7 +183,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Erotisk frigörelse som självframställning.
+- Bild-/berättargrepp: Leveransman.
+- Föreslagna teman: Begär, Äktenskap, Persona.
+- Redaktionell kommentar: Refrängen riktar sig till sexuellt frustrerade gifta kvinnor och bygger en självsäker räddarpersona. Leverans- och revolutionsbilder förenar omsorgsanspråk med skryt; perspektivet på kvinnors behov förmedlas främst genom talaren..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Spearheading di revolution in di bedroom
+> I man just a deliveryman
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

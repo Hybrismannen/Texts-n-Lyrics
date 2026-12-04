@@ -153,7 +153,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Gensvar trots utmattning.
+- Bild-/berättargrepp: Efterklang.
+- Föreslagna teman: Relationer, Sorg, Språk.
+- Redaktionell kommentar: Titelrepetitionen ramar en kort dikt om gensvar och lidande. Ljudets efterklang står mot uttorkade tårar; slutets ww saknar förklaring och lämnas som en öppen textmarkör..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Gensvar med efterklang
+> Tårarna etymologi är uttorkade
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

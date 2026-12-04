@@ -180,7 +180,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Att bli bemött som helhet.
+- Bild-/berättargrepp: Svart kokain.
+- Föreslagna teman: Identitet, Sårbarhet, Relationer.
+- Redaktionell kommentar: Drogmetaforen organiserar en jagröst som både objekt för konsumtion och handlande subjekt. De namngivna existensrollerna visar en splittrad presentation av jaget; slutet ber om helhet snarare än konsumtion av enskilda egenskaper. Ingen klinisk eller biografisk diagnos följer av texten..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I am both the drug, the addiction and the addict
+> I would like to come as a whole
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -61,7 +61,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den korta kompositionen går från firandets kroppsliga gemenskap till grammatiskt singularis och pluralis. Det vardagliga bubblet och den oklara referensen till det där ger slutet en social laddning utan att bestämma tillfällets identitet.
+
+Tematiska förslag: Gemenskap, Vardag, Språk.
 
 ## Analys
 

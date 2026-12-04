@@ -152,7 +152,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Nattens växlande relation till jaget.
+- Bild-/berättargrepp: Nattens väntrum.
+- Föreslagna teman: Tid, Formexperiment, Ljud.
+- Redaktionell kommentar: Seriella tvåradiga grupper skiftar mellan vad natten gör och hur jaget svarar. Latinliknande nominaländelser och senare adjektiv bildar ljudfamiljer; slutraden avbryter den potentiellt oändliga serien..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Vad natten ger
+> Nattens vademecum
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Grotesk skräckpersona använder våldsamma fiktionseffekter och självförsvarande formuleringar. Konstnärlig röst skiljs från faktiskt handlande.
+
+Textankare: ”I love action when mi flash out mi line”; ”dis is a ritual and not a crime”.

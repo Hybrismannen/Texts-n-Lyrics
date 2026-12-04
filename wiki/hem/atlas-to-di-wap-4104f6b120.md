@@ -118,7 +118,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Kartografi och kosmologi förbinder den kvinnliga kroppen med orientering i livet. Refrängens hyllning möter en aktivt tolkande manlig blick; både beroende och kontroll är möjliga läsningar.
+
+Tematiska förslag: Begär, Relationell orientering.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

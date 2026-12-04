@@ -85,9 +85,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-Historiskt arv, kättingen och frigörelse.
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
 
-Beskrivning grundad i författarens koncept; ingen författargodkänd litterär närläsning ännu.
+Kättingen är ett återkommande materiellt objekt som förskjuts till historiskt och internaliserat förtryck. Den anaforiska strukturen avslutas med tre upprepade beslut, vilket gör frigörelsen till aktiv handling snarare än passiv upplösning.
+
+Tematiska förslag: Frihet, Makt, Internalisering.
 
 ## Analys
 

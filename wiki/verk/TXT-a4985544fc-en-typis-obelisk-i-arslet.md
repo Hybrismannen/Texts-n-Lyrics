@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Gemensamt agrart arv och modernitet.
+- Bild-/berättargrepp: Milsten.
+- Föreslagna teman: Historia, Satir, Politik.
+- Redaktionell kommentar: Den agrara melodin kopplar milstenar och historiska transportmedel till politisk och teknisk satir. Fotbollsbilden gör samhällsriktning till en positionsfråga; historiska påståenden kräver separat verifiering..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Staten var fortfarande Kronans egendom
+> Vi är i själen alla bönder
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

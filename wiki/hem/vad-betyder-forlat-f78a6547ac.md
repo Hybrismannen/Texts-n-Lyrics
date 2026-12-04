@@ -114,7 +114,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Repetitionen av förlåt tömmer ordet på självklar reparativ kraft. Sköld- och brandbilderna gör skillnaden mellan yttrande och ansvarstagande konkret; det är inte nödvändigtvis en vägran av all försoning utan en kritik av ord utan förändring.
+
+Tematiska förslag: Språk, Etik, Relationer.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

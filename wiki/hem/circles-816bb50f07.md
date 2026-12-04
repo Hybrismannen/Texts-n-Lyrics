@@ -79,7 +79,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Cirkeln och boomerangen gestaltar återvändandet till tidigare relationer som ett sätt att undvika ensamhet. Det fragmentariska slutet lämnar mönstret i rörelse; hösten fungerar som affektiv scen.
+
+Tematiska förslag: Ensamhet, Relationer, Tid.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

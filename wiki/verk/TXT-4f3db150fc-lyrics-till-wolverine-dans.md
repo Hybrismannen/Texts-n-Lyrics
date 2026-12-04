@@ -190,7 +190,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Från apprelation till gemensam närvaro.
+- Bild-/berättargrepp: Tre dimensioner.
+- Föreslagna teman: Digitalisering, Dans, Gemenskap.
+- Redaktionell kommentar: Två tydligt rubricerade låtblock: första kontrasterar digital kontakt med kroppslig närvaro, andra bygger deltagande genom en publikuppmaning. Samlingsfilens separata verkgränser bör granskas utan att ord dubbelräknas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Three dimensional gal no live inna tinder
+> Hold up a hand if you are young at heart
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

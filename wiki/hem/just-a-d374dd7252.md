@@ -88,7 +88,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Korta abstrakta fraser beskriver sprickor, skiftande ljus och skenbar stabilitet. Klädesplaggets bristande passform konkretiserar hur givna former inte rymmer subjektet; öppningen förblir ofullständig.
+
+Tematiska förslag: Existens, Osäkerhet, Formexperiment.
 
 ## Analys
 

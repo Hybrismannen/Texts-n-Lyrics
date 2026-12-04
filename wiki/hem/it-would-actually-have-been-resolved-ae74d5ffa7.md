@@ -108,7 +108,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Dörrmattor, kristallklarhet och tävlingens olika kopior gestaltar misslyckad samordning. Det villkorliga titelanspråket bryts upp i flera obemärkta möjligheter; texten låser inte fast en enda konkret händelse.
+
+Tematiska förslag: Kunskap, Samordning, Absurdism.
 
 ## Analys
 

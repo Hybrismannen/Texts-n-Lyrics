@@ -163,7 +163,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Närvaro som paradoxalt prestationskrav.
+- Bild-/berättargrepp: Ironisk yoga.
+- Föreslagna teman: Satir, Närvaro, Prestationskultur.
+- Redaktionell kommentar: Paradoxen att pressa fram lugn gör prestationsorienterad närvaro till satir. Utsagorna om ironi fungerar som metakommentarer; slutupprepningen lämnar fenomenet som ett öppet diagnosförslag, inte medicinsk klassning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Stressa fram medvetenheten unket
+> Ironi förklaras aldrig
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -179,7 +179,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kollektiv bearbetningsförmåga.
+- Bild-/berättargrepp: Äpple och metabolism.
+- Föreslagna teman: Krig, Kropp, Sorg.
+- Redaktionell kommentar: Äpplets kroppsliga obehag övergår från komisk middag till samhällskroppens oförmåga att bearbeta våld och förlust. Räkningens kollaps och barnen gör slutets återstart moraliskt laddad..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Jag får ont i magen av äpple
+> Vår gemensamma metabolism skälver
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -112,7 +112,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Seriella tvåradiga grupper skiftar mellan vad natten gör och hur jaget svarar. Latinliknande nominaländelser och senare adjektiv bildar ljudfamiljer; slutraden avbryter den potentiellt oändliga serien.
+
+Tematiska förslag: Tid, Formexperiment, Ljud.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

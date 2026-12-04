@@ -164,7 +164,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kommersialisering av förtryck.
+- Bild-/berättargrepp: Föraktpaket och metronom.
+- Föreslagna teman: Rasism, Konsumtion, Satir.
+- Redaktionell kommentar: Ett fiktivt konsumtionserbjudande blottlägger rasifierat våld genom grotesk reklam- och mediesatir. Piskan som metronom förbinder kroppslig exploatering med approprierad kultur; namn- och musikreferenser måste verifieras separat före sakpåståenden..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Möjligheten att få vara slav för en dag
+> Från piskan, som likt en köttslig metronom
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -130,7 +130,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Drogmetaforen organiserar en jagröst som både objekt för konsumtion och handlande subjekt. De namngivna existensrollerna visar en splittrad presentation av jaget; slutet ber om helhet snarare än konsumtion av enskilda egenskaper. Ingen klinisk eller biografisk diagnos följer av texten.
+
+Tematiska förslag: Identitet, Sårbarhet, Relationer.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Eng, #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

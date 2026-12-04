@@ -183,7 +183,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Inre rikedom och partnerskap.
+- Bild-/berättargrepp: Guld.
+- Föreslagna teman: Relationer, Värde, Självständighet.
+- Redaktionell kommentar: Refrängen om inre rikedom använder guld och Aksum för att värdera relationell närvaro. Verserna tillför självständighet och fysisk vitalitet; kvinnans handlingsförmåga är både uppskattad och beskriven genom talarens förväntningar..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> the wealth inside I feel with you in the room
+> she can build her own cart
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

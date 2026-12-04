@@ -170,7 +170,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Måltid som komposition.
+- Bild-/berättargrepp: Gaffel som dirigentpinne.
+- Föreslagna teman: Mat, Hantverk, Gemenskap.
+- Redaktionell kommentar: Måltidens sju rätter ordnar versens rörelse som en musikalisk föreställning. Sensoriska och geografiska bilder förenar omsorg, hantverk och njutning; serverandet blir en estetisk och relationell praktik..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> En kulinarisk dirigent med gaffel håller takten
+> föreställningens crecendo
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

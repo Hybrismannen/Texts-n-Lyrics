@@ -161,7 +161,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Tvåsamhet utan likformighet.
+- Bild-/berättargrepp: Segel.
+- Föreslagna teman: Relationer, Ömsesidighet, Sensorik.
+- Redaktionell kommentar: Ömsesidiga gåvor, parallella rader och segelbilden etablerar tvåsamhet som stöd för varandras rörelse. Apostrof och hjortron förflyttar tilltalet mellan språk och smak; den konkreta preferensen i slutet bevarar skillnaden mellan subjekten..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Båda blåser vind i varandras segel
+> Så olika som två bär
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

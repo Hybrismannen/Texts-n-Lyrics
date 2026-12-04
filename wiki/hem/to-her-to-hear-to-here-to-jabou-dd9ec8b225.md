@@ -135,7 +135,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ljudleken her/hear/here formar en adress där närvaro och autonomi ställs mot villkorad intimitet. Samtidigt gör Force Majeure-rösten starka anspråk på den egna betydelsen; spänningen mellan erbjudande och självhävdelse är central.
+
+Tematiska förslag: Relationer, Autonomi, Persona.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

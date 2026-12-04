@@ -160,7 +160,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Form genom borttagande.
+- Bild-/berättargrepp: Träflaga.
+- Föreslagna teman: Hantverk, Kunskap, Existens.
+- Redaktionell kommentar: Täljningen blir en konkret modell för handling, försiktighet och förlust. Den avslutande frågan om vad som ger formen öppnar en ontologisk läsning: verket skapas både genom det bevarade och det avlägsnade..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Det som är kvar eller det som försvann
+> Hur många gånger har du sluntit idag?
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

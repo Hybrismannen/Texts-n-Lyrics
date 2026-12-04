@@ -170,7 +170,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: MC som förmedlare av kollektiv energi.
+- Bild-/berättargrepp: Rave som kult.
+- Föreslagna teman: Musik, Scen, Gemenskap.
+- Redaktionell kommentar: Korta, växlande rader etablerar MC:ns kompetens i samspel med selectan och publiken. Religiösa verb om tillbedjan gör dansgolvet till en kollektiv ceremoni..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Bow fi di riddim
+> I only praise di real rave culture
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

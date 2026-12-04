@@ -104,3 +104,13 @@ _Inga verifierade innehållstaggar._
 - Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**editorial_transcription_ai_reading_not_original_verified · ej författargodkänd**
+
+Aforistisk, politiskt oraklande röst med bildväxlingar mellan rum, sjöfart och eld; slutets återtagning ger cirkulär komposition.
+
+Textankare: ”rummet är folkets”; ”livets låga”.

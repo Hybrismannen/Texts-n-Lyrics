@@ -188,7 +188,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Vedergällningens reproduktion.
+- Bild-/berättargrepp: Kanonkula och soppa.
+- Föreslagna teman: Hämnd, Historia, Våld.
+- Redaktionell kommentar: Hämnden beskrivs som reproducerande, inte avslutad av en enskild vedergällning. Soppans överkokning och det inre barnets brunnar knyter historien till emotionella processer. Den kausala historieberättelsen är textens tes, inte verifierad historieskrivning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> En transgenerationell kanonkula
+> Alla har glömt receptet
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

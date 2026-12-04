@@ -175,7 +175,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Språk som socialt bygge.
+- Bild-/berättargrepp: Arken.
+- Föreslagna teman: Språk, Makt, Inkludering.
+- Redaktionell kommentar: Språket kontrasteras som gränsdragande institution och gemensam skapandemöjlighet. Båt/ark-bilden omvandlar en kritik av språklig exkludering till en positiv relationell etik; den noterade AI-översättningen är särskilt källbelagd..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Vårt fina språk har förmågan att göra dig ful
+> En oändlig ark - det är vårt språk
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

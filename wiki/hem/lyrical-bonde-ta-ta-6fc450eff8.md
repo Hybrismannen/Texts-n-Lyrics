@@ -137,3 +137,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Hålrummet, kontrollen och det metatextuella tilltalet bygger en grotesk persona. Namnreferensen i diktrösten bevisar inte utomtextliga händelser.
+
+Textankare: ”The hole can never be filled up”; ”so you figured, my real name is Linus”.

@@ -172,7 +172,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Årstidernas relation till kollektiv affekt.
+- Bild-/berättargrepp: Mental skugga.
+- Föreslagna teman: Tid, Natur, Identitet.
+- Redaktionell kommentar: Dikten vänder frågan om årstider och folk åt båda håll. Sol, fotosyntes och skugga skapar en relation mellan kroppslig affekt och kulturell självbild; slutet är ett poetiskt postulat, inte ett belagt klimatpsykologiskt resultat..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Vad gör årstiderna med folket
+> Det är i vädret folksjälen finns
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

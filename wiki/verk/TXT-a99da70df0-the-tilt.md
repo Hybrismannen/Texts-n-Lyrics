@@ -161,7 +161,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kontrollens erotiska röst.
+- Bild-/berättargrepp: Tilt och fiol.
+- Föreslagna teman: Begär, Makt, Rytm.
+- Redaktionell kommentar: De korta imperativen och enordsraderna iscensätter intensitet och kontroll i en erotisk dominansröst. Maktasymmetrin och frånvaron av en tydlig samtyckesram i texten är väsentliga tolkningsfrågor; inget kan utläsas om faktiska handlingar eller avtal..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hear that mental pin drop
+> Resistance is futile
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Hålrummet, kontrollen och det metatextuella tilltalet bygger en grotesk persona. Namnreferensen i diktrösten bevisar inte utomtextliga händelser.
+
+Textankare: ”The hole can never be filled up”; ”so you figured, my real name is Linus”.

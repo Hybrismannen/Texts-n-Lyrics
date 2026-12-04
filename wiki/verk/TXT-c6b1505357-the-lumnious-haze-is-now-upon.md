@@ -146,7 +146,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Besvärjande öppning.
+- Bild-/berättargrepp: Ljusdis.
+- Föreslagna teman: Utkast, Ljud, Önskan.
+- Redaktionell kommentar: Det uttryckligen ofärdiga fragmentet bygger en rimserie kring ljus, uppvaknande och önskningar. Språkblandningen skapar en besvärjande rytm; någon slutlig tematisk upplösning kan inte fastställas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Ofärdig text
+> Hear how wishes are sewed into thy gawn
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

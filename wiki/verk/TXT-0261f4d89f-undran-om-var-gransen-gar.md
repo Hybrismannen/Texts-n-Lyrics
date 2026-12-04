@@ -151,7 +151,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Gränsvärden för uppmärksamhet.
+- Bild-/berättargrepp: Äggskal.
+- Föreslagna teman: Etik, Vardag, Kunskap.
+- Redaktionell kommentar: Frågeserien placerar etiska och existentiella gränser bredvid äggkokning och tvätt. Den obestämda ordningen prövar hur vardaglig uppmärksamhet blir ett mått på omsorg. Slutets siffermarkör är oklar..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hur lite behöver någon lyssna
+> Lever du som du lär eller lär dig att leva?
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

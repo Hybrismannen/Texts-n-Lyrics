@@ -184,7 +184,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Bilden av barnets frigörelse.
+- Bild-/berättargrepp: Rosa ballong.
+- Föreslagna teman: Hopp, Etik, Intertextualitet.
+- Redaktionell kommentar: En verklighetsnära stationsscen läses genom Banksys bildvärld och Kants etik. Ballongens blekning och luftförlust blir en bild för överförd livsmöjlighet; det är talarens imaginära återförening, inte belägg för flickans identitet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> It had given all its air to her
+> Never underestimate the power of a balloon
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

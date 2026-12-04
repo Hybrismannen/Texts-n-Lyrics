@@ -180,7 +180,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kärlekens vidgade relationsrum.
+- Bild-/berättargrepp: Chromotonal Gonggong.
+- Föreslagna teman: Relationer, Spekulativ fiktion, Etik.
+- Redaktionell kommentar: Den spekulativa premissen om artöverskridande kommunikation används för att skilja kärlek från reproduktion. Berättarrösten fungerar som essäistisk introduktion till en planerad serie; apparaten är fiktion, inte ett vetenskapligt belägg..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> All species can now understand each other.
+> We were just somewhat ill-equipped to partake in it.
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

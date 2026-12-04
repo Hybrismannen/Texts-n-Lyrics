@@ -177,7 +177,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Brevets lugnande och oroande dubbla budskap.
+- Bild-/berättargrepp: Brev från annan plats.
+- Föreslagna teman: Hem, Familj, Humor.
+- Redaktionell kommentar: Brevformen kontrasterar avsändarens lugnande besked med ekonomiska bekymmer, slagsmål och hemlängtan. Den konkreta episodiken skapar komisk friktion mellan försäkran och berättat liv; bearbetningsrelationen kvarstår..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Yes mi madda, yess mi fadda
+> She is real up for a family seating
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

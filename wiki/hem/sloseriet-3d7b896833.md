@@ -128,7 +128,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den paradoxala gömmandebilden och bräckliga ägg öppnar en dikt om förlust av livsvärde. Bildkedjan går från osynlighet och död till lärande och rikedom i livet; slöseri blir en etisk fråga om förbrukad möjlighet.
+
+Tematiska förslag: Livsvärde, Ensamhet, Makt.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

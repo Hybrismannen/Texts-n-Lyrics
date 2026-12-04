@@ -170,7 +170,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Drömmen som förverkligad samvaro.
+- Bild-/berättargrepp: Kropp som bord.
+- Föreslagna teman: Relationer, Begär, Resa.
+- Redaktionell kommentar: Den korta öppningen kräver en dröm i realtid snarare än föreställning. Resa, kropp och måltid bygger en relationell bildvärld där ett gemensamt rum eftersträvas; den öppna inbjudan och jagets begär behöver läsas tillsammans..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> I want the dream
+> My body is your table
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

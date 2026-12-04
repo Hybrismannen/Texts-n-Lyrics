@@ -31,3 +31,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egen ursprungliga text, inte en obestyrkt redaktionell transkription eller AI-genererat tillägg._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**editorial_transcription_ai_reading_not_original_verified · ej författargodkänd**
+
+Monsterallegori och skrytsam trubadurröst låter satir och självreflexiv poetik samverka. Redaktionell transkription, ej verifierat original.
+
+Textankare: ”En ulv i fårakläder”; ”Varje strof biter sig fast som ett ormbett”.

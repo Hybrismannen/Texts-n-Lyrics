@@ -117,7 +117,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den till synes minutiösa diskussionen om kopp och glas leder till en analogi mellan kärlets form och språkets förmedling. Smak blir en relation mellan innehåll, form och mottagande, inte en verifierad fysikalisk lag.
+
+Tematiska förslag: Sensorik, Språk, Kunskap.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

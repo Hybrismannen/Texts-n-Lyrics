@@ -159,7 +159,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Gemenskapens förlust över tid.
+- Bild-/berättargrepp: Trädgårdens hov.
+- Föreslagna teman: Tid, Gemenskap, Makt.
+- Redaktionell kommentar: De två rubricerade delarna växlar mellan gästabudets sällskap och en senare värld av troner, konflikt och utebliven humor. Kontrasten ger minnet och gemenskapen politisk resonans utan entydig historisk datering..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> the airy leaves are holding court
+> No humor is present anymore
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

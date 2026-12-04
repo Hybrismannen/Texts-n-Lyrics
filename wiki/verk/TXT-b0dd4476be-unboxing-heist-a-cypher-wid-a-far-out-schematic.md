@@ -168,7 +168,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Lyrik som konstruerad kunskapskraft.
+- Bild-/berättargrepp: Blender och verktyg.
+- Föreslagna teman: Metapoetik, Battlelyrik, Teknik.
+- Redaktionell kommentar: Den explicita formregeln styr rader som förenar rim, kognitiva metaforer och MC-konkurrens. Verktyg och medier blir bilder för lyriskt arbete; textens påstådda form ska jämföras med faktisk leverans först vid ljudkälla..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Form - 3+1
+> 32 bars stacked to di brim
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

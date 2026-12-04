@@ -175,7 +175,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Gränsdragning och kollektiv läkning.
+- Bild-/berättargrepp: Sutur och kontur.
+- Föreslagna teman: Makt, Gemenskap, Språk.
+- Redaktionell kommentar: Kartans linjer ställs mot suturens förmåga att läka. High Contour/Haute Couture och remixen av ordspråket bildar en konsekvent kritisk vokabulär för imperialistisk distans och en gemenskap utan mätning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Konturer är oläkta sår
+> Bara mötas utan att mätas
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

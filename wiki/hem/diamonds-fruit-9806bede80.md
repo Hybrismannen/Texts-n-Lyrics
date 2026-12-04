@@ -117,7 +117,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Värdeteorin i diamantbilden överförs till relationer: glitter utan ömsesidighet saknar hållbarhet. Hydraulik och korsord ger vardagsmekanik åt en annars konfrontativ röst.
+
+Tematiska förslag: Tillit, Relationer, Värde.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

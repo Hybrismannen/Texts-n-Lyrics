@@ -89,9 +89,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-Emotionell metabolism och omvandling av motstånd till medgång.
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
 
-Beskrivning grundad i författarens koncept; ingen författargodkänd litterär närläsning ännu.
+Mörkrets och revans bilder organiseras om genom ABS-akronymet. Scenanvisningarnas tempo och ljud förvandlar begreppet till en tänkt publikrelation; verket ingick inte i den framförda BLÄCK-versionen.
+
+Tematiska förslag: Hämnd, Läkning, Dramaturgi.
 
 ## Analys
 

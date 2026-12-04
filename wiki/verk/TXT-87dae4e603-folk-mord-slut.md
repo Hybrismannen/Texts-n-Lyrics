@@ -168,7 +168,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Livets värde mot abstrakt räkning.
+- Bild-/berättargrepp: Sönderdelad titel.
+- Föreslagna teman: Krig, Etik, Makt.
+- Redaktionell kommentar: Den uppstyckade titeln och räknande strofer angriper en numerisk distans till människoliv. Retoriska frågor och en extremt mörk slutbild uttrycker en anklagande apokalyptisk röst; inte en handlingsanvisning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Vad är meningen med att räkna
+> endast om mörker
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

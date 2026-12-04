@@ -164,7 +164,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kättingens yttre och inre kraft.
+- Bild-/berättargrepp: Kättingen.
+- Föreslagna teman: Frihet, Makt, Internalisering.
+- Redaktionell kommentar: Kättingen är ett återkommande materiellt objekt som förskjuts till historiskt och internaliserat förtryck. Den anaforiska strukturen avslutas med tre upprepade beslut, vilket gör frigörelsen till aktiv handling snarare än passiv upplösning..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Tingens stumhet driver förståndets tomhet
+> Sätta punkt för kättingen
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

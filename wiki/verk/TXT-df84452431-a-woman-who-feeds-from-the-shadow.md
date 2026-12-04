@@ -172,7 +172,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Osynligt stöd och försiktighet.
+- Bild-/berättargrepp: Laxstjärtsfog.
+- Föreslagna teman: Tillit, Hemlighet, Relationer.
+- Redaktionell kommentar: Den växelvisa utsagan om hemligheter och det återkommande Cautious bygger en varsam ambivalens. Snickeriets osynliga fogar gör stöd påtagligt utan att den stödjande personen blir fullt synlig..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Love is like invisible dovetails
+> A woman who feeds me from the shadow
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

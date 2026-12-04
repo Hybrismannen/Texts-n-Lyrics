@@ -223,3 +223,13 @@ _Inga verifierade innehållstaggar._
 - Del av: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Kollektiv krönika och humoristiska selectaporträtt övergår i MC-personans självhävdelse och erotisk refräng. Flera möjliga kompositionsgränser.
+
+Textankare: ”Million Vibes story in a flash of a light”; ”Di crowd a mi family”.

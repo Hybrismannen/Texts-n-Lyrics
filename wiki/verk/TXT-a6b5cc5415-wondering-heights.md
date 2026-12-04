@@ -178,7 +178,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Uppmärksamhetens och statusens flyktighet.
+- Bild-/berättargrepp: Apa och kapybara.
+- Föreslagna teman: Satir, Medier, Tid.
+- Redaktionell kommentar: Djurfabeln om den förlorande apan och kapybarans uppgång kopplar uppmärksamhet till samtidens snabba utbytbarhet. Airtime, varumärke och åldrade referenser gör detta till en mediesatir snarare än zoologi..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> A Capybara, slid into the limelight
+> Turned it into a brand
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

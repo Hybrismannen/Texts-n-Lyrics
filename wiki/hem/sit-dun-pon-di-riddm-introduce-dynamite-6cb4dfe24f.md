@@ -94,7 +94,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ljudlek mellan dynamite/might/light öppnar en rap om identitet, uppvaktning och avsikt. Akademisk och ekonomisk vokabulär bryter av mot den skrytsamma MC-rösten.
+
+Tematiska förslag: Identitet, Begär, Ordlek.
 
 ## Analys
 

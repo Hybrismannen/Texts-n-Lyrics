@@ -84,7 +84,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Kocken tilltalas som magiker och scenkonstnär; arom, syrlighet och tillagning gestaltar omsorg och skapande kunskap. Den franska titeln och svenska versen förstärker hyllningens kulturella och kulinariska rörelse.
+
+Tematiska förslag: Mat, Hyllning, Kultur.
 
 ## Analys
 

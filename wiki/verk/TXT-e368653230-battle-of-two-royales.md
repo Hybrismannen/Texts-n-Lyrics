@@ -151,7 +151,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Erotisk suveränitet som lek.
+- Bild-/berättargrepp: Monarki.
+- Föreslagna teman: Begär, Ordlek, Ömsesidighet.
+- Redaktionell kommentar: Historiska och monarkiska titlar omformas till en erotisk duett; det gemensamma epistemiska anspråket bryter mot den höga kungliga retoriken. Ellipsen gör texten öppen snarare än färdig..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Let us start a monarchy
+> Shared epistemic feat
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

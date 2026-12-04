@@ -152,7 +152,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Stavelsens självständiga betydelse.
+- Bild-/berättargrepp: Sönderdelade ord.
+- Föreslagna teman: Ordlek, Formexperiment.
+- Redaktionell kommentar: Ordet delas i stavelser och sätts samman på nytt i korta block; fonetiska associationer driver fram betydelser som inte nödvändigtvis följer grammatisk kontinuitet. Fotokrediten hör till källans paratext..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> En sam ling
+> Zumba tant
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

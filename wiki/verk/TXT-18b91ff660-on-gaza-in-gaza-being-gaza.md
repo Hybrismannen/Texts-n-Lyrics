@@ -179,7 +179,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Åskådarskapets moraliska gräns.
+- Bild-/berättargrepp: Epicentrum.
+- Föreslagna teman: Krig, Medansvar, Existens.
+- Redaktionell kommentar: Anaforen gör platsnamnet till etiskt och existentiellt centrum. Inledningens vägran att tala bryts mot intensivt tal om medansvar och tidens kollaps; hyperbolerna är diktens moraliska röst, inte fakta om varje individ..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Gaza is not a debate
+> the by-stander phenomenon at an universal level
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

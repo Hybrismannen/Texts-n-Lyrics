@@ -1,5 +1,7 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
+- [WP02 – författarskapsanalys och tio rapporter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/README.md)
+
 - [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
 
 - [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)

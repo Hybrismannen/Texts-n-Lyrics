@@ -51,3 +51,13 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
+
+<!-- WP02-ADDITIONAL -->
+
+## WP02 – separat litterär närläsning
+
+**provisional_segment_ai_reading · ej författargodkänd**
+
+Battle-retorik där misslyckad liknelse och självkorrigering undergräver skrytet; komisk timing är del av tävlingsformen.
+
+Textankare: ”sting like a feather”; ”Boohoo thats not even right”.

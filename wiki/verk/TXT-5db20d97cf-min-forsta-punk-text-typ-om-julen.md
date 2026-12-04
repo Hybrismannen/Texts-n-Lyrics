@@ -184,7 +184,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Julritualen som samtidsspegel.
+- Bild-/berättargrepp: Blöt filt.
+- Föreslagna teman: Satir, Konsumtion, Politik.
+- Redaktionell kommentar: Julens vardagsföremål blir en satirisk refräng som omringar kritik av konsumtion, klimat och politik. Grov diktion och täta ändrim ger punkartad polemik utan att faktiskt framförande antas..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> dagsgammal gröt
+> Köpångest - alla med på tåget
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -185,7 +185,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Etisk självgestaltning och ömsesidig läsning.
+- Bild-/berättargrepp: Etiskt klädesplagg.
+- Föreslagna teman: Begreppsbildning, Etik, Kropp.
+- Redaktionell kommentar: Manifestet utvecklar en sekvens från etisk kroppslig hållning via relationell läsning till Totalitré. Skräddarspråk och liturgisk rytm bär begreppsbildningen; könade posturer bör även prövas kritiskt mot textens anspråk på suveränitet. Lexikonet definierar egna termer, inte etablerade vetenskapliga kategorier..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Worship Without Claim.
+> It is a garment to wear.
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

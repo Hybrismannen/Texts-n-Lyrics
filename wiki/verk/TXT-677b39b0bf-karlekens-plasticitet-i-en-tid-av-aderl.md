@@ -178,7 +178,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Kärlek som relationellt odlad förening.
+- Bild-/berättargrepp: Frö och fotosyntes.
+- Föreslagna teman: Relationer, Empati, Förändring.
+- Redaktionell kommentar: Ett analogiskt system: empati som grundämne och kärlek som förening och odling. Den brända marken återöppnar möjligheten till anknytning. Kemiska och neurobiologiska termer är metaforer här, inte vetenskaplig teori..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Kärlek är inte ett grundämne
+> Kärlekens plasticitet inväntar
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

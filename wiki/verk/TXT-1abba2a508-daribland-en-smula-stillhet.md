@@ -163,7 +163,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Stillhet bortom marknadsvärde.
+- Bild-/berättargrepp: En stund som växt.
+- Föreslagna teman: Tid, Barn, Närvaro.
+- Redaktionell kommentar: En stund behandlas som en levande varelse som barnen försöker förstå. Ekonomiska värdeord kontrasteras mot den flyktiga erfarenheten av närvaro; anaforen bromsar själva läsningen..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Marknadsvärdet på en lugn stund har stigit
+> En stunds kultiverande tar en stund
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

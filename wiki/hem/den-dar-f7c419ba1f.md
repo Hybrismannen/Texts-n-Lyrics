@@ -91,7 +91,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Ordet delas i stavelser och sätts samman på nytt i korta block; fonetiska associationer driver fram betydelser som inte nödvändigtvis följer grammatisk kontinuitet. Fotokrediten hör till källans paratext.
+
+Tematiska förslag: Ordlek, Formexperiment.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Anteckningar. Synliga taggar: #Poesi. Skärmbilden räcker inte för en analys av textens innehåll.
 

@@ -123,7 +123,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Den erotiska skrytrösten omformar praktik till ett nästan liturgiskt hantverk. Slutets närvaro ställer teknisk kompetens mot relationell lyhördhet; talarens anspråk är inte verifierad förmåga.
+
+Tematiska förslag: Begär, Hantverk, Andlighet.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

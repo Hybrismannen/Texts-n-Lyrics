@@ -68,7 +68,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Det uttryckligen ofärdiga fragmentet bygger en rimserie kring ljus, uppvaknande och önskningar. Språkblandningen skapar en besvärjande rytm; någon slutlig tematisk upplösning kan inte fastställas.
+
+Tematiska förslag: Utkast, Ljud, Önskan.
 
 ## Analys
 

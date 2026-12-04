@@ -187,7 +187,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Självförstärkande destruktion.
+- Bild-/berättargrepp: Brobrand.
+- Föreslagna teman: Våld, Trauma, Civilisationskritik.
+- Redaktionell kommentar: Eld- och bumerangbilderna binder självdestruktivt handlande till återkommande socialt våld. Frågan om att göra samma bättre snarare än sikta bättre bryter prestationslogiken; de psykologiska utsagorna är diktens tolkningsmodell, inte kliniska belägg..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Burning bridges to a better life
+> To unresolved trauma and we back again
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

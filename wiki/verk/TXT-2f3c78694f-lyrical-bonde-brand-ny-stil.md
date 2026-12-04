@@ -173,7 +173,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Agrar-dancehall som poetisk genreidé.
+- Bild-/berättargrepp: Socken och parish.
+- Föreslagna teman: Språkhybrid, Historia, Musik.
+- Redaktionell kommentar: Programmatisk refräng etablerar en hybridgenre. Åkerbruk, skifte och musikreferenser låter den svenska agrarhistorien spegla dancehallens lokalitet; analogin är poetisk, inte belagd historisk likvärdighet..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> detta är agrar-dancehall
+> ingen skillnad på en svensk socken och jamaicans parish
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

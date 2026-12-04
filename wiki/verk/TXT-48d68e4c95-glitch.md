@@ -188,7 +188,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Systemavbrott som emancipatorisk möjlighet.
+- Bild-/berättargrepp: Glitch.
+- Föreslagna teman: Rasism, Kollektiv handling, Förändring.
+- Redaktionell kommentar: Glitch växlar från beteckning för ett fel i världen till själva förändringsmekanismen. Återkommande ord, vi-röst och motsättningar ger texten manifestkaraktär; dess politiska påståenden är inte här faktaverifierade..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Hope is now exchanged into acting
+> Glitch - rift in the continuity
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

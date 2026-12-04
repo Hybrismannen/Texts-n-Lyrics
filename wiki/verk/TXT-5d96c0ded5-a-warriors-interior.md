@@ -156,7 +156,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Rustning som affektivt försvar.
+- Bild-/berättargrepp: Rustning.
+- Föreslagna teman: Maskulinitet, Ensamhet, Sårbarhet.
+- Redaktionell kommentar: Rustningens polerade yta kontrasterar mot ensamhet, dold svaghet och omsorgens frånvaro. Slutet förskjuter krigaridealet från styrka till tomhet; läsningen rör en social roll, inte en diagnos av författaren..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> The patina conceals the interior
+> A warriors vain, always end in irrelevance
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

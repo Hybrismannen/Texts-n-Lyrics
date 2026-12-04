@@ -105,7 +105,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Refrängens thick fungerar som dubbeltydig självhävdelse; verserna placerar den bredvid tidigare ensamhet och ny relationell trygghet. Humor och kroppsliga metaforer bär båda nivåerna.
+
+Tematiska förslag: Begär, Självbild, Sårbarhet.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Eng, #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

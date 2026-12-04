@@ -259,7 +259,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Manifestet utvecklar en sekvens från etisk kroppslig hållning via relationell läsning till Totalitré. Skräddarspråk och liturgisk rytm bär begreppsbildningen; könade posturer bör även prövas kritiskt mot textens anspråk på suveränitet. Lexikonet definierar egna termer, inte etablerade vetenskapliga kategorier.
+
+Tematiska förslag: Begreppsbildning, Etik, Kropp.
 
 ## Analys
 

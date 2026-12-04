@@ -189,7 +189,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Praktiskt ansvar som motideal.
+- Bild-/berättargrepp: Maskulinitetens bur.
+- Föreslagna teman: Könsroller, Omsorg, Makt.
+- Redaktionell kommentar: Refrängen om hushåll och barnomsorg svarar mot machoideal; burbilden gör maskuliniteten till ett hinder även för mannen. Kritiken är en position i en counteraction, inte en biografisk bekännelse..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> A grown up man tek care
+> Leathal manhood, a cage of hardship
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

@@ -164,7 +164,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Samma principer på en ny plats.
+- Bild-/berättargrepp: Civilisationens paraply.
+- Föreslagna teman: Civilisationskritik, Kunskap, Spekulativ fiktion.
+- Redaktionell kommentar: Ordleken William Tell och den personifierade väderleken leder till ett scenario där Mars inte löser civilisationens problem. Paraplyet blir ett kollektivt skyddsbehov; spekulativa bilder är inte teknikprognoser..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> No umbrella is big enough
+> The umbrella for a civilisation
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

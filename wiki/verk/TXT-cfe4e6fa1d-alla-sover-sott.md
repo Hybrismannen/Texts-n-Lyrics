@@ -171,7 +171,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Drömmen som skyddat rum.
+- Bild-/berättargrepp: Drömkran.
+- Föreslagna teman: Barn, Dröm, Omsorg.
+- Redaktionell kommentar: Drömmen fungerar som en fantasifull bearbetningsplats för barnens möte med världen. Ordlekar och surrealistiska förskjutningar ger form åt detta skydd; vuxnas etik och barns lekfullhet förs samman utan psykologisk diagnos..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Dags att sätta på drömkranen
+> Alla barn är värda ömsinta omsvepet
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

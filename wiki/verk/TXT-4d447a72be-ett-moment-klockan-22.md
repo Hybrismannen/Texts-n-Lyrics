@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Självkritikens instängdhet.
+- Bild-/berättargrepp: Flaskskepp.
+- Föreslagna teman: Självreflektion, Humor, Existens.
+- Redaktionell kommentar: Självätandet iscensätter inåtvänd kritik som kroppslig och nautisk fars. Flaskskepp och kapten visualiserar självskapad instängdhet; den explicita fiktionen och slutets distans erbjuder ett motmedel..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Sitter i existentiell kris i min egen mage
+> Det är bättre att ha lite distans
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

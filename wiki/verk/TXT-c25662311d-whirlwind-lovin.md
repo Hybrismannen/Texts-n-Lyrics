@@ -165,7 +165,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Relationell förlust i digital förmedling.
+- Bild-/berättargrepp: Stereo och mono.
+- Föreslagna teman: Digitalisering, Längtan, Relationer.
+- Redaktionell kommentar: Stereo/mono gör ömsesidig kontakt till en hörbar skillnad och appdejting till en reducerad kanal. Den avslutande arbetsmarkören bekräftar att texten ännu inte är sluten..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> How to find love in a stereo
+> The way we do now, just mono
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

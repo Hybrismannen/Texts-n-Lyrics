@@ -176,7 +176,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Teorem och dikt som relationsbilder.
+- Bild-/berättargrepp: Teorem.
+- Föreslagna teman: Begär, Metapoetik, Ordlek.
+- Redaktionell kommentar: Matematik och poesi kopplas samman med ett erotiskt handlingsregister. En direkt du-adress och upprepningar bygger intensitet; självhävdelse och anspråk på ömsesidighet bör hållas isär i tolkningen..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> You are my theorem
+> Let me be your poem
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

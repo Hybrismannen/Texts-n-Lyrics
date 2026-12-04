@@ -143,7 +143,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 
 ## Om verket
 
-_Individuell, redaktionellt verifierad litterär närläsning återstår. Automatiska mätningar presenteras separat och ska inte misstolkas som författaravsikt._
+**AI-källgranskad arbetsläsning, ännu inte godkänd av författaren:**
+
+Refrängen riktar sig till sexuellt frustrerade gifta kvinnor och bygger en självsäker räddarpersona. Leverans- och revolutionsbilder förenar omsorgsanspråk med skryt; perspektivet på kvinnors behov förmedlas främst genom talaren.
+
+Tematiska förslag: Begär, Äktenskap, Persona.
 
 Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Anteckningar. Synliga taggar: #Lyrics. Skärmbilden räcker inte för en analys av textens innehåll.
 

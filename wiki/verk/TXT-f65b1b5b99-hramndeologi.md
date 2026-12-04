@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Motståndets omvandling till medgång.
+- Bild-/berättargrepp: Reva och ABS.
+- Föreslagna teman: Hämnd, Läkning, Dramaturgi.
+- Redaktionell kommentar: Mörkrets och revans bilder organiseras om genom ABS-akronymet. Scenanvisningarnas tempo och ljud förvandlar begreppet till en tänkt publikrelation; verket ingick inte i den framförda BLÄCK-versionen..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Läran om att omvandla motstånd till medgång
+> Sök de läkande beståndsdelarna
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

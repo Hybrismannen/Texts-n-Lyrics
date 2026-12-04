@@ -174,7 +174,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Rituell värme och moralisk distans.
+- Bild-/berättargrepp: Julbord.
+- Föreslagna teman: Satir, Krig, Konsumtion.
+- Redaktionell kommentar: Julens ritualer och politisk samtidskritik monteras mot varandra; omsvängningen i slutets inbjudan till värme synliggör vem som faktiskt har tillgång till trygghet. Samtidsreferenser är textens utsagor, inte här faktagranskade..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Att vi köper oss fria från samvetets pandemi
+> Kom in i värmen för de som har det
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 

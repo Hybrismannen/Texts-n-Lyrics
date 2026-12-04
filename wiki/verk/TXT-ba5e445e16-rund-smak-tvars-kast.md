@@ -167,7 +167,18 @@ Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensa
 
 ## 11. Redaktionell tolkning och osäkerhet
 
-_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+**AI-källkontrollerad redaktionell läsning – författaren har inte godkänt tolkningen:**
+
+- Möjligt textfokus: Formens betydelse för upplevelse.
+- Bild-/berättargrepp: Kopp och glas.
+- Föreslagna teman: Sensorik, Språk, Kunskap.
+- Redaktionell kommentar: Den till synes minutiösa diskussionen om kopp och glas leder till en analogi mellan kärlets form och språkets förmedling. Smak blir en relation mellan innehåll, form och mottagande, inte en verifierad fysikalisk lag..
+- Tolkningsstatus: source_checked_ai_interpretation.
+
+**Kontrollerbara formuleringar i källan:**
+
+> Smaken sitter sanningsenligt i farten
+> Varje ord är alltid smaksatt med konsekvens
 
 ## 12. Kronologi och verkets dokumenterade utveckling
 
