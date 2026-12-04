@@ -27,7 +27,7 @@
 8. `wiki/referenser/`, `wiki/redaktionella/` – källkontroll för osäkrade original.
 9. `wiki/hem/` – textens centrala sida (fulltext där den finns, metadata, om verket, analys och taggar).
 
-10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Externa privata fulltexter läses utan att automatiskt publiceras i öppet repo.
+10. `catalog/public_works.json` och `wiki/Publika-verk.md` – publika medverkanden, utgåvor, källbelägg och länkar till berörda verk. Fem BLÄCK-deltexter har importerats i PR #11 enligt författarens källbeslut. Manus och publikt framförande är separata belägg; RefA och Author Lock kvarstår.
 
 11. `production/` – separata produktionshem för pågående litterära projekt: utvecklingsplanering, forskningsfrågor, redaktionella förslag och beslut; inte originaltext eller korpusunderlag. [An aboundance of love – Production Home](production/an-aboundance-of-love/README.md).
 
@@ -43,7 +43,7 @@ Källkod: [webbdashboard](docs/index.html) · [alla verkshem i webbgränssnittet
 
 Alla Markdown-sidor fungerar direkt i repoets `wiki/`-mapp. Den separata GitHub Wiki-fliken kräver ett initialt `Home` i Wiki-UI innan GitHub skapar `Texts-n-Lyrics.wiki.git`.
 
-**Engångsåtgärd:** Öppna [Wiki](https://github.com/Hybrismannen/Texts-n-Lyrics/wiki) och skapa/initialisera startsidan `Home`, om detta ännu inte har gjorts. Kör sedan [Corpus statistics and literary wiki source](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/corpus-statistics.yml). Granska loggen **Mirror generated pages to the native GitHub Wiki if initialized** för en verklig push och kontrollera att textenheterna syns. Grön CI-körning i sig kan betyda att Wiki-speglingen hoppades över.
+**Engångsåtgärd:** Öppna [Wiki](https://github.com/Hybrismannen/Texts-n-Lyrics/wiki) och skapa/initialisera startsidan `Home`, om detta ännu inte har gjorts. Kör sedan [Corpus statistics and literary wiki source](https://github.com/Hybrismannen/Texts-n-Lyrics/actions/workflows/corpus-statistics.yml). Den aktuella skyddade korpus-workflowen speglar inte till native Wiki. En separat godkänd spegling och verifiering krävs; Markdown-wikin i repot är den kanoniska källan.
 
 ## Omkörning av alla analyser
 
@@ -61,9 +61,12 @@ python3 tools/test_versions.py
 python3 tools/test_deep_wiki.py
 python3 tools/test_site.py
 node --check docs/assets/app.js
+python3 tools/author_lock.py
+python3 tools/wp01_integrity.py
+python3 tools/validate_harp.py
 ```
 
-GitHub Actions `corpus-statistics.yml` kör om motsvarande pipeline och skriver uppdaterade index och Markdown-sidor. Källfiler får aldrig raderas eller slås ihop automatiskt enbart på grund av lexikala likheter.
+GitHub Actions `corpus-statistics.yml` bygger och validerar motsvarande pipeline; endast förslagsbranchen får automatiskt incheckade härledda data. Main uppdateras genom godkänd PR. Källfiler får aldrig raderas eller slås ihop automatiskt enbart på grund av lexikala likheter.
 
 ## Inhämtning som ännu återstår
 

@@ -53,5 +53,7 @@ def main():
         for label,link in [("WP01 – korpusintegritet","reports/WP01-CORPUS-INTEGRITY.md"),("Artistattribuering – regel och granskningskö","wiki/Artist-Routing.md"),("Publika verk och medverkanden","wiki/Publika-verk.md")]:
             if link not in t:t=t.split("\n",1)[0]+"\n\n- ["+label+"](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"+link+")\n"+t.split("\n",1)[1]
         write(p,t)
+    from wp01_metadata import main as build_metadata
+    build_metadata()
     print(json.dumps(report,ensure_ascii=False))
 if __name__=="__main__":main()

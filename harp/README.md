@@ -58,3 +58,7 @@ The snapshot is fixed. At navigation integration the live work-home catalogue re
 
 
 External carrier addendum: five BLÄCK text documents and one concept document were privately retrieved; private links and text withheld. See [External carriers](EXTERNAL-CARRIERS.md).
+
+## WP01 — aktuell inventeringsdelta (2026-12-04)
+
+Den historiska revisionen ovan är oförändrad. [Aktuellt käll- och metadatadelta](../analytics/wp01_harp_delta.json) och [WP01-kvitto](../analytics/wp01_integrity.json) redovisar den nya korpusen. Detta är inte en full individuell RefA-omprövning. ITR6 förblir HOLD.

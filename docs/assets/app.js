@@ -88,6 +88,8 @@ var data=state.homes,all=data.works.slice(),types=[
 ["external_text_read","Fulltext läst i extern källa"],["composite_work","Sammansatt verk"],["awaiting_original","Fulltext ej inhämtad"]];
 var filterBox='<div class="controls"><div class="control search"><label for="hq">Sök titel, källfil eller ID</label><input id="hq" type="search" placeholder="Sök bland '+fmt(all.length)+' verkshem"></div>'+
 '<div class="control"><label for="hs">Källstatus</label><select id="hs">'+types.map(function(x){return '<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>'}).join("")+'</select></div></div>';
+var creditNames={"daddy-ferma":"Daddy Ferma","lyrical-bonde":"Lyrical Bonde","linus-fast":"Linus Fast","hy-the-man":"The Hy The Man","trubadur-o":"Trubadur O","unassigned":"Ej tilldelad"};
+filterBox=filterBox.replace(/<\/div><\/div>$/,'</div><div class="control"><label for="hc">Artist-/författarkreditering</label><select id="hc"><option value="">Alla</option>'+Object.keys(creditNames).map(function(k){return '<option value="'+esc(k)+'">'+esc(creditNames[k])+'</option>'}).join("")+'</select></div></div>');
 var sum=data.status_counts;
 pane("view",title("Varje text har ett hem.<br><span>Oavsett källbärare.</span>",
 "En genomgående katalog där du kan se text, metadata, analyser och exakt vilka original som är verifierade. Antalet katalogposter är inte antalet självständiga litterära verk.")
@@ -97,25 +99,26 @@ pane("view",title("Varje text har ett hem.<br><span>Oavsett källbärare.</span>
 "Titlar från tidigare chattar och Apple Anteckningar finns separat även när fulltext ännu inte inhämtats.")
 +box("Källstatus – principer",
 '<p><strong>Kanonisk fulltext</strong> analyseras direkt. <strong>Delverk</strong> räknas redan i sin samlingsfil. <strong>Redaktionella transkriptioner</strong> är inte säkrade original. <strong>Titelreferenser</strong> får endast metadata, inte fabricerad litterär analys.</p>'+
-'<div class="list-links">'+a(url("wiki/Verkshem.md"),"Fullständigt Markdown-register")+a(url("wiki/Publika-verk.md"),"Publika verk och medverkanden")+a(url("catalog/COVERAGE_GAPS.md"),"Dokumenterade källuckor")+a(url("wiki/Review-Queue.md"),"Granskade tolkningar")+'</div>'));
+'<div class="list-links">'+a(url("wiki/Verkshem.md"),"Fullständigt Markdown-register")+a(url("wiki/Publika-verk.md"),"Publika verk och medverkanden")+a(url("docs/data/work_metadata.json"),"Metadataregister")+a(url("catalog/COVERAGE_GAPS.md"),"Dokumenterade källuckor")+a(url("wiki/Review-Queue.md"),"Granskade tolkningar")+'</div>'));
 var limit=45,current=[];
 function refresh(reset){
 if(reset)limit=45;
-var q=document.getElementById("hq").value.toLocaleLowerCase("sv-SE"),status=document.getElementById("hs").value;
+var q=document.getElementById("hq").value.toLocaleLowerCase("sv-SE"),status=document.getElementById("hs").value,credit=document.getElementById("hc").value;
 current=all.filter(function(w){
-return (!status||w.status===status)&&(!q||[w.title,w.id,w.original,w.segment_source,...(w.screenshot_titles||[])].filter(Boolean).join(" ").toLocaleLowerCase("sv-SE").includes(q))
+return (!status||w.status===status)&&(!credit||(w.publication_credit_id||"unassigned")===credit)&&(!q||[w.title,w.id,w.original,w.segment_source,creditNames[w.publication_credit_id],...(w.screenshot_titles||[])].filter(Boolean).join(" ").toLocaleLowerCase("sv-SE").includes(q))
 });
 document.getElementById("hcount").textContent=fmt(current.length)+" katalogposter matchar urvalet. Visar "+fmt(Math.min(limit,current.length))+".";
 var shown=current.slice(0,limit);
-pane("hlist",shown.length?rows(["Verkshem","Källstatus","Original","Textbelägg"],shown.map(function(w){
+pane("hlist",shown.length?rows(["Verkshem","Källstatus","Kreditering","Original","Textbelägg"],shown.map(function(w){
 var statusText=({source_available:"Fulltext finns",section_available:"Deltext – preliminär",editorial_only:"Redaktionell utgåva",external_text_read:"Fulltext läst i extern källa",composite_work:"Sammansatt verk",awaiting_original:"Fulltext saknas"})[w.status]||w.status;
 var note=w.public_event?"Publikt verk / Google Drive":(w.screenshot_titles||[]).length?"Apple Anteckningar":(w.chat_ref_indices||[]).length?"Tidigare chattreferens":"–";
-return [a(w.url,w.title),esc(statusText),w.original?a(url(w.original),"Visa original"):"–",esc(note)]
+return [a(w.url,w.title),esc(statusText),esc(creditNames[w.publication_credit_id]||"Ej tilldelad"),w.original?a(url(w.original),"Visa original"):"–",esc(note)]
 })):'<p class="empty">Inga matchande textenheter.</p>');
 document.getElementById("hmore").style.display=limit<current.length?"inline-block":"none";
 }
 document.getElementById("hq").addEventListener("input",function(){refresh(true)});
 document.getElementById("hs").addEventListener("change",function(){refresh(true)});
+document.getElementById("hc").addEventListener("change",function(){refresh(true)});
 document.getElementById("hmore").onclick=function(){limit+=45;refresh(false)};
 refresh(true);
 }

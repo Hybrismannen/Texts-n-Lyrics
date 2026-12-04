@@ -292,6 +292,19 @@
     "Contemporary Killing Seasons": "Untagged; rhythmic, rap-like verse and lexical Patwa but poetry vs lyrics not established. Do not invent genre.",
     "Peter Pan-ta - Panta mera": "Ting ling is Swedish sound symbolism, not Patwa evidence. Swedish song without confirmed Patwa/tag or named artist remains review.",
     "How aboy that": "English lyric; isolated gal does not conclusively establish Patwa. Review unless author clarifies.",
-    "Any many wanna know how we complete": "A prior assistant-formatting/revision is indexed but original complete author message was not retrievable; no reconstruction."
+    "Any many wanna know how we complete": "A prior assistant-formatting/revision is indexed but original complete author message was not retrievable; no reconstruction.",
+    "Min första punk-text (typ) om julen": "Swedish punk lyric, tagged #Lyrics; no established Patwa or artist credit. Author rule does not specify zero-Patwa lyrics.",
+    "Picknick rende vouz": "English sung verses, Swedish production directions. No established Patwa or artist credit.",
+    "Skrattkommitén": "Swedish verse/refrain song; no established Patwa or named artist.",
+    "Sudda bort": "Swedish song; 'dem' is Swedish in context, not Patwa evidence.",
+    "The shine is able, the loss is stable": "English Christmas song; reference to Sinatra is a style cue, not an author/persona credit. No established Patwa.",
+    "Trains show us!": "English rhymed verse in lyrics folder, without established Patwa or artist credit.",
+    "Whirlwind lovin": "English lyrics tagged as such, unfinished; no established Patwa or artist credit."
+  },
+  "review_completion": {
+    "date": "2026-12-04",
+    "scope": "All ten previously unassigned source records re-read; no expansion of author's rules inferred.",
+    "disposition": "retain_null_credit_pending_author_rule_or_explicit_source",
+    "historical_credit_conflict": "Lyrical Bonde Rhymes remains an identified historical source credit; effective catalogue credit Daddy Ferma follows the author rule and individual segment review."
   }
 }

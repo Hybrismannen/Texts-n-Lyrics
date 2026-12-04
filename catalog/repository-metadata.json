@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-12-04",
+  "repository": "Hybrismannen/Texts-n-Lyrics",
+  "description": "Linus Fasts författararkiv – poesi, musiklyrik (Daddy Ferma och Lyrical Bonde), scenverk, litterära projekt, källregister och korpusanalys.",
+  "topics": [
+    "author-lock",
+    "corpus-analysis",
+    "jamaican-patwa",
+    "literary-analysis",
+    "literary-archive",
+    "lyrics",
+    "poetry",
+    "spoken-word",
+    "swedish-poetry",
+    "version-control"
+  ],
+  "homepage": null,
+  "homepage_reason": "No verified deployed website; Pages disabled",
+  "default_branch": "main",
+  "has_pages": false,
+  "has_wiki": true,
+  "visibility": "public",
+  "source": "GitHub repository metadata readback; description and topics updated, no visibility/branch protection/publication settings changed"
+}
