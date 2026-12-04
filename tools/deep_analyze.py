@@ -223,7 +223,7 @@ def tfidf_related(records,details):
 def source_page(doc,info,variants,similarities,lookups,df):
     title=doc["title"];origin=doc["original"];ident=doc["wiki_id"]
     words=info["words"];c=info["counts"];pairs=similarities.get(origin,[])
-    artist=", ".join(doc.get("performer_ids",[])) or "Ingen styrkt titel-/rubrikattribuering"
+    artist=doc.get("publication_credit_id") or "Ingen fastställd kreditering"
     tentative=", ".join(doc.get("tentative_performer_ids",[])) or "Inga"
     theme=doc.get("auto_themes",{})
     subject=doc.get("auto_subjects",{})
@@ -297,7 +297,7 @@ def source_page(doc,info,variants,similarities,lookups,df):
        stat_section("Känsloassocierade ordformer",info["emotive_markers"],"Inga av lexikonets ordformer identifierades."),
        "Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.","",
        "## 9. Figurer, röster och upphov","",
-       "Artist-/röstmarkör med titel- eller rubrikbelägg: **"+plain(artist)+"**.","",
+       "Artist-/röstmarkör enligt författarregel eller källkredit: **"+plain(artist)+"**.","",
        "Artistnamn som bara nämns eller vars koppling är osäker: **"+plain(tentative)+"**.","",
        md_table(["Artist","Källkoppling","Säkerhetsnivå","Påverkar artiststatistiken"],
            [[e["artist"],e["status"],e["confidence"],"Ja" if e["count_in_artist_profile"] else "Nej"]
@@ -393,7 +393,7 @@ def editorial_page(item):
     "## Arkivreferens","",
     "- Text: "+markdown_link(item["path"],source_url(item["path"])),
     "- Källstatus: "+plain(item["status"]),
-    "- Inkluderas i analysens 117 kanoniska källtexter: **Nej**.",
+    "- Inkluderas i analysens kanoniska källtexter: **Nej**.",
     "","## Vad som kan och inte kan dras","",
     "Transkriptionen kan läsas och jämföras redaktionellt, men ordmängd, stavning och radbrytningar kan ha påverkats av tidigare layoutarbete. Ingen säker kvantitativ jämförelse görs mot huvudkorpusen innan det ursprungliga materialet har verifierats.","",
     "[Korpusregister]("+source_url("wiki/Texts-Index.md")+")"])
@@ -511,7 +511,7 @@ def main():
     by_artist={}
     for artist in atlas["artist_metadata"]:
         key=artist["id"]
-        group=docs if key=="linus-fast" else [d for d in docs if key in d.get("performer_ids",[])]
+        group=[d for d in docs if d.get("publication_credit_id")=="linus-fast"] if key=="linus-fast" else [d for d in docs if key in d.get("performer_ids",[])]
         if not group:
             s="Inga källor kan i nuvarande kanoniskt unika korpus beläggas med denna explicit angivna artistidentitet. Det är inte ett bevis för att inga sådana texter existerar."
         else:
@@ -528,7 +528,7 @@ def main():
                "Källor: "+canon_links(group))
         by_artist[key]="### "+artist["title"]+"\n\n"+s+"\n"
     write(WIKI/"Deep-Artists.md","# Artistidentiteter och författarnivå\n\n"+
-       "Författarnamnet **Linus Fast** representerar hela materialet och kan inte adderas till en artistpersona som om de vore oberoende personer. Artistindikationer baseras på explicit namn i dokument eller källfamilj; stor mängd omärkta texter återstår att redaktionellt tilldela.\n\n"+
+       "Författarskapet omfattar hela arkivet. Profilen Linus Fast avser här litterär kreditering; Daddy Ferma och Lyrical Bonde följer författarens genre- och språkregel. Se catalog/artist-routing-policy.json. Språkmarkörer är preliminära och konfliktfall granskas.\n\n"+
        "\n".join(by_artist.values())+"\n\n[Metod]("+source_url("wiki/Deep-Method.md")+")")
     writing = [
       "# Analysramverket – version "+VERSION,"",

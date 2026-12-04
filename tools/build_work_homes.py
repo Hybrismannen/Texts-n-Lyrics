@@ -76,7 +76,12 @@ def page(h,coverage):
         result+=["**Fulltext från:** "+link(p,"läskopia")+" · "+link(src["original"],"originalfil"),"",
                  fence(src["full_text"]) if src.get("full_text","").strip() else "_Textfilen är tom._",""]
         rows += [["Arkivgrupp",src["genre"]],
-                 ["Artistkreditering",", ".join(src.get("performer_ids",[])) or "Ingen fastställd"],
+                 ["Artist-/författarkreditering",{"daddy-ferma":"Daddy Ferma","lyrical-bonde":"Lyrical Bonde","linus-fast":"Linus Fast","trubadur-o":"Trubadur O","hy-the-man":"The Hy The Man"}.get(src.get("publication_credit_id"),"Ej fastställd")],
+                 ["Attribueringsregel",src.get("identity_routing",{}).get("rule") or "Ej tilldelad"],
+                 ["Attribueringsstatus",src.get("identity_routing",{}).get("status","Ej fastställd")],
+                 ["Språk-/genrebasis",str(src.get("identity_routing",{}).get("language_base"))+" / "+str(src.get("identity_routing",{}).get("form"))],
+                 ["Historisk källkreditering",", ".join(src.get("source_credit_ids",[])) or "Ingen"],
+                 ["Kontrollflaggor",", ".join(src.get("identity_routing",{}).get("flags",[])) or "Inga"],
                  ["Obestyrkta artistomnämnanden",", ".join(src.get("tentative_performer_ids",[])) or "Inga registrerade"],
                  ["Källtext",link(src["original"],"Original")],
                  ["Detaljerad analys",link(coverage["source_pages"][src["original"]],"Tolvdimensionell analys")]]
@@ -251,6 +256,8 @@ def main():
         rows.append({"id":h["id"],"title":h["title"],"kind":h["kind"],"status":h["status"],
                      "page":h["path"],"url":h["url"],
                      "original":h["source"]["original"] if h["source"] else None,
+                     "publication_credit_id":h["source"].get("publication_credit_id") if h["source"] else None,
+                     "identity_routing":h["source"].get("identity_routing") if h["source"] else None,
                      "screenshot_titles":[x["title"] for x in h["screenshots"]],
                      "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
                      "chat_ref_indices":[x["index"] for x in h["references"]],

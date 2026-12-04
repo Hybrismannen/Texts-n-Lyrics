@@ -112,7 +112,8 @@ def build(root:Path=ROOT)->dict:
     if intake_manifest.exists():
         explicit_versions={x["path"]:x["version_of"] for x in json.loads(intake_manifest.read_text(encoding="utf-8"))["records"] if x.get("version_of")}
     # Higher-priority originals take precedence over explicitly marked backups.
-    candidates=sorted([r for r in records if r["status"]=="pending"],key=lambda r:(r["is_version"],r["original"]))
+    # Prefer the existing protected canonical baseline to new candidates; explicit variants follow their parent.
+    candidates=sorted([r for r in records if r["status"]=="pending"],key=lambda r:(r["is_version"],r["original"] in explicit_versions,r["original"]))
     canonical=[]
     by_hash={}
     merged=[]

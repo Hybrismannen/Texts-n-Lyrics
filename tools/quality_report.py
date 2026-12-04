@@ -114,15 +114,15 @@ def main():
     queue_text+="Framtida granskning ska dokumentera faktisk rubrik, textrader som evidens, tolkningens status och redaktionell säkerhet. Ingen text bör förses med påhittad upphovsperson eller originaldatering.\n"
     write(WIKI/"Review-Queue.md",queue_text)
     attr="# Artistattribuering – källbevis och osäkra namn\n\n"
-    attr+="**Författarnivå:** Linus Fast är det överordnade arkivnamnet, inte en separat och summerbar artistkorpus. Allt upphov är tills vidare föremål för källkontroll.\n\n"
-    attr+=table(["Artistpersona","Källor med titel-/rubrikbelägg","Källor med enbart namn i text"],[
+    attr+="**Författarnivå:** Författarskapet Linus Fast är överordnat; den litterära kreditprofilen Linus Fast räknas separat från artistprofilerna.\n\n"
+    attr+=table(["Artistpersona","Källor med effektiv artistkreditering","Källor med enbart namn i text"],[
         [artist,confirmed[artist],mention[artist]] for artist in sorted(set(confirmed)|set(mention))])+"\n"
     attr+="## Granularitet\n\n- **Titel/samling:** namn i rubrik eller filnamn – hög säkerhet.\n"
     attr+="- **Inledande kreditering eller personadeklaration:** medelhög säkerhet; ingår tills vidare i artistprofil.\n"
     attr+="- **Omnämnande i löptext:** låg säkerhet; räknas inte som artistattribuering.\n"
     attr+="- **Författarupphov och framförande:** dessa är olika relationer och är inte fastställda i samma steg.\n\n"
     attr+="## Hela granskningsregistret\n\n"+table(["Textens analyssida","Namn","Källkoppling","Säkerhet","Räknas i artistprofil"],evidence_rows)
-    attr+="\n## Arbetsprincip\n\nInga profiler tilldelas med enbart musikgenre, jamaicansk vokabulär eller association till andra texter. Samtliga osäkra fall syns öppet. \n"
+    attr+="\n## Arbetsprincip\n\nFörfattarens direktiv 2026-12-04 styr kreditering via genre, huvudspråk och patoisinslag. Historiska källkrediteringar bevaras, språkmarkörer är preliminära och konfliktfall granskas i WP01:s attribueringsregister. \n"
     write(WIKI/"Attribution-Review.md",attr)
     segment="# Verkgränser och återanvändning – källgranskning\n\n"
     segment+="**Källbas:** "+str(len(segdoc))+" samlings- eller utkastfiler, "+str(len(parts))+" preliminära block. De är inte nya individuellt verifierade original.\n\n"

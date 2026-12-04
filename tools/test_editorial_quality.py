@@ -45,6 +45,7 @@ for k,n in expected.items():assert qa["artist_confirmed"].get(k)==n,(k,n)
 for k,n in tentative.items():assert qa["artist_mentions_only"].get(k)==n,(k,n)
 for k,profile in atlas["artists"].items():
     if k!="linus-fast":assert profile["size"]==expected[k],(k,profile["size"],expected[k])
+    else:assert profile["size"]==sum(d.get("publication_credit_id")=="linus-fast" for d in docs)
 intervals={}
 for seg in atlas["subworks"]:
     parent=next(x for x in docs if x["original"]==seg["source"])

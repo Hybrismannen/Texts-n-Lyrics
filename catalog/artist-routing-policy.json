@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "authority": "Direct author instruction, 2026-12-04",
+  "author": "Linus Fast",
+  "scope": "catalogue credit only; does not change authorial text, legal authorship, or prove performance",
+  "rules": [
+    {
+      "id": "DF-PAT-LYR",
+      "condition": "Lyrics (tagged or identifiable as lyrics) in Jamaican Patwa/patois",
+      "credit": "daddy-ferma"
+    },
+    {
+      "id": "DF-EN-PAT-LYR",
+      "condition": "Lyrics predominantly English with some Jamaican Patwa words",
+      "credit": "daddy-ferma"
+    },
+    {
+      "id": "LB-SV-PAT-LYR",
+      "condition": "Lyrics tagged as such, predominantly Swedish with isolated Jamaican Patwa words",
+      "credit": "lyrical-bonde"
+    },
+    {
+      "id": "LF-POESI-PAT",
+      "condition": "Tagged poetry with only few Jamaican Patwa words",
+      "credit": "linus-fast"
+    }
+  ],
+  "implementation": "Explicit source tags > matched screenshot tags > archive family / lyric structure (inferred). Language/Patwa indicators are provisional, not validated linguistic annotation. Ambiguous forms, untagged Swedish sparse lyrics, mixed tags, and other cases go to review unless supported by explicit source credit. Preserve original title credits separately and flag conflicts. No new rule for zero Patwa in lyrics; retain supported credits or review.",
+  "unknown": "null",
+  "version": "WP01-2026-12-04"
+}
