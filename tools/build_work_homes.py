@@ -262,6 +262,7 @@ def main():
                      "screenshot_titles":[x["title"] for x in h["screenshots"]],
                      "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
                      "chat_ref_indices":[x["index"] for x in h["references"]],
+                     "editorial_paths":[x["path"] for x in h["editorial"]],
                      "segment_source":h["section"]["source"] if h["section"] else None,
                      "public_event":h.get("public_work",{}).get("event_page"),
                      "public_events":h.get("public_work",{}).get("event_pages",[]),

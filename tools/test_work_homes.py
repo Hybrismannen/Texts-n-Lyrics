@@ -36,6 +36,10 @@ for x in rows:
     assert MARKER in raw,x["page"]
     if x["chat_ref_indices"]:
         assert "ChatGPT — författarskriven chatttext är primärkälla" in raw
+    if x["status"]=="editorial_only":
+        expected=[e["path"] for e in atlas["editorial_transcriptions"] if norm(e["title"])==norm(x["title"])]
+        assert expected and x["editorial_paths"]==expected,x["page"]
+        for p in expected:assert (ROOT/p).read_text(encoding="utf-8").rstrip() in raw,x["page"]
     if x["status"]=="awaiting_original":
         assert "Fulltexten har ännu inte inhämtats från sin källbärare" in raw
         assert "Ej beräkningsbar utan inhämtad författartext" in raw

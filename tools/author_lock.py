@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import sys
+from build_work_homes import norm
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def data(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
@@ -48,7 +49,9 @@ def check():
             candidates=[s["full_text"].rstrip()+"\n" for s in atlas["subworks"] if s["source"]==w["segment_source"] and s["title"]==w["title"]]
             if len(blocks)!=1 or blocks[0] not in candidates:raise ValueError("Work-home segment drift: "+w["page"])
         elif status=="editorial_only":
-            expected=[(ROOT/e["path"]).read_text(encoding="utf-8").rstrip()+"\n" for e in atlas["editorial_transcriptions"] if e["title"]==w["title"]]
+            matched=[e["path"] for e in atlas["editorial_transcriptions"] if norm(e["title"])==norm(w["title"])]
+            if not matched or matched!=w.get("editorial_paths"):raise ValueError("Editorial source binding mismatch: "+w["page"])
+            expected=[(ROOT/p).read_text(encoding="utf-8").rstrip()+"\n" for p in matched]
             if blocks!=expected:raise ValueError("Editorial transcript drift: "+w["page"])
         elif blocks:raise ValueError("Unexpected text in non-source work home: "+w["page"])
     print("AUTHOR LOCK: source byte integrity and full-text view fidelity PASS; not proof of approval or authorship.")
