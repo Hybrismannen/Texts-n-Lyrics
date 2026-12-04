@@ -36,8 +36,25 @@
     "Trubadur O – En kastanj faller sällan ensam"
   ],
   "link_review": {
-    "scanned_markdown_pages": 607,
-    "rewritten_pages": 599,
-    "unresolved_same_revision_links": []
+    "scanned_markdown_pages": 618,
+    "rewritten_pages": 597,
+    "unresolved_same_revision_links": [],
+    "all_markdown_relative_link_scan_pages": 666,
+    "unresolved_relative_link_targets": [
+      {
+        "page": "catalog/APPLE-NOTES-INTAKE-2026-12-04.md",
+        "target": "../originals/other/To her - To hear - To here (to Jabou"
+      },
+      {
+        "page": "catalog/APPLE-NOTES-INTAKE-2026-12-04.md",
+        "target": "../originals/poetry/En text till en youghurt (blåbär"
+      },
+      {
+        "page": "catalog/APPLE-NOTES-INTAKE-2026-12-04.md",
+        "target": "../originals/lyrics/Min första punk-text (typ"
+      }
+    ],
+    "html_entrypoints": 19,
+    "html_fallbacks_rewritten": 17
   }
 }

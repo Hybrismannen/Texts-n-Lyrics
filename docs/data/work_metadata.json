@@ -41,6 +41,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -117,6 +118,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -159,6 +161,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -225,6 +228,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -291,6 +295,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -354,6 +359,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -419,6 +425,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -461,6 +468,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -505,6 +513,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -551,6 +560,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -614,6 +624,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -658,6 +669,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -724,6 +736,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -766,6 +779,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -808,6 +822,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -873,6 +888,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -917,6 +933,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -985,6 +1002,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1048,6 +1066,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1090,6 +1109,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1132,6 +1152,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1195,6 +1216,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1237,6 +1259,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1281,6 +1304,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1323,6 +1347,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1365,6 +1390,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1407,6 +1433,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1449,6 +1476,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1513,6 +1541,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1555,6 +1584,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1614,6 +1644,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1656,6 +1687,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1698,6 +1730,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1740,6 +1773,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1799,6 +1833,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1841,6 +1876,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1889,6 +1925,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1931,6 +1968,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -1973,6 +2011,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2019,6 +2058,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2061,6 +2101,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2105,6 +2146,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2170,6 +2212,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2214,6 +2257,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2256,6 +2300,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2300,6 +2345,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2344,6 +2390,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2388,6 +2435,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2432,6 +2480,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2476,6 +2525,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2520,6 +2570,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2564,6 +2615,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2608,6 +2660,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2652,6 +2705,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2696,6 +2750,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2740,6 +2795,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2784,6 +2840,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2828,6 +2885,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2872,6 +2930,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2916,6 +2975,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -2960,6 +3020,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3002,6 +3063,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3048,6 +3110,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3117,6 +3180,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3183,6 +3247,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3248,6 +3313,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3290,6 +3356,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3332,6 +3399,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3378,6 +3446,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3420,6 +3489,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3462,6 +3532,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3506,6 +3577,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3550,6 +3622,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3596,6 +3669,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3661,6 +3735,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3727,6 +3802,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3792,6 +3868,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3855,6 +3932,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3923,6 +4001,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -3986,6 +4065,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4052,6 +4132,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4116,6 +4197,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4162,6 +4244,14 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [
+        {
+          "date_iso": "2025-07-14",
+          "kind": "author_byline",
+          "locator": "PDF page 1 / [Linus Fast, 2025-07-14]",
+          "meaning": "Explicit source byline; not a verified composition date."
+        }
+      ],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4208,6 +4298,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4272,6 +4363,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4334,6 +4426,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4376,6 +4469,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4418,6 +4512,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4460,6 +4555,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4504,6 +4600,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4567,6 +4664,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4633,6 +4731,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4679,6 +4778,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4721,6 +4821,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4780,6 +4881,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4822,6 +4924,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4887,6 +4990,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4929,6 +5033,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -4971,6 +5076,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5034,6 +5140,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5076,6 +5183,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5118,6 +5226,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5162,6 +5271,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5210,6 +5320,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5276,6 +5387,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5320,6 +5432,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5368,6 +5481,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5412,6 +5526,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5475,6 +5590,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5542,6 +5658,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5584,6 +5701,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5630,6 +5748,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5672,6 +5791,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5732,6 +5852,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5774,6 +5895,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5837,6 +5959,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5879,6 +6002,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5925,6 +6049,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -5967,6 +6092,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6033,6 +6159,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6075,6 +6202,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6121,6 +6249,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6185,6 +6314,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6257,6 +6387,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6301,6 +6432,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6347,6 +6479,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6414,6 +6547,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6460,6 +6594,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6506,6 +6641,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6552,6 +6688,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6598,6 +6735,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6661,6 +6799,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6726,6 +6865,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6769,6 +6909,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6814,6 +6955,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6858,6 +7000,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6923,6 +7066,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -6986,6 +7130,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7028,6 +7173,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7070,6 +7216,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7133,6 +7280,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7175,6 +7323,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7217,6 +7366,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7259,6 +7409,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7301,6 +7452,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7363,6 +7515,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7405,6 +7558,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7447,6 +7601,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7489,6 +7644,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7531,6 +7687,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7599,6 +7756,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7643,6 +7801,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7702,6 +7861,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7744,6 +7904,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7788,6 +7949,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7856,6 +8018,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7898,6 +8061,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -7940,6 +8104,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8003,6 +8168,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8045,6 +8211,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8087,6 +8254,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8129,6 +8297,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8173,6 +8342,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8242,6 +8412,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8284,6 +8455,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8326,6 +8498,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8371,6 +8544,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8415,6 +8589,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8457,6 +8632,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8499,6 +8675,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8559,6 +8736,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8601,6 +8779,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8666,6 +8845,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8708,6 +8888,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8773,6 +8954,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8836,6 +9018,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8880,6 +9063,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8928,6 +9112,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -8987,6 +9172,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9031,6 +9217,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9073,6 +9260,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9138,6 +9326,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9186,6 +9375,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9228,6 +9418,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9270,6 +9461,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9333,6 +9525,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9396,6 +9589,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9438,6 +9632,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9505,6 +9700,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9549,6 +9745,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9594,6 +9791,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9636,6 +9834,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9678,6 +9877,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9741,6 +9941,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9783,6 +9984,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9825,6 +10027,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9890,6 +10093,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9953,6 +10157,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -9997,6 +10202,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10062,6 +10268,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10128,6 +10335,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10175,6 +10383,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10241,6 +10450,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10300,6 +10510,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10344,6 +10555,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10412,6 +10624,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10456,6 +10669,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10502,6 +10716,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10546,6 +10761,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10609,6 +10825,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10672,6 +10889,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10743,6 +10961,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10785,6 +11004,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10849,6 +11069,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10914,6 +11135,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -10956,6 +11178,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11002,6 +11225,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11071,6 +11295,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11113,6 +11338,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11157,6 +11383,7 @@
       ],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11221,6 +11448,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11284,6 +11512,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11348,6 +11577,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11414,6 +11644,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11456,6 +11687,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11500,6 +11732,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11564,6 +11797,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11606,6 +11840,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11648,6 +11883,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11713,6 +11949,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11761,6 +11998,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11825,6 +12063,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11867,6 +12106,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11909,6 +12149,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -11972,6 +12213,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12037,6 +12279,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12101,6 +12344,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12147,6 +12391,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12207,6 +12452,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12249,6 +12495,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12312,6 +12559,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12354,6 +12602,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12396,6 +12645,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12438,6 +12688,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12480,6 +12731,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12522,6 +12774,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12585,6 +12838,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12629,6 +12883,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12692,6 +12947,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12757,6 +13013,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12799,6 +13056,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12862,6 +13120,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12908,6 +13167,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12951,6 +13211,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -12995,6 +13256,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -13037,6 +13299,7 @@
       "routing_flags": [],
       "tags": [],
       "date_observations": [],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -13101,6 +13364,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -13167,6 +13431,7 @@
           "meaning": "app_displayed_date_not_verified_composition_date"
         }
       ],
+      "source_date_observations": [],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -13196,6 +13461,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13211,6 +13477,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13226,6 +13493,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13241,6 +13509,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13256,6 +13525,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13271,6 +13541,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13286,6 +13557,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13301,6 +13573,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13316,6 +13589,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13331,6 +13605,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13346,6 +13621,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13361,6 +13637,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13376,6 +13653,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13391,6 +13669,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13406,6 +13685,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13421,6 +13701,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13436,6 +13717,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13451,6 +13733,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13466,6 +13749,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13481,6 +13765,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13496,6 +13781,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13511,6 +13797,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13526,6 +13813,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13541,6 +13829,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13556,6 +13845,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13571,6 +13861,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13586,6 +13877,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13601,6 +13893,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13616,6 +13909,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13631,6 +13925,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13646,6 +13941,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13661,6 +13957,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13676,6 +13973,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13691,6 +13989,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13706,6 +14005,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13721,6 +14021,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13736,6 +14037,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13751,6 +14053,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13766,6 +14069,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13781,6 +14085,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13796,6 +14101,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13811,6 +14117,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13826,6 +14133,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13841,6 +14149,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13856,6 +14165,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13871,6 +14181,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13886,6 +14197,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13901,6 +14213,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13916,6 +14229,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13931,6 +14245,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13946,6 +14261,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13961,6 +14277,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13976,6 +14293,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -13991,6 +14309,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14006,6 +14325,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14021,6 +14341,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14036,6 +14357,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14051,6 +14373,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14066,6 +14389,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14081,6 +14405,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14096,6 +14421,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14111,6 +14437,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14126,6 +14453,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14141,6 +14469,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14156,6 +14485,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14171,6 +14501,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14186,6 +14517,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14201,6 +14533,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14216,6 +14549,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14231,6 +14565,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14246,6 +14581,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14261,6 +14597,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14276,6 +14613,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14291,6 +14629,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14306,6 +14645,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14321,6 +14661,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14336,6 +14677,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14351,6 +14693,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14366,6 +14709,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14381,6 +14725,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14396,6 +14741,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14411,6 +14757,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14426,6 +14773,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14441,6 +14789,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14456,6 +14805,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14471,6 +14821,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14486,6 +14837,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14501,6 +14853,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14516,6 +14869,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14531,6 +14885,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14546,6 +14901,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14561,6 +14917,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14576,6 +14933,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14591,6 +14949,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14606,6 +14965,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14621,6 +14981,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14636,6 +14997,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14651,6 +15013,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14666,6 +15029,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14681,6 +15045,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14696,6 +15061,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/lyrics/Message from di yard.txt",
       "source_format": "UTF-8 extract",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14711,6 +15077,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14726,6 +15093,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14741,6 +15109,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14756,6 +15125,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14771,6 +15141,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14786,6 +15157,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14801,6 +15173,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14816,6 +15189,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14831,6 +15205,14 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [
+        {
+          "date_iso": "2025-07-14",
+          "kind": "author_byline",
+          "locator": "PDF page 1 / [Linus Fast, 2025-07-14]",
+          "meaning": "Explicit source byline; not a verified composition date."
+        }
+      ],
       "rights_status": "individual_review_required"
     },
     {
@@ -14846,6 +15228,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14861,6 +15244,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14876,6 +15260,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14891,6 +15276,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14906,6 +15292,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14921,6 +15308,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14936,6 +15324,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14951,6 +15340,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14966,6 +15356,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14981,6 +15372,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -14996,6 +15388,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15011,6 +15404,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15026,6 +15420,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15041,6 +15436,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15056,6 +15452,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15071,6 +15468,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15086,6 +15484,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15101,6 +15500,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15116,6 +15516,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15131,6 +15532,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15146,6 +15548,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15161,6 +15564,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15176,6 +15580,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15191,6 +15596,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15206,6 +15612,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15221,6 +15628,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15236,6 +15644,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15251,6 +15660,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15266,6 +15676,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15281,6 +15692,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15296,6 +15708,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15311,6 +15724,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15326,6 +15740,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15341,6 +15756,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15356,6 +15772,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15371,6 +15788,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15386,6 +15804,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15401,6 +15820,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15416,6 +15836,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15431,6 +15852,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15446,6 +15868,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15461,6 +15884,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15476,6 +15900,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15491,6 +15916,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15506,6 +15932,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15521,6 +15948,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15536,6 +15964,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15551,6 +15980,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15566,6 +15996,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15581,6 +16012,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15596,6 +16028,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15611,6 +16044,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15626,6 +16060,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15641,6 +16076,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15656,6 +16092,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15671,6 +16108,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15686,6 +16124,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15701,6 +16140,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15716,6 +16156,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15731,6 +16172,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15746,6 +16188,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15761,6 +16204,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15776,6 +16220,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15791,6 +16236,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15806,6 +16252,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15821,6 +16268,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15836,6 +16284,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15851,6 +16300,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15866,6 +16316,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15881,6 +16332,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15896,6 +16348,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15911,6 +16364,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15926,6 +16380,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15941,6 +16396,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15956,6 +16412,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15971,6 +16428,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -15986,6 +16444,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16001,6 +16460,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16016,6 +16476,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16031,6 +16492,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16046,6 +16508,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16061,6 +16524,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16076,6 +16540,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16091,6 +16556,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16106,6 +16572,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16121,6 +16588,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16136,6 +16604,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16151,6 +16620,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16166,6 +16636,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16181,6 +16652,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16196,6 +16668,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16211,6 +16684,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16226,6 +16700,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16241,6 +16716,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16256,6 +16732,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16271,6 +16748,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16286,6 +16764,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16301,6 +16780,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16316,6 +16796,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16331,6 +16812,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16346,6 +16828,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16361,6 +16844,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16376,6 +16860,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16391,6 +16876,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16406,6 +16892,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16421,6 +16908,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16436,6 +16924,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16451,6 +16940,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16466,6 +16956,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16481,6 +16972,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16496,6 +16988,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/Gemener.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16511,6 +17004,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/Ingen blöt filt vid bästfronten.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16526,6 +17020,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/Sjurätters matprosa.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16541,6 +17036,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16556,6 +17052,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16571,6 +17068,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/Vårätt.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16586,6 +17084,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": "originals/poetry/Önskar vitt och brett.txt",
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16601,6 +17100,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16616,6 +17116,7 @@
       "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
       "explicit_version_of": null,
       "source_format": "UTF-8 textual representation, not original file bytes",
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16631,6 +17132,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16646,6 +17148,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16661,6 +17164,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16676,6 +17180,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16691,6 +17196,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16706,6 +17212,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16721,6 +17228,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16736,6 +17244,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16751,6 +17260,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16766,6 +17276,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16781,6 +17292,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16796,6 +17308,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16811,6 +17324,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16826,6 +17340,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16841,6 +17356,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16856,6 +17372,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16871,6 +17388,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16886,6 +17404,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16901,6 +17420,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16916,6 +17436,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16931,6 +17452,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16946,6 +17468,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     },
     {
@@ -16961,6 +17484,7 @@
       "provenance_manifest": null,
       "explicit_version_of": null,
       "source_format": null,
+      "source_date_observations": [],
       "rights_status": "individual_review_required"
     }
   ]
