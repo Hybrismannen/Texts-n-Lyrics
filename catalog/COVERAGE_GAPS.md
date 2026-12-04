@@ -78,3 +78,7 @@ Författarens beslut: om en text finns och kan läsas ska den införas i arkivet
 ## Kompletterande PDF-import 2026-12-04
 
 20 av de 22 kvarvarande titelposterna har matchats mot nya källtexter. Två återstår; se [kompletterande import](PDF-INTAKE-2026-12-04.md). Två tidigare redaktionella transkriptioner kvarstår för separat kontroll. Totalt 132 föreslagna källfiler (inklusive versioner); två identiska nya PDF-textbelägg bevaras som metadata. Föreslagen korpus och verksidor ska omgenereras och valideras före författargodkännande.
+
+## WP01 källkontroll — 2026-12-04
+
+Riktad ny sökning efter återstående chattoriginal genomförd. Any many wanna know how we complete är belagd i tidigare samtal 21 maj 2026 och en redaktionell assistentversion finns, men den kompletta författarskrivna källan kunde inte återvinnas ordagrant. Utter disregard for petulant subtleties kvarstår som identifierande fragment/titel. De två redaktionella transkriptionerna är fortsatt separat märkta. Ingen rekonstruerad text har importerats. Författaren har inte levererat de saknade originalversionerna i de aktuella ZIP-filerna.

@@ -169,6 +169,10 @@ def main():
         for i,segment in enumerate(structure,1):
             subtokens=tokens(segment["text"])
             overlap=validate_overlap(segment,text)
+            historical_ids=segment.get("performer_ids",[])
+            sa=classify_identity(raw,segment["title"],segment["text"])
+            sa["performer_ids"]=sorted(set(sa["performer_ids"]+historical_ids))
+            sr=route(raw,segment["title"],segment["text"],sa,segment=True)
             subworks.append({
               "id":old_sections.get((raw,segment["title"]),"fragment-"+hashlib.sha256((raw+"#"+segment["title"]).encode()).hexdigest()[:16]),"title":segment["title"],"source_id":document["id"],
               "source":raw,"text_url":link(rpath or raw),"text_status":"extracted_section",
@@ -177,7 +181,7 @@ def main():
               "independent_work_verified":segment["independent_work_verified"],
               "start_char":segment["start"],"end_char":segment["end"],
               "tokens":len(subtokens),"overlap_evidence":overlap,
-              "performer_ids":segment.get("performer_ids",[]),"full_text":segment["text"],
+              "performer_ids":sr["performer_ids"],"source_credit_ids":sa["performer_ids"],"publication_credit_id":sr["publication_credit_id"],"identity_routing":sr["identity_routing"],"full_text":segment["text"],
               "genre":genre+" (samlingsdokument)"})
     # Figures in separately editorial-transcribed texts may be visible but are not counted as source.
     editorial_entries=[]

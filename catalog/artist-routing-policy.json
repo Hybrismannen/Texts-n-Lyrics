@@ -27,5 +27,7 @@
   ],
   "implementation": "Explicit source tags > matched screenshot tags > archive family / lyric structure (inferred). Language/Patwa indicators are provisional, not validated linguistic annotation. Ambiguous forms, untagged Swedish sparse lyrics, mixed tags, and other cases go to review unless supported by explicit source credit. Preserve original title credits separately and flag conflicts. No new rule for zero Patwa in lyrics; retain supported credits or review.",
   "unknown": "null",
-  "version": "WP01-2026-12-04"
+  "version": "WP01-2026-12-04",
+  "adjudication": "catalog/artist-routing-adjudications.json",
+  "scope_note": "Apply to individual lyrics even inside collection files; preserve original title/source-credit evidence and flag conflicts. No double-counting segments in canonical profile."
 }

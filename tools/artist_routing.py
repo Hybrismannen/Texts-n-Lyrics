@@ -22,7 +22,7 @@ EN=set("the and that is are was were have has had with from which where they the
 PAT=set("yuh yuhr nuh seh cyaan cyaa cyah cah caw gwaan likkle inna haffi waan waah wah mek tek fiwi unu uno gyal bwoy bway bwy deh yah weh riddim riddm neva nuff yahso demself ting tingz sumting nuttin bunx dunno juss ahlie wuk wahgwaan".split())
 AMB=set("mi di fi dem dat pon wid nah dun seh".split())
 LYRIC_FAMILIES={"lyrics","recording","songs","dubplates","grime","lyrical-bonde","misc"}
-def route(original,title,text,source_attribution):
+def route(original,title,text,source_attribution,segment=False):
     recs,shot_tags=inputs()
     rec=recs.get(original,{})
     target=rec.get("work_home_title",title)
@@ -64,6 +64,16 @@ def route(original,title,text,source_attribution):
     elif form=="other_or_unknown" and not direct:
         credit="linus-fast" if source_group=="other" and not pat else None
         rule="existing_literary_scope" if credit else None
+    # Source-anchored adjudications can resolve lexical false positives/negatives without altering source.
+    review_file=ROOT/"catalog/artist-routing-adjudications.json"
+    adjudication=json.loads(review_file.read_text(encoding="utf-8")) if review_file.exists() else {}
+    manual=adjudication.get("segment_decisions",{}).get(original+"#"+title) if segment else adjudication.get("source_decisions",{}).get(original)
+    if manual:
+        folded=" ".join(text.casefold().split())
+        if any(" ".join(anchor.casefold().split()) not in folded for anchor in manual["anchors"]):raise ValueError("Stale artist-routing anchor: "+original+" / "+title)
+        credit=manual["credit"];rule=manual["rule"];form=manual["form"];base=manual["language"]
+        if rule.startswith(("DF-","LB-")):pat=True;substantial=rule=="DF-PAT-LYR"
+        elif rule=="LF-POESI-PAT":substantial=False
     if form=="conflicting_tags":flags.append("conflicting_genre_tags")
     if observed and inherited and observed!=inherited:flags.append("source_vs_screenshot_tag_difference")
     if credit and direct and set(direct)!={credit}:flags.append("author_rule_vs_historical_source_credit")
@@ -86,4 +96,4 @@ def route(original,title,text,source_attribution):
     tentative=sorted({e["artist"] for e in dedup if not e["count_in_artist_profile"]})
     return dict(source_attribution,performer_ids=[credit] if credit and credit!="linus-fast" else [],tentative_performer_ids=tentative,attribution_evidence=dedup,
       source_credit_ids=direct,historical_attribution_evidence=source_attribution["attribution_evidence"],publication_credit_id=credit,literary_voice="linus-fast" if credit=="linus-fast" else None,
-      identity_routing={"rule":rule,"form":form,"form_basis":genre_basis,"tags":sorted(tags),"source_tags":sorted(observed),"screenshot_tags":sorted(inherited),"language_base":base,"patwa_present":pat,"patwa_substantial":substantial,"sv_marker_count":sv,"en_marker_count":en,"patwa_distinctive":distinctive,"patwa_ambiguous":ambiguous,"flags":flags,"status":"review_required" if flags else "author_rule_routed" if rule and rule.startswith(("DF-","LB-","LF-")) else "provisional_source_routed"})
+      identity_routing={"rule":rule,"form":form,"form_basis":genre_basis,"tags":sorted(tags),"source_tags":sorted(observed),"screenshot_tags":sorted(inherited),"language_base":base,"patwa_present":pat,"patwa_substantial":substantial,"sv_marker_count":sv,"en_marker_count":en,"patwa_distinctive":distinctive,"patwa_ambiguous":ambiguous,"flags":flags,"manual_review":manual,"status":"review_required" if flags else "source_checked_author_rule" if manual else "author_rule_routed" if rule and rule.startswith(("DF-","LB-","LF-")) else "provisional_source_routed"})

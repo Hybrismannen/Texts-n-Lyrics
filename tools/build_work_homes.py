@@ -93,7 +93,10 @@ def page(h,coverage):
                  ["Verkgräns",sec.get("boundary_type","Preliminär")],
                  ["Avgränsningssäkerhet",sec.get("boundary_confidence","Ej bedömd")],
                  ["Individuellt verk slutligt verifierat","Nej"],
-                 ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")]]
+                 ["Delverksanalys",link(coverage["section_pages"][sec["id"]],"Analys")],
+                 ["Artist-/författarkreditering",sec.get("publication_credit_id") or "Ej fastställd"],
+                 ["Historisk källkreditering",", ".join(sec.get("source_credit_ids",[])) or "Ingen"],
+                 ["Attribueringsregel",sec.get("identity_routing",{}).get("rule") or "Ej tilldelad"]]
     elif editorial:
         result+=["_En redaktionell transkription finns. Författarens egen formulering i chatten har ännu inte kunnat kontrolleras; inget separat originaldokument krävs._","",
                  "Redaktionellt material: "+", ".join(link(x["path"],x["title"]) for x in editorial),""]
@@ -257,8 +260,8 @@ def main():
         rows.append({"id":h["id"],"title":h["title"],"kind":h["kind"],"status":h["status"],
                      "page":h["path"],"url":h["url"],
                      "original":h["source"]["original"] if h["source"] else None,
-                     "publication_credit_id":h["source"].get("publication_credit_id") if h["source"] else None,
-                     "identity_routing":h["source"].get("identity_routing") if h["source"] else None,
+                     "publication_credit_id":h["source"].get("publication_credit_id") if h["source"] else h["section"].get("publication_credit_id") if h["section"] else None,
+                     "identity_routing":h["source"].get("identity_routing") if h["source"] else h["section"].get("identity_routing") if h["section"] else None,
                      "screenshot_titles":[x["title"] for x in h["screenshots"]],
                      "screenshot_source_ids":sorted({v for x in h["screenshots"] for v in x["source_ids"]}),
                      "chat_ref_indices":[x["index"] for x in h["references"]],

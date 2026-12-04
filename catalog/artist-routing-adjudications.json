@@ -1,0 +1,297 @@
+{
+  "schema": "1.0",
+  "review_date": "2026-12-04",
+  "status": "source_checked_ai_metadata_application_not_author_approved",
+  "policy": "catalog/artist-routing-policy.json",
+  "source_decisions": {
+    "originals/lyrics/A bit of a tragedy.txt": {
+      "credit": "daddy-ferma",
+      "rule": "DF-EN-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "preach dat one",
+        "Kill dem in"
+      ],
+      "note": "Två kontextuella Patwa-markörer i det korta lyrikutkastet."
+    },
+    "originals/lyrics/Aks mi bout lyrics.doc": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "If yuh a aks mi bout lyrics",
+        "Mi come fi drop lyrics straight pon di spot"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Como Nation.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Gyal a come ride upon it",
+        "Di two a we nuh flash inna pan"
+      ],
+      "note": "Svenska produktionsanvisningar är inte låttextens huvudspråk; samarbete nämns, ensam upphovs-/framförandekredit ej fastställd."
+    },
+    "originals/lyrics/Fruitmasta.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Master of di ceremony",
+        "Ooman fi peal of di skin"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Generation fo´.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Fi live dem own a life inna peace",
+        "Give nuh misleading guidence fi we"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/In the eyes of power.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Some people need fi get lowahahah",
+        "dem cant claim nuh welth"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Interrogation X.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Waah dem a doo",
+        "Destiny nah sumting yuh can defy"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/The Hatter.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Daddy Ferma a di hatter",
+        "Mi inna fashion since mi born"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/recording/Daddy Ferma - Terra Nova.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "dem say dem want mi property",
+        "Muss haffi"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/recording/Ital dutty.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "no matta from yuh born",
+        "Gatemasta nuh let in nuh fruit"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/recording/No is no - permanently.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Mi neva cut mi afro",
+        "Tink evybody gwaan inna same sorrow"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/recording/Tell soo.rtf": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Tell yuh sooo",
+        "Cyaan gwaan wid nutting"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Wonder and get lost please.txt": {
+      "credit": "daddy-ferma",
+      "rule": "DF-EN-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Non a dat boring vanilla shit",
+        "Just get bun"
+      ],
+      "note": "Engelsk lyrik med kontextuell Patwa-kodväxling."
+    },
+    "originals/other/Ton Load.txt": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "When you aks me, whut yuh get",
+        "I man a don, cut bars by millimeter"
+      ],
+      "note": "Återkommande lyrisk hook och uttrycklig bars-referens trots arkivfamilj other."
+    },
+    "originals/other/We are the Fungi.txt": {
+      "credit": "daddy-ferma",
+      "rule": "DF-EN-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "This is an old school schottis of a song",
+        "Inna Folk music liberation styla"
+      ],
+      "note": "Källan identifierar formen som sång; engelska med Patwa-inslag."
+    },
+    "originals/poetry/A unused gun wins the battle.txt": {
+      "credit": "linus-fast",
+      "rule": "LF-POESI-PAT",
+      "form": "poetry",
+      "language": "en",
+      "anchors": [
+        "Diss me, I just gwaan",
+        "A daddy by day"
+      ],
+      "note": "Författarens #Poesi-tagg i Anteckningar; spridda Patwa-ord i huvudsak engelsk dikt, inte i sig skäl att ändra till artistpersona."
+    },
+    "originals/lyrics/ChorusChanging the way of my life my life my life.doc": {
+      "credit": "daddy-ferma",
+      "rule": "explicit_source_credit",
+      "form": "lyrics",
+      "language": "en",
+      "anchors": [
+        "Daddy Ferma gives a shout"
+      ],
+      "note": "Självpresentation i lyrikens vers; ingen ny regel om engelska lyrics utan Patwa."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "mi have a new style mi tink fi call dosh",
+        "A we two a kick it seh wi double trouble"
+      ],
+      "note": "Samlingsfil med sex separat avgränsade lyrikblock. Samtliga får Daddy Ferma enligt innehållsregeln; den historiska källtiteln Lyrical Bonde Rhymes och delverkens ursprungliga krediteringar ändras inte."
+    }
+  },
+  "segment_decisions": {
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Dosh (tidigt utkast)": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "mi have a new style mi tink fi call dosh"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Lyrical Bonde – Killa": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "A yuh nuh good nuff fi defend yuh crown"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Lyrical Bonde – Ta Ta": {
+      "credit": "daddy-ferma",
+      "rule": "DF-EN-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "Back, inside di hole",
+        "let mi unleash di fat clap"
+      ],
+      "note": "Engelskspråkig lyrik med Patwa; den historiska Lyrical Bonde-rubriken bevaras."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Homo reggae (arbetsrubrik)": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "A how do yuh feel if yuh wake up one day"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Lyrical Bonde – Första battlen": {
+      "credit": "daddy-ferma",
+      "rule": "DF-EN-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "battle draw near mi",
+        "nobody no hear mi"
+      ],
+      "note": "Engelskspråkig battlelyrik med enstaka Patwa-former; historisk rubrik bevaras."
+    },
+    "originals/lyrics/Lyrical Bonde Rhymes.doc#Lyrical Bonde – Bubble tribute": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "A we two a kick it seh wi double trouble"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Draftlyrics.rtf#Ward 21 – kort lyrikutkast": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "I draw lyrics straight from mi belly",
+        "dat is to much for some to bare"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    },
+    "originals/lyrics/Draftlyrics.rtf#Handbook for mercery – utkastvariant": {
+      "credit": "daddy-ferma",
+      "rule": "DF-PAT-LYR",
+      "form": "lyrics",
+      "language": "patwa_or_en",
+      "anchors": [
+        "that di meaning is why",
+        "Suffer you from it cyaant be insured"
+      ],
+      "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+    }
+  },
+  "unresolved_notes": {
+    "Contemporary Killing Seasons": "Untagged; rhythmic, rap-like verse and lexical Patwa but poetry vs lyrics not established. Do not invent genre.",
+    "Peter Pan-ta - Panta mera": "Ting ling is Swedish sound symbolism, not Patwa evidence. Swedish song without confirmed Patwa/tag or named artist remains review.",
+    "How aboy that": "English lyric; isolated gal does not conclusively establish Patwa. Review unless author clarifies.",
+    "Any many wanna know how we complete": "A prior assistant-formatting/revision is indexed but original complete author message was not retrievable; no reconstruction."
+  }
+}
