@@ -34,7 +34,7 @@ Tidigare registrerad skärmbildstitel utan motsvarande export: Kärlekens plasti
 | ”Strength of a QCMBR” - A poem about a Poem | Strength of a QCMBR / A poem about a Poem | Fulltextutdrag | [Textfil](../originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt) |
 | When inna di studio | When inna di studio | Fulltextutdrag | [Textfil](../originals/lyrics/When%20inna%20di%20studio.txt) |
 | Volver mere atoma | Anywhere we go there is a story to be heard / Volver mere atoma | Fulltextutdrag | [Textfil](../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
-| To her - To hear - To here | To her - To hear - To here (to Jabou) | Fulltextutdrag | [Textfil](../originals/other/To%20her%20-%20To%20hear%20-%20To%20here%20(to%20Jabou).txt) |
+| To her - To hear - To here | To her - To hear - To here (to Jabou) | Fulltextutdrag | [Textfil](../originals/other/To%20her%20-%20To%20hear%20-%20To%20here%20%28to%20Jabou%29.txt) |
 | The Homo Sapian involuntarily Arsonist | The Homo Sapian involuntarily Arsonist | Fulltextutdrag | [Textfil](../originals/poetry/The%20Homo%20Sapian%20involuntarily%20Arsonist.txt) |
 | Emmalj: Så särsdeles | Emmalj: Så särsdeles | Fulltextutdrag | [Textfil](../originals/poetry/Emmalj%20-%20%20S%C3%A5%20s%C3%A4rsdeles.txt) |
 | Vårätt | Vårätt | Separat version | [Textfil](../originals/poetry/_versions/V%C3%A5r%C3%A4tt%20-%20version%202.txt) |
@@ -59,7 +59,7 @@ Tidigare registrerad skärmbildstitel utan motsvarande export: Kärlekens plasti
 | ”Pappa Panda Pilot” | Pappa Panda Pilot | Fulltextutdrag | [Textfil](../originals/poetry/Pappa%20Panda%20Pilot.txt) |
 | On Gaza - In Gaza - Being Gaza | On Gaza – In Gaza – Being Gaza | Fulltextutdrag | [Textfil](../originals/poetry/On%20Gaza%20%E2%80%93%20In%20Gaza%20%E2%80%93%20Being%20Gaza.txt) |
 | Välkommen till dig | Välkommen till dig | Fulltextutdrag | [Textfil](../originals/poetry/V%C3%A4lkommen%20till%20dig.txt) |
-| En text till en youghurt (blåbär). | En text till en youghurt (blåbär). | Fulltextutdrag | [Textfil](../originals/poetry/En%20text%20till%20en%20youghurt%20(bl%C3%A5b%C3%A4r).txt) |
+| En text till en youghurt (blåbär). | En text till en youghurt (blåbär). | Fulltextutdrag | [Textfil](../originals/poetry/En%20text%20till%20en%20youghurt%20%28bl%C3%A5b%C3%A4r%29.txt) |
 | ”Blodigelns distanslöpning” | Det bästa är / Blodigeln distanslöpning | Fulltextutdrag | [Textfil](../originals/poetry/Det%20b%C3%A4sta%20%C3%A4r%20%20-%20%20Blodigeln%20distansl%C3%B6pning.txt) |
 | ”Trägen terräng” | Trägen terräng | Fulltextutdrag | [Textfil](../originals/poetry/Tr%C3%A4gen%20terr%C3%A4ng.txt) |
 | Sippin on sin n juice | Sippin on sin n juice | Fulltextutdrag | [Textfil](../originals/lyrics/Sippin%20on%20sin%20n%20juice.txt) |
@@ -83,7 +83,7 @@ Tidigare registrerad skärmbildstitel utan motsvarande export: Kärlekens plasti
 | The Awakening | The Awakening | Fulltextutdrag | [Textfil](../originals/lyrics/The%20Awakening.txt) |
 | Mr Mayhem | Mr Mayhem | Fulltextutdrag | [Textfil](../originals/lyrics/Mr%20Mayhem.txt) |
 | ”En tidafördriven lexikån” | En tidafördriven lexikån | Fulltextutdrag | [Textfil](../originals/poetry/En%20tidaf%C3%B6rdriven%20lexik%C3%A5n.txt) |
-| Min första punk-text (typ) om julen | Min första punk-text (typ) om julen | Fulltextutdrag | [Textfil](../originals/lyrics/Min%20f%C3%B6rsta%20punk-text%20(typ)%20om%20julen.txt) |
+| Min första punk-text (typ) om julen | Min första punk-text (typ) om julen | Fulltextutdrag | [Textfil](../originals/lyrics/Min%20f%C3%B6rsta%20punk-text%20%28typ%29%20om%20julen.txt) |
 | I am lyrically gifted | I am lyrically gifted | Fulltextutdrag | [Textfil](../originals/lyrics/I%20am%20lyrically%20gifted.txt) |
 | The Tilt | The Tilt | Fulltextutdrag | [Textfil](../originals/poetry/The%20Tilt.txt) |
 | The graunlarity of you | The graunlarity of you | Fulltextutdrag | [Textfil](../originals/poetry/The%20graunlarity%20of%20you.txt) |
