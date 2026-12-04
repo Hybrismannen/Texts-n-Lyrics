@@ -70,3 +70,7 @@ Fem individuella deltexter till [Pre-Sens] har lästs i Google Drive och har egn
 ## Fulltextinhämtning 2026-12-04
 
 Författarens beslut: om en text finns och kan läsas ska den införas i arkivet. 13 textrepresentationer och en patoisversion har säkrats från Drive och filbiblioteket, med [källspårning](fulltext_intake_2026-12-04.json). De fem BLÄCK-texterna ingår i importen. Chattretrieval gav belägg för ytterligare titlar men inte de kompletta ordagranna meddelandena; dessa får inte rekonstrueras. Innehållet i Apple Anteckningar är inte direkt åtkomligt via skärmbilderna. Author Lock kräver författarens exakta PR-godkännande innan förslaget får bli auktoriserat.
+
+## Apple Anteckningar – ZIP 2026-12-04
+
+95 PDF-exporter (172 sidor) har extraherats och avstämts. 94 befintliga verkshem får fulltextkälla eller separat version; Wealth inside är nytillkommen. Fem Notes-versioner har avstämts mot Productive Planet. En tidigare skärmbildstitel saknar export: Kärlekens plasticitet - i en tid av åderl... . [Importöversikt](APPLE-NOTES-INTAKE-2026-12-04.md) · [Källmanifest](fulltext_intake_2026-12-04.json). Inga äldre skyddade källfiler ändrade. Föreslagen import, inte auktoriserad main. Den kanoniska korpusen och analysregistret måste omgenereras och valideras.

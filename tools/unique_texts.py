@@ -106,6 +106,11 @@ def build(root:Path=ROOT)->dict:
                 "status":"pending","canonical":None,"similarity":None}
         if record["tokens"]<MIN_TEXT_TOKENS or not norm:record["status"]="unreadable_or_too_short"
         records.append(record)
+    # Explicit, source-checked intake version relationships take precedence over fuzzy similarity.
+    intake_manifest=root/"catalog/fulltext_intake_2026-12-04.json"
+    explicit_versions={}
+    if intake_manifest.exists():
+        explicit_versions={x["path"]:x["version_of"] for x in json.loads(intake_manifest.read_text(encoding="utf-8"))["records"] if x.get("version_of")}
     # Higher-priority originals take precedence over explicitly marked backups.
     candidates=sorted([r for r in records if r["status"]=="pending"],key=lambda r:(r["is_version"],r["original"]))
     canonical=[]
@@ -113,7 +118,11 @@ def build(root:Path=ROOT)->dict:
     merged=[]
     for record in candidates:
         parent=None;reason=None;similarity=1.0
-        if record["text_hash"] in by_hash:
+        if record["original"] in explicit_versions:
+            parent=next((x for x in canonical if x["original"]==explicit_versions[record["original"]]),None)
+            if parent is None:raise ValueError("Explicit version target missing or noncanonical: "+record["original"])
+            reason="explicit_source_version";similarity=likeness(record["source_text"],parent["source_text"])
+        elif record["text_hash"] in by_hash:
             parent=by_hash[record["text_hash"]];reason="same_normalized_text"
         else:
             # Safe high-overlap heuristic: most five-token sequences must match.
