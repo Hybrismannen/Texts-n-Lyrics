@@ -1854,6 +1854,573 @@
       "status": "ai_source_checked_interpretation",
       "reviewed_against": "readable_text",
       "human_approved": false
+    },
+    "originals/lyrics/A bit of a tragedy.txt": {
+      "evidence": [
+        "preach dat one",
+        "That is a sermon"
+      ],
+      "interpretation": "Predikans auktoritet byggs upp genom upprepning av one; sista raden bryter den till ett våldsamt stridsregister. Kort introduktion snarare än sluten berättelse.",
+      "themes": [
+        "Predikan",
+        "Lyrisk konfrontation"
+      ],
+      "focus": "Predikan som språklig kraft",
+      "figure_or_image": "Seremonin",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Atlas to di wap.txt": {
+      "evidence": [
+        "Woman a mi lifeline",
+        "read those energy lines"
+      ],
+      "interpretation": "Kartografi och kosmologi förbinder den kvinnliga kroppen med orientering i livet. Refrängens hyllning möter en aktivt tolkande manlig blick; både beroende och kontroll är möjliga läsningar.",
+      "themes": [
+        "Begär",
+        "Relationell orientering"
+      ],
+      "focus": "Kropp som karta",
+      "figure_or_image": "Energilinjer och bergsrutt",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Couteraction Housecleaning.txt": {
+      "evidence": [
+        "A grown up man tek care",
+        "Leathal manhood, a cage of hardship"
+      ],
+      "interpretation": "Refrängen om hushåll och barnomsorg svarar mot machoideal; burbilden gör maskuliniteten till ett hinder även för mannen. Kritiken är en position i en counteraction, inte en biografisk bekännelse.",
+      "themes": [
+        "Könsroller",
+        "Omsorg",
+        "Makt"
+      ],
+      "focus": "Praktiskt ansvar som motideal",
+      "figure_or_image": "Maskulinitetens bur",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Crea.txt": {
+      "evidence": [
+        "Bullits cost more than child nutrition",
+        "Resistance is Collectively thought-created"
+      ],
+      "interpretation": "Krigets ekonomi kontrasteras mot barns näring, sedan förskjuts texten till kollektivt producerad verklighet och handlingsförmåga. Slutets anafor skapar ett motprogram till förstörelsen.",
+      "themes": [
+        "Krig",
+        "Kollektiv handling",
+        "Makt"
+      ],
+      "focus": "Från materiell förstörelse till kollektivt motstånd",
+      "figure_or_image": "Teater och dockspel",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Diamonds & Fruit.txt": {
+      "evidence": [
+        "Diamonds shimmy, but worth nutting",
+        "Diamonds made of glass breaks like peanut"
+      ],
+      "interpretation": "Värdeteorin i diamantbilden överförs till relationer: glitter utan ömsesidighet saknar hållbarhet. Hydraulik och korsord ger vardagsmekanik åt en annars konfrontativ röst.",
+      "themes": [
+        "Tillit",
+        "Relationer",
+        "Värde"
+      ],
+      "focus": "Skillnaden mellan sken och hållbar relation",
+      "figure_or_image": "Glasdiamant",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Glitch.txt": {
+      "evidence": [
+        "Hope is now exchanged into acting",
+        "Glitch - rift in the continuity"
+      ],
+      "interpretation": "Glitch växlar från beteckning för ett fel i världen till själva förändringsmekanismen. Återkommande ord, vi-röst och motsättningar ger texten manifestkaraktär; dess politiska påståenden är inte här faktaverifierade.",
+      "themes": [
+        "Rasism",
+        "Kollektiv handling",
+        "Förändring"
+      ],
+      "focus": "Systemavbrott som emancipatorisk möjlighet",
+      "figure_or_image": "Glitch",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/How aboy that.txt": {
+      "evidence": [
+        "You think im thick",
+        "Before afraid to be alone with no clue"
+      ],
+      "interpretation": "Refrängens thick fungerar som dubbeltydig självhävdelse; verserna placerar den bredvid tidigare ensamhet och ny relationell trygghet. Humor och kroppsliga metaforer bär båda nivåerna.",
+      "themes": [
+        "Begär",
+        "Självbild",
+        "Sårbarhet"
+      ],
+      "focus": "Självhävdelse och tidigare ensamhet",
+      "figure_or_image": "Tjocklek som ordlek",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/I am lyrically gifted.txt": {
+      "evidence": [
+        "Bow fi di riddim",
+        "I only praise di real rave culture"
+      ],
+      "interpretation": "Korta, växlande rader etablerar MC:ns kompetens i samspel med selectan och publiken. Religiösa verb om tillbedjan gör dansgolvet till en kollektiv ceremoni.",
+      "themes": [
+        "Musik",
+        "Scen",
+        "Gemenskap"
+      ],
+      "focus": "MC som förmedlare av kollektiv energi",
+      "figure_or_image": "Rave som kult",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Love Algebra.txt": {
+      "evidence": [
+        "Satisfaction measured by freedom degree",
+        "Pleasure points are vectors of enjoinment"
+      ],
+      "interpretation": "Matematik, strategi och motorsport blir ett erotiskt begreppssystem. Den tekniska vokabulären förstärker en skrytröst men kan också läsas som en komisk prövning av mätbarhetens gräns.",
+      "themes": [
+        "Begär",
+        "Ordlek",
+        "Mätbarhet"
+      ],
+      "focus": "Kärlek som formel och prestation",
+      "figure_or_image": "Vektorer",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Lyrical Bonde – Brand ny stil.txt": {
+      "evidence": [
+        "detta är agrar-dancehall",
+        "ingen skillnad på en svensk socken och jamaicans parish"
+      ],
+      "interpretation": "Programmatisk refräng etablerar en hybridgenre. Åkerbruk, skifte och musikreferenser låter den svenska agrarhistorien spegla dancehallens lokalitet; analogin är poetisk, inte belagd historisk likvärdighet.",
+      "themes": [
+        "Språkhybrid",
+        "Historia",
+        "Musik"
+      ],
+      "focus": "Agrar-dancehall som poetisk genreidé",
+      "figure_or_image": "Socken och parish",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Lyrics till Wolverine dans.txt": {
+      "evidence": [
+        "Three dimensional gal no live inna tinder",
+        "Hold up a hand if you are young at heart"
+      ],
+      "interpretation": "Två tydligt rubricerade låtblock: första kontrasterar digital kontakt med kroppslig närvaro, andra bygger deltagande genom en publikuppmaning. Samlingsfilens separata verkgränser bör granskas utan att ord dubbelräknas.",
+      "themes": [
+        "Digitalisering",
+        "Dans",
+        "Gemenskap"
+      ],
+      "focus": "Från apprelation till gemensam närvaro",
+      "figure_or_image": "Tre dimensioner",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Message from di yard.txt": {
+      "evidence": [
+        "Yes mi madda, yess mi fadda",
+        "She is real up for a family seating"
+      ],
+      "interpretation": "Brevformen kontrasterar avsändarens lugnande besked med ekonomiska bekymmer, slagsmål och hemlängtan. Den konkreta episodiken skapar komisk friktion mellan försäkran och berättat liv; bearbetningsrelationen kvarstår.",
+      "themes": [
+        "Hem",
+        "Familj",
+        "Humor"
+      ],
+      "focus": "Brevets lugnande och oroande dubbla budskap",
+      "figure_or_image": "Brev från annan plats",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Min första punk-text (typ) om julen.txt": {
+      "evidence": [
+        "dagsgammal gröt",
+        "Köpångest - alla med på tåget"
+      ],
+      "interpretation": "Julens vardagsföremål blir en satirisk refräng som omringar kritik av konsumtion, klimat och politik. Grov diktion och täta ändrim ger punkartad polemik utan att faktiskt framförande antas.",
+      "themes": [
+        "Satir",
+        "Konsumtion",
+        "Politik"
+      ],
+      "focus": "Julritualen som samtidsspegel",
+      "figure_or_image": "Blöt filt",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Modern Angel.txt": {
+      "evidence": [
+        "My modern angel",
+        "A modern angle"
+      ],
+      "interpretation": "Angel/angle-ordleken växlar mellan idealisering och perspektivförändring. Ljus och optik visualiserar kärlekens omorientering; det avbrutna sista versblocket visar ett pågående utkast.",
+      "themes": [
+        "Relationer",
+        "Ljus",
+        "Perspektiv"
+      ],
+      "focus": "Kärleken som förändrat synfält",
+      "figure_or_image": "Angel/angle",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Mr Mayhem.txt": {
+      "evidence": [
+        "I float bars like logs in the river",
+        "Box man KO like mi, Mr Mayweather"
+      ],
+      "interpretation": "Mayhem/Mayweather och naturkrafter bygger MC-personans överlägsenhet. Skrytrösten kopplar lyrisk skicklighet till erotisk attraktionskraft; den abrupta slutraden lämnar kompositionen öppen.",
+      "themes": [
+        "Battlelyrik",
+        "Persona",
+        "Begär"
+      ],
+      "focus": "Överlägsenhet som språklig konstruktion",
+      "figure_or_image": "Flodstockar och åska",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Sippin on sin n juice.txt": {
+      "evidence": [
+        "Spearheading di revolution in di bedroom",
+        "I man just a deliveryman"
+      ],
+      "interpretation": "Refrängen riktar sig till sexuellt frustrerade gifta kvinnor och bygger en självsäker räddarpersona. Leverans- och revolutionsbilder förenar omsorgsanspråk med skryt; perspektivet på kvinnors behov förmedlas främst genom talaren.",
+      "themes": [
+        "Begär",
+        "Äktenskap",
+        "Persona"
+      ],
+      "focus": "Erotisk frigörelse som självframställning",
+      "figure_or_image": "Leveransman",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt": {
+      "evidence": [
+        "You see mi as black but mi name means light",
+        "How you approach beauty is academic"
+      ],
+      "interpretation": "Ljudlek mellan dynamite/might/light öppnar en rap om identitet, uppvaktning och avsikt. Akademisk och ekonomisk vokabulär bryter av mot den skrytsamma MC-rösten.",
+      "themes": [
+        "Identitet",
+        "Begär",
+        "Ordlek"
+      ],
+      "focus": "Avsikt och skicklighet som social praktik",
+      "figure_or_image": "Dynamit och ljus",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/So they say  -  I been around since early one day.txt": {
+      "evidence": [
+        "Celebrate three decades of camaraderie",
+        "I end dis likke rhyme"
+      ],
+      "interpretation": "En hyllningslyrik med namn, musikminnen och tidsmarkörer där skryt övergår i tacksamhet. Årtal och tre decennier är interna utsagor, inte verifierad skriv- eller utgivningsdatering.",
+      "themes": [
+        "Musikhistoria",
+        "Vänskap",
+        "Minne"
+      ],
+      "focus": "Musikalisk gemenskap över tid",
+      "figure_or_image": "Lighthouse",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/The Awakening.txt": {
+      "evidence": [
+        "The awakening enters the room",
+        "Raw medicine with no supplement"
+      ],
+      "interpretation": "Uppvaknandet personifieras, sedan binds kroppslig energi till kartor, medicin och procedurer. De skiftande bilderna kan läsas som erotisk initiation eller som bredare aktivering av närvaro.",
+      "themes": [
+        "Begär",
+        "Förändring",
+        "Kropp"
+      ],
+      "focus": "Uppvaknande genom aktiv närvaro",
+      "figure_or_image": "Medicin och gardin",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/The Whisperer.txt": {
+      "evidence": [
+        "Ancient practice mi bring contemporary",
+        "Not just technical, also mind of presence"
+      ],
+      "interpretation": "Den erotiska skrytrösten omformar praktik till ett nästan liturgiskt hantverk. Slutets närvaro ställer teknisk kompetens mot relationell lyhördhet; talarens anspråk är inte verifierad förmåga.",
+      "themes": [
+        "Begär",
+        "Hantverk",
+        "Andlighet"
+      ],
+      "focus": "Teknik och närvaro i erotisk persona",
+      "figure_or_image": "Prästskap",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Tremble.txt": {
+      "evidence": [
+        "Dating it a no simple",
+        "Tek out she from the Iquation"
+      ],
+      "interpretation": "Ljudrefrängen och matematiska ordleken gestaltar uppvaktning som osäker balans. Slutet består av fragment, så textens slutliga dramaturgi kan inte avgöras.",
+      "themes": [
+        "Relationer",
+        "Osäkerhet",
+        "Ordlek"
+      ],
+      "focus": "Kärlekens svårberäknade balans",
+      "figure_or_image": "Ekvation",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Trespassing my odds.txt": {
+      "evidence": [
+        "I build roads, own a lane",
+        "I wonder about that"
+      ],
+      "interpretation": "Återkommande förundran ramar in självhävdelse, mat, sport och slump. Vägar och spelmetaforer gör den egna handlingsförmågan till motvikt mot oddsen; slutrosen återför en lekfullt skrytsam röst till önskan.",
+      "themes": [
+        "Självbild",
+        "Slump",
+        "Ordlek"
+      ],
+      "focus": "Egen väg genom osäkerhet",
+      "figure_or_image": "Vägbygge och spel",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt": {
+      "evidence": [
+        "Form - 3+1",
+        "32 bars stacked to di brim"
+      ],
+      "interpretation": "Den explicita formregeln styr rader som förenar rim, kognitiva metaforer och MC-konkurrens. Verktyg och medier blir bilder för lyriskt arbete; textens påstådda form ska jämföras med faktisk leverans först vid ljudkälla.",
+      "themes": [
+        "Metapoetik",
+        "Battlelyrik",
+        "Teknik"
+      ],
+      "focus": "Lyrik som konstruerad kunskapskraft",
+      "figure_or_image": "Blender och verktyg",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Waking up to the sound of the ancient.txt": {
+      "evidence": [
+        "Waking up to the sound of the ancient",
+        "Drum and di bass centrality"
+      ],
+      "interpretation": "Inledande ljudanafor förbinder musik med historia och de tystade. Den snabbt växlande bildvärlden och geografiska referenserna etablerar junglist-personans rörlighet; framföranderösten är inte ljudverifierad.",
+      "themes": [
+        "Musik",
+        "Historia",
+        "Persona"
+      ],
+      "focus": "Jungle som ljudlig orientering",
+      "figure_or_image": "Kompass",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/When inna di studio.txt": {
+      "evidence": [
+        "When inna di studio",
+        "B-line heavy, substansce low"
+      ],
+      "interpretation": "Fyra täta rader fogar studioproduktion till publikadress. Kontrasten mellan tung bas och låg substans kan läsas som självironi eller en arbetsanteckning; det avslutande ordet förblir oklart.",
+      "themes": [
+        "Musik",
+        "Utkast"
+      ],
+      "focus": "Studiofragment",
+      "figure_or_image": "Baslinje",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Whirlwind lovin.txt": {
+      "evidence": [
+        "How to find love in a stereo",
+        "The way we do now, just mono"
+      ],
+      "interpretation": "Stereo/mono gör ömsesidig kontakt till en hörbar skillnad och appdejting till en reducerad kanal. Den avslutande arbetsmarkören bekräftar att texten ännu inte är sluten.",
+      "themes": [
+        "Digitalisering",
+        "Längtan",
+        "Relationer"
+      ],
+      "focus": "Relationell förlust i digital förmedling",
+      "figure_or_image": "Stereo och mono",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/lyrics/Wonder and get lost please.txt": {
+      "evidence": [
+        "You are my theorem",
+        "Let me be your poem"
+      ],
+      "interpretation": "Matematik och poesi kopplas samman med ett erotiskt handlingsregister. En direkt du-adress och upprepningar bygger intensitet; självhävdelse och anspråk på ömsesidighet bör hållas isär i tolkningen.",
+      "themes": [
+        "Begär",
+        "Metapoetik",
+        "Ordlek"
+      ],
+      "focus": "Teorem och dikt som relationsbilder",
+      "figure_or_image": "Teorem",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/other/An aboundance of love.txt": {
+      "evidence": [
+        "All species can now understand each other.",
+        "We were just somewhat ill-equipped to partake in it."
+      ],
+      "interpretation": "Den spekulativa premissen om artöverskridande kommunikation används för att skilja kärlek från reproduktion. Berättarrösten fungerar som essäistisk introduktion till en planerad serie; apparaten är fiktion, inte ett vetenskapligt belägg.",
+      "themes": [
+        "Relationer",
+        "Spekulativ fiktion",
+        "Etik"
+      ],
+      "focus": "Kärlekens vidgade relationsrum",
+      "figure_or_image": "Chromotonal Gonggong",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/other/Dukat för längtan.txt": {
+      "evidence": [
+        "Som ni vet är jag blott en konsult",
+        "Det kommer ju fan inget liv efter att jag vart på plats."
+      ],
+      "interpretation": "Klockan, Tiden, Livet och Döden möts som arbetskollegor. Konsultspråk gör våldets normalisering absurd, medan Döden själv protesterar mot människors beställningar. Allegorin vänder ansvar från personifikationen till beställaren.",
+      "themes": [
+        "Krig",
+        "Byråkrati",
+        "Etik"
+      ],
+      "focus": "Dödandets beställare och missbruk",
+      "figure_or_image": "Lunchbordets personifikationer",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
+    },
+    "originals/other/Etiqutour and the Empriciation Manifesto.txt": {
+      "evidence": [
+        "Worship Without Claim.",
+        "It is a garment to wear."
+      ],
+      "interpretation": "Manifestet utvecklar en sekvens från etisk kroppslig hållning via relationell läsning till Totalitré. Skräddarspråk och liturgisk rytm bär begreppsbildningen; könade posturer bör även prövas kritiskt mot textens anspråk på suveränitet. Lexikonet definierar egna termer, inte etablerade vetenskapliga kategorier.",
+      "themes": [
+        "Begreppsbildning",
+        "Etik",
+        "Kropp"
+      ],
+      "focus": "Etisk självgestaltning och ömsesidig läsning",
+      "figure_or_image": "Etiskt klädesplagg",
+      "status": "ai_source_checked_interpretation",
+      "reviewed_against": "canonical_readable_fulltext",
+      "human_approved": false,
+      "wp02_batch": "01",
+      "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
     }
   },
   "segment_rules": {
