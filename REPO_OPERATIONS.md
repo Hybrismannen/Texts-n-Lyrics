@@ -15,10 +15,6 @@
 
 [WP01-kontrollrapport](reports/WP01-CORPUS-INTEGRITY.md) · [Datakvitto](analytics/wp01_integrity.json).
 
-## WP02 – analysstatus 2026-12-04
-
-[WP02-dashboard](docs/wp02.html) · [R01–R10](reports/WP02/README.md) · [Status- och kvalitetsanalys](reports/WP02/STATUS-AUDIT-2026-12-04.md). 125 nya individuella läsningar och 117 tidigare ankarkontrollerade; 0 författargodkända. 204 publikationsposter, 15 541 kandidatpar, 0 READY. Kandidatmatchning är inte live-clearance. PR #11 är öppen; Author Lock och RefA HOLD.
-
 ## Kanonisk arkitektur
 
 1. `originals/` – källbevarade original; dessa ändras aldrig av analysprogrammen.
@@ -78,8 +74,6 @@ GitHub Actions `corpus-statistics.yml` bygger och validerar motsvarande pipeline
 
 - Any many wanna know how we complete
 - Utter disregard for petulant subtleties
-**Separata redaktionella transkriptioner (inte titelposter utan fulltext):**
-
 - Nu är det så här!
 - Trubadur O – En kastanj faller sällan ensam
 
