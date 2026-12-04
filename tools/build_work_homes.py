@@ -103,6 +103,8 @@ def page(h,coverage):
         result+=["_Fulltexten har ännu inte inhämtats från sin källbärare. En författarskriven chatttext är en primärkälla i sig; separat originaldokument krävs inte. Ingen text rekonstrueras utifrån titeln._",""]
     if src and src["original"] in h.get("intake_sources",{}):
         item=h["intake_sources"][src["original"]]
+        if item.get("source",{}).get("type")=="author_supplied_pdf":
+            rows += [["Källbärare","Författarens uppladdade PDF"],["Källtitel",item["title"]],["Källfil",item["source"]["filename"]],["Extraktionsstatus","PDF-textutdrag; typografi och sidbrytningar kan avvika från källan"]]
         if item.get("source",{}).get("type")=="apple_notes_pdf_export":
             rows += [["Källbärare","Apple Anteckningar — PDF-export"],["Källtitel",item["title"]],["Källfil",item["source"]["filename"]],["Extraktionsstatus","PDF-textutdrag; layout och sidbrytningar kan avvika från originalet"]]
     if src and public:
@@ -179,6 +181,8 @@ def page(h,coverage):
         for item in h.get("intake_sources",{}).values():
             if item.get("version_of")==src["original"]:
                 result.append("- Separat källversion: "+link(item["path"],item["title"])+" ("+item["source"]["type"]+").")
+    if src and h["title"]=="An aboundance of love":
+        result.append("- Utvecklingsprojekt och seriearkitektur: "+link("wiki/hem/an-aboundance-of-love.md","An aboundance of love — utvecklingshem")+".")
     if src:result.append("- Originalfil: "+link(src["original"],src["original"])+".")
     if sec:result.append("- Del av: "+link(sec["source"],sec["source"])+".")
     if editorial:result.extend(["- Redaktionell transkription: "+", ".join(link(x["path"],x["title"]) for x in editorial)+"."])

@@ -350,13 +350,36 @@
     "originals/poetry/Spiller.txt": "cf9d57c4f53b226caa31c11982934f15e94ee6c5",
     "originals/poetry/_versions/Gemener - version 2.txt": "b224fa751844e6e14df324b3abe62d7c97c073bf",
     "originals/poetry/There is no benevolent benefits.txt": "15486f1ab8d0a18234888add6f465b3ebd693522",
-    "originals/poetry/Talar tillbaka.txt": "1501823bdc62e5c065ea07cb567592e020777aa8"
+    "originals/poetry/Talar tillbaka.txt": "1501823bdc62e5c065ea07cb567592e020777aa8",
+    "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt": "3d1cb92714b1a17d064d9698d6611290b1502c77",
+    "originals/poetry/To a friend.txt": "edd819f974db7ffaa3afd134e975138791232b47",
+    "originals/poetry/Wondering Heights.txt": "3310c858942a8e64bdfef33beaaf719da3a7daf0",
+    "originals/poetry/Just a….txt": "3d5c95ea13196e7e09d091d701682dc04a2b91a5",
+    "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt": "8161878a69bfa82006cc79538ca2b9e644863cc7",
+    "originals/poetry/Alla sover sött.txt": "567962010734155a0d22d86961f0ab1e690a3eb0",
+    "originals/poetry/Coura est un vent qui fait respirer le cœur.txt": "9c691d26e75b26dbb9ec06c3d6c9cdad227412ca",
+    "originals/poetry/Front Row Hideout.txt": "1a3c790296a579676bc4abc86a858b6fd2915b57",
+    "originals/poetry/Hämden röda tråd.txt": "e37adef912da99b21d9b118f2ebd8a6214fe2c51",
+    "originals/poetry/It would actually have been resolved.txt": "9542ec3a507f453c382912c424ed9e89968f5d33",
+    "originals/poetry/Ett medikament för is.txt": "704f39c748dbfda57fa7e31412515f78f298833f",
+    "originals/lyrics/So they say  -  I been around since early one day.txt": "6e99ff774e07a07eda411a14e2877d66e07a62dd",
+    "originals/poetry/Contemporary Killing Seasons.txt": "2f6d4009d1669c23b180f5de7dcf3a2cf637d791",
+    "originals/poetry/The lumnious haze is now upon.txt": "ee0a587dd192d122357367d4f23688608a453a45",
+    "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt": "2092031752cd0487abc26eb58e7467cf57f014fb",
+    "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt": "6688a5f7d7c6b212ef9bb94ffe4833974c98d748",
+    "originals/poetry/Vårsådd  -  Höstsådd.txt": "70c020174227133a0c65d7954e1e428e019b578d",
+    "originals/poetry/Battle of two royales.txt": "3286905adad9921d40f495ab3c8242d9e7a86c83",
+    "originals/other/An aboundance of love.txt": "216f585cf69be1e6470d3eb30f924095aff8eebd",
+    "originals/other/Dukat för längtan.txt": "be4b9b948edd347029e6f5bd5f62ebbe9dad6c84",
+    "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt": "93b7962dec1f30c9b14238679ab979130b304498",
+    "originals/poetry/Illusionist varannan fredag.txt": "30eba199a168250e67766cee97c86b10c2c17007",
+    "originals/other/Etiqutour and the Empriciation Manifesto.txt": "7927fe62e5b70cc0e8b3e63910c100db6462cef4"
   },
   "proposed_addition": {
-    "source_commit": "99c96885c35db6013b7d987fb2f438548126a92e",
+    "source_commit": "2c662a905f5d132eb2724bdf067e2ba76b2abf0b",
     "source_manifest": "catalog/fulltext_intake_2026-12-04.json",
     "status": "proposal_requires_exact_author_approval",
     "old_files_unchanged": 236,
-    "additional_files": 109
+    "additional_files": 132
   }
 }

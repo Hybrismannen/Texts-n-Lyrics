@@ -74,3 +74,7 @@ Författarens beslut: om en text finns och kan läsas ska den införas i arkivet
 ## Apple Anteckningar – ZIP 2026-12-04
 
 95 PDF-exporter (172 sidor) har extraherats och avstämts. 94 befintliga verkshem får fulltextkälla eller separat version; Wealth inside är nytillkommen. Fem Notes-versioner har avstämts mot Productive Planet. En tidigare skärmbildstitel saknar export: Kärlekens plasticitet - i en tid av åderl... . [Importöversikt](APPLE-NOTES-INTAKE-2026-12-04.md) · [Källmanifest](fulltext_intake_2026-12-04.json). Inga äldre skyddade källfiler ändrade. Föreslagen import, inte auktoriserad main. Den kanoniska korpusen och analysregistret måste omgenereras och valideras.
+
+## Kompletterande PDF-import 2026-12-04
+
+20 av de 22 kvarvarande titelposterna har matchats mot nya källtexter. Två återstår; se [kompletterande import](PDF-INTAKE-2026-12-04.md). Två tidigare redaktionella transkriptioner kvarstår för separat kontroll. Totalt 132 föreslagna källfiler (inklusive versioner); två identiska nya PDF-textbelägg bevaras som metadata. Föreslagen korpus och verksidor ska omgenereras och valideras före författargodkännande.

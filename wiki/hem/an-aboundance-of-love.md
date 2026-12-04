@@ -6,7 +6,7 @@
 
 ## Texten
 
-An unfinished author-written opening exists in the originating ChatGPT conversation in Idékammare – random idéer. It is a primary source, not a reconstruction. The manuscript is not reproduced in this public repository pending explicit full-text publication clearance. No words, spelling, punctuation or structure have been altered.
+An unfinished author-written opening exists in the originating ChatGPT conversation in Idékammare – random idéer. It is a primary source, not a reconstruction. The author supplied a PDF of the opening on 2026-12-04. The manuscript extraction is deposited as a proposed source in the intake PR, pending exact Author Lock approval. See [source manifest](../../catalog/fulltext_intake_2026-12-04.json). No words, spelling, punctuation or structure have been altered.
 
 ## Rättighetsdeklaration
 
