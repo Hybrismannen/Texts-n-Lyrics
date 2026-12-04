@@ -4,7 +4,7 @@
 
 | Artistpersona | Källor med effektiv artistkreditering | Källor med enbart namn i text |
 | --- | --- | --- |
-| daddy-ferma | 103 | 20 |
+| daddy-ferma | 117 | 20 |
 | hy-the-man | 1 | 0 |
 | lyrical-bonde | 2 | 0 |
 
@@ -31,7 +31,9 @@
 | [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | lyrical-bonde | effective_source_credit | source_credit | Ja |
+| [A bit of a tragedy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4a952b7b2d-a-bit-of-a-tragedy.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | daddy-ferma | body_mention_only | low | Nej |
+| [Aks mi bout lyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6c8ec68d0-aks-mi-bout-lyrics.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [All good is digital](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cc7bbbf1cf-all-good-is-digital.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e10810c35f-atlas-to-di-wap.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -44,8 +46,10 @@
 | [CSI-Murder Thee](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aa0063352d-csi-murder-thee.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Celebrating Bangaran & Club Killer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5ef22dbea2-celebrating-bangaran-club-killer.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | daddy-ferma | body_mention_only | low | Nej |
+| [ChorusChanging the way of my life my life my life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | daddy-ferma | effective_source_credit | source_credit | Ja |
 | [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | daddy-ferma | body_mention_only | low | Nej |
+| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Counteract Zoro låt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c1606a43e8-counteract-zoro-lat.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Crea](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-89a4617568-crea.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -60,12 +64,16 @@
 | [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Fast chat stylee live](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-49dce0ba37-fast-chat-stylee-live.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Fruitmasta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Generation fo´](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ccadd8e74e-generation-fo.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Glitch](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-48d68e4c95-glitch.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Golddigga treaty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-625fae6ea1-golddigga-treaty.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Handbook for mercy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9a36ab31b3-handbook-for-mercy.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-12bc5cd9b4-i-am-lyrically-gifted.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [In the eyes of power](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec6fb04b6e-in-the-eyes-of-power.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | daddy-ferma | body_mention_only | low | Nej |
+| [Interrogation X](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fe77c291ca-interrogation-x.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [It is such a bigga riddim](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Love Algebra](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2802354c93-love-algebra.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -97,7 +105,7 @@
 | [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Sweet dreams](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-979566d0f7-sweet-dreams.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [The Awakening](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-091db5a18d-the-awakening.md) | daddy-ferma | author_rule_applied | provisional | Ja |
-| [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | daddy-ferma | effective_source_credit | source_credit | Ja |
+| [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [The Whisperer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-45124a8221-the-whisperer.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | daddy-ferma | body_mention_only | low | Nej |
 | [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -113,6 +121,7 @@
 | [Waking up to the sound of the ancient](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-511d80bc35-waking-up-to-the-sound-of-the-ancient.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [War end](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e04b8c4ffe-war-end.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [When inna di studio](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-336beb69bb-when-inna-di-studio.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8824f6283b-wonder-and-get-lost-please.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | daddy-ferma | body_mention_only | low | Nej |
 | [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -121,6 +130,8 @@
 | [slackness Lish](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9d06147e22-slackness-lish.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | daddy-ferma | body_mention_only | low | Nej |
 | [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [We are the Fungi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-537480a410-we-are-the-fungi.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Wealth inside](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bee1fe127d-wealth-inside.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | hy-the-man | effective_source_credit | source_credit | Ja |
 | [Black belt ](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | daddy-ferma | author_rule_applied | provisional | Ja |
@@ -133,12 +144,15 @@
 | [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | daddy-ferma | author_rule_applied | provisional | Ja |
-| [Daddy Ferma - Terra Nova](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7cc4e49824-daddy-ferma-terra-nova.md) | daddy-ferma | effective_source_credit | source_credit | Ja |
+| [Daddy Ferma - Terra Nova](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7cc4e49824-daddy-ferma-terra-nova.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | daddy-ferma | body_mention_only | low | Nej |
 | [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Ital dutty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4cb62b5152-ital-dutty.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [No is no - permanently](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42945f6717-no-is-no-permanently.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | daddy-ferma | author_rule_applied | provisional | Ja |
+| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | daddy-ferma | author_rule_applied | provisional | Ja |
 | [Daddy Ferma - Social Gravitation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be51c7d52b-daddy-ferma-social-gravitation.md) | daddy-ferma | author_rule_applied | provisional | Ja |

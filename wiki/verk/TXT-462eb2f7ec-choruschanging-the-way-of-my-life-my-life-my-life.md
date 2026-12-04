@@ -11,7 +11,7 @@
 | Enhet | TXT-462eb2f7ec |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/ChorusChanging the way of my life my life my life.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/ChorusChanging%20the%20way%20of%20my%20life%20my%20life%20my%20life.doc) |
@@ -151,13 +151,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | effective_source_credit | source_credit | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |

@@ -11,7 +11,7 @@
 | Enhet | TXT-537480a410 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående text |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/other/We are the Fungi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/We%20are%20the%20Fungi.txt) |
@@ -154,11 +154,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |

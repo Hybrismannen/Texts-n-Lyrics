@@ -57,11 +57,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Källans titel | Daddy Ferma - Terra Nova |
 | Arkivgrupp | Inspelningslyrik (blandat) |
 | Artist-/författarkreditering | Daddy Ferma |
-| Attribueringsregel | explicit_source_credit |
-| Attribueringsstatus | review_required |
-| Språk-/genrebasis | mixed_or_undetermined / lyrics |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | source_checked_author_rule |
+| Språk-/genrebasis | patwa_or_en / lyrics |
 | Historisk källkreditering | daddy-ferma |
-| Kontrollflaggor | mixed_language_requires_review |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Daddy%20Ferma%20-%20Terra%20Nova.rtf) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7cc4e49824-daddy-ferma-terra-nova.md) |

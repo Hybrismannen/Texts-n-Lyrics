@@ -199,6 +199,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-747cace0ee-million-vibes-story-samlingsblock.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | daddy-ferma |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

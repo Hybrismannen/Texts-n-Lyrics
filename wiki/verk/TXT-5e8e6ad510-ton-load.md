@@ -11,7 +11,7 @@
 | Enhet | TXT-5e8e6ad510 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående text |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/other/Ton Load.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt) |
@@ -175,11 +175,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.

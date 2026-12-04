@@ -12,7 +12,7 @@
 - Kanonisk källa: [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md)
 - Källdokument: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf)
 - Antal ord i deltext: 40
-- Artistindikation: Ej belagd
+- Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil

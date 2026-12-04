@@ -74,6 +74,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | Ingen |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

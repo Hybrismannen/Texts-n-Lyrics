@@ -73,12 +73,12 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Källans titel | Fruitmasta |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/författarkreditering | Ej fastställd |
-| Attribueringsregel | Ej tilldelad |
-| Attribueringsstatus | review_required |
-| Språk-/genrebasis | mixed_or_undetermined / lyrics |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | source_checked_author_rule |
+| Språk-/genrebasis | patwa_or_en / lyrics |
 | Historisk källkreditering | Ingen |
-| Kontrollflaggor | manual_attribution_required, mixed_language_requires_review |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fruitmasta.rtf) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) |

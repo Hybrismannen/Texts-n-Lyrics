@@ -12,7 +12,7 @@
 - Kanonisk källa: [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
 - Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
 - Antal ord i deltext: 117
-- Artistindikation: lyrical-bonde
+- Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
 
 ## Individuell textprofil

@@ -138,7 +138,7 @@ Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | effective_source_credit | source_credit | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 _Inga namn ur det begränsade referenslexikonet identifierades._

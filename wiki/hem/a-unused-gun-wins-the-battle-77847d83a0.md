@@ -115,12 +115,12 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Källans titel | “A unused gun wins the battle” |
 | Arkivgrupp | Dikt och prosalyrik |
-| Artist-/författarkreditering | Ej fastställd |
-| Attribueringsregel | Ej tilldelad |
-| Attribueringsstatus | review_required |
+| Artist-/författarkreditering | Linus Fast |
+| Attribueringsregel | LF-POESI-PAT |
+| Attribueringsstatus | source_checked_author_rule |
 | Språk-/genrebasis | en / poetry |
 | Historisk källkreditering | Ingen |
-| Kontrollflaggor | manual_attribution_required |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20unused%20gun%20wins%20the%20battle.txt) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b83438176a-a-unused-gun-wins-the-battle.md) |

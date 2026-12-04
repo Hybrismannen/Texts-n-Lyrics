@@ -89,6 +89,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-3f96f480a6-lyrical-bonde-bubble-tribute.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | lyrical-bonde |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

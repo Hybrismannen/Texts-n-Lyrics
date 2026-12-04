@@ -6,44 +6,27 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 
 | Kreditering | Källtexter |
 | --- | --- |
-| Daddy Ferma | 103 |
+| Daddy Ferma | 117 |
 | The Hy The Man | 1 |
-| Linus Fast | 111 |
+| Linus Fast | 112 |
 | Lyrical Bonde | 2 |
-| Ej tilldelad | 25 |
+| Ej tilldelad | 10 |
 
 ## Granskningskö
 
 | Källa | Tilldelning | Form / språk | Kontrollflaggor |
 | --- | --- | --- | --- |
-| A bit of a tragedy | Ej tilldelad | lyrics / en | manual_attribution_required |
-| Aks mi bout lyrics | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| ChorusChanging the way of my life my life my life | Ej tilldelad | lyrics / en | manual_attribution_required |
-| Como Nation | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| Fruitmasta | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| Generation fo´ | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
 | How aboy that | Ej tilldelad | lyrics / en | manual_attribution_required |
-| In the eyes of power | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| Interrogation X | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| Lyrical Bonde Rhymes | Daddy Ferma | lyrics / en | author_rule_vs_historical_source_credit |
+| Lyrical Bonde Rhymes | Daddy Ferma | lyrics / patwa_or_en | author_rule_vs_historical_source_credit |
 | Min första punk-text (typ) om julen | Ej tilldelad | lyrics / sv | manual_attribution_required |
 | Picknick rende vouz | Ej tilldelad | lyrics / en | manual_attribution_required |
 | Skrattkommitén | Ej tilldelad | lyrics / sv | manual_attribution_required |
 | Sudda bort | Ej tilldelad | lyrics / sv | manual_attribution_required |
-| The Hatter | Daddy Ferma | lyrics / mixed_or_undetermined | mixed_language_requires_review |
 | The shine is able, the loss is stable | Ej tilldelad | lyrics / en | manual_attribution_required |
 | Trains show us! | Ej tilldelad | lyrics / en | manual_attribution_required |
 | Whirlwind lovin | Ej tilldelad | lyrics / en | manual_attribution_required |
-| Wonder and get lost please | Ej tilldelad | lyrics / en | manual_attribution_required |
 | Peter Pan-ta - Panta mera | Ej tilldelad | lyrics / sv | manual_attribution_required, swedish_lyric_tag_not_verified |
-| Ton Load | Ej tilldelad | other_or_unknown / en | manual_attribution_required |
-| We are the Fungi | Ej tilldelad | other_or_unknown / en | manual_attribution_required |
-| A unused gun wins the battle | Ej tilldelad | poetry / en | manual_attribution_required |
 | Contemporary Killing Seasons | Ej tilldelad | poetry / en | manual_attribution_required |
-| Daddy Ferma - Terra Nova | Daddy Ferma | lyrics / mixed_or_undetermined | mixed_language_requires_review |
-| Ital dutty | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| No is no - permanently | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
-| Tell soo | Ej tilldelad | lyrics / mixed_or_undetermined | manual_attribution_required, mixed_language_requires_review |
 
 ## Samtliga texter
 
@@ -59,8 +42,8 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Dead manners, Blood banners | Daddy Ferma | DF-PAT-LYR |
 | Jungelist massive - Live Lyrics bleeps | Daddy Ferma | DF-PAT-LYR |
 | Lyrical Bonde - Periodiska systemfel | Lyrical Bonde | explicit_source_credit |
-| A bit of a tragedy | Ej tilldelad | Ej avgjord |
-| Aks mi bout lyrics | Ej tilldelad | Ej avgjord |
+| A bit of a tragedy | Daddy Ferma | DF-EN-PAT-LYR |
+| Aks mi bout lyrics | Daddy Ferma | DF-PAT-LYR |
 | All good is digital | Daddy Ferma | DF-PAT-LYR |
 | Any Kind of | Daddy Ferma | DF-PAT-LYR |
 | Atlas to di wap | Daddy Ferma | DF-PAT-LYR |
@@ -70,9 +53,9 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Burglary | Daddy Ferma | DF-PAT-LYR |
 | CSI-Murder Thee | Daddy Ferma | DF-PAT-LYR |
 | Celebrating Bangaran & Club Killer | Daddy Ferma | DF-PAT-LYR |
-| ChorusChanging the way of my life my life my life | Ej tilldelad | Ej avgjord |
+| ChorusChanging the way of my life my life my life | Daddy Ferma | explicit_source_credit |
 | Cinemamurda | Daddy Ferma | DF-PAT-LYR |
-| Como Nation | Ej tilldelad | Ej avgjord |
+| Como Nation | Daddy Ferma | DF-PAT-LYR |
 | Counteract Zoro låt | Daddy Ferma | DF-PAT-LYR |
 | Couteraction Housecleaning | Daddy Ferma | DF-PAT-LYR |
 | Crea | Daddy Ferma | DF-PAT-LYR |
@@ -85,16 +68,16 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Fast are my last name | Daddy Ferma | DF-PAT-LYR |
 | Fast chat stylee live | Daddy Ferma | DF-PAT-LYR |
 | Ferma DJ - texter | Daddy Ferma | DF-PAT-LYR |
-| Fruitmasta | Ej tilldelad | Ej avgjord |
-| Generation fo´ | Ej tilldelad | Ej avgjord |
+| Fruitmasta | Daddy Ferma | DF-PAT-LYR |
+| Generation fo´ | Daddy Ferma | DF-PAT-LYR |
 | Glitch | Daddy Ferma | DF-PAT-LYR |
 | Golddigga treaty | Daddy Ferma | DF-PAT-LYR |
 | Handbook for mercy | Daddy Ferma | DF-PAT-LYR |
 | How aboy that | Ej tilldelad | Ej avgjord |
 | I am lyrically gifted | Daddy Ferma | DF-PAT-LYR |
 | I see lyrics seh anywhere | Daddy Ferma | DF-PAT-LYR |
-| In the eyes of power | Ej tilldelad | Ej avgjord |
-| Interrogation X | Ej tilldelad | Ej avgjord |
+| In the eyes of power | Daddy Ferma | DF-PAT-LYR |
+| Interrogation X | Daddy Ferma | DF-PAT-LYR |
 | It is such a bigga riddim | Daddy Ferma | DF-PAT-LYR |
 | Love Algebra | Daddy Ferma | DF-PAT-LYR |
 | Lyrical Bonde Rhymes | Daddy Ferma | DF-PAT-LYR |
@@ -127,7 +110,7 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Summer breeze | Daddy Ferma | DF-PAT-LYR |
 | Sweet dreams | Daddy Ferma | DF-PAT-LYR |
 | The Awakening | Daddy Ferma | DF-EN-PAT-LYR |
-| The Hatter | Daddy Ferma | explicit_source_credit |
+| The Hatter | Daddy Ferma | DF-PAT-LYR |
 | The Whisperer | Daddy Ferma | DF-PAT-LYR |
 | The shine is able, the loss is stable | Ej tilldelad | Ej avgjord |
 | Three Citys | Daddy Ferma | DF-PAT-LYR |
@@ -144,7 +127,7 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | War end | Daddy Ferma | DF-PAT-LYR |
 | When inna di studio | Daddy Ferma | DF-PAT-LYR |
 | Whirlwind lovin | Ej tilldelad | Ej avgjord |
-| Wonder and get lost please | Ej tilldelad | Ej avgjord |
+| Wonder and get lost please | Daddy Ferma | DF-EN-PAT-LYR |
 | Wordz and tinker | Daddy Ferma | DF-PAT-LYR |
 | Workmanlike | Daddy Ferma | DF-PAT-LYR |
 | tyy | Daddy Ferma | DF-PAT-LYR |
@@ -162,11 +145,11 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Svensk text | Linus Fast | existing_literary_scope |
 | Till alla er som har grattt och kommer | Linus Fast | LF-POESI-PAT |
 | To her - To hear - To here (to Jabou) | Linus Fast | LF-POESI-PAT |
-| Ton Load | Ej tilldelad | Ej avgjord |
-| We are the Fungi | Ej tilldelad | Ej avgjord |
+| Ton Load | Daddy Ferma | DF-PAT-LYR |
+| We are the Fungi | Daddy Ferma | DF-EN-PAT-LYR |
 | Wealth inside | Daddy Ferma | DF-EN-PAT-LYR |
 | A mans life is woeful | Linus Fast | existing_literary_scope |
-| A unused gun wins the battle | Ej tilldelad | Ej avgjord |
+| A unused gun wins the battle | Linus Fast | LF-POESI-PAT |
 | A warriors interior | Linus Fast | LF-POESI-PAT |
 | A woman who feeds from the shadow | Linus Fast | LF-POESI-PAT |
 | AI models are less fun than models | Linus Fast | LF-POESI-PAT |
@@ -277,14 +260,14 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | Daddy Ferma - Its all Santastic | Daddy Ferma | DF-PAT-LYR |
 | Daddy Ferma - More than ever | Daddy Ferma | DF-PAT-LYR |
 | Daddy Ferma - Social we Social | Daddy Ferma | DF-PAT-LYR |
-| Daddy Ferma - Terra Nova | Daddy Ferma | explicit_source_credit |
+| Daddy Ferma - Terra Nova | Daddy Ferma | DF-PAT-LYR |
 | Fast is my last name - Part 2 - The Seagull | Daddy Ferma | DF-PAT-LYR |
-| Ital dutty | Ej tilldelad | Ej avgjord |
+| Ital dutty | Daddy Ferma | DF-PAT-LYR |
 | Music is life | Daddy Ferma | DF-PAT-LYR |
 | Nah leave mi sound | Daddy Ferma | DF-PAT-LYR |
-| No is no - permanently | Ej tilldelad | Ej avgjord |
+| No is no - permanently | Daddy Ferma | DF-PAT-LYR |
 | Only one I need | Daddy Ferma | DF-PAT-LYR |
-| Tell soo | Ej tilldelad | Ej avgjord |
+| Tell soo | Daddy Ferma | DF-PAT-LYR |
 | Watering my inner | Daddy Ferma | DF-PAT-LYR |
 | Daddy Ferma  - Love is sky high | Daddy Ferma | DF-PAT-LYR |
 | Daddy Ferma - Social Gravitation | Daddy Ferma | DF-PAT-LYR |

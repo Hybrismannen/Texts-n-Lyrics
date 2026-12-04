@@ -309,7 +309,7 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Artist-/författarkreditering | Daddy Ferma |
 | Attribueringsregel | DF-PAT-LYR |
 | Attribueringsstatus | review_required |
-| Språk-/genrebasis | en / lyrics |
+| Språk-/genrebasis | patwa_or_en / lyrics |
 | Historisk källkreditering | lyrical-bonde |
 | Kontrollflaggor | author_rule_vs_historical_source_credit |
 | Obestyrkta artistomnämnanden | Inga registrerade |

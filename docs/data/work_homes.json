@@ -46,9 +46,9 @@
       "page": "wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-bit-of-a-tragedy-4006c7d6b7.md",
       "original": "originals/lyrics/A bit of a tragedy.txt",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-EN-PAT-LYR",
         "form": "lyrics",
         "form_basis": "matched_screenshot_tag",
         "tags": [
@@ -58,8 +58,8 @@
         "screenshot_tags": [
           "#lyrics"
         ],
-        "language_base": "en",
-        "patwa_present": false,
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
         "patwa_substantial": false,
         "sv_marker_count": 1,
         "en_marker_count": 3,
@@ -68,10 +68,19 @@
           "dat": 1,
           "dem": 1
         },
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-EN-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "preach dat one",
+            "Kill dem in"
+          ],
+          "note": "Två kontextuella Patwa-markörer i det korta lyrikutkastet."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [
         "A bit of a tragedy"
@@ -113,6 +122,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -132,9 +142,9 @@
       "page": "wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/a-unused-gun-wins-the-battle-77847d83a0.md",
       "original": "originals/poetry/A unused gun wins the battle.txt",
-      "publication_credit_id": null,
+      "publication_credit_id": "linus-fast",
       "identity_routing": {
-        "rule": null,
+        "rule": "LF-POESI-PAT",
         "form": "poetry",
         "form_basis": "matched_screenshot_tag",
         "tags": [
@@ -146,13 +156,13 @@
         ],
         "language_base": "en",
         "patwa_present": true,
-        "patwa_substantial": true,
+        "patwa_substantial": false,
         "sv_marker_count": 3,
         "en_marker_count": 67,
         "patwa_distinctive": {
-          "waah": 1,
           "ting": 1,
           "gwaan": 1,
+          "waah": 1,
           "cyaan": 1
         },
         "patwa_ambiguous": {
@@ -160,10 +170,19 @@
           "dem": 3,
           "mi": 2
         },
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "linus-fast",
+          "rule": "LF-POESI-PAT",
+          "form": "poetry",
+          "language": "en",
+          "anchors": [
+            "Diss me, I just gwaan",
+            "A daddy by day"
+          ],
+          "note": "Författarens #Poesi-tagg i Anteckningar; spridda Patwa-ord i huvudsak engelsk dikt, inte i sig skäl att ändra till artistpersona."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [
         "A unused gun wins the battle"
@@ -208,6 +227,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -253,6 +273,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -296,6 +317,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -319,41 +341,49 @@
       "page": "wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/aks-mi-bout-lyrics-d75e8e348c.md",
       "original": "originals/lyrics/Aks mi bout lyrics.doc",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 14,
         "en_marker_count": 19,
         "patwa_distinctive": {
-          "nuh": 10,
           "yuh": 4,
+          "nuh": 10,
           "neva": 1,
-          "tek": 3,
           "seh": 4,
-          "caw": 1
+          "caw": 1,
+          "tek": 3
         },
         "patwa_ambiguous": {
-          "fi": 7,
           "di": 7,
+          "fi": 7,
           "dat": 7,
           "dem": 12,
           "wid": 1,
           "mi": 19,
           "pon": 1
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "If yuh a aks mi bout lyrics",
+            "Mi come fi drop lyrics straight pon di spot"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -386,20 +416,21 @@
         "sv_marker_count": 5,
         "en_marker_count": 81,
         "patwa_distinctive": {
-          "nuh": 1,
-          "waah": 6,
           "yuh": 9,
-          "riddim": 1,
+          "nuh": 1,
           "wuk": 1,
-          "seh": 7
+          "seh": 7,
+          "waah": 6,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 8,
           "di": 2,
+          "fi": 8,
           "dat": 4,
           "mi": 7
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -435,6 +466,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -476,6 +508,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -515,6 +548,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -554,6 +588,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -593,19 +628,20 @@
         "sv_marker_count": 1,
         "en_marker_count": 7,
         "patwa_distinctive": {
-          "waah": 1,
           "yuh": 2,
-          "seh": 2
+          "seh": 2,
+          "waah": 1
         },
         "patwa_ambiguous": {
-          "fi": 2,
           "di": 2,
+          "fi": 2,
           "dem": 1,
           "wid": 1,
           "mi": 3,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -668,6 +704,7 @@
         },
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -709,6 +746,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -748,19 +786,20 @@
         "sv_marker_count": 6,
         "en_marker_count": 35,
         "patwa_distinctive": {
+          "deh": 1,
           "nuh": 1,
-          "neva": 1,
-          "deh": 1
+          "neva": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
           "di": 8,
           "dat": 1,
+          "nah": 1,
           "dem": 5,
           "mi": 4,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -806,6 +845,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -843,26 +883,27 @@
         "sv_marker_count": 7,
         "en_marker_count": 22,
         "patwa_distinctive": {
-          "likkle": 2,
-          "nuh": 6,
-          "waah": 1,
+          "weh": 1,
           "ting": 7,
-          "riddim": 1,
-          "tek": 1,
+          "nuh": 6,
+          "likkle": 2,
           "nuff": 6,
           "seh": 6,
+          "waah": 1,
+          "riddim": 1,
           "caw": 1,
-          "weh": 1
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 9,
           "di": 22,
+          "fi": 9,
           "dat": 6,
+          "nah": 2,
           "dem": 7,
           "mi": 6
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -896,28 +937,29 @@
         "sv_marker_count": 2,
         "en_marker_count": 20,
         "patwa_distinctive": {
-          "likkle": 3,
-          "nuh": 2,
-          "waah": 4,
+          "bwy": 5,
           "yuh": 7,
-          "neva": 3,
+          "deh": 1,
           "inna": 1,
+          "nuh": 2,
+          "likkle": 3,
+          "neva": 3,
           "gwaan": 1,
           "seh": 1,
-          "deh": 1,
-          "caw": 2,
-          "bwy": 5
+          "waah": 4,
+          "caw": 2
         },
         "patwa_ambiguous": {
-          "fi": 5,
           "di": 5,
+          "fi": 5,
           "dat": 5,
+          "dun": 1,
           "dem": 2,
           "wid": 1,
-          "dun": 1,
           "mi": 14
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -957,6 +999,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -996,6 +1039,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1031,6 +1075,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1066,6 +1111,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1099,23 +1145,24 @@
         "sv_marker_count": 0,
         "en_marker_count": 27,
         "patwa_distinctive": {
-          "nuh": 5,
-          "waah": 2,
-          "uno": 1,
+          "bwy": 1,
           "yuh": 5,
-          "gyal": 3,
           "inna": 2,
+          "nuh": 5,
+          "uno": 1,
           "seh": 2,
-          "bwy": 1
+          "waah": 2,
+          "gyal": 3
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 4,
           "di": 11,
+          "fi": 4,
+          "nah": 2,
           "wid": 3,
           "mi": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1151,6 +1198,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1184,21 +1232,22 @@
         "sv_marker_count": 7,
         "en_marker_count": 71,
         "patwa_distinctive": {
-          "riddim": 1,
           "mek": 1,
           "gwaan": 1,
           "seh": 4,
+          "riddim": 1,
           "nuttin": 1
         },
         "patwa_ambiguous": {
-          "fi": 12,
           "di": 7,
+          "fi": 12,
           "dat": 2,
           "dem": 6,
           "wid": 1,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1238,6 +1287,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -1275,22 +1325,23 @@
         "sv_marker_count": 0,
         "en_marker_count": 88,
         "patwa_distinctive": {
-          "nuh": 3,
-          "waah": 1,
-          "yah": 1,
           "ting": 1,
+          "nuh": 3,
+          "yah": 1,
+          "waah": 1,
           "riddim": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 6,
+          "fi": 3,
           "dat": 3,
           "wid": 1,
           "mi": 5,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1330,6 +1381,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -1372,11 +1424,12 @@
           "seh": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 5,
+          "fi": 3,
           "dat": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1396,9 +1449,9 @@
       "page": "wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/choruschanging-the-way-of-my-life-my-life-my-life-952366afa2.md",
       "original": "originals/lyrics/ChorusChanging the way of my life my life my life.doc",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "explicit_source_credit",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
@@ -1411,10 +1464,18 @@
         "en_marker_count": 57,
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "explicit_source_credit",
+          "form": "lyrics",
+          "language": "en",
+          "anchors": [
+            "Daddy Ferma gives a shout"
+          ],
+          "note": "Självpresentation i lyrikens vers; ingen ny regel om engelska lyrics utan Patwa."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -1447,29 +1508,30 @@
         "sv_marker_count": 2,
         "en_marker_count": 31,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 5,
-          "waah": 5,
-          "yah": 2,
+          "bwy": 1,
           "yuh": 2,
-          "gyal": 2,
-          "tek": 4,
-          "inna": 5,
           "deh": 1,
+          "inna": 5,
+          "nuh": 5,
+          "likkle": 1,
+          "yah": 2,
+          "waah": 5,
           "caw": 1,
-          "bwy": 1
+          "tek": 4,
+          "gyal": 2
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 7,
           "di": 15,
+          "fi": 7,
           "dat": 3,
+          "nah": 2,
           "dem": 2,
           "wid": 2,
           "mi": 19,
           "pon": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1509,6 +1571,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -1532,48 +1595,56 @@
       "page": "wiki/hem/como-nation-62a94194f3.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/como-nation-62a94194f3.md",
       "original": "originals/lyrics/Como Nation.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 19,
         "en_marker_count": 34,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 2,
-          "waah": 1,
           "yuh": 2,
-          "ting": 1,
-          "riddim": 1,
-          "gyal": 2,
-          "neva": 1,
-          "tek": 1,
           "inna": 5,
+          "ting": 1,
+          "nuh": 2,
+          "likkle": 1,
+          "neva": 1,
           "gwaan": 1,
-          "caw": 1
+          "waah": 1,
+          "riddim": 1,
+          "caw": 1,
+          "tek": 1,
+          "gyal": 2
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 4,
           "di": 14,
+          "fi": 4,
           "dat": 1,
+          "nah": 1,
           "dem": 2,
           "wid": 4,
           "mi": 2,
           "pon": 1
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Gyal a come ride upon it",
+            "Di two a we nuh flash inna pan"
+          ],
+          "note": "Svenska produktionsanvisningar är inte låttextens huvudspråk; samarbete nämns, ensam upphovs-/framförandekredit ej fastställd."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -1612,13 +1683,14 @@
         "patwa_ambiguous": {
           "di": 3,
           "dat": 6,
-          "wid": 3,
           "dun": 1,
+          "wid": 3,
           "pon": 1
         },
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -1656,6 +1728,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1689,16 +1762,16 @@
         "sv_marker_count": 0,
         "en_marker_count": 17,
         "patwa_distinctive": {
-          "likkle": 3,
-          "nuh": 4,
-          "waah": 1,
-          "uno": 2,
           "yuh": 7,
-          "tek": 1,
+          "nuh": 4,
+          "likkle": 3,
           "nuff": 1,
+          "uno": 2,
           "seh": 4,
+          "waah": 1,
           "nuttin": 3,
-          "caw": 2
+          "caw": 2,
+          "tek": 1
         },
         "patwa_ambiguous": {
           "di": 5,
@@ -1707,6 +1780,7 @@
           "mi": 10
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1742,6 +1816,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -1777,13 +1852,14 @@
         "sv_marker_count": 0,
         "en_marker_count": 100,
         "patwa_distinctive": {
-          "riddim": 1,
-          "gwaan": 1
+          "gwaan": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
           "fi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1817,29 +1893,30 @@
         "sv_marker_count": 8,
         "en_marker_count": 38,
         "patwa_distinctive": {
-          "haffi": 2,
-          "nuh": 10,
-          "waah": 3,
+          "bwy": 1,
           "yuh": 14,
-          "ting": 6,
-          "neva": 1,
-          "tek": 3,
           "inna": 4,
+          "ting": 6,
+          "nuh": 10,
+          "neva": 1,
           "mek": 2,
           "gwaan": 1,
+          "waah": 3,
+          "haffi": 2,
           "cyaan": 5,
-          "bwy": 1
+          "tek": 3
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 7,
           "di": 3,
+          "fi": 7,
           "dat": 5,
+          "nah": 1,
           "dem": 8,
           "wid": 4,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1877,17 +1954,18 @@
         "sv_marker_count": 1,
         "en_marker_count": 51,
         "patwa_distinctive": {
-          "waah": 1,
           "ting": 2,
-          "wah": 1
+          "wah": 1,
+          "waah": 1
         },
         "patwa_ambiguous": {
           "di": 1,
           "dat": 2,
-          "dem": 1,
-          "dun": 1
+          "dun": 1,
+          "dem": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -1927,28 +2005,29 @@
         "sv_marker_count": 24,
         "en_marker_count": 44,
         "patwa_distinctive": {
-          "likkle": 2,
-          "haffi": 1,
-          "nuh": 5,
-          "waah": 2,
           "yuh": 10,
           "inna": 1,
+          "nuh": 5,
+          "likkle": 2,
           "gwaan": 1,
           "seh": 1,
+          "waah": 2,
+          "haffi": 1,
           "caw": 3
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 16,
           "di": 21,
+          "fi": 16,
           "dat": 6,
+          "dun": 1,
+          "nah": 1,
           "dem": 24,
           "wid": 3,
-          "dun": 1,
           "mi": 2,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -1982,22 +2061,23 @@
         "sv_marker_count": 0,
         "en_marker_count": 29,
         "patwa_distinctive": {
-          "haffi": 2,
-          "nuh": 1,
           "yuh": 1,
+          "inna": 1,
           "ting": 1,
+          "nuh": 1,
           "riddim": 1,
-          "inna": 1
+          "haffi": 2
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 3,
           "di": 6,
+          "fi": 3,
           "dat": 2,
+          "nah": 2,
           "mi": 1,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2032,25 +2112,26 @@
         "en_marker_count": 47,
         "patwa_distinctive": {
           "yuh": 4,
-          "riddim": 1,
-          "neva": 1,
+          "deh": 3,
           "inna": 3,
+          "weh": 2,
+          "neva": 1,
           "gwaan": 2,
           "seh": 2,
-          "deh": 3,
-          "caw": 1,
-          "weh": 2
+          "riddim": 1,
+          "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 10,
           "di": 10,
+          "fi": 10,
+          "dun": 1,
+          "nah": 1,
           "dem": 4,
           "wid": 1,
-          "dun": 1,
           "mi": 9
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2084,30 +2165,31 @@
         "sv_marker_count": 1,
         "en_marker_count": 78,
         "patwa_distinctive": {
-          "likkle": 3,
-          "nuh": 2,
-          "waah": 9,
-          "uno": 1,
           "yuh": 11,
-          "riddim": 1,
-          "tek": 1,
+          "deh": 1,
+          "nuh": 2,
+          "likkle": 3,
           "nuff": 1,
           "gwaan": 1,
-          "deh": 1,
+          "wah": 1,
+          "uno": 1,
+          "waah": 9,
+          "riddim": 1,
           "caw": 2,
-          "wah": 1
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "fi": 19,
           "di": 39,
+          "fi": 19,
           "dat": 3,
+          "dun": 1,
           "dem": 1,
           "wid": 2,
-          "dun": 1,
           "mi": 20,
           "pon": 10
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2141,28 +2223,29 @@
         "sv_marker_count": 6,
         "en_marker_count": 101,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 1,
-          "ting": 1,
-          "riddim": 3,
-          "tek": 1,
+          "deh": 1,
           "inna": 2,
+          "ting": 1,
+          "nuh": 1,
+          "likkle": 1,
           "mek": 1,
           "gwaan": 1,
           "seh": 1,
-          "deh": 1
+          "riddim": 3,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 11,
           "di": 26,
+          "fi": 11,
           "dat": 3,
+          "nah": 2,
           "dem": 5,
           "wid": 6,
           "mi": 9,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2196,19 +2279,20 @@
         "sv_marker_count": 0,
         "en_marker_count": 9,
         "patwa_distinctive": {
-          "nuh": 1,
           "ting": 1,
-          "riddim": 1,
+          "nuh": 1,
           "neva": 8,
           "gwaan": 2,
+          "riddim": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 4,
           "di": 2,
+          "fi": 4,
           "mi": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2242,20 +2326,21 @@
         "sv_marker_count": 2,
         "en_marker_count": 55,
         "patwa_distinctive": {
-          "nuh": 1,
           "yuh": 2,
-          "riddim": 1,
+          "deh": 1,
           "inna": 2,
-          "deh": 1
+          "nuh": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 6,
+          "fi": 1,
           "dat": 1,
           "dem": 2,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2289,25 +2374,26 @@
         "sv_marker_count": 4,
         "en_marker_count": 84,
         "patwa_distinctive": {
-          "haffi": 1,
+          "bwy": 6,
           "yuh": 11,
-          "tek": 6,
           "inna": 7,
           "gwaan": 1,
           "seh": 1,
+          "haffi": 1,
           "caw": 5,
-          "bwy": 6
+          "tek": 6
         },
         "patwa_ambiguous": {
-          "nah": 3,
-          "fi": 11,
           "di": 30,
+          "fi": 11,
           "dat": 1,
+          "nah": 3,
           "dem": 4,
           "mi": 29,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2341,24 +2427,25 @@
         "sv_marker_count": 4,
         "en_marker_count": 72,
         "patwa_distinctive": {
-          "waah": 1,
-          "yah": 1,
-          "ting": 3,
-          "riddim": 2,
           "inna": 8,
+          "ting": 3,
           "nuff": 1,
-          "seh": 1
+          "yah": 1,
+          "seh": 1,
+          "waah": 1,
+          "riddim": 2
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 12,
           "di": 33,
+          "fi": 12,
           "dat": 7,
+          "nah": 2,
           "dem": 2,
           "mi": 5,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2392,30 +2479,31 @@
         "sv_marker_count": 8,
         "en_marker_count": 53,
         "patwa_distinctive": {
-          "haffi": 1,
-          "waah": 1,
-          "yah": 1,
           "yuh": 2,
-          "ting": 1,
-          "riddim": 1,
-          "neva": 5,
-          "tek": 1,
           "inna": 2,
+          "weh": 1,
+          "ting": 1,
+          "neva": 5,
           "mek": 2,
-          "weh": 1
+          "yah": 1,
+          "waah": 1,
+          "riddim": 1,
+          "haffi": 1,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 6,
-          "fi": 7,
           "di": 13,
+          "fi": 7,
           "dat": 1,
+          "dun": 2,
+          "nah": 6,
           "dem": 8,
           "wid": 3,
-          "dun": 2,
           "mi": 9,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2449,18 +2537,19 @@
         "sv_marker_count": 7,
         "en_marker_count": 71,
         "patwa_distinctive": {
-          "likkle": 1,
-          "haffi": 1,
           "yuh": 1,
-          "riddim": 1
+          "likkle": 1,
+          "riddim": 1,
+          "haffi": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 2,
           "di": 8,
+          "fi": 2,
+          "nah": 1,
           "dem": 6
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2494,29 +2583,30 @@
         "sv_marker_count": 8,
         "en_marker_count": 46,
         "patwa_distinctive": {
-          "haffi": 2,
-          "waah": 2,
-          "uno": 2,
           "yuh": 2,
-          "ting": 2,
-          "riddim": 1,
-          "neva": 1,
-          "tek": 2,
-          "inna": 1,
-          "nuff": 2,
           "deh": 1,
-          "caw": 2
+          "inna": 1,
+          "ting": 2,
+          "neva": 1,
+          "nuff": 2,
+          "uno": 2,
+          "waah": 2,
+          "riddim": 1,
+          "haffi": 2,
+          "caw": 2,
+          "tek": 2
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 7,
           "di": 13,
+          "fi": 7,
           "dat": 8,
+          "nah": 1,
           "dem": 5,
           "mi": 5,
           "pon": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2538,32 +2628,41 @@
       "original": "originals/recording/Daddy Ferma - Terra Nova.rtf",
       "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": "explicit_source_credit",
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 5,
         "en_marker_count": 5,
         "patwa_distinctive": {
-          "haffi": 1,
+          "neva": 1,
           "riddim": 1,
-          "neva": 1
+          "haffi": 1
         },
         "patwa_ambiguous": {
-          "fi": 2,
           "di": 4,
+          "fi": 2,
           "dem": 5,
           "mi": 5
         },
-        "flags": [
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "dem say dem want mi property",
+            "Muss haffi"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -2596,24 +2695,24 @@
         "sv_marker_count": 15,
         "en_marker_count": 73,
         "patwa_distinctive": {
-          "likkle": 1,
-          "haffi": 3,
-          "nuh": 1,
-          "waah": 1,
-          "uno": 2,
           "yuh": 9,
-          "neva": 1,
-          "tek": 1,
           "inna": 1,
+          "weh": 1,
+          "nuh": 1,
+          "likkle": 1,
+          "neva": 1,
           "mek": 1,
+          "uno": 2,
           "seh": 1,
+          "waah": 1,
+          "haffi": 3,
           "nuttin": 1,
           "caw": 1,
-          "weh": 1
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "fi": 2,
           "di": 12,
+          "fi": 2,
           "dat": 5,
           "dem": 15,
           "wid": 1,
@@ -2621,6 +2720,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2654,20 +2754,20 @@
         "sv_marker_count": 8,
         "en_marker_count": 60,
         "patwa_distinctive": {
-          "nuh": 4,
-          "waah": 1,
-          "yah": 2,
           "yuh": 4,
-          "ting": 1,
-          "neva": 1,
           "inna": 1,
+          "ting": 1,
+          "nuh": 4,
+          "neva": 1,
           "mek": 1,
+          "yah": 2,
           "seh": 1,
+          "waah": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 5,
           "di": 20,
+          "fi": 5,
           "dat": 1,
           "dem": 7,
           "wid": 4,
@@ -2675,6 +2775,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2708,22 +2809,23 @@
         "sv_marker_count": 4,
         "en_marker_count": 114,
         "patwa_distinctive": {
-          "likkle": 2,
           "yuh": 9,
-          "riddim": 1,
           "inna": 6,
+          "likkle": 2,
+          "riddim": 1,
           "nuttin": 3,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 3,
           "di": 10,
+          "fi": 3,
           "dat": 2,
+          "nah": 1,
           "mi": 8,
           "pon": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2757,22 +2859,22 @@
         "sv_marker_count": 7,
         "en_marker_count": 82,
         "patwa_distinctive": {
-          "haffi": 1,
+          "bwy": 1,
           "yuh": 3,
+          "inna": 2,
+          "weh": 1,
           "ting": 8,
           "neva": 1,
-          "tek": 7,
-          "inna": 2,
           "mek": 1,
           "gwaan": 1,
           "seh": 1,
+          "haffi": 1,
           "caw": 1,
-          "weh": 1,
-          "bwy": 1
+          "tek": 7
         },
         "patwa_ambiguous": {
-          "fi": 4,
           "di": 31,
+          "fi": 4,
           "dat": 2,
           "dem": 4,
           "wid": 3,
@@ -2780,6 +2882,7 @@
           "pon": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2799,8 +2902,41 @@
       "page": "wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dancehall-hart-soundkilla-tune-samlingsblock-45c1a9f337.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 1,
+        "en_marker_count": 19,
+        "patwa_distinctive": {
+          "yuh": 1,
+          "inna": 2,
+          "nuh": 2,
+          "nuff": 1,
+          "seh": 1,
+          "cyaan": 1,
+          "caw": 1
+        },
+        "patwa_ambiguous": {
+          "di": 7,
+          "fi": 3,
+          "dat": 2,
+          "dun": 1,
+          "dem": 1,
+          "mi": 5,
+          "pon": 2
+        },
+        "flags": [],
+        "manual_review": null,
+        "status": "author_rule_routed"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -2832,9 +2968,9 @@
         "sv_marker_count": 0,
         "en_marker_count": 25,
         "patwa_distinctive": {
-          "tek": 1,
+          "bwy": 3,
           "inna": 1,
-          "bwy": 3
+          "tek": 1
         },
         "patwa_ambiguous": {
           "di": 3,
@@ -2842,6 +2978,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -2877,6 +3014,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -2920,6 +3058,7 @@
         },
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -2964,6 +3103,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3007,27 +3147,28 @@
         "sv_marker_count": 7,
         "en_marker_count": 48,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 1,
-          "waah": 1,
           "yuh": 3,
-          "ting": 1,
-          "neva": 3,
+          "deh": 2,
           "inna": 1,
+          "ting": 1,
+          "nuh": 1,
+          "likkle": 1,
+          "neva": 3,
           "seh": 1,
-          "cyaan": 4,
-          "deh": 2
+          "waah": 1,
+          "cyaan": 4
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 1,
           "di": 4,
+          "fi": 1,
           "dat": 1,
+          "nah": 1,
           "dem": 7,
           "wid": 1,
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3067,29 +3208,30 @@
         "sv_marker_count": 9,
         "en_marker_count": 46,
         "patwa_distinctive": {
-          "nuh": 6,
-          "waah": 3,
-          "yah": 1,
+          "bwy": 1,
           "yuh": 2,
-          "ting": 1,
           "inna": 1,
-          "nuff": 1,
+          "ting": 1,
+          "nuh": 6,
           "mek": 2,
+          "nuff": 1,
           "gwaan": 2,
-          "caw": 1,
-          "bwy": 1
+          "yah": 1,
+          "waah": 3,
+          "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 9,
+          "fi": 1,
           "dat": 2,
+          "dun": 1,
           "dem": 9,
           "wid": 3,
-          "dun": 1,
           "mi": 7,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -3123,21 +3265,22 @@
         "sv_marker_count": 2,
         "en_marker_count": 70,
         "patwa_distinctive": {
-          "yah": 3,
           "yuh": 1,
-          "ting": 1,
-          "tek": 1,
           "inna": 1,
+          "ting": 1,
           "nuff": 1,
           "gwaan": 2,
-          "seh": 1
+          "yah": 3,
+          "seh": 1,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "fi": 6,
           "di": 2,
+          "fi": 6,
           "dem": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -3157,8 +3300,52 @@
       "page": "wiki/hem/dosh-tidigt-utkast-81c84d459f.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/dosh-tidigt-utkast-81c84d459f.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 2,
+        "en_marker_count": 37,
+        "patwa_distinctive": {
+          "yuh": 3,
+          "inna": 1,
+          "nuh": 1,
+          "neva": 1,
+          "mek": 2,
+          "sumting": 1,
+          "waah": 3,
+          "caw": 1
+        },
+        "patwa_ambiguous": {
+          "di": 2,
+          "fi": 3,
+          "dat": 4,
+          "dem": 2,
+          "wid": 1,
+          "mi": 13
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "mi have a new style mi tink fi call dosh"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -3192,6 +3379,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -3236,6 +3424,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -3271,6 +3460,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -3306,18 +3496,18 @@
         "sv_marker_count": 5,
         "en_marker_count": 49,
         "patwa_distinctive": {
-          "nuh": 3,
-          "waah": 2,
           "yuh": 5,
+          "nuh": 3,
           "neva": 1,
           "mek": 1,
           "gwaan": 3,
           "seh": 1,
+          "waah": 2,
           "nuttin": 1
         },
         "patwa_ambiguous": {
-          "fi": 6,
           "di": 8,
+          "fi": 6,
           "dat": 3,
           "dem": 5,
           "wid": 2,
@@ -3325,6 +3515,7 @@
           "pon": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -3360,6 +3551,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -3401,6 +3593,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3446,6 +3639,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3491,6 +3685,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3536,6 +3731,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3579,6 +3775,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3623,6 +3820,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3666,6 +3864,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3711,6 +3910,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3750,6 +3950,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -3789,6 +3990,7 @@
           "dem": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -3830,6 +4032,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3873,6 +4076,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -3912,31 +4116,32 @@
         "sv_marker_count": 6,
         "en_marker_count": 34,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 3,
-          "waah": 4,
-          "yah": 1,
           "yuh": 5,
-          "riddim": 4,
-          "neva": 5,
-          "tek": 1,
-          "inna": 7,
-          "gwaan": 1,
-          "seh": 4,
-          "cyaan": 1,
           "deh": 2,
+          "inna": 7,
+          "weh": 1,
+          "nuh": 3,
+          "likkle": 1,
+          "neva": 5,
+          "gwaan": 1,
+          "yah": 1,
+          "seh": 4,
+          "waah": 4,
+          "riddim": 4,
+          "cyaan": 1,
           "caw": 1,
-          "weh": 1
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "fi": 9,
           "di": 20,
+          "fi": 9,
           "dem": 6,
           "wid": 1,
           "mi": 31,
           "pon": 6
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -3970,27 +4175,28 @@
         "sv_marker_count": 2,
         "en_marker_count": 10,
         "patwa_distinctive": {
-          "haffi": 2,
-          "nuh": 2,
-          "waah": 9,
           "yuh": 3,
-          "ting": 1,
-          "riddim": 1,
-          "sumting": 1,
           "inna": 1,
-          "nuff": 1,
+          "ting": 1,
+          "nuh": 2,
           "mek": 1,
+          "nuff": 1,
+          "sumting": 1,
           "seh": 3,
+          "waah": 9,
+          "riddim": 1,
+          "haffi": 2,
           "cyaan": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 6,
           "di": 9,
+          "fi": 6,
           "dem": 1,
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4024,28 +4230,29 @@
         "sv_marker_count": 6,
         "en_marker_count": 67,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 4,
-          "waah": 1,
           "yuh": 3,
-          "riddim": 1,
-          "neva": 4,
           "inna": 4,
+          "nuh": 4,
+          "likkle": 1,
+          "neva": 4,
           "nuff": 1,
           "gwaan": 5,
-          "seh": 3
+          "seh": 3,
+          "waah": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 9,
           "di": 18,
+          "fi": 9,
           "dat": 4,
+          "nah": 1,
           "dem": 6,
           "wid": 2,
           "mi": 14,
           "pon": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4079,38 +4286,39 @@
         "sv_marker_count": 14,
         "en_marker_count": 141,
         "patwa_distinctive": {
-          "likkle": 1,
-          "yuhr": 1,
-          "haffi": 3,
+          "bwy": 2,
+          "yuh": 22,
+          "deh": 4,
+          "inna": 3,
+          "ting": 1,
           "nuh": 21,
-          "waah": 4,
+          "likkle": 1,
+          "neva": 3,
+          "mek": 2,
+          "nuff": 10,
+          "gwaan": 3,
+          "yuhr": 1,
           "uno": 2,
           "yah": 1,
-          "yuh": 22,
-          "ting": 1,
-          "riddim": 1,
-          "neva": 3,
-          "inna": 3,
-          "nuff": 10,
-          "mek": 2,
-          "gwaan": 3,
           "seh": 5,
+          "waah": 4,
+          "riddim": 1,
+          "haffi": 3,
           "cyaan": 1,
-          "deh": 4,
-          "caw": 7,
-          "bwy": 2
+          "caw": 7
         },
         "patwa_ambiguous": {
-          "fi": 21,
           "di": 33,
+          "fi": 21,
           "dat": 16,
+          "dun": 3,
           "dem": 13,
           "wid": 3,
-          "dun": 3,
           "mi": 63,
           "pon": 9
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4150,6 +4358,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4193,6 +4402,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4234,6 +4444,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -4255,15 +4466,15 @@
       "page": "wiki/hem/fruitmasta-a10bc2f4e4.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/fruitmasta-a10bc2f4e4.md",
       "original": "originals/lyrics/Fruitmasta.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 8,
@@ -4275,16 +4486,24 @@
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 5,
           "di": 13,
+          "fi": 5,
           "dem": 8,
           "mi": 2
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Master of di ceremony",
+            "Ooman fi peal of di skin"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -4327,6 +4546,7 @@
           "dem": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4350,38 +4570,46 @@
       "page": "wiki/hem/generation-fo-da12b55a8d.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/generation-fo-da12b55a8d.md",
       "original": "originals/lyrics/Generation fo´.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 12,
         "en_marker_count": 17,
         "patwa_distinctive": {
-          "nuh": 4,
-          "waah": 1,
           "inna": 4,
+          "weh": 1,
+          "nuh": 4,
           "gwaan": 1,
-          "weh": 1
+          "waah": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 6,
           "di": 2,
+          "fi": 6,
           "dat": 1,
+          "nah": 1,
           "dem": 12
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Fi live dem own a life inna peace",
+            "Give nuh misleading guidence fi we"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -4418,22 +4646,23 @@
         "sv_marker_count": 12,
         "en_marker_count": 57,
         "patwa_distinctive": {
-          "nuh": 1,
-          "yah": 1,
           "yuh": 2,
-          "ting": 3,
           "inna": 1,
+          "ting": 3,
+          "nuh": 1,
           "gwaan": 2,
+          "yah": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
           "di": 9,
           "dat": 16,
+          "nah": 1,
           "dem": 12,
           "wid": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4473,20 +4702,20 @@
         "sv_marker_count": 1,
         "en_marker_count": 27,
         "patwa_distinctive": {
-          "nuh": 9,
-          "waah": 1,
-          "uno": 1,
           "yuh": 8,
-          "tek": 2,
           "inna": 2,
+          "nuh": 9,
           "mek": 1,
+          "uno": 1,
           "seh": 2,
+          "waah": 1,
           "cyaan": 4,
-          "caw": 2
+          "caw": 2,
+          "tek": 2
         },
         "patwa_ambiguous": {
-          "fi": 7,
           "di": 8,
+          "fi": 7,
           "dat": 1,
           "dem": 1,
           "wid": 3,
@@ -4494,6 +4723,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4527,24 +4757,25 @@
         "sv_marker_count": 6,
         "en_marker_count": 58,
         "patwa_distinctive": {
+          "yuh": 2,
+          "inna": 2,
+          "ting": 2,
+          "neva": 1,
+          "gwaan": 2,
           "uno": 1,
           "yah": 1,
-          "yuh": 2,
-          "ting": 2,
-          "riddim": 1,
-          "neva": 1,
-          "inna": 2,
-          "gwaan": 2
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 7,
           "di": 7,
+          "fi": 7,
           "dat": 1,
           "dem": 5,
           "mi": 9,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4584,6 +4815,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4607,8 +4839,41 @@
       "page": "wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/handbook-for-mercery-utkastvariant-73cef0eb78.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 0,
+        "en_marker_count": 39,
+        "patwa_distinctive": {
+          "ting": 1,
+          "riddim": 1
+        },
+        "patwa_ambiguous": {
+          "di": 3,
+          "wid": 4
+        },
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "that di meaning is why",
+            "Suffer you from it cyaant be insured"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -4648,6 +4913,7 @@
           "wid": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -4683,6 +4949,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -4704,8 +4971,44 @@
       "page": "wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/homo-reggae-arbetsrubrik-b2fdfd1c52.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 1,
+        "en_marker_count": 22,
+        "patwa_distinctive": {
+          "yuh": 11,
+          "inna": 1,
+          "nuff": 1,
+          "yuhr": 1
+        },
+        "patwa_ambiguous": {
+          "dat": 2,
+          "dem": 1
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "A how do yuh feel if yuh wake up one day"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -4745,6 +5048,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [
@@ -4784,6 +5088,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -4822,6 +5127,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -4859,6 +5165,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -4898,23 +5205,24 @@
         "sv_marker_count": 0,
         "en_marker_count": 19,
         "patwa_distinctive": {
+          "yuh": 2,
+          "inna": 4,
+          "neva": 1,
           "uno": 1,
           "yah": 1,
-          "yuh": 2,
           "riddim": 1,
-          "neva": 1,
-          "inna": 4,
           "cyaan": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 2,
           "di": 13,
+          "fi": 2,
           "dat": 3,
           "wid": 2,
           "mi": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4958,6 +5266,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -4997,20 +5306,21 @@
         "sv_marker_count": 2,
         "en_marker_count": 12,
         "patwa_distinctive": {
+          "deh": 3,
           "inna": 4,
           "nuff": 1,
-          "seh": 3,
-          "deh": 3
+          "seh": 3
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 8,
+          "fi": 3,
           "dat": 1,
           "dem": 1,
           "mi": 8,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -5046,6 +5356,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -5067,17 +5378,17 @@
       "page": "wiki/hem/in-the-eyes-of-power-cc008c3bfc.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/in-the-eyes-of-power-cc008c3bfc.md",
       "original": "originals/lyrics/In the eyes of power.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
-        "patwa_substantial": false,
+        "patwa_substantial": true,
         "sv_marker_count": 4,
         "en_marker_count": 7,
         "patwa_distinctive": {
@@ -5088,11 +5399,19 @@
           "fi": 1,
           "dem": 4
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Some people need fi get lowahahah",
+            "dem cant claim nuh welth"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -5133,6 +5452,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5156,47 +5476,55 @@
       "page": "wiki/hem/interrogation-x-962b7b92c0.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/interrogation-x-962b7b92c0.md",
       "original": "originals/lyrics/Interrogation X.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 9,
         "en_marker_count": 11,
         "patwa_distinctive": {
-          "waah": 3,
+          "bwy": 2,
+          "yuh": 9,
+          "inna": 7,
+          "weh": 2,
+          "ting": 2,
+          "nuff": 1,
+          "sumting": 1,
           "uno": 1,
           "yah": 1,
-          "yuh": 9,
-          "ting": 2,
+          "waah": 3,
           "riddim": 2,
-          "sumting": 1,
-          "inna": 7,
-          "nuff": 1,
-          "caw": 1,
-          "weh": 2,
-          "bwy": 2
+          "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 6,
-          "fi": 6,
           "di": 2,
+          "fi": 6,
           "dat": 1,
+          "nah": 6,
           "dem": 9,
           "mi": 2,
           "pon": 1
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Waah dem a doo",
+            "Destiny nah sumting yuh can defy"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -5235,6 +5563,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5272,23 +5601,24 @@
         "sv_marker_count": 6,
         "en_marker_count": 31,
         "patwa_distinctive": {
-          "nuh": 2,
           "yuh": 1,
-          "riddim": 5,
-          "neva": 2,
-          "sumting": 1,
           "inna": 1,
-          "mek": 2
+          "nuh": 2,
+          "neva": 2,
+          "mek": 2,
+          "sumting": 1,
+          "riddim": 5
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 3,
+          "fi": 3,
           "dat": 3,
           "dem": 2,
           "mi": 2,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -5324,6 +5654,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -5345,42 +5676,50 @@
       "page": "wiki/hem/ital-dutty-810c678013.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ital-dutty-810c678013.md",
       "original": "originals/recording/Ital dutty.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 5,
         "en_marker_count": 3,
         "patwa_distinctive": {
-          "nuh": 2,
-          "waah": 1,
           "yuh": 1,
+          "deh": 4,
           "inna": 2,
+          "nuh": 2,
           "mek": 1,
           "gwaan": 3,
           "seh": 3,
-          "deh": 4,
+          "waah": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 2,
           "di": 3,
+          "fi": 2,
+          "nah": 2,
           "dem": 5,
           "wid": 1
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "no matta from yuh born",
+            "Gatemasta nuh let in nuh fruit"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -5419,6 +5758,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5458,26 +5798,27 @@
         "sv_marker_count": 2,
         "en_marker_count": 20,
         "patwa_distinctive": {
-          "nuh": 3,
-          "uno": 4,
           "yuh": 1,
-          "ting": 2,
-          "gyal": 1,
-          "tek": 2,
           "inna": 2,
+          "ting": 2,
+          "nuh": 3,
           "gwaan": 4,
-          "caw": 3
+          "uno": 4,
+          "caw": 3,
+          "tek": 2,
+          "gyal": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 3,
           "di": 9,
-          "dem": 2,
+          "fi": 3,
           "dun": 1,
+          "nah": 1,
+          "dem": 2,
           "mi": 10,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -5513,6 +5854,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -5554,6 +5896,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5595,18 +5938,19 @@
         "sv_marker_count": 0,
         "en_marker_count": 29,
         "patwa_distinctive": {
-          "ting": 2,
           "inna": 2,
+          "ting": 2,
           "mek": 1,
           "cyaan": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 5,
+          "fi": 1,
           "dat": 4,
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5649,6 +5993,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -5676,41 +6021,52 @@
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "en",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 4,
         "en_marker_count": 209,
         "patwa_distinctive": {
-          "likkle": 1,
-          "yuhr": 6,
-          "nuh": 5,
-          "waah": 3,
-          "uno": 1,
           "yuh": 31,
-          "neva": 2,
-          "sumting": 1,
-          "inna": 5,
-          "nuff": 4,
-          "mek": 2,
-          "seh": 5,
-          "cyaan": 2,
           "deh": 1,
+          "inna": 5,
+          "nuh": 5,
+          "likkle": 1,
+          "neva": 2,
+          "mek": 2,
+          "nuff": 4,
+          "sumting": 1,
+          "yuhr": 6,
+          "uno": 1,
+          "seh": 5,
+          "waah": 3,
+          "cyaan": 2,
           "caw": 2
         },
         "patwa_ambiguous": {
-          "fi": 14,
           "di": 31,
+          "fi": 14,
           "dat": 14,
+          "dun": 1,
           "dem": 4,
           "wid": 4,
-          "dun": 1,
           "mi": 33,
           "pon": 2
         },
         "flags": [
           "author_rule_vs_historical_source_credit"
         ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "mi have a new style mi tink fi call dosh",
+            "A we two a kick it seh wi double trouble"
+          ],
+          "note": "Samlingsfil med sex separat avgränsade lyrikblock. Samtliga får Daddy Ferma enligt innehållsregeln; den historiska källtiteln Lyrical Bonde Rhymes och delverkens ursprungliga krediteringar ändras inte."
+        },
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -5750,6 +6106,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [
@@ -5775,8 +6132,55 @@
       "page": "wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-bubble-tribute-9c3365c67d.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 1,
+        "en_marker_count": 23,
+        "patwa_distinctive": {
+          "yuh": 7,
+          "deh": 1,
+          "inna": 1,
+          "nuh": 3,
+          "neva": 1,
+          "nuff": 2,
+          "yuhr": 3,
+          "uno": 1,
+          "seh": 5,
+          "cyaan": 2,
+          "caw": 1
+        },
+        "patwa_ambiguous": {
+          "di": 12,
+          "fi": 8,
+          "dat": 5,
+          "dem": 1,
+          "wid": 1,
+          "mi": 6
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "A we two a kick it seh wi double trouble"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -5794,8 +6198,39 @@
       "page": "wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-forsta-battlen-26efdadf33.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-EN-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": false,
+        "sv_marker_count": 0,
+        "en_marker_count": 40,
+        "patwa_distinctive": {},
+        "patwa_ambiguous": {
+          "mi": 2
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-EN-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "battle draw near mi",
+            "nobody no hear mi"
+          ],
+          "note": "Engelskspråkig battlelyrik med enstaka Patwa-former; historisk rubrik bevaras."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -5813,8 +6248,51 @@
       "page": "wiki/hem/lyrical-bonde-killa-ab89913a78.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-killa-ab89913a78.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 0,
+        "en_marker_count": 28,
+        "patwa_distinctive": {
+          "yuh": 9,
+          "inna": 2,
+          "nuh": 1,
+          "likkle": 1,
+          "nuff": 1,
+          "yuhr": 2
+        },
+        "patwa_ambiguous": {
+          "di": 12,
+          "fi": 3,
+          "dat": 3,
+          "dun": 1,
+          "wid": 2,
+          "mi": 11,
+          "pon": 2
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "A yuh nuh good nuff fi defend yuh crown"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -5832,8 +6310,42 @@
       "page": "wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/lyrical-bonde-ta-ta-6fc450eff8.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-EN-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": false,
+        "sv_marker_count": 0,
+        "en_marker_count": 59,
+        "patwa_distinctive": {
+          "yuh": 1
+        },
+        "patwa_ambiguous": {
+          "di": 5,
+          "mi": 1
+        },
+        "flags": [
+          "author_rule_vs_historical_source_credit"
+        ],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-EN-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Back, inside di hole",
+            "let mi unleash di fat clap"
+          ],
+          "note": "Engelskspråkig lyrik med Patwa; den historiska Lyrical Bonde-rubriken bevaras."
+        },
+        "status": "review_required"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -5869,21 +6381,22 @@
         "sv_marker_count": 4,
         "en_marker_count": 56,
         "patwa_distinctive": {
+          "inna": 4,
           "nuh": 1,
-          "gyal": 1,
-          "inna": 4
+          "gyal": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 1,
           "di": 7,
+          "fi": 1,
           "dat": 1,
+          "nah": 1,
           "dem": 2,
           "wid": 2,
           "mi": 3,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5927,6 +6440,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -5968,6 +6482,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -6001,23 +6516,24 @@
         "sv_marker_count": 0,
         "en_marker_count": 20,
         "patwa_distinctive": {
-          "nuh": 2,
-          "yah": 1,
+          "bwy": 1,
           "yuh": 2,
-          "sumting": 1,
           "inna": 2,
+          "nuh": 2,
           "mek": 2,
-          "caw": 2,
-          "bwy": 1
+          "sumting": 1,
+          "yah": 1,
+          "caw": 2
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 4,
           "di": 3,
+          "fi": 4,
+          "nah": 1,
           "mi": 11,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6037,8 +6553,51 @@
       "page": "wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/million-vibes-story-samlingsblock-06e62edcfd.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 4,
+        "en_marker_count": 69,
+        "patwa_distinctive": {
+          "bwy": 2,
+          "yuh": 17,
+          "deh": 3,
+          "inna": 1,
+          "ting": 1,
+          "nuh": 12,
+          "neva": 1,
+          "nuff": 6,
+          "gwaan": 1,
+          "yuhr": 1,
+          "uno": 1,
+          "yah": 1,
+          "seh": 2,
+          "waah": 1,
+          "haffi": 3,
+          "caw": 5
+        },
+        "patwa_ambiguous": {
+          "di": 13,
+          "fi": 10,
+          "dat": 9,
+          "dun": 2,
+          "dem": 4,
+          "wid": 2,
+          "mi": 29,
+          "pon": 5
+        },
+        "flags": [],
+        "manual_review": null,
+        "status": "author_rule_routed"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -6078,6 +6637,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [
@@ -6119,18 +6679,19 @@
         "sv_marker_count": 0,
         "en_marker_count": 56,
         "patwa_distinctive": {
-          "waah": 1,
           "yuh": 1,
           "ting": 2,
+          "waah": 1,
           "cyaan": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
           "di": 2,
           "dat": 2,
+          "nah": 1,
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6168,19 +6729,19 @@
         "sv_marker_count": 8,
         "en_marker_count": 59,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 6,
-          "waah": 3,
           "yuh": 11,
-          "riddim": 1,
+          "nuh": 6,
+          "likkle": 1,
           "neva": 2,
-          "tek": 4,
+          "mek": 2,
           "nuff": 1,
-          "mek": 2
+          "waah": 3,
+          "riddim": 1,
+          "tek": 4
         },
         "patwa_ambiguous": {
-          "fi": 12,
           "di": 9,
+          "fi": 12,
           "dat": 3,
           "dem": 7,
           "wid": 4,
@@ -6188,6 +6749,7 @@
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6221,11 +6783,11 @@
         "sv_marker_count": 0,
         "en_marker_count": 63,
         "patwa_distinctive": {
-          "ting": 1,
+          "deh": 1,
           "inna": 1,
+          "ting": 1,
           "mek": 2,
           "seh": 1,
-          "deh": 1,
           "nuttin": 4,
           "caw": 4
         },
@@ -6236,6 +6798,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6273,11 +6836,11 @@
         "sv_marker_count": 2,
         "en_marker_count": 23,
         "patwa_distinctive": {
-          "nuh": 1,
-          "waah": 1,
-          "ting": 1,
           "inna": 3,
-          "seh": 1
+          "ting": 1,
+          "nuh": 1,
+          "seh": 1,
+          "waah": 1
         },
         "patwa_ambiguous": {
           "di": 2,
@@ -6286,6 +6849,7 @@
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6323,16 +6887,16 @@
         "sv_marker_count": 2,
         "en_marker_count": 34,
         "patwa_distinctive": {
-          "likkle": 2,
-          "nuh": 1,
-          "uno": 1,
+          "bwy": 1,
           "yuh": 1,
-          "riddim": 2,
           "inna": 2,
-          "nuff": 1,
+          "nuh": 1,
+          "likkle": 2,
           "mek": 1,
+          "nuff": 1,
+          "uno": 1,
           "seh": 3,
-          "bwy": 1
+          "riddim": 2
         },
         "patwa_ambiguous": {
           "di": 16,
@@ -6342,6 +6906,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6378,11 +6943,12 @@
           "yuh": 1
         },
         "patwa_ambiguous": {
-          "nah": 7,
           "di": 8,
-          "dat": 7
+          "dat": 7,
+          "nah": 7
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6417,22 +6983,23 @@
         "en_marker_count": 11,
         "patwa_distinctive": {
           "neva": 2,
-          "tek": 1,
           "nuff": 1,
           "seh": 1,
           "cyaan": 1,
-          "caw": 1
+          "caw": 1,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 7,
           "di": 2,
+          "fi": 7,
           "dat": 1,
+          "nah": 1,
           "dem": 6,
           "mi": 4,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6466,11 +7033,11 @@
         "sv_marker_count": 4,
         "en_marker_count": 60,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 1,
-          "riddim": 1,
           "inna": 1,
+          "nuh": 1,
           "seh": 1,
+          "riddim": 1,
+          "haffi": 1,
           "caw": 2
         },
         "patwa_ambiguous": {
@@ -6479,6 +7046,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6518,6 +7086,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6558,13 +7127,13 @@
         "sv_marker_count": 5,
         "en_marker_count": 67,
         "patwa_distinctive": {
-          "nuh": 1,
-          "yah": 1,
           "yuh": 1,
-          "neva": 13,
           "inna": 1,
-          "cyaan": 1,
+          "nuh": 1,
+          "neva": 13,
+          "yah": 1,
           "nuttin": 1,
+          "cyaan": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
@@ -6575,6 +7144,7 @@
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6594,41 +7164,49 @@
       "page": "wiki/hem/no-is-no-permanently-bc7d980649.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/no-is-no-permanently-bc7d980649.md",
       "original": "originals/recording/No is no - permanently.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 4,
         "en_marker_count": 4,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 3,
-          "uno": 1,
           "yuh": 2,
-          "neva": 2,
           "inna": 2,
-          "gwaan": 1
+          "nuh": 3,
+          "neva": 2,
+          "gwaan": 1,
+          "uno": 1,
+          "haffi": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
           "fi": 3,
           "dat": 1,
+          "nah": 2,
           "dem": 4,
           "wid": 1,
           "mi": 6
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Mi neva cut mi afro",
+            "Tink evybody gwaan inna same sorrow"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -6671,6 +7249,7 @@
           "pon": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6706,6 +7285,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -6745,6 +7325,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6814,6 +7395,7 @@
           "dem": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6852,24 +7434,25 @@
         "sv_marker_count": 1,
         "en_marker_count": 45,
         "patwa_distinctive": {
-          "nuh": 4,
-          "uno": 1,
+          "bwy": 1,
           "yuh": 5,
-          "ting": 1,
-          "riddim": 1,
           "inna": 1,
+          "ting": 1,
+          "nuh": 4,
           "gwaan": 1,
-          "bwy": 1
+          "uno": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 4,
           "di": 4,
+          "fi": 4,
           "dat": 1,
           "dem": 1,
           "wid": 2,
           "mi": 8
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -6905,6 +7488,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -6946,6 +7530,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -6985,29 +7570,30 @@
         "sv_marker_count": 9,
         "en_marker_count": 47,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 15,
-          "waah": 2,
-          "yah": 3,
+          "bwy": 1,
           "yuh": 24,
-          "ting": 9,
-          "neva": 1,
           "inna": 1,
-          "nuff": 1,
+          "ting": 9,
+          "nuh": 15,
+          "neva": 1,
           "mek": 1,
+          "nuff": 1,
+          "yah": 3,
           "seh": 2,
-          "bwy": 1
+          "waah": 2,
+          "haffi": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 9,
           "di": 8,
+          "fi": 9,
           "dat": 3,
+          "nah": 1,
           "dem": 9,
           "mi": 5,
           "pon": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7043,6 +7629,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -7082,6 +7669,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7119,27 +7707,28 @@
         "sv_marker_count": 7,
         "en_marker_count": 63,
         "patwa_distinctive": {
-          "nuh": 7,
-          "waah": 1,
+          "bwy": 1,
           "yuh": 11,
-          "riddim": 2,
-          "neva": 1,
           "inna": 3,
+          "nuh": 7,
+          "neva": 1,
           "nuff": 1,
           "gwaan": 5,
           "seh": 2,
-          "caw": 2,
-          "bwy": 1
+          "waah": 1,
+          "riddim": 2,
+          "caw": 2
         },
         "patwa_ambiguous": {
-          "fi": 6,
           "di": 23,
+          "fi": 6,
           "dat": 4,
           "dem": 7,
           "wid": 1,
           "mi": 15
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7173,23 +7762,24 @@
         "sv_marker_count": 8,
         "en_marker_count": 88,
         "patwa_distinctive": {
-          "nuh": 2,
-          "uno": 1,
-          "tek": 1,
+          "deh": 1,
           "inna": 1,
+          "nuh": 2,
           "nuff": 3,
+          "uno": 1,
           "cyaan": 1,
-          "deh": 1
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 9,
           "di": 3,
+          "fi": 9,
+          "nah": 2,
           "dem": 8,
           "wid": 1,
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7223,21 +7813,21 @@
         "sv_marker_count": 8,
         "en_marker_count": 61,
         "patwa_distinctive": {
-          "haffi": 2,
-          "nuh": 7,
-          "waah": 2,
+          "bwy": 1,
           "yuh": 19,
-          "neva": 2,
           "inna": 3,
+          "nuh": 7,
+          "neva": 2,
           "nuff": 1,
           "gwaan": 2,
+          "waah": 2,
+          "haffi": 2,
           "cyaan": 1,
-          "caw": 2,
-          "bwy": 1
+          "caw": 2
         },
         "patwa_ambiguous": {
-          "fi": 12,
           "di": 10,
+          "fi": 12,
           "dat": 3,
           "dem": 8,
           "wid": 1,
@@ -7245,6 +7835,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7264,8 +7855,47 @@
       "page": "wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/oversize-selecta-och-scenfragment-textblock-48fe818a60.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 9,
+        "en_marker_count": 53,
+        "patwa_distinctive": {
+          "yuh": 4,
+          "deh": 1,
+          "nuh": 7,
+          "likkle": 1,
+          "neva": 2,
+          "mek": 2,
+          "nuff": 3,
+          "gwaan": 2,
+          "uno": 1,
+          "seh": 2,
+          "waah": 3,
+          "riddim": 1,
+          "caw": 1
+        },
+        "patwa_ambiguous": {
+          "di": 13,
+          "fi": 8,
+          "dat": 5,
+          "dem": 8,
+          "wid": 1,
+          "mi": 29,
+          "pon": 2
+        },
+        "flags": [],
+        "manual_review": null,
+        "status": "author_rule_routed"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -7305,6 +7935,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7345,6 +7976,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -7378,27 +8010,28 @@
         "sv_marker_count": 9,
         "en_marker_count": 43,
         "patwa_distinctive": {
-          "nuh": 6,
-          "waah": 3,
-          "yah": 1,
-          "sumting": 1,
-          "inna": 3,
-          "mek": 2,
-          "gwaan": 4,
           "deh": 1,
+          "inna": 3,
+          "nuh": 6,
+          "mek": 2,
+          "sumting": 1,
+          "gwaan": 4,
+          "yah": 1,
+          "waah": 3,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 8,
           "di": 15,
+          "fi": 8,
           "dat": 1,
+          "dun": 1,
           "dem": 9,
           "wid": 1,
-          "dun": 1,
           "mi": 14,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7439,6 +8072,7 @@
           "manual_attribution_required",
           "swedish_lyric_tag_not_verified"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -7476,6 +8110,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -7511,6 +8146,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -7546,6 +8182,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -7585,6 +8222,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7623,16 +8261,17 @@
         "sv_marker_count": 0,
         "en_marker_count": 13,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 1,
           "yuh": 2,
-          "seh": 2
+          "nuh": 1,
+          "seh": 2,
+          "haffi": 1
         },
         "patwa_ambiguous": {
           "di": 1,
           "mi": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7672,6 +8311,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7711,13 +8351,13 @@
         "sv_marker_count": 1,
         "en_marker_count": 41,
         "patwa_distinctive": {
-          "nuh": 2,
-          "waah": 6,
           "yuh": 5,
+          "nuh": 2,
           "neva": 4,
-          "tek": 3,
           "nuff": 3,
-          "gwaan": 3
+          "gwaan": 3,
+          "waah": 6,
+          "tek": 3
         },
         "patwa_ambiguous": {
           "di": 5,
@@ -7725,6 +8365,7 @@
           "mi": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7764,6 +8405,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7807,27 +8449,28 @@
         "sv_marker_count": 10,
         "en_marker_count": 58,
         "patwa_distinctive": {
-          "nuh": 4,
-          "uno": 2,
           "yuh": 18,
-          "ting": 4,
-          "neva": 2,
-          "tek": 2,
           "inna": 2,
+          "weh": 2,
+          "ting": 4,
+          "nuh": 4,
+          "neva": 2,
           "mek": 2,
           "wah": 2,
-          "weh": 2
+          "uno": 2,
+          "tek": 2
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 5,
           "di": 18,
+          "fi": 5,
           "dat": 4,
+          "nah": 1,
           "dem": 10,
           "wid": 1,
           "mi": 7
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -7865,21 +8508,21 @@
         "sv_marker_count": 1,
         "en_marker_count": 44,
         "patwa_distinctive": {
-          "likkle": 1,
-          "waah": 2,
-          "uno": 2,
+          "bwy": 1,
           "yuh": 4,
-          "riddim": 1,
           "inna": 7,
-          "nuff": 2,
+          "likkle": 1,
           "mek": 1,
+          "nuff": 2,
           "gwaan": 2,
-          "caw": 5,
-          "bwy": 1
+          "uno": 2,
+          "waah": 2,
+          "riddim": 1,
+          "caw": 5
         },
         "patwa_ambiguous": {
-          "fi": 4,
           "di": 30,
+          "fi": 4,
           "dat": 2,
           "dem": 1,
           "wid": 2,
@@ -7887,6 +8530,7 @@
           "pon": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7920,22 +8564,23 @@
         "sv_marker_count": 0,
         "en_marker_count": 50,
         "patwa_distinctive": {
-          "likkle": 1,
+          "riddm": 1,
           "yuh": 3,
           "ting": 1,
-          "riddm": 1,
+          "likkle": 1,
           "mek": 1,
           "seh": 1
         },
         "patwa_ambiguous": {
           "di": 5,
           "dat": 1,
-          "wid": 1,
           "dun": 1,
+          "wid": 1,
           "mi": 6,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -7979,6 +8624,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8020,6 +8666,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -8053,18 +8700,19 @@
         "sv_marker_count": 2,
         "en_marker_count": 9,
         "patwa_distinctive": {
-          "nuh": 1,
           "yuh": 3,
+          "nuh": 1,
           "mek": 1
         },
         "patwa_ambiguous": {
-          "fi": 2,
           "di": 3,
+          "fi": 2,
           "dem": 2,
           "mi": 14,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8104,6 +8752,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8143,22 +8792,23 @@
         "sv_marker_count": 10,
         "en_marker_count": 60,
         "patwa_distinctive": {
-          "likkle": 3,
-          "waah": 1,
-          "uno": 1,
           "yuh": 1,
-          "neva": 5,
           "inna": 1,
-          "gwaan": 1
+          "likkle": 3,
+          "neva": 5,
+          "gwaan": 1,
+          "uno": 1,
+          "waah": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 4,
+          "fi": 1,
           "dem": 10,
           "wid": 5,
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8194,20 +8844,21 @@
         "sv_marker_count": 9,
         "en_marker_count": 23,
         "patwa_distinctive": {
-          "nuh": 6,
-          "waah": 4,
           "ting": 2,
-          "riddim": 1,
+          "nuh": 6,
           "sumting": 2,
-          "seh": 1
+          "seh": 1,
+          "waah": 4,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 2,
+          "fi": 3,
           "dat": 3,
           "dem": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8248,6 +8899,7 @@
           "dun": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8287,6 +8939,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8330,6 +8983,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8367,21 +9021,22 @@
         "sv_marker_count": 5,
         "en_marker_count": 97,
         "patwa_distinctive": {
-          "haffi": 1,
           "nuh": 3,
-          "riddim": 1,
           "nuff": 1,
           "seh": 1,
+          "riddim": 1,
+          "haffi": 1,
           "caw": 3
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 2,
+          "fi": 1,
           "dem": 4,
           "wid": 1,
           "mi": 3
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8421,6 +9076,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8466,6 +9122,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -8499,14 +9156,14 @@
         "sv_marker_count": 3,
         "en_marker_count": 63,
         "patwa_distinctive": {
-          "nuh": 1,
-          "riddim": 1,
+          "deh": 2,
           "inna": 1,
-          "deh": 2
+          "nuh": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 6,
+          "fi": 1,
           "dat": 1,
           "dem": 1,
           "wid": 1,
@@ -8514,6 +9171,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8549,6 +9207,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -8582,16 +9241,17 @@
         "sv_marker_count": 0,
         "en_marker_count": 4,
         "patwa_distinctive": {
+          "inna": 1,
           "nuh": 2,
           "waah": 1,
-          "tek": 2,
-          "inna": 1
+          "tek": 2
         },
         "patwa_ambiguous": {
           "di": 2,
           "mi": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8631,6 +9291,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8654,45 +9315,53 @@
       "page": "wiki/hem/tell-soo-d752e9cb39.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/tell-soo-d752e9cb39.md",
       "original": "originals/recording/Tell soo.rtf",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 11,
         "en_marker_count": 8,
         "patwa_distinctive": {
-          "nuh": 9,
           "yuh": 11,
-          "ting": 3,
           "inna": 2,
-          "nuff": 1,
+          "ting": 3,
+          "nuh": 9,
           "mek": 1,
+          "nuff": 1,
           "gwaan": 6,
           "cyaan": 6,
           "caw": 2
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 4,
           "di": 4,
+          "fi": 4,
           "dat": 2,
+          "nah": 1,
           "dem": 11,
           "wid": 6,
           "mi": 6,
           "pon": 1
         },
-        "flags": [
-          "manual_attribution_required",
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Tell yuh sooo",
+            "Cyaan gwaan wid nutting"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -8726,21 +9395,22 @@
         "en_marker_count": 74,
         "patwa_distinctive": {
           "yuh": 2,
-          "riddim": 1,
-          "neva": 1,
           "inna": 7,
+          "neva": 1,
           "nuff": 1,
-          "gwaan": 2
+          "gwaan": 2,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 41,
+          "fi": 3,
           "dem": 4,
           "wid": 6,
           "mi": 2,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -8780,6 +9450,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8825,6 +9496,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8864,6 +9536,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -8901,14 +9574,15 @@
         "sv_marker_count": 0,
         "en_marker_count": 58,
         "patwa_distinctive": {
-          "uno": 1,
+          "inna": 1,
           "ting": 1,
-          "inna": 1
+          "uno": 1
         },
         "patwa_ambiguous": {
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8954,6 +9628,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -8995,6 +9670,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -9037,13 +9713,14 @@
           "likkle": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 3,
           "di": 2,
+          "fi": 3,
+          "nah": 2,
           "wid": 1,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9089,6 +9766,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9114,40 +9792,49 @@
       "original": "originals/lyrics/The Hatter.rtf",
       "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": "explicit_source_credit",
+        "rule": "DF-PAT-LYR",
         "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "mixed_or_undetermined",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 9,
         "en_marker_count": 14,
         "patwa_distinctive": {
-          "nuh": 5,
-          "uno": 1,
-          "neva": 1,
           "inna": 3,
+          "nuh": 5,
+          "neva": 1,
+          "uno": 1,
           "seh": 3,
           "bway": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 1,
           "di": 4,
+          "fi": 1,
           "dat": 2,
+          "nah": 1,
           "dem": 8,
           "wid": 2,
           "mi": 10,
           "pon": 1
         },
-        "flags": [
-          "mixed_language_requires_review"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Daddy Ferma a di hatter",
+            "Mi inna fashion since mi born"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -9186,6 +9873,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9226,6 +9914,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -9261,6 +9950,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -9300,6 +9990,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -9339,6 +10030,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9380,22 +10072,23 @@
         "sv_marker_count": 0,
         "en_marker_count": 32,
         "patwa_distinctive": {
-          "nuh": 3,
-          "waah": 1,
           "yuh": 1,
           "ting": 1,
-          "gyal": 2,
+          "nuh": 3,
           "neva": 1,
-          "nuff": 2
+          "nuff": 2,
+          "waah": 1,
+          "gyal": 2
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 6,
+          "fi": 1,
           "dat": 1,
           "wid": 2,
           "mi": 12
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9439,6 +10132,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9479,20 +10173,20 @@
         "sv_marker_count": 9,
         "en_marker_count": 34,
         "patwa_distinctive": {
-          "likkle": 1,
-          "nuh": 3,
           "yuh": 1,
-          "riddim": 1,
-          "neva": 6,
           "inna": 6,
+          "nuh": 3,
+          "likkle": 1,
+          "neva": 6,
           "nuff": 2,
           "seh": 11,
+          "riddim": 1,
           "nuttin": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 10,
           "di": 18,
+          "fi": 10,
           "dat": 8,
           "dem": 7,
           "wid": 2,
@@ -9500,6 +10194,7 @@
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -9539,6 +10234,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9582,6 +10278,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9621,21 +10318,22 @@
         "sv_marker_count": 0,
         "en_marker_count": 22,
         "patwa_distinctive": {
-          "nuh": 1,
-          "riddim": 1,
+          "deh": 1,
           "inna": 1,
+          "nuh": 1,
           "nuff": 1,
           "gwaan": 2,
           "seh": 1,
-          "deh": 1
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 5,
+          "fi": 1,
           "wid": 3,
           "mi": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -9671,6 +10369,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -9712,6 +10411,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9736,41 +10436,50 @@
       "page": "wiki/hem/ton-load-bf6715093c.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ton-load-bf6715093c.md",
       "original": "originals/other/Ton Load.txt",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
-        "form": "other_or_unknown",
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "en",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": true,
         "sv_marker_count": 14,
         "en_marker_count": 155,
         "patwa_distinctive": {
-          "nuh": 2,
-          "uno": 1,
           "yuh": 6,
-          "ting": 4,
           "inna": 2,
+          "ting": 4,
+          "nuh": 2,
           "gwaan": 1,
+          "uno": 1,
           "seh": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 17,
+          "fi": 3,
           "dat": 9,
           "dem": 14,
           "wid": 1,
           "mi": 10,
           "pon": 1
         },
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "When you aks me, whut yuh get",
+            "I man a don, cut bars by millimeter"
+          ],
+          "note": "Återkommande lyrisk hook och uttrycklig bars-referens trots arkivfamilj other."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -9807,6 +10516,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [],
@@ -9846,6 +10556,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9889,6 +10600,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9930,27 +10642,28 @@
         "sv_marker_count": 0,
         "en_marker_count": 35,
         "patwa_distinctive": {
-          "haffi": 2,
-          "nuh": 1,
-          "uno": 1,
           "yuh": 5,
-          "ting": 2,
-          "neva": 2,
-          "tek": 1,
-          "inna": 2,
-          "mek": 1,
           "deh": 1,
-          "weh": 2
+          "inna": 2,
+          "weh": 2,
+          "ting": 2,
+          "nuh": 1,
+          "neva": 2,
+          "mek": 1,
+          "uno": 1,
+          "haffi": 2,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 2,
           "di": 5,
+          "fi": 2,
           "dat": 3,
           "dun": 1,
+          "nah": 1,
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -9993,21 +10706,22 @@
         "en_marker_count": 94,
         "patwa_distinctive": {
           "yuh": 1,
-          "ting": 1,
-          "riddim": 1,
-          "neva": 1,
-          "tek": 1,
+          "deh": 1,
           "inna": 1,
+          "ting": 1,
+          "neva": 1,
           "seh": 1,
-          "deh": 1
+          "riddim": 1,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 1,
           "di": 1,
+          "fi": 1,
+          "nah": 1,
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10049,6 +10763,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -10111,6 +10826,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10148,32 +10864,33 @@
         "sv_marker_count": 12,
         "en_marker_count": 64,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 4,
-          "cyaa": 1,
-          "waah": 1,
-          "yah": 1,
           "yuh": 2,
-          "ting": 1,
-          "riddim": 1,
-          "gyal": 1,
-          "neva": 1,
-          "tek": 1,
+          "cyaa": 1,
           "inna": 4,
+          "ting": 1,
+          "nuh": 4,
+          "neva": 1,
           "mek": 1,
           "gwaan": 1,
-          "caw": 2
+          "yah": 1,
+          "waah": 1,
+          "riddim": 1,
+          "haffi": 1,
+          "caw": 2,
+          "tek": 1,
+          "gyal": 1
         },
         "patwa_ambiguous": {
-          "nah": 1,
-          "fi": 9,
           "di": 12,
+          "fi": 9,
           "dat": 1,
+          "nah": 1,
           "dem": 12,
           "wid": 1,
           "mi": 19
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10207,9 +10924,9 @@
         "sv_marker_count": 2,
         "en_marker_count": 6,
         "patwa_distinctive": {
-          "likkle": 1,
           "yuh": 1,
           "inna": 1,
+          "likkle": 1,
           "gwaan": 1,
           "seh": 1
         },
@@ -10219,6 +10936,7 @@
           "mi": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10258,6 +10976,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10298,17 +11017,18 @@
         "en_marker_count": 29,
         "patwa_distinctive": {
           "yuh": 1,
-          "ting": 2,
-          "weh": 1
+          "weh": 1,
+          "ting": 2
         },
         "patwa_ambiguous": {
-          "nah": 2,
           "di": 10,
+          "nah": 2,
           "dem": 1,
           "wid": 1,
           "mi": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10350,6 +11070,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10387,21 +11108,22 @@
         "sv_marker_count": 0,
         "en_marker_count": 13,
         "patwa_distinctive": {
-          "nuh": 2,
+          "bwy": 1,
           "yuh": 1,
-          "ting": 1,
           "inna": 1,
-          "seh": 1,
-          "bwy": 1
+          "ting": 1,
+          "nuh": 2,
+          "seh": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 4,
-          "wid": 2,
+          "fi": 1,
           "dun": 1,
+          "wid": 2,
           "mi": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10462,6 +11184,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10505,6 +11228,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10550,6 +11274,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10590,6 +11315,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -10633,6 +11359,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10671,23 +11398,23 @@
         "sv_marker_count": 3,
         "en_marker_count": 54,
         "patwa_distinctive": {
-          "haffi": 1,
-          "nuh": 3,
-          "waah": 2,
           "yuh": 12,
-          "ting": 4,
-          "neva": 1,
-          "sumting": 2,
           "inna": 2,
+          "ting": 4,
+          "nuh": 3,
+          "neva": 1,
           "mek": 4,
+          "sumting": 2,
           "gwaan": 2,
           "seh": 1,
+          "waah": 2,
+          "haffi": 1,
           "nuttin": 1,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 10,
           "di": 22,
+          "fi": 10,
           "dat": 11,
           "dem": 3,
           "wid": 6,
@@ -10695,6 +11422,7 @@
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10732,8 +11460,8 @@
         "sv_marker_count": 0,
         "en_marker_count": 42,
         "patwa_distinctive": {
-          "neva": 1,
-          "inna": 1
+          "inna": 1,
+          "neva": 1
         },
         "patwa_ambiguous": {
           "di": 6,
@@ -10743,6 +11471,7 @@
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -10780,18 +11509,19 @@
         "sv_marker_count": 0,
         "en_marker_count": 12,
         "patwa_distinctive": {
-          "nuh": 6,
           "yuh": 2,
-          "riddim": 1,
-          "gwaan": 1
+          "nuh": 6,
+          "gwaan": 1,
+          "riddim": 1
         },
         "patwa_ambiguous": {
-          "fi": 5,
           "di": 2,
+          "fi": 5,
           "dat": 1,
           "mi": 7
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10811,8 +11541,40 @@
       "page": "wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/ward-21-kort-lyrikutkast-533e96177d.md",
       "original": null,
-      "publication_credit_id": null,
-      "identity_routing": null,
+      "publication_credit_id": "daddy-ferma",
+      "identity_routing": {
+        "rule": "DF-PAT-LYR",
+        "form": "lyrics",
+        "form_basis": "archive_family_or_structure",
+        "tags": [],
+        "source_tags": [],
+        "screenshot_tags": [],
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
+        "patwa_substantial": true,
+        "sv_marker_count": 2,
+        "en_marker_count": 8,
+        "patwa_distinctive": {},
+        "patwa_ambiguous": {
+          "di": 1,
+          "dat": 1,
+          "dem": 2,
+          "mi": 1
+        },
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "I draw lyrics straight from mi belly",
+            "dat is to much for some to bare"
+          ],
+          "note": "Källnära kontroll av jamaicansk Patwa i lyrik; funktionsordens överlapp med svenska gav missvisande automatisk språkklass."
+        },
+        "status": "source_checked_author_rule"
+      },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
       "chat_ref_indices": [],
@@ -10844,24 +11606,25 @@
         "sv_marker_count": 4,
         "en_marker_count": 95,
         "patwa_distinctive": {
-          "yuhr": 1,
-          "haffi": 1,
           "yuh": 7,
-          "riddim": 1,
           "sumting": 1,
           "gwaan": 1,
+          "yuhr": 1,
+          "riddim": 1,
+          "haffi": 1,
           "nuttin": 3,
           "caw": 1
         },
         "patwa_ambiguous": {
-          "fi": 3,
           "di": 9,
+          "fi": 3,
           "dat": 3,
           "wid": 1,
           "mi": 7,
           "pon": 2
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10898,12 +11661,13 @@
           "inna": 1
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 9,
+          "fi": 1,
           "dem": 1,
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -10923,15 +11687,15 @@
       "page": "wiki/hem/we-are-the-fungi-fd064c6dc2.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/we-are-the-fungi-fd064c6dc2.md",
       "original": "originals/other/We are the Fungi.txt",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
-        "form": "other_or_unknown",
+        "rule": "DF-EN-PAT-LYR",
+        "form": "lyrics",
         "form_basis": "archive_family_or_structure",
         "tags": [],
         "source_tags": [],
         "screenshot_tags": [],
-        "language_base": "en",
+        "language_base": "patwa_or_en",
         "patwa_present": true,
         "patwa_substantial": false,
         "sv_marker_count": 0,
@@ -10940,10 +11704,19 @@
           "inna": 1
         },
         "patwa_ambiguous": {},
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-EN-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "This is an old school schottis of a song",
+            "Inna Folk music liberation styla"
+          ],
+          "note": "Källan identifierar formen som sång; engelska med Patwa-inslag."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [],
       "screenshot_source_ids": [],
@@ -10984,6 +11757,7 @@
         },
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -11028,6 +11802,7 @@
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -11065,14 +11840,15 @@
         "sv_marker_count": 0,
         "en_marker_count": 1,
         "patwa_distinctive": {
+          "inna": 1,
           "nuh": 1,
-          "yah": 1,
-          "inna": 1
+          "yah": 1
         },
         "patwa_ambiguous": {
           "di": 4
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -11118,6 +11894,7 @@
         "flags": [
           "manual_attribution_required"
         ],
+        "manual_review": null,
         "status": "review_required"
       },
       "screenshot_titles": [
@@ -11155,20 +11932,20 @@
         "sv_marker_count": 16,
         "en_marker_count": 72,
         "patwa_distinctive": {
-          "nuh": 6,
-          "waah": 1,
+          "bwy": 1,
           "yuh": 20,
-          "riddim": 1,
-          "neva": 1,
           "inna": 3,
+          "nuh": 6,
+          "neva": 1,
           "gwaan": 7,
           "seh": 1,
-          "caw": 2,
-          "bwy": 1
+          "waah": 1,
+          "riddim": 1,
+          "caw": 2
         },
         "patwa_ambiguous": {
-          "fi": 7,
           "di": 11,
+          "fi": 7,
           "dat": 4,
           "dem": 16,
           "wid": 1,
@@ -11176,6 +11953,7 @@
           "pon": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -11195,9 +11973,9 @@
       "page": "wiki/hem/wonder-and-get-lost-please-d264785efe.md",
       "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/wonder-and-get-lost-please-d264785efe.md",
       "original": "originals/lyrics/Wonder and get lost please.txt",
-      "publication_credit_id": null,
+      "publication_credit_id": "daddy-ferma",
       "identity_routing": {
-        "rule": null,
+        "rule": "DF-EN-PAT-LYR",
         "form": "lyrics",
         "form_basis": "matched_screenshot_tag",
         "tags": [
@@ -11207,8 +11985,8 @@
         "screenshot_tags": [
           "#lyrics"
         ],
-        "language_base": "en",
-        "patwa_present": false,
+        "language_base": "patwa_or_en",
+        "patwa_present": true,
         "patwa_substantial": false,
         "sv_marker_count": 0,
         "en_marker_count": 64,
@@ -11216,10 +11994,19 @@
         "patwa_ambiguous": {
           "dat": 1
         },
-        "flags": [
-          "manual_attribution_required"
-        ],
-        "status": "review_required"
+        "flags": [],
+        "manual_review": {
+          "credit": "daddy-ferma",
+          "rule": "DF-EN-PAT-LYR",
+          "form": "lyrics",
+          "language": "patwa_or_en",
+          "anchors": [
+            "Non a dat boring vanilla shit",
+            "Just get bun"
+          ],
+          "note": "Engelsk lyrik med kontextuell Patwa-kodväxling."
+        },
+        "status": "source_checked_author_rule"
       },
       "screenshot_titles": [
         "Wonder and get lost please"
@@ -11258,6 +12045,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -11293,27 +12081,28 @@
         "sv_marker_count": 3,
         "en_marker_count": 69,
         "patwa_distinctive": {
-          "yuhr": 2,
-          "nuh": 5,
-          "waah": 2,
+          "bwy": 1,
           "yuh": 5,
-          "ting": 1,
           "inna": 1,
-          "nuff": 1,
+          "ting": 1,
+          "nuh": 5,
           "mek": 1,
+          "nuff": 1,
           "gwaan": 1,
-          "nuttin": 2,
-          "bwy": 1
+          "yuhr": 2,
+          "waah": 2,
+          "nuttin": 2
         },
         "patwa_ambiguous": {
-          "fi": 1,
           "di": 5,
+          "fi": 1,
           "dat": 5,
           "dem": 3,
           "wid": 1,
           "mi": 1
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -11347,32 +12136,33 @@
         "sv_marker_count": 1,
         "en_marker_count": 74,
         "patwa_distinctive": {
-          "likkle": 3,
-          "haffi": 1,
-          "nuh": 7,
           "yuh": 5,
-          "riddim": 4,
+          "nuh": 7,
+          "likkle": 3,
           "neva": 2,
-          "tek": 1,
-          "sumting": 3,
-          "nuff": 1,
           "mek": 5,
+          "nuff": 1,
+          "sumting": 3,
           "gwaan": 3,
           "seh": 6,
+          "riddim": 4,
+          "haffi": 1,
           "cyaan": 3,
-          "caw": 1
+          "caw": 1,
+          "tek": 1
         },
         "patwa_ambiguous": {
-          "nah": 2,
-          "fi": 7,
           "di": 17,
+          "fi": 7,
           "dat": 7,
-          "wid": 4,
           "dun": 1,
+          "nah": 2,
+          "wid": 4,
           "mi": 22,
           "pon": 5
         },
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [],
@@ -11408,6 +12198,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "provisional_source_routed"
       },
       "screenshot_titles": [],
@@ -11447,6 +12238,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [
@@ -11492,6 +12284,7 @@
         "patwa_distinctive": {},
         "patwa_ambiguous": {},
         "flags": [],
+        "manual_review": null,
         "status": "author_rule_routed"
       },
       "screenshot_titles": [

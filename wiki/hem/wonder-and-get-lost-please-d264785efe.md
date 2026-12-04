@@ -96,12 +96,12 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Källans titel | Wonder and get lost please |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/författarkreditering | Ej fastställd |
-| Attribueringsregel | Ej tilldelad |
-| Attribueringsstatus | review_required |
-| Språk-/genrebasis | en / lyrics |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-EN-PAT-LYR |
+| Attribueringsstatus | source_checked_author_rule |
+| Språk-/genrebasis | patwa_or_en / lyrics |
 | Historisk källkreditering | Ingen |
-| Kontrollflaggor | manual_attribution_required |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wonder%20and%20get%20lost%20please.txt) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8824f6283b-wonder-and-get-lost-please.md) |

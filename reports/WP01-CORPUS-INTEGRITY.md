@@ -15,9 +15,11 @@
 | home_status | {"composite_work": 1, "source_available": 242, "awaiting_original": 2, "section_available": 11, "editorial_only": 2} |
 | locked_files_verified | 368 |
 | intake_files | 132 |
-| credit_distribution | {"linus-fast": 111, "daddy-ferma": 103, "lyrical-bonde": 2, "unassigned": 25, "hy-the-man": 1} |
-| attribution_flags | {"manual_attribution_required": 25, "mixed_language_requires_review": 11, "author_rule_vs_historical_source_credit": 1, "swedish_lyric_tag_not_verified": 1} |
-| attribution_review_count | 28 |
+| credit_distribution | {"linus-fast": 112, "daddy-ferma": 117, "lyrical-bonde": 2, "unassigned": 10, "hy-the-man": 1} |
+| attribution_flags | {"manual_attribution_required": 10, "author_rule_vs_historical_source_credit": 1, "swedish_lyric_tag_not_verified": 1} |
+| attribution_review_count | 11 |
+| segment_credit_distribution | {"daddy-ferma": 11} |
+| source_checked_artist_adjudications | 18 |
 | missing_titles | ["Any many wanna know how we complete", "Utter disregard for petulant subtleties"] |
 | editorial_only | ["Nu är det så här!", "Trubadur O – En kastanj faller sällan ensam"] |
 | ai_close_readings | 117 |

@@ -103,12 +103,12 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Källans titel | ChorusChanging the way of my life my life my life |
 | Arkivgrupp | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/författarkreditering | Ej fastställd |
-| Attribueringsregel | Ej tilldelad |
-| Attribueringsstatus | review_required |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | explicit_source_credit |
+| Attribueringsstatus | source_checked_author_rule |
 | Språk-/genrebasis | en / lyrics |
 | Historisk källkreditering | Ingen |
-| Kontrollflaggor | manual_attribution_required |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | daddy-ferma |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/ChorusChanging%20the%20way%20of%20my%20life%20my%20life%20my%20life.doc) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) |

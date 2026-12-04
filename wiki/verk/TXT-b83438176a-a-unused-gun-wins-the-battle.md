@@ -11,7 +11,7 @@
 | Enhet | TXT-b83438176a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/A unused gun wins the battle.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20unused%20gun%20wins%20the%20battle.txt) |
@@ -161,7 +161,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 

@@ -147,12 +147,12 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
 | Källans titel | Ton Load |
 | Arkivgrupp | Fristående text |
-| Artist-/författarkreditering | Ej fastställd |
-| Attribueringsregel | Ej tilldelad |
-| Attribueringsstatus | review_required |
-| Språk-/genrebasis | en / other_or_unknown |
+| Artist-/författarkreditering | Daddy Ferma |
+| Attribueringsregel | DF-PAT-LYR |
+| Attribueringsstatus | source_checked_author_rule |
+| Språk-/genrebasis | patwa_or_en / lyrics |
 | Historisk källkreditering | Ingen |
-| Kontrollflaggor | manual_attribution_required |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) |

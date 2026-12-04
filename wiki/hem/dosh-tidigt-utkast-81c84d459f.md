@@ -103,6 +103,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-53585e573d-dosh-tidigt-utkast.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | lyrical-bonde |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

@@ -160,6 +160,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | low |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | daddy-ferma |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

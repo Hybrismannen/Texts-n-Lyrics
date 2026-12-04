@@ -47,6 +47,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-e95891f6c0-ward-21-kort-lyrikutkast.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | Ingen |
+| Attribueringsregel | DF-PAT-LYR |
 
 
 ## Om verket

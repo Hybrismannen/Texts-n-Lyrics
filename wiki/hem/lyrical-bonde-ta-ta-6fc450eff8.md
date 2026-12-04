@@ -113,6 +113,9 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
 | Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) |
+| Artist-/författarkreditering | daddy-ferma |
+| Historisk källkreditering | lyrical-bonde |
+| Attribueringsregel | DF-EN-PAT-LYR |
 
 
 ## Om verket
