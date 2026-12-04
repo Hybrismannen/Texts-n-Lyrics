@@ -1,12 +1,12 @@
 name: Publish Texts-n-Lyrics Dashboard
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'docs/**'
-      - 'tools/test_site.py'
-      - '.github/workflows/deploy-dashboard.yml'
+    inputs:
+      release_approved:
+        description: 'Separate Director release approval (not PR approval)'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
@@ -24,6 +24,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Enforce separate public release gate
+        env:
+          RELEASE_APPROVED: ${{ inputs.release_approved }}
+        run: |
+          test "$RELEASE_APPROVED" = true
+          test "${{ github.ref }}" = refs/heads/main
+          python3 -c 'import json; assert json.load(open("docs/data/repository_status.json"))["refa"] == "PASS", "RefA HOLD"'
+          BDH_PUBLIC_RELEASE=true node .ff-brand/guard.mjs --anchor-only
       - name: Verify author lock before dashboard publication
         run: python3 tools/author_lock.py
       - name: Validate HTML entrypoints
