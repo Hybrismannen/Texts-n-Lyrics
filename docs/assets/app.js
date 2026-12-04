@@ -6,8 +6,8 @@ var PAGE=document.body.dataset.page||"home";
 var ARTIST=document.body.dataset.artist||"";
 var GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/";
 var state={atlas:null,qa:null,links:null,homes:null,selected:null,filter:"",kind:"",label:"",limit:30};
-var names={home:"Helhetsdashboard",works:"Textarkiv",homes:"Verkshem och källstatus",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll",publications:"Publiceringsbibliotek"};
-var nav=[["home","Helhet"],["works","Källtexter"],["homes","Alla verkshem"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"],["publications","Publiceringsbibliotek"]];
+var names={home:"Helhetsdashboard",works:"Textarkiv",homes:"Verkshem och källstatus",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll",publications:"Publiceringsbibliotek",wp02:"Författarskapsanalys"};
+var nav=[["home","Helhet"],["works","Källtexter"],["homes","Alla verkshem"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"],["publications","Publiceringsbibliotek"],["wp02","WP02-analys"]];
 var nf=new Intl.NumberFormat("sv-SE");
 var stop=new Set(("the and that this these those with from into than for are was were have has had could would should " +
 "you your they their them about such this just very some when where what why how all any not can don wont " +
@@ -232,9 +232,11 @@ document.getElementById("pub-more").hidden=filtered.length<=limit;
 document.getElementById("pub-more").onclick=()=>{limit+=30;update()};update();
 }
 
+async function wp02(){var s=await load("wp02_summary.json");var root=document.getElementById("app");var names=[["R01","Corpus Analysis"],["R02","Individual Analysis"],["R03","Thematic Atlas"],["R04","Stylistics"],["R05","Philosophical Universe"],["R06","Chronology"],["R07","Intertextuality"],["R08","Editorial Assessment"],["R09","Publication Matching"],["R10","Authorial Profile"]];root.innerHTML='<main style="max-width:70rem;margin:2rem auto;padding:1.5rem"><h1>WP02 – Författarskapsanalys</h1><p>Analysförslag · Author Lock / RefA HOLD</p><p><a href="'+ROOT+'index.html">Till helhetsdashboarden</a></p><table><tbody>'+[["Kanoniska källor",s.canonical_sources],["Nya individuella läsningar",s.new_readings],["Tidigare läsningar: ankarkontroll",s.prior_readings_anchor_revalidated],["Källankare",s.canonical_anchor_count],["Versioner",s.versions_read],["Delverk",s.segment_readings],["Rapporter",s.report_count],["Publiceringskandidater (par)",s.candidate_pairs],["READY",s.publication_ready]].map(x=>'<tr><th>'+esc(x[0])+'</th><td>'+esc(x[1])+'</td></tr>').join("")+'</tbody></table><h2>Rapporter</h2><p><a href="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/README.md">Öppna rapportindex R01–R10 →</a></p><h2>Avgränsningar</h2><ul>'+s.limitations.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></main>';}
 async function boot(){
 menu();
 try{
+if(PAGE==="wp02"){await wp02();return;}
 if(PAGE==="publications"){await publicationIntelligence();return;}
 var result=await Promise.all([load("atlas.json"),load("editorial_quality_audit.json"),load("wiki_links.json"),load("work_homes.json")]);
 state.atlas=result[0];state.qa=result[1];state.links=result[2];state.homes=result[3];
