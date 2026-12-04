@@ -40,3 +40,7 @@ Granskad kandidat: [3fffc5fdc4466521e668af9aa1902e5ba2de5a0a](https://github.com
 Länkgeneratorer använder aktuell revision och hela textkatalogen visas i webbdashboarden. Verkshem, källregister, läsningar, metadata och publication bridge ska jämföras vid varje bygge. HARP:s historiska snapshot märks som historisk. Inga analyser eller statistik från historiska versioner får överlagra aktuell korpus. Brand output review och Author Lock måste hanteras före godkänd release; tidigare brand guard saknade output review. Ingen giltig releaseattest skapas här.
 
 Korpussiffror är dokumentbaserade, inte ett verifierat antal självständiga verk. 62 chattreferenser är inte 62 saknade fulltexter. Main merge och Pages/native Wiki kvarstår HOLD.
+
+## Author Lock – ändrad godkännandemodell
+
+Författarens direktiv 2026-12-04: [ägarlås utan dubbla konton](../AUTHOR-LOCK.md). Native migrering och verifiering återstår enligt [inställningsguide](../governance/OWNER-LOCK-SETUP.md). Ingen ändring av källor eller tidigare analysstatus, ingen merge eller author approval.
