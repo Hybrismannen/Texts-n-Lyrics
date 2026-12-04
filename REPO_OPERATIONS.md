@@ -71,6 +71,7 @@ python3 tools/wp02_reports.py
 python3 tools/author_lock.py
 python3 tools/validate_harp.py
 python3 tools/reconcile_repo.py
+python3 tools/rights_notice.py --check
 python3 tools/author_lock.py
 ```
 

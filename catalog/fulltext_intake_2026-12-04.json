@@ -2191,7 +2191,15 @@
       "source_status": "full_export_text_available",
       "match_status": "existing_home_title_match",
       "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
-      "note": "PDF contains manifesto, keywords and Lexicon of the Empriciation Field; preserved as complete supplied document. Internal title Etiqutour differs from filename Etiqotour."
+      "note": "PDF contains manifesto, keywords and Lexicon of the Empriciation Field; preserved as complete supplied document. Internal title Etiqutour differs from filename Etiqotour.",
+      "source_date_observations": [
+        {
+          "date_iso": "2025-07-14",
+          "kind": "author_byline",
+          "locator": "PDF page 1 / [Linus Fast, 2025-07-14]",
+          "meaning": "Explicit source byline; not a verified composition date."
+        }
+      ]
     }
   ],
   "excluded": "No reconstructed chat text; third-party comparison lyrics excluded; source documents unchanged.",

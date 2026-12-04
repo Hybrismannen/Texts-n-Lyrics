@@ -52,7 +52,7 @@ def main():
     prefixes=(BLOB_BASE,TREE_BASE,RAW_BASE,"https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/","https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/","https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/main/")
     pattern=re.compile(r"\]\(("+"|".join(re.escape(x) for x in dict.fromkeys(prefixes))+r")([^\s)]+)\)")
     changed=0;broken=[]
-    pages=[ROOT/"README.md",*sorted((ROOT/"wiki").rglob("*.md")),ROOT/"REPO_OPERATIONS.md",ROOT/"publication-library/README.md"]
+    pages=[ROOT/"README.md",*sorted((ROOT/"wiki").rglob("*.md")),ROOT/"REPO_OPERATIONS.md",ROOT/"publication-library/README.md",*sorted((ROOT/"reports/WP02").glob("R*.md"))]
     for p in pages:
         old=p.read_text(encoding="utf-8");new=[];fence=None
         def replace(m):
@@ -77,7 +77,33 @@ def main():
             text=re.sub(r"<!-- repo-status:start -->.*?<!-- repo-status:end -->\n*","",text,flags=re.S)
             head,sep,tail=text.partition("\n");text=head+sep+"\n"+block+"\n"+tail
         if text!=old:p.write_text(text,encoding="utf-8");changed+=1
-    state["link_review"]={"scanned_markdown_pages":len(pages),"rewritten_pages":changed,"unresolved_same_revision_links":broken}
+    # Static HTML fallbacks must not lead to the old main archive during candidate review.
+    html_pages=sorted((ROOT/"docs").rglob("*.html"));html_changed=0
+    for p in html_pages:
+        old=p.read_text(encoding="utf-8")
+        new=old.replace("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/",BLOB_BASE)
+        if new!=old:p.write_text(new,encoding="utf-8");html_changed+=1
+    # Inspect explicit relative link targets across all non-source Markdown, including historic docs.
+    # Historical/pinned external URLs are not asserted live; fenced examples and source text are excluded.
+    relbroken=[];allpages=[p for p in ROOT.rglob("*.md") if not set(p.relative_to(ROOT).parts)&{".git","originals","readable","__pycache__"}]
+    rp=re.compile(r"\]\(([^\s)]+)\)")
+    for p in sorted(allpages):
+        fence=None
+        for line in p.read_text(encoding="utf-8").splitlines():
+            fm=re.match(r"^\s*(`{3,}|~{3,})(.*)$",line)
+            if fm:
+                if fence is None:fence=fm[1]
+                elif fm[1][0]==fence[0] and len(fm[1])>=len(fence) and not fm[2].strip():fence=None
+                continue
+            if fence is not None:continue
+            for match in rp.finditer(line):
+                target=match[1].split("#",1)[0].split("?",1)[0]
+                if not target or target.startswith(("#","/")) or ":" in target:continue
+                dest=unquote(target)
+                if not (dest.startswith(("../","./")) or Path(dest).suffix.lower() in {".md",".json",".csv",".svg",".html",".txt",".py",".yml",".rtf",".doc",".docx"}):continue
+                if not (p.parent/dest).exists():
+                    relbroken.append({"page":str(p.relative_to(ROOT)),"target":dest})
+    state["link_review"]={"scanned_markdown_pages":len(pages),"rewritten_pages":changed,"unresolved_same_revision_links":broken,"all_markdown_relative_link_scan_pages":len(allpages),"unresolved_relative_link_targets":relbroken,"html_entrypoints":len(html_pages),"html_fallbacks_rewritten":html_changed}
     js("analytics/repository_status.json",state);js("docs/data/repository_status.json",state)
     # Keep historical execution details immutable; regenerate only current measures.
     p=ROOT/"reports/REPOSITORY-STATUS.md";old=p.read_text(encoding="utf-8")
@@ -85,5 +111,5 @@ def main():
     labels=[("Kanoniska källtexter",n),("Fysiska originalfiler",u["source_files"]),("Exkluderade versioner/dubbletter",u["excluded_duplicate_or_version"]),("Läsrepresentationer",u["readable_files"]),("Verkshem",homes),("Kanoniska källor med fulltext",statuses.get("source_available",0)),("Delverk",statuses.get("section_available",0)),("Titelposter utan fulltext",statuses.get("awaiting_original",0)),("Redaktionella transkriptioner",statuses.get("editorial_only",0)),("Sammansatta verk",statuses.get("composite_work",0)),("Ordförekomster",wp["word_tokens"]),("Distinkta ordformer",wp["distinct_wordforms"]),("Källankrade AI-läsningar",q["source_checked_interpretations"]),("Författargodkända",q["human_approved"]),("Historiska chattreferenser",len(a["pending_chat_titles"])),("Skyddade käll- och läsfilshashar",len(lock)),("Unika PDF-källor i senaste avstämning",len(hashes))]
     table="| Mått | Antal |\n| --- | ---: |\n"+"\n".join("| "+k+" | "+str(v)+" |" for k,v in labels)+"\n\n"
     p.write_text(old[:first]+table+old[last:],encoding="utf-8")
-    print(json.dumps({"result":"PASS_STRUCTURE_ONLY","source_ref":REF,"canonical":n,"homes":homes,"pdf":len(hashes),"unresolved_link_count":len(broken),"refa":"HOLD"},ensure_ascii=False))
+    print(json.dumps({"result":"PASS_STRUCTURE_ONLY","source_ref":REF,"canonical":n,"homes":homes,"pdf":len(hashes),"unresolved_link_count":len(broken),"unresolved_relative_link_count":len(relbroken),"refa":"HOLD"},ensure_ascii=False))
 if __name__=="__main__":main()
