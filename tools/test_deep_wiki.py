@@ -3,6 +3,7 @@
 import json
 import re
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from unique_texts import build as build_index
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -23,7 +24,7 @@ for p in paths:
     raw=f.read_text(encoding="utf-8")
     assert raw.startswith("# "),f"Missing title {p}"
     assert len(raw)>250,f"Empty stub {p}"
-    for m in re.findall(r"https://github\.com/Hybrismannen/Texts-n-Lyrics/blob/main/(wiki/(?:verk|delverk|referenser|redaktionella)/[^\)\s]+)",raw):
+    for m in re.findall(re.escape(BLOB_BASE)+r"(wiki/(?:verk|delverk|referenser|redaktionella)/[^\)\s]+)",raw):
         from urllib.parse import unquote
         path=unquote(m)
         assert (ROOT/path).exists(),f"Broken generated wiki link {p} -> {path}"

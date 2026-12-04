@@ -1,15 +1,18 @@
 # Texts-n-Lyrics
 
-- [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
+- [Aktuell repostatistik](../reports/REPOSITORY-STATUS.md)
+- [WP02 – författarskapsanalys](../reports/WP02/README.md)
 
-- [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
+- [Publika verk och medverkanden](Publika-verk.md)
 
-- [WP01 – korpusintegritet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/reports/WP01-CORPUS-INTEGRITY.md)
+- [Artistattribuering – regel och granskningskö](Artist-Routing.md)
 
-- [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
+- [WP01 – korpusintegritet](../reports/WP01-CORPUS-INTEGRITY.md)
+
+- [Drift, uppdatering och publiceringsstatus](../REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 
-- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+- [Verkshem för varje textenhet](Verkshem.md) – text, metadata, om verket, analys och taggar.
 
 - [Hem](Home.md)
 - [Unika texter](Unika-texter.md)
@@ -22,13 +25,13 @@
 - [Redaktionell analys](Redaktionell-analys.md)
 - [Korpus och metod](Korpus-och-metod.md)
 
-- [Individuella textenheter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Fördjupat analysramverk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
-- [Fördjupade genreprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
-- [Fördjupade artistprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+- [Individuella textenheter](Texts-Index.md)
+- [Fördjupat analysramverk](Deep-Method.md)
+- [Fördjupade genreprofiler](Deep-Genres.md)
+- [Fördjupade artistprofiler](Deep-Artists.md)
 
-- [Kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)
-- [Verkfamiljer och textåterbruk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md)
-- [Verkgränser](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
-- [Artistattribuering](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
-- [Närläsningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
+- [Kvalitetsdashboard](Quality-Overview.md)
+- [Verkfamiljer och textåterbruk](Version-Candidates.md)
+- [Verkgränser](Segmentation-Review.md)
+- [Artistattribuering](Attribution-Review.md)
+- [Närläsningskö](Review-Queue.md)

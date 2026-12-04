@@ -10,12 +10,13 @@ import re
 import unicodedata
 from collections import Counter
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 from rights_notice import notice
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"wiki"/"hem"
-BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 
 def load(path):
     return json.loads((ROOT/path).read_text(encoding="utf-8"))

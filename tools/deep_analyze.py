@@ -16,6 +16,7 @@ import statistics
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 
 import analyze_archive as A
@@ -65,7 +66,7 @@ def markdown_link(label,url):
     return "["+plain(label).replace("[","(").replace("]",")")+"]("+url+")"
 
 def source_url(path):
-    return REPO+"/blob/main/"+quote(path,safe="/")
+    return REPO+"/blob/"+REF+"/"+quote(path,safe="/")
 
 def output_url(folder,name):
     return source_url("wiki/"+folder+"/"+name)
@@ -559,7 +560,7 @@ def main():
        ["11. Stilistiska samband","TF–IDF-kosinus över innehållsord","Lexikal närhet är inte säkert tematisk närhet"],
        ["12. Utveckling över tid","Originaldatering/versioner när belagda","Ej körd där datering saknas"]]),"",
       "## Spårbarhet och status","",
-      "- Enheternas titel och fil härstammar direkt från " + markdown_link("originalarkivet",REPO+"/tree/main/originals")+".",
+      "- Enheternas titel och fil härstammar direkt från " + markdown_link("originalarkivet",REPO+"/tree/"+REF+"/originals")+".",
       "- Ordförekomster analyseras från kanoniska lästexter, inte både Wordfil och export.",
       "- _Ingen registrerad manuell närläsning_ är en tillåten slutsats. Den ersätts inte med ett genererat resonemang.",
       "- Allt som märks 'indikator' är mätbart inom den angivna ordlistan, inte litterär sanning.",

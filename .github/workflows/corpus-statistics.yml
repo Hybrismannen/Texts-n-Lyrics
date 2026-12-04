@@ -61,6 +61,8 @@ jobs:
           python3 tools/wp02_reports.py
           python3 tools/author_lock.py
           python3 tools/validate_harp.py
+          python3 tools/reconcile_repo.py
+          python3 tools/author_lock.py
           git diff --exit-code -- originals readable harp/AUTHOR-LOCK-MANIFEST.json
       - name: Commit only derived data on proposal branch
         if: github.event_name == 'push' && github.ref == 'refs/heads/intake/fulltext-2026-12-04'
@@ -68,7 +70,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md REPO_OPERATIONS.md analytics wiki docs/data reports/WP01-CORPUS-INTEGRITY.md reports/WP02 publication-library/README.md publication-library/registry/work-bridge.json
+          git add README.md REPO_OPERATIONS.md analytics wiki docs/data catalog/SOURCE_MANIFEST.md reports/WP01-CORPUS-INTEGRITY.md reports/WP02 reports/REPOSITORY-STATUS.md publication-library/README.md publication-library/registry/work-bridge.json
           if ! git diff --cached --quiet; then
             git commit -m "WP02: regenerate validated literary analysis and corpus on proposal branch"
             git push origin HEAD:refs/heads/intake/fulltext-2026-12-04
@@ -83,5 +85,7 @@ jobs:
             analytics/artist-routing.json
             reports/WP01-CORPUS-INTEGRITY.md
             analytics/wp02_summary.json
+            analytics/repository_status.json
+            reports/REPOSITORY-STATUS.md
             reports/WP02/README.md
           if-no-files-found: warn

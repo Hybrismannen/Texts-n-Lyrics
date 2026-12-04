@@ -1,12 +1,14 @@
 # HARP — Full Reference & Source Audit / RefA
 
+**Aktuell korpus (2026-12-04):** 242 kanoniska källtexter, 258 verkshem, 2 titelposter utan fulltext och 2 redaktionella transkriptioner. [Aktuell status](../reports/REPOSITORY-STATUS.md) · [WP01/HARP-delta](../analytics/wp01_harp_delta.json). Tabellen nedan är ett fryst historiskt revisionskvitto från 2 december, inte aktuell korpusstatistik. Ingen ny fullständig RefA-clearing.
+
 **Författardeklaration:** [Authorial rights record](AUTHORSHIP-AND-RIGHTS.json) · [Copyright och rättigheter](../COPYRIGHT.md). Samlingsnivå: författarbekräftat; individuella käll- och avtalsgrindar kvarstår.
 
 **Status: HOLD — comprehensive registered-inventory audit; full manual source verification incomplete.**
 
 Audit date: 2026-12-02. Immutable source snapshot: [4f5915f685b423542d2ea9b935280df44f916cbc](https://github.com/Hybrismannen/Texts-n-Lyrics/commit/4f5915f685b423542d2ea9b935280df44f916cbc). Authority: Pius System Codex 5.0, Appendix O, pp. 190–191; The Writer and the Beast v2.0, Layer III. ITR3 is absent from the canonical HARP table; not silently redefined.
 
-## Audit coverage
+## Historical audit coverage — 2026-12-02
 
 | Scope | Count |
 |---|---:|

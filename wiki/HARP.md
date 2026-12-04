@@ -1,5 +1,7 @@
 # HARP / RefA — Texts-n-Lyrics
 
-[HARP audit centre](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp) · [Protocol](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/PROTOCOL.md) · [Own texts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/WORKS.md) · [Publications](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/PUBLICATIONS.md) · [References](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/REFERENCES.md)
+**Aktuell korpus:** 242 kanoniska källtexter, 258 verkshem, två fulltextluckor, två redaktionella transkriptioner. [Aktuellt revisionskvitto](../reports/REPOSITORY-STATUS.md) · [HARP-delta](../analytics/wp01_harp_delta.json).
 
-Audit source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc; 252 work homes, 204 publication records, 839 field observations. Full inventory coverage is not full verification. All targets remain HOLD. Original texts unchanged.
+[HARP audit centre](../harp) · [Protocol](../harp/PROTOCOL.md) · [Own texts](../harp/WORKS.md) · [Publications](../harp/PUBLICATIONS.md) · [References](../harp/REFERENCES.md)
+
+Historical audit source snapshot 4f5915f685b423542d2ea9b935280df44f916cbc; 252 work homes, 204 publication records, 839 field observations. Full inventory coverage is not full verification. All targets remain HOLD. Original texts unchanged.

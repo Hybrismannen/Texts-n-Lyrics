@@ -3,15 +3,16 @@
 import argparse
 import re
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 ROOT=Path(__file__).resolve().parents[1]
 MARKER="<!-- rights-notice:v1 -->"
 END="<!-- /rights-notice -->"
 STAMP="AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST"
 LOCK_TEXT="Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection."
-LOCK_LINK="[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)"
+LOCK_LINK="[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/AUTHOR-LOCK.md)"
 HEAD="© Linus Fast. Alla rättigheter förbehållna / All rights reserved."
 BODY="Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte."
-LINKS="[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json)."
+LINKS="[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/harp/AUTHORSHIP-AND-RIGHTS.json)."
 CAVEATS={
   "pending": "_Deklarationen avser författarens eget verk; fulltext visas inte här och titel-/versionsidentiteten kan behöva kontrolleras._",
   "editorial": "_Deklarationen avser författarens egen ursprungliga text, inte en obestyrkt redaktionell transkription eller AI-genererat tillägg._",

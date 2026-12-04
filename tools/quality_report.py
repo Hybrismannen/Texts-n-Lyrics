@@ -4,13 +4,14 @@ from __future__ import annotations
 import csv
 import json
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from collections import Counter, defaultdict
 from urllib.parse import quote
 
 ROOT=Path(__file__).resolve().parents[1]
 WIKI=ROOT/"wiki"
 OUT=ROOT/"analytics"
-REPO="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+REPO="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 
 def load(path):
     return json.loads((ROOT/path).read_text(encoding="utf-8"))

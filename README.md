@@ -1,21 +1,25 @@
 # Texts-n-Lyrics · Linus Fast
 
-- [WP02 – författarskapsanalys och tio rapporter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/README.md)
+<!-- repo-status:start -->
+> **Aktuell korpus i denna förslagsrevision:** 242 kanoniska källtexter · 258 verkshem · 70 884 ordförekomster · 12 478 distinkta ordformer. 119/119 unika PDF-källor i den senaste leveransen är innehållsavstämda. Två titelposter saknar verifierad fulltext; två ytterligare är redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json) · [PR #11](https://github.com/Hybrismannen/Texts-n-Lyrics/pull/11). Author Lock / RefA HOLD.
+<!-- repo-status:end -->
 
-- [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
+- [WP02 – författarskapsanalys och tio rapporter](reports/WP02/README.md)
 
-- [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
+- [Artistattribuering – regel och granskningskö](wiki/Artist-Routing.md)
+
+- [Drift, uppdatering och publiceringsstatus](REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 
-- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+- [Verkshem för varje textenhet](wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
 
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 242 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Analysmetod och tolv dimensioner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
-- [Genre- och formgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
-- [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+- [Alla 242 unika källtexter med individuella Markdown-sidor](wiki/Texts-Index.md)
+- [Analysmetod och tolv dimensioner](wiki/Deep-Method.md)
+- [Genre- och formgrupper](wiki/Deep-Genres.md)
+- [Artistidentiteter](wiki/Deep-Artists.md)
 
 
 **© Linus Fast – [Alla rättigheter förbehållna](COPYRIGHT.md).** [Author Lock](AUTHOR-LOCK.md) · [HARP](harp/README.md) · [Publika verk och medverkanden](wiki/Publika-verk.md) · [WP01](reports/WP01-CORPUS-INTEGRITY.md) · [Artistregel](catalog/artist-routing-policy.json).
@@ -24,13 +28,13 @@
 
 - [An aboundance of love](wiki/hem/an-aboundance-of-love.md) · [Production Home](production/an-aboundance-of-love/README.md).
 
-> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Apple Anteckningar och historiska chattreferenser är delvis avstämda; ytterligare fulltexter återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
+> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext hålls separata. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
 
 Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
 
 ## Arkivet i siffror – unika källtexter
 
-| Unika textkällor | Ordförekomster | Distinkta ordformer | Upprepade rader borttagna (ord) |
+| Unika textkällor | Ordförekomster | Distinkta ordformer | Ordförekomster efter borttagna upprepade rader |
 | --- | --- | --- | --- |
 | 242 | 70,884 | 12,478 | 64,403 |
 **Deduplicering:** 252 fysiska original → **242 unika källtexter**; 10 dubbletter/versioner exkluderade. 116 läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.

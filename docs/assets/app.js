@@ -4,7 +4,7 @@
 var ROOT=document.body.dataset.root||"";
 var PAGE=document.body.dataset.page||"home";
 var ARTIST=document.body.dataset.artist||"";
-var GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/";
+var GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/";
 var state={atlas:null,qa:null,links:null,homes:null,selected:null,filter:"",kind:"",label:"",limit:30};
 var names={home:"Helhetsdashboard",works:"Textarkiv",homes:"Verkshem och källstatus",artists:"Artistprofiler",genres:"Genrer och former",themes:"Teman och motiv",words:"Ord och semantik",figures:"Figurer och referenser",quality:"Källor och kvalitetskontroll",publications:"Publiceringsbibliotek",wp02:"Författarskapsanalys"};
 var nav=[["home","Helhet"],["works","Källtexter"],["homes","Alla verkshem"],["artists","Artister"],["genres","Genrer"],["themes","Teman"],["words","Språk"],["figures","Figurer"],["quality","Källkontroll"],["publications","Publiceringsbibliotek"],["wp02","WP02-analys"]];
@@ -34,7 +34,7 @@ function groupThemes(ds){return tally(ds.flatMap(function(d){return Object.keys(
 function groupSubjects(ds){return tally(ds.flatMap(function(d){return Object.keys(d.auto_subjects||{})}))}
 function groupGenres(ds){return tally(ds.map(function(d){return d.genre}))}
 function sourcePage(d){var path=state.links?.source_pages?.[d.original];return path?url(path):url(d.original)}
-function docRow(d){return [a(sourcePage(d),d.title),esc(d.genre),fmt(d.tokens),a(d.text_url||d.original_url,"Läs originalet")]}
+function docRow(d){return [a(sourcePage(d),d.title),esc(d.genre),fmt(d.tokens),a(url(d.readable||d.original),"Läs källtext")]}
 function mark(s){return '<span class="tag">'+esc(s)+'</span>'}
 function tagList(items){return '<div class="tags">'+(items||[]).map(mark).join("")+'</div>'}
 function pane(id,s){document.getElementById(id).innerHTML=s}
@@ -48,16 +48,17 @@ var a0=state.atlas,qa=state.qa,s=a0.summary,ds=a0.documents;
 pane("view",title("Ett författarskap.<br><span>Många litterära röster.</span>","Källtroget arkiv, språkliga mönster och analyser på författar-, artist-, genre- och textnivå.")
 +stats([["Unika textkällor",s.canonical_unique_texts],["Verkshem inkl. saknade original",state.homes.homes],["Deltextblock",a0.subworks.length],["Källankrade närläsningar",qa.source_checked_interpretations]])
 +'<div class="sections"><div class="grid2">'+box("Genre- och formgrupper",chart(groupGenres(ds),"",10),"Från arkivplacering; inte slutligt validerad genre.")+box("Tematiska signaler",chart(groupThemes(ds),"gold",10),"Flera motiv kan anges för en och samma text.")+"</div>"
++box("Aktuell korpusrevision",stats([["Källtextfiler",state.repoStatus.physical_source_files],["Versioner och kopior",state.repoStatus.excluded_versions],["Fulltextluckor",state.repoStatus.home_status.awaiting_original],["Redaktionella transkriptioner",state.repoStatus.home_status.editorial_only]])+'<p>Datakälla: '+esc(state.repoStatus.source_ref)+' · Author Lock / RefA HOLD. '+a(url("reports/REPOSITORY-STATUS.md"),"Fullständigt kontrollkvitto")+'</p>')
 +box("WP02 · Författarskapsanalys",'<p>R01–R10, källtäckning, publiceringsmatchning och verifieringsgrindar. Analysförslag; Author Lock / RefA HOLD.</p>'+a(go("wp02"),"Öppna WP02-dashboarden →"))
 +box("Utforska på flera nivåer",linkGrid(),"Varje mätvärde går att följa till en källfil eller ett textspecifikt analysschema.")
 +'<div class="grid2">'+box("Lexikala särdrag",chart(contentFreq(ds,14),"blue",14),"Ordformerna är inte lemmatiserade.")+
 box("Redaktionell täckning",stats([["AI-källkontrollerade",qa.source_checked_interpretations],["Återstår",qa.unreviewed],["Attribuerade Daddy Ferma",qa.artist_confirmed["daddy-ferma"]||0],["Osäkra omnämnanden Daddy Ferma",qa.artist_mentions_only["daddy-ferma"]||0]])+a(url("wiki/Quality-Overview.md"),"Öppna granskningsdashboarden →"))+"</div></div>");
 }
-function literaryRights(){return '<div class="notice literary-rights"><strong>'+esc("© Linus Fast. Alla rättigheter förbehållna / All rights reserved.")+'</strong><p>'+esc("Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.")+'</p><strong>'+esc("AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST")+'</strong><p>'+esc("Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.")+'</p>'+a("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md","Author Lock")+' · '+a("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md","Fullständig rättighetsdeklaration")+' · '+a("https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json","HARP – författarintyg")+'</div>'}
+function literaryRights(){return '<div class="notice literary-rights"><strong>'+esc("© Linus Fast. Alla rättigheter förbehållna / All rights reserved.")+'</strong><p>'+esc("Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.")+'</p><strong>'+esc("AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST")+'</strong><p>'+esc("Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.")+'</p>'+a(url("AUTHOR-LOCK.md"),"Author Lock")+' · '+a(url("COPYRIGHT.md"),"Fullständig rättighetsdeklaration")+' · '+a(url("harp/AUTHORSHIP-AND-RIGHTS.json"),"HARP – författarintyg")+'</div>'}
 function details(d){
 if(!d)return '<div class="empty">Välj en textenhet.</div>';
 var a0=['<h3>'+esc(d.title)+'</h3>','<p class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord · '+esc(d.editorial_review_status)+'</p>',
-'<div class="button-row">'+a(sourcePage(d),"Öppna .md-analys")+a(d.original_url,"Originalfil")+'</div>',
+'<div class="button-row">'+a(sourcePage(d),"Öppna .md-analys")+a(url(d.original),"Originalfil")+'</div>',
 '<p>Artistkredit: <b>'+esc(d.publication_credit_id||(d.performer_ids||[]).join(", ")||"Inte styrkt")+'</b>. Osäkra omnämnanden: '+esc((d.tentative_performer_ids||[]).join(", ")||"Inga")+'.</p>',tagList(Object.keys(d.auto_themes||{}))];
 if(d.editorial)a0.push('<div class="editorial"><strong>Källankrad tolkning (AI-granskad, ej mänskligt godkänd)</strong><p>'+esc(d.editorial.note||d.editorial.focus)+'</p></div>');
 a0.push('<details><summary>Läs tillgänglig text i arkivet</summary><div class="text-preview full">'+esc(d.full_text||"Läsversion saknas")+'</div>'+literaryRights()+'</details>');
@@ -65,16 +66,16 @@ return a0.join("");
 }
 function works(){
 var ds=state.atlas.documents,gen=[...new Set(ds.map(function(d){return d.genre}))].sort();
-var form='<div class="controls"><div class="control search"><label for="q">Sök i text och titel</label><input id="q" type="search" placeholder="Sök på ord, tema eller titel"></div><div class="control"><label for="genre">Form/källgrupp</label><select id="genre"><option value="">Alla</option>'+gen.map(function(g){return '<option>'+esc(g)+'</option>'}).join("")+'</select></div><div class="control"><label for="role">Artistkredit</label><select id="role"><option value="">Alla</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option><option value="hy-the-man">The Hy The Man</option><option value="none">Utan styrkt persona</option></select></div></div>';
+var form='<div class="controls"><div class="control search"><label for="q">Sök i text och titel</label><input id="q" type="search" placeholder="Sök på ord, tema eller titel"></div><div class="control"><label for="genre">Form/källgrupp</label><select id="genre"><option value="">Alla</option>'+gen.map(function(g){return '<option>'+esc(g)+'</option>'}).join("")+'</select></div><div class="control"><label for="role">Artistkredit</label><select id="role"><option value="">Alla</option><option value="linus-fast">Linus Fast</option><option value="daddy-ferma">Daddy Ferma</option><option value="lyrical-bonde">Lyrical Bonde</option><option value="hy-the-man">The Hy The Man</option><option value="trubadur-o">Trubadur O</option><option value="none">Ej tilldelad kredit</option></select></div></div>';
 pane("view",title("Alla textkällor.<br><span>En spårbar katalog.</span>","Sök bland deduplicerade originaltextkällor och gå ned till deras individuella Markdown-sidor.")
 +stats([["Kanoniska källor",ds.length],["Deltextblock",state.atlas.subworks.length],["Chattreferenser",state.atlas.pending_chat_titles.length],["Samtliga wiki-textsidor",ds.length+state.atlas.subworks.length+state.atlas.pending_chat_titles.length+state.atlas.editorial_transcriptions.length]])
 +box("Sök och jämför",form+'<p class="tiny muted" id="work-count"></p><div class="split"><div id="work-list"></div><aside class="block work-detail" id="work-detail"></aside></div>')+
 box("Delverk och ännu osäkrade original",'<p>Deltextblock granskas separat och räknas inte igen i totalsumman. Historiska chattitlar är referenser, inte importerade original.</p>'+a(url("wiki/Texts-Index.md"),"Alla individuella textenheter och källkontrollsidor →")));
 function update(){
 var q=document.getElementById("q").value.toLocaleLowerCase("sv-SE"),g=document.getElementById("genre").value,role=document.getElementById("role").value;
-var selected=ds.filter(function(d){return (!q||(d.title+" "+d.full_text).toLocaleLowerCase("sv-SE").includes(q))&&(!g||d.genre===g)&&(!role||(role==="none"?!d.performer_ids?.length:d.performer_ids?.includes(role)))});
-document.getElementById("work-count").textContent=fmt(selected.length)+" textkällor matchar urvalet, visar högst 40.";
-pane("work-list",selected.slice(0,40).map(function(d){return '<button class="work-item" type="button" data-id="'+esc(d.id)+'"><strong>'+esc(d.title)+'</strong><span class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord</span></button>'}).join("")||'<p class="empty">Inga träffar.</p>');
+var selected=ds.filter(function(d){return (!q||(d.title+" "+d.full_text).toLocaleLowerCase("sv-SE").includes(q))&&(!g||d.genre===g)&&(!role||(role==="none"?!d.publication_credit_id:d.publication_credit_id===role))});
+document.getElementById("work-count").textContent=fmt(selected.length)+" textkällor matchar urvalet. Samtliga visas.";
+pane("work-list",selected.map(function(d){return '<button class="work-item" type="button" data-id="'+esc(d.id)+'"><strong>'+esc(d.title)+'</strong><span class="muted tiny">'+esc(d.genre)+' · '+fmt(d.tokens)+' ord</span></button>'}).join("")||'<p class="empty">Inga träffar.</p>');
 pane("work-detail",details(selected[0]));
 document.querySelectorAll(".work-item").forEach(function(el){el.onclick=function(){pane("work-detail",details(ds.find(function(d){return d.id===el.dataset.id})))}})
 }
@@ -101,9 +102,9 @@ pane("view",title("Varje text har ett hem.<br><span>Oavsett källbärare.</span>
 +box("Källstatus – principer",
 '<p><strong>Kanonisk fulltext</strong> analyseras direkt. <strong>Delverk</strong> räknas redan i sin samlingsfil. <strong>Redaktionella transkriptioner</strong> är inte säkrade original. <strong>Titelreferenser</strong> får endast metadata, inte fabricerad litterär analys.</p>'+
 '<div class="list-links">'+a(url("wiki/Verkshem.md"),"Fullständigt Markdown-register")+a(url("wiki/Publika-verk.md"),"Publika verk och medverkanden")+a(url("docs/data/work_metadata.json"),"Metadataregister")+a(url("catalog/COVERAGE_GAPS.md"),"Dokumenterade källuckor")+a(url("wiki/Review-Queue.md"),"Granskade tolkningar")+'</div>'));
-var limit=45,current=[];
+var limit=all.length,current=[];
 function refresh(reset){
-if(reset)limit=45;
+if(reset)limit=all.length;
 var q=document.getElementById("hq").value.toLocaleLowerCase("sv-SE"),status=document.getElementById("hs").value,credit=document.getElementById("hc").value;
 current=all.filter(function(w){
 return (!status||w.status===status)&&(!credit||(w.publication_credit_id||"unassigned")===credit)&&(!q||[w.title,w.id,w.original,w.segment_source,creditNames[w.publication_credit_id],...(w.screenshot_titles||[])].filter(Boolean).join(" ").toLocaleLowerCase("sv-SE").includes(q))
@@ -113,7 +114,7 @@ var shown=current.slice(0,limit);
 pane("hlist",shown.length?rows(["Verkshem","Källstatus","Kreditering","Original","Textbelägg"],shown.map(function(w){
 var statusText=({source_available:"Fulltext finns",section_available:"Deltext – preliminär",editorial_only:"Redaktionell utgåva",external_text_read:"Fulltext läst i extern källa",composite_work:"Sammansatt verk",awaiting_original:"Fulltext saknas"})[w.status]||w.status;
 var note=w.public_event?"Publikt verk / Google Drive":(w.screenshot_titles||[]).length?"Apple Anteckningar":(w.chat_ref_indices||[]).length?"Tidigare chattreferens":"–";
-return [a(w.url,w.title),esc(statusText),esc(creditNames[w.publication_credit_id]||"Ej tilldelad"),w.original?a(url(w.original),"Visa original"):"–",esc(note)]
+return [a(url(w.page),w.title),esc(statusText),esc(creditNames[w.publication_credit_id]||"Ej tilldelad"),w.original?a(url(w.original),"Visa original"):"–",esc(note)]
 })):'<p class="empty">Inga matchande textenheter.</p>');
 document.getElementById("hmore").style.display=limit<current.length?"inline-block":"none";
 }
@@ -170,7 +171,7 @@ var params=new URLSearchParams(location.search);if(params.has("word"))document.g
 function update(){
 var w=document.getElementById("ww").value.trim().toLocaleLowerCase("sv-SE");
 var gen=document.getElementById("wg").value,artist=document.getElementById("wa").value;
-var sub=ds.filter(function(d){return (!gen||d.genre===gen)&&(!artist||d.performer_ids?.includes(artist))});
+var sub=ds.filter(function(d){return (!gen||d.genre===gen)&&(!artist||d.publication_credit_id===artist)});
 var top=contentFreq(sub,30);
 var ln=[];var docs=0,occ=0;
 sub.forEach(function(d){var found=false;(d.full_text||"").split("\n").forEach(function(line){var ws=tok(line),n=ws.filter(function(x){return x===w}).length;if(n){occ+=n;found=true;if(ln.length<35)ln.push({text:line,doc:d})}});if(found)docs++});
@@ -199,7 +200,7 @@ box("Arkivets räkneregler",rows(["Enhet","Antal","Innebörd"],[
 ["Kanoniska textkällor",fmt(q.canonical_sources),"Endast dessa räknas i ordstatistiken"],
 ["Versioner och kopior",fmt(s.excluded_duplicate_or_version),"Bevaras men dubbelräknas inte"],
 ["Deltextblock",fmt(q.provisional_segments),"Får sidor men ger inte ytterligare korpusord"],
-["Chattreferenser",fmt(s.register_references),"Fulltext ännu inte verifierad"],
+["Historiska chattreferenser",fmt(s.register_references),"Inte antalet saknade fulltexter"],["Titelposter utan fulltext",fmt(state.homes.status_counts.awaiting_original),"Aktuell källstatus"],["Redaktionella transkriptioner",fmt(state.homes.status_counts.editorial_only),"Originalversion inte verifierad"],
 ["Mänskligt godkända tolkningar",fmt(q.human_approved),"Inga godkännanden har antagits"]].map(function(x){return x.map(esc)})))+
 box("Spårbar kvalitetsrevision",'<div class="list-links">'+[
 ["wiki/Quality-Overview.md","Samlad kvalitetsdashboard"],["wiki/Attribution-Review.md","Artistattribuering"],["wiki/Segmentation-Review.md","Verkgränser"],["wiki/Version-Candidates.md","Textvarianter och återbruk"],["wiki/Review-Queue.md","Redaktionell kö"],["wiki/Deep-Method.md","Analysramverk"],["analytics/unique_text_index.json","Originalregister"]
@@ -235,7 +236,7 @@ document.getElementById("pub-more").onclick=()=>{limit+=30;update()};update();
 
 async function wp02(){
 var s=await load("wp02_summary.json"),p=s.publication_registry;
-var reportBase="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/";
+var reportBase=GH+"reports/WP02/";
 var reports=["R01-Corpus-Analysis","R02-Individual-Analysis","R03-Thematic-Atlas","R04-Stylistics-Linguistic-Identity","R05-Philosophical-Universe","R06-Chronological-Development","R07-Intertextuality-Versions","R08-Editorial-Assessment","R09-Publication-Matching","R10-Complete-Authorial-Profile"];
 var list='<div class="list-links">'+reports.map(function(n){return a(reportBase+n+".md",n.replace(/-/g," "));}).join("")+'</div>';
 function pct(n,d){return d?new Intl.NumberFormat("sv-SE",{style:"percent",maximumFractionDigits:1}).format(n/d):"—";}
@@ -249,8 +250,12 @@ pane("view",title("WP02 · Författarskapsanalys","Redaktionellt analysförslag 
 +box("Öppna grindar och avgränsningar",'<ul>'+s.limitations.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul><p>'+a("https://github.com/Hybrismannen/Texts-n-Lyrics/pull/11","PR #11 · exakt revision och CI-status")+'</p>')+'</div>');
 }
 async function boot(){
-menu();
 try{
+var repoStatus=await load("repository_status.json");
+if(!repoStatus.source_ref)throw Error("Källrevision saknas");
+GH="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+repoStatus.source_ref+"/";
+state.repoStatus=repoStatus;
+menu();
 if(PAGE==="wp02"){await wp02();return;}
 if(PAGE==="publications"){await publicationIntelligence();return;}
 var result=await Promise.all([load("atlas.json"),load("editorial_quality_audit.json"),load("wiki_links.json"),load("work_homes.json")]);
@@ -264,7 +269,7 @@ else if(PAGE==="words")words();
 else if(PAGE==="figures")figures();
 else if(PAGE==="quality")quality();
 else home();
-}catch(err){pane("view",title("Läsfel i analyssystemet.","Textarkivet finns fortfarande som källor på GitHub.")+'<div class="block"><p>'+esc(err.message)+'</p>'+a(url("wiki/Texts-Index.md"),"Öppna textregistret →")+'</div>')}
+}catch(err){if(!document.getElementById("view"))menu();pane("view",title("Läsfel i analyssystemet.","Textarkivet finns fortfarande som källor på GitHub.")+'<div class="block"><p>'+esc(err.message)+'</p>'+a(url("wiki/Texts-Index.md"),"Öppna textregistret →")+'</div>')}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();

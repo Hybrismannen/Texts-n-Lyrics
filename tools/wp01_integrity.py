@@ -3,6 +3,7 @@
 import json, csv, hashlib, re
 from collections import Counter
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from urllib.parse import quote
 ROOT=Path(__file__).resolve().parents[1]
 def read(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
@@ -41,7 +42,7 @@ def main():
     write("reports/WP01-CORPUS-INTEGRITY.md","# WP01 — Corpus Integrity & Data Management Report v1.0\n\n**Status: validerat förslag; Author Lock och RefA HOLD.**\n\n"+table(["Kontroll","Resultat"],[(k,json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v) for k,v in report.items()])+"\n\n## Källprincip och avgränsning\n\nKällmanifestet skiljer författarens originalbärare från UTF-8-utdrag, versioner, redaktionella transkriptioner och delverk. Ingen skyddad fil har ändrats under byggkörningen. 132 tilläggsobjekt är tidigare förslagsimporter. PDF-exporternas typografi och bilder finns i författarens levererade underlag, inte återgivna som byteidentiska anteckningar. Titelmatchningar är preliminära när tidigare chattversion inte kunnat läsas.\n\n## Godkännande och WP02\n\nAutomatiska tester verifierar struktur, källtext och register, inte litterär tolkning, upphovsrätt eller slutligt författargodkännande. Läs de två kvarvarande titelposterna och redaktionella transkriptionerna när verklig författartext kan nås. Fullständig Drive-innehållsjämförelse, individuella verkgränser, datum och språkklassning återstår där belägg saknas. Inga nya externa manusinskick eller live-publiceringsbeslut.\n\n## References\n\nFast, L. (2026). Författardirektiv om artistattribuering, 4 december. Privat meddelande; dokumenterat i [regelmanifest](../catalog/artist-routing-policy.json).\n\nFast, L. (2026). Samlad källimport, 4 december. [Käll- och versionsmanifest](../catalog/fulltext_intake_2026-12-04.json).\n\nPius System Codex 5.0 (u.å.), Appendix O, s. 190–191. Projektets uppladdade styrdokument. [HARP-översikt](../harp/README.md) – tidigare RefA-snapshot är historisk, aktuell clearance inte fastställd.\n\n[Maskinell validering](../analytics/wp01_integrity.json) · [Artistattribuering](../wiki/Artist-Routing.md).")
     # Replace static operational counts with this build's authoritative receipt.
     op=ROOT/"REPO_OPERATIONS.md";old=op.read_text(encoding="utf-8")
-    a0=old.index("## Aktuell datastatus") if "## Aktuell datastatus" in old else old.index("## Status per");a1=old.index("## Kanonisk arkitektur",a0)
+    a0=old.index("## Aktuell datastatus") if "## Aktuell datastatus" in old else old.index("## Status per");a1=old.index("## WP02 – analysstatus",a0) if "## WP02 – analysstatus" in old[a0:] else old.index("## Kanonisk arkitektur",a0)
     old=old[:a0]+"## Aktuell datastatus\n\n"+table(["Mätetal","Antal"],[("Kanoniska källtexter",len(docs)),("Verkshem",h["homes"]),("Fulltextluckor",len(missing)),("Redaktionella transkriptioner",len(editorial)),("Källfiler och läskopior med verifierad hash",len(actual)),("Källankrade AI-närläsningar",q["source_checked_interpretations"])])+"\n\n[WP01-kontrollrapport](reports/WP01-CORPUS-INTEGRITY.md) · [Datakvitto](analytics/wp01_integrity.json).\n\n"+old[a1:]
     old=re.sub(r"inklusive \d+ verkshem","inklusive samtliga registrerade verkshem",old)
     a0=old.index("## Inhämtning som ännu återstår");a1=old.index("### Auktoritetsprincip",a0)
@@ -51,7 +52,7 @@ def main():
     for p in ("README.md","wiki/Home.md","wiki/_Sidebar.md"):
         path=ROOT/p;t=path.read_text(encoding="utf-8")
         for label,link in [("WP01 – korpusintegritet","reports/WP01-CORPUS-INTEGRITY.md"),("Artistattribuering – regel och granskningskö","wiki/Artist-Routing.md"),("Publika verk och medverkanden","wiki/Publika-verk.md")]:
-            if link not in t:t=t.split("\n",1)[0]+"\n\n- ["+label+"](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"+link+")\n"+t.split("\n",1)[1]
+            if link not in t:t=t.split("\n",1)[0]+"\n\n- ["+label+"](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"+link+")\n"+t.split("\n",1)[1]
         write(p,t)
     from wp01_metadata import main as build_metadata
     build_metadata()

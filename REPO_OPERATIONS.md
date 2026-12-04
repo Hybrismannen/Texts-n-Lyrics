@@ -1,5 +1,9 @@
 # Texts-n-Lyrics – drift, release och källtäckning
 
+[Aktuell repostatistik](reports/REPOSITORY-STATUS.md) · [PDF-källavstämning](catalog/upload_reconciliation_2026-12-04.json).
+
+**Versionsprincip:** navigera inom samma revision; kandidatens länkning får inte växla till äldre main. `tools/reconcile_repo.py` körs sist efter WP02.
+
 **Källprincip (författarbeslut 2026-12-02):** En text som författaren själv skriver i en chatt är en primärkälla på samma nivå som Apple Anteckningar, Word, RTF, TXT eller en text i en samlingsfil. Ett separat originaldokument krävs inte. Varje identifierad text får ett eget verkshem, oberoende av källbärare. Källstatus beskriver åtkomst till texten, inte dess litterära status. AI-bearbetningar märks separat.
 
 ## Aktuell datastatus
@@ -66,6 +70,8 @@ python3 tools/wp01_integrity.py
 python3 tools/wp02_reports.py
 python3 tools/author_lock.py
 python3 tools/validate_harp.py
+python3 tools/reconcile_repo.py
+python3 tools/author_lock.py
 ```
 
 GitHub Actions `corpus-statistics.yml` bygger och validerar motsvarande pipeline; endast förslagsbranchen får automatiskt incheckade härledda data. Main uppdateras genom godkänd PR. Källfiler får aldrig raderas eller slås ihop automatiskt enbart på grund av lexikala likheter.

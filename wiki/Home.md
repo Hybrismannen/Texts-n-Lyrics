@@ -1,42 +1,46 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
-- [WP02 – författarskapsanalys och tio rapporter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/reports/WP02/README.md)
+<!-- repo-status:start -->
+> **Aktuell korpus i denna förslagsrevision:** 242 kanoniska källtexter · 258 verkshem · 70 884 ordförekomster · 12 478 distinkta ordformer. 119/119 unika PDF-källor i den senaste leveransen är innehållsavstämda. Två titelposter saknar verifierad fulltext; två ytterligare är redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json) · [PR #11](https://github.com/Hybrismannen/Texts-n-Lyrics/pull/11). Author Lock / RefA HOLD.
+<!-- repo-status:end -->
 
-- [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
+- [WP02 – författarskapsanalys och tio rapporter](../reports/WP02/README.md)
 
-- [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
+- [Publika verk och medverkanden](Publika-verk.md)
 
-- [WP01 – korpusintegritet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/reports/WP01-CORPUS-INTEGRITY.md)
+- [Artistattribuering – regel och granskningskö](Artist-Routing.md)
 
-- [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
+- [WP01 – korpusintegritet](../reports/WP01-CORPUS-INTEGRITY.md)
+
+- [Drift, uppdatering och publiceringsstatus](../REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
 
-- [Verkshem för varje textenhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) – text, metadata, om verket, analys och taggar.
+- [Verkshem för varje textenhet](Verkshem.md) – text, metadata, om verket, analys och taggar.
 
 
 ## Redaktionell kvalitetsstatus
 
-- [Samlad kvalitetsdashboard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Quality-Overview.md)
-- [Artistattribuering och osäkra omnämnanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
-- [Granskade textgränser](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
-- [Källkontrollerade och återstående närläsningar](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
+- [Samlad kvalitetsdashboard](Quality-Overview.md)
+- [Artistattribuering och osäkra omnämnanden](Attribution-Review.md)
+- [Granskade textgränser](Segmentation-Review.md)
+- [Källkontrollerade och återstående närläsningar](Review-Queue.md)
 
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 242 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Analysmetod och tolv dimensioner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
-- [Genre- och formgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
-- [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
+- [Alla 242 unika källtexter med individuella Markdown-sidor](Texts-Index.md)
+- [Analysmetod och tolv dimensioner](Deep-Method.md)
+- [Genre- och formgrupper](Deep-Genres.md)
+- [Artistidentiteter](Deep-Artists.md)
 
 
 [Hem](Home.md) · [Unika texter](Unika-texter.md) · [Verkindex](Verkindex.md) · [Genre och form](Genre-och-form.md) · [Teman](Teman-och-motiv.md) · [Ämnen och fokus](Amnen-och-fokus.md) · [Figurer](Figurer.md) · [Semantik](Semantik.md) · [Redaktionell analys](Redaktionell-analys.md) · [Metod](Korpus-och-metod.md)
 
-> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Separata träffar på #poesi i Apple Anteckningar (72 poster i en skärmbild) och osäkrade chatt- och Drive-original ingår inte. [Källluckor](../catalog/COVERAGE_GAPS.md).
+> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext räknas inte. [Källluckor](../catalog/COVERAGE_GAPS.md).
 
 ## Översikt
 
-| Mått | Verdi |
+| Mått | Värde |
 | --- | --- |
 | Unika källtexter | 242 |
 | Fysiska originalfiler | 252 |
@@ -49,7 +53,7 @@
 
 ## Genre och ursprunglig form
 
-![Arkivfördelning](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/main/analytics/charts/source_families.svg)
+![Arkivfördelning](../analytics/charts/source_families.svg)
 
 | Form/källfamilj | Filer | Andel |
 | --- | --- | --- |
@@ -66,7 +70,7 @@
 
 ## Tematiska signaler
 
-![Temamarkörer](https://raw.githubusercontent.com/Hybrismannen/Texts-n-Lyrics/main/analytics/charts/themes.svg)
+![Temamarkörer](../analytics/charts/themes.svg)
 
 | Tematisk dimension | Filer | Andel | Fördelning |
 | --- | --- | --- | --- |

@@ -6,6 +6,7 @@ import math
 import re
 import sys
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from collections import Counter, defaultdict
 from urllib.parse import quote
 ROOT=Path(__file__).resolve().parents[1]
@@ -14,7 +15,7 @@ import analyze_archive as A
 from editorial_quality import reviewed_note, classify_identity, extract_units, validate_overlap
 from unique_texts import build as build_unique_index
 from artist_routing import route
-BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/"
+BASE="https://github.com/Hybrismannen/Texts-n-Lyrics/blob/"+REF+"/"
 OUT=ROOT/"docs"/"data"
 def rel(p):return p.relative_to(ROOT).as_posix()
 def link(p):return BASE+quote(p,safe="/")
@@ -194,7 +195,7 @@ def main():
     for title in collect_refs():
         name=title.split(" — ")[0]
         pending.append({"title":title,"status":"register_reference","possibly_in_sources":norm(name) in existing_titles})
-    all_files=sorted([p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and not (p.parts and "docs" in p.parts and "data" in p.parts)])
+    all_files=sorted([p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "__pycache__" not in p.parts and not (p.parts and "docs" in p.parts and "data" in p.parts)])
     inventory=[]
     for p in all_files:
         key=rel(p)
@@ -241,7 +242,7 @@ def main():
       "source_genres":dict(genre),"theme_document_frequency":dict(themes),"subject_document_frequency":dict(subjects),
       "top_words":lexical.most_common(100),
       "top_content_words":[[w,n] for w,n in lexical.most_common() if w not in A.STOP and len(w)>2][:100],
-      "inventory_filenames":len(inventory),
+      "inventory_filenames":len(inventory),"inventory_scope":"Files present at build time excluding .git, __pycache__ and docs/data; not the final Git tree count.",
       "editorial_source_checked":sum(d["editorial_review_status"]=="source_checked_ai_interpretation" for d in documents),
       "editorial_unreviewed":sum(d["editorial_review_status"]=="requires_editorial_review" for d in documents),
       "provisional_artist_mentions":sum(bool(d["tentative_performer_ids"]) for d in documents),

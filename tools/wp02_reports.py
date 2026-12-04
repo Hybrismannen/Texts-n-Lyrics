@@ -3,6 +3,7 @@
 No alteration of authorial source files. Qualitative readings are versioned editorial input.
 """
 from pathlib import Path
+from repo_ref import REF, BLOB_BASE, TREE_BASE, RAW_BASE
 from collections import Counter, defaultdict
 from statistics import median, mean
 from urllib.parse import quote
@@ -15,7 +16,7 @@ import publication_intelligence as P
 ROOT=Path(__file__).resolve().parents[1]
 BASE="6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a"
 REPO="https://github.com/Hybrismannen/Texts-n-Lyrics"
-PROPOSAL="intake/fulltext-2026-12-04"
+PROPOSAL=REF
 REPORT=ROOT/"reports"/"WP02"
 def read(path):return json.loads((ROOT/path).read_text(encoding="utf-8"))
 def write(path,body):
