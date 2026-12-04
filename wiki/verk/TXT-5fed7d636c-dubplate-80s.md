@@ -11,7 +11,7 @@
 | Enhet | TXT-5fed7d636c |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Dubplate 80s.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Dubplate%2080s.rtf) |
@@ -40,17 +40,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| sound | 7 | 17 |
-| million | 6 | 6 |
-| vibes | 6 | 11 |
-| look | 4 | 32 |
+| sound | 7 | 22 |
+| million | 6 | 7 |
+| vibes | 6 | 14 |
+| look | 4 | 46 |
 | soundbwy | 3 | 7 |
-| winning | 2 | 2 |
-| exact | 2 | 2 |
-| kill | 2 | 14 |
+| winning | 2 | 4 |
+| exact | 2 | 3 |
+| kill | 2 | 23 |
 | venom | 2 | 1 |
-| desire | 2 | 1 |
-| soundsystem | 2 | 1 |
+| desire | 2 | 2 |
+| soundsystem | 2 | 2 |
 | bizzniz | 2 | 6 |
 
 
@@ -58,16 +58,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| winning | 2 | 2 |
-| exact | 2 | 2 |
+| exact | 2 | 3 |
 | venom | 2 | 1 |
-| desire | 2 | 1 |
-| soundsystem | 2 | 1 |
+| desire | 2 | 2 |
+| soundsystem | 2 | 2 |
 | empire | 2 | 1 |
 | losing | 2 | 1 |
-| rumour | 2 | 2 |
+| rumour | 2 | 3 |
 | liar | 2 | 1 |
-| killed | 2 | 3 |
+| flyer | 2 | 1 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -177,11 +176,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -190,11 +192,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.159 |
-| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.134 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.117 |
-| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.116 |
-| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.092 |
+| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.165 |
+| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.139 |
+| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.125 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.122 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.095 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -232,3 +234,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > intro//
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

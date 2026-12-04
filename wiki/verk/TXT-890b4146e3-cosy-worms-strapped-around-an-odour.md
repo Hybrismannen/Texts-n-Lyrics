@@ -11,7 +11,7 @@
 | Enhet | TXT-890b4146e3 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/Cosy worms strapped around an odour.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Cosy%20worms%20strapped%20around%20an%20odour.rtf) |
@@ -40,15 +40,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| please | 2 | 30 |
-| press | 2 | 3 |
+| please | 2 | 37 |
+| press | 2 | 8 |
 | charts | 2 | 1 |
 | establish | 2 | 1 |
 | marvelous | 2 | 2 |
-| joy | 2 | 1 |
+| joy | 2 | 3 |
 | salvation | 2 | 1 |
-| another | 2 | 14 |
-| kind | 2 | 21 |
+| another | 2 | 18 |
+| kind | 2 | 28 |
 | mystery | 2 | 1 |
 | cosy | 1 | 3 |
 | worms | 1 | 1 |
@@ -58,7 +58,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| press | 2 | 3 |
 | charts | 2 | 1 |
 | establish | 2 | 1 |
 | marvelous | 2 | 2 |
@@ -144,7 +143,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -157,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.071 |
+| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.07 |
 | [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | 0.065 |
 | [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.06 |
 | [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | 0.052 |
-| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.049 |
+| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.052 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -199,3 +198,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > When the haunting starts we will make a scene
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

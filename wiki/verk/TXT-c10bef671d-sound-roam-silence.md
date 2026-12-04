@@ -11,7 +11,7 @@
 | Enhet | TXT-c10bef671d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Sound roam silence.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sound%20roam%20silence.rtf) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| chorus | 3 | 14 |
+| chorus | 3 | 17 |
 | won't | 3 | 2 |
-| side | 3 | 8 |
-| marble | 3 | 2 |
+| side | 3 | 16 |
+| marble | 3 | 3 |
 | placed | 3 | 2 |
-| shine | 3 | 9 |
-| arch | 3 | 1 |
+| shine | 3 | 14 |
+| arch | 3 | 2 |
 | tone | 3 | 4 |
-| give | 3 | 20 |
+| give | 3 | 28 |
 | chance | 3 | 3 |
 | hoam | 3 | 1 |
-| put | 3 | 28 |
+| put | 3 | 41 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,9 +59,9 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | won't | 3 | 2 |
-| marble | 3 | 2 |
+| marble | 3 | 3 |
 | placed | 3 | 2 |
-| arch | 3 | 1 |
+| arch | 3 | 2 |
 | chance | 3 | 3 |
 | hoam | 3 | 1 |
 
@@ -165,13 +165,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -184,11 +185,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | 0.09 |
-| [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.087 |
-| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.07 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.064 |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.063 |
+| [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | 0.087 |
+| [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.085 |
+| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.073 |
+| [The Grace of it all](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.07 |
+| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -226,3 +227,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Champion riddim - Ragga attack
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

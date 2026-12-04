@@ -11,7 +11,7 @@
 | Enhet | TXT-ccadd8e74e |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Generation fo´.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Generation%20fo%C2%B4.rtf) |
@@ -40,25 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| life | 7 | 47 |
-| youth | 5 | 4 |
-| possible | 4 | 2 |
+| life | 7 | 69 |
+| youth | 5 | 6 |
+| possible | 4 | 3 |
 | bawl | 4 | 5 |
-| live | 3 | 30 |
-| own | 3 | 18 |
-| peace | 3 | 7 |
+| live | 3 | 44 |
+| own | 3 | 34 |
+| peace | 3 | 8 |
 | precious | 2 | 2 |
-| old | 2 | 21 |
-| wicked | 2 | 5 |
-| talk | 2 | 23 |
-| badda | 2 | 5 |
+| old | 2 | 26 |
+| wicked | 2 | 7 |
+| talk | 2 | 40 |
+| badda | 2 | 6 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| possible | 4 | 2 |
+| possible | 4 | 3 |
 | precious | 2 | 2 |
 
 
@@ -146,7 +146,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -159,11 +159,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.097 |
-| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.082 |
+| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.095 |
+| [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.087 |
+| [Nah leave mi sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.086 |
+| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.067 |
 | [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.064 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.064 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.059 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -201,3 +201,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > How is it possible, dem a bawl all out
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

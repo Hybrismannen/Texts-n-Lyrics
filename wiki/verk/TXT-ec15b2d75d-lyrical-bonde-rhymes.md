@@ -11,7 +11,7 @@
 | Enhet | TXT-ec15b2d75d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | lyrical-bonde |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| style | 7 | 17 |
+| style | 7 | 22 |
 | dosh | 7 | 1 |
 | yuhr | 6 | 4 |
-| way | 5 | 26 |
-| never | 5 | 29 |
-| hear | 4 | 26 |
-| name | 4 | 17 |
-| betta | 4 | 14 |
-| mind | 4 | 17 |
+| way | 5 | 48 |
+| never | 5 | 63 |
+| hear | 4 | 36 |
+| name | 4 | 21 |
+| betta | 4 | 16 |
+| mind | 4 | 28 |
 | don't | 4 | 16 |
-| lyrical | 4 | 7 |
-| bonde | 4 | 2 |
+| lyrical | 4 | 8 |
+| bonde | 4 | 5 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,15 +59,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | dosh | 7 | 1 |
-| bonde | 4 | 2 |
-| warn | 3 | 1 |
+| warn | 3 | 2 |
 | dere | 3 | 1 |
-| peep | 2 | 3 |
 | gosh | 2 | 1 |
 | posh | 2 | 1 |
-| calling | 2 | 1 |
-| cash | 2 | 3 |
+| calling | 2 | 2 |
 | penetrating | 2 | 3 |
+| crush | 2 | 2 |
+| crime | 2 | 3 |
+| brown | 2 | 3 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -174,13 +174,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **lyrical-bonde**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| lyrical-bonde | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -193,9 +193,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.133 |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.124 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.124 |
+| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.135 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.129 |
+| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.128 |
 | [Till studio session--](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f6db6fe4d8-till-studio-session.md) | 0.121 |
 | [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.111 |
 
@@ -235,3 +235,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > when unno peep a hear it dem shout out Oh gosh
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

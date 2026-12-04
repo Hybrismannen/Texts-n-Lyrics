@@ -11,7 +11,7 @@
 | Enhet | TXT-f5d244d2cb |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Any Kind of.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Any%20Kind%20of.rtf) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| kind | 2 | 21 |
-| dance | 2 | 22 |
+| kind | 2 | 28 |
+| dance | 2 | 27 |
 | slight | 1 | 2 |
 | chance | 1 | 3 |
-| check | 1 | 7 |
-| side | 1 | 8 |
-| distance | 1 | 4 |
-| honestly | 1 | 4 |
-| think | 1 | 10 |
+| check | 1 | 9 |
+| side | 1 | 16 |
+| distance | 1 | 5 |
+| honestly | 1 | 5 |
+| think | 1 | 15 |
 | it's | 1 | 20 |
-| hard | 1 | 20 |
-| look | 1 | 32 |
+| hard | 1 | 30 |
+| look | 1 | 46 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -144,11 +144,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -157,11 +160,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | 0.09 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.086 |
-| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.08 |
-| [Solid Scary](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e58245fcb-solid-scary.md) | 0.07 |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.068 |
+| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | 0.087 |
+| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.085 |
+| [We love when we be dancing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.082 |
+| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.078 |
+| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.076 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -199,3 +202,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > A mi seh any kind a people come a dance
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

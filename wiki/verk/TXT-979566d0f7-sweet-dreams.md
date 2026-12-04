@@ -11,7 +11,7 @@
 | Enhet | TXT-979566d0f7 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Sweet dreams.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sweet%20dreams.rtf) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| tek | 2 | 24 |
-| offer | 1 | 10 |
+| tek | 2 | 29 |
+| offer | 1 | 13 |
 | jah | 1 | 3 |
-| cure | 1 | 2 |
-| longing | 1 | 2 |
+| cure | 1 | 4 |
+| longing | 1 | 4 |
 | sweets | 1 | 1 |
-| abundance | 1 | 3 |
-| sweet | 1 | 10 |
-| tooth | 1 | 1 |
-| feeling | 1 | 9 |
-| sore | 1 | 4 |
-| line | 1 | 13 |
+| abundance | 1 | 4 |
+| sweet | 1 | 13 |
+| tooth | 1 | 2 |
+| feeling | 1 | 12 |
+| sore | 1 | 5 |
+| line | 1 | 18 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -128,11 +128,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
 | --- | --- | --- |
@@ -144,11 +147,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.066 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.059 |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.046 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.042 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.041 |
+| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.067 |
+| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.062 |
+| [The Death of the Golden Tooth Fairy  -  The Dental Plague](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b3021f45e0-the-death-of-the-golden-tooth-fairy-the-dental-plague.md) | 0.048 |
+| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.047 |
+| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8824f6283b-wonder-and-get-lost-please.md) | 0.047 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -186,3 +189,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Just like Jah Cure mi say what Im longing for
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

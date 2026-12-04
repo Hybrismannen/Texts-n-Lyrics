@@ -11,7 +11,7 @@
 | Enhet | TXT-462eb2f7ec |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/ChorusChanging the way of my life my life my life.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/ChorusChanging%20the%20way%20of%20my%20life%20my%20life%20my%20life.doc) |
@@ -40,26 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| life | 6 | 47 |
-| gift | 4 | 1 |
-| about | 4 | 18 |
-| inside | 3 | 17 |
-| it’s | 3 | 8 |
-| changing | 2 | 3 |
-| way | 2 | 26 |
+| life | 6 | 69 |
+| gift | 4 | 2 |
+| about | 4 | 38 |
+| inside | 3 | 25 |
+| it’s | 3 | 13 |
+| changing | 2 | 4 |
+| way | 2 | 48 |
 | styles | 2 | 1 |
-| self | 2 | 11 |
+| self | 2 | 17 |
 | rewrite | 1 | 1 |
-| rules | 1 | 4 |
-| change | 1 | 12 |
+| rules | 1 | 5 |
+| change | 1 | 16 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| gift | 4 | 1 |
-| changing | 2 | 3 |
+| gift | 4 | 2 |
 | styles | 2 | 1 |
 
 
@@ -152,7 +151,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
@@ -171,11 +170,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.079 |
+| [We love when we be dancing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.108 |
+| [Delicately addressing temptations](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad34978ad4-delicately-addressing-temptations.md) | 0.088 |
+| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.08 |
+| [To a friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ed7029ee7-to-a-friend.md) | 0.076 |
 | [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.073 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.071 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.067 |
-| [Daddy Ferma - Ice cold old friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.067 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -213,3 +212,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Rewrite the rules change some styles some styles whoawhoa
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

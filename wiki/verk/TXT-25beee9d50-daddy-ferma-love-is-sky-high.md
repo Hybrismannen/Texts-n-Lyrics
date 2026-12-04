@@ -41,16 +41,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | tree | 20 | 4 |
-| top | 17 | 7 |
-| ease | 16 | 4 |
-| off | 16 | 16 |
-| watch | 12 | 22 |
-| lie | 10 | 10 |
-| ana | 10 | 5 |
-| together | 8 | 11 |
+| top | 17 | 11 |
+| ease | 16 | 5 |
+| off | 16 | 30 |
+| watch | 12 | 27 |
+| lie | 10 | 15 |
+| ana | 10 | 6 |
+| together | 8 | 17 |
 | dung | 8 | 4 |
-| anything | 8 | 6 |
-| sky | 6 | 8 |
+| anything | 8 | 12 |
+| sky | 6 | 11 |
 | tun | 4 | 5 |
 
 
@@ -58,7 +58,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| chosen | 4 | 1 |
+| chosen | 4 | 2 |
 | cuss | 2 | 1 |
 | arrange | 2 | 2 |
 
@@ -166,13 +166,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | title_or_collection_credit | high | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -185,11 +185,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.1 |
-| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | 0.099 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.095 |
-| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.093 |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.092 |
+| [Two shoelace inna tangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | 0.108 |
+| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.105 |
+| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.102 |
+| [Courtesy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ff3c47611c-courtesy.md) | 0.101 |
+| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.1 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -227,3 +227,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Critical hi-fi cuss cuss riddim
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

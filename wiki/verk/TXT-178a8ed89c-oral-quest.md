@@ -11,7 +11,7 @@
 | Enhet | TXT-178a8ed89c |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/Oral quest.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Oral%20quest.rtf) |
@@ -41,16 +41,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | questions | 15 | 2 |
-| ask | 11 | 21 |
-| living | 4 | 10 |
-| need | 3 | 33 |
-| oral | 2 | 1 |
-| live | 2 | 30 |
-| inside | 2 | 17 |
-| scar | 2 | 4 |
-| stand | 2 | 12 |
+| ask | 11 | 39 |
+| living | 4 | 16 |
+| need | 3 | 50 |
+| oral | 2 | 3 |
+| live | 2 | 44 |
+| inside | 2 | 25 |
+| scar | 2 | 5 |
+| stand | 2 | 22 |
 | components | 2 | 2 |
-| answers | 2 | 1 |
+| answers | 2 | 2 |
 | it's | 2 | 20 |
 
 
@@ -59,9 +59,9 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | questions | 15 | 2 |
-| oral | 2 | 1 |
+| oral | 2 | 3 |
 | components | 2 | 2 |
-| answers | 2 | 1 |
+| answers | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -151,7 +151,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -164,11 +164,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
+| [We love when we be dancing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.092 |
 | [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.08 |
-| [Blood first](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3980c3ffeb-blood-first.md) | 0.071 |
+| [The C that is me](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bd6808c5eb-the-c-that-is-me.md) | 0.072 |
 | [Courtesy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ff3c47611c-courtesy.md) | 0.071 |
-| [Daddy Ferma - Ice cold old friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.067 |
-| [Summer breeze](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c798cb72e2-summer-breeze.md) | 0.064 |
+| [Daddy Ferma - Ice cold old friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.069 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -207,3 +207,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Yes, I do ask questions
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

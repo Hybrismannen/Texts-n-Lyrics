@@ -11,7 +11,7 @@
 | Enhet | TXT-69e058af61 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Untitled-archive-01.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf) |
@@ -41,17 +41,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | aks | 3 | 6 |
-| world | 3 | 22 |
-| man | 2 | 53 |
-| pressure | 2 | 7 |
+| world | 3 | 32 |
+| man | 2 | 72 |
+| pressure | 2 | 10 |
 | everywhere | 2 | 3 |
-| bout | 1 | 28 |
-| tell | 1 | 40 |
-| life | 1 | 47 |
-| hard | 1 | 20 |
-| put | 1 | 28 |
-| system | 1 | 6 |
-| try | 1 | 21 |
+| bout | 1 | 46 |
+| tell | 1 | 48 |
+| life | 1 | 69 |
+| hard | 1 | 30 |
+| put | 1 | 41 |
+| system | 1 | 7 |
+| try | 1 | 32 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -139,11 +139,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -152,11 +155,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.119 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.116 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.116 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.108 |
-| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.097 |
+| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.127 |
+| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.121 |
+| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.117 |
+| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.11 |
+| [Sit dun pon di riddm introduce dynamite](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.109 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -194,3 +197,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > He aks who put on di pressure, it is di system who try fi play god
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

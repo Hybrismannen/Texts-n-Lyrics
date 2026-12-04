@@ -40,17 +40,17 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| side | 5 | 8 |
+| side | 5 | 16 |
 | pegasus | 4 | 1 |
 | faxizi | 4 | 1 |
-| never | 4 | 29 |
-| once | 3 | 4 |
-| race | 3 | 3 |
-| fine | 3 | 7 |
-| man | 2 | 53 |
-| story | 2 | 23 |
-| great | 2 | 8 |
-| anything | 2 | 6 |
+| never | 4 | 63 |
+| once | 3 | 11 |
+| race | 3 | 6 |
+| fine | 3 | 9 |
+| man | 2 | 72 |
+| story | 2 | 27 |
+| great | 2 | 9 |
+| anything | 2 | 12 |
 | chances | 2 | 1 |
 
 
@@ -60,7 +60,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | pegasus | 4 | 1 |
 | faxizi | 4 | 1 |
-| race | 3 | 3 |
 | chances | 2 | 1 |
 | races | 2 | 1 |
 | victory | 2 | 1 |
@@ -162,13 +161,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **hy-the-man**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **hy-the-man**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| hy-the-man | title_or_collection_credit | high | Ja |
+| hy-the-man | effective_source_credit | source_credit | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -182,11 +181,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.092 |
-| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | 0.087 |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.082 |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.075 |
-| [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | 0.071 |
+| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.089 |
+| [Delicately addressing temptations](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad34978ad4-delicately-addressing-temptations.md) | 0.087 |
+| [The Grace of it all](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.087 |
+| [Sound roam silence](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c10bef671d-sound-roam-silence.md) | 0.085 |
+| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.079 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -225,3 +224,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Let me tell you a story....
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

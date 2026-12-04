@@ -11,7 +11,7 @@
 | Enhet | TXT-75f315118a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Cinemamurda.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Cinemamurda.rtf) |
@@ -40,26 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| tek | 4 | 24 |
-| dis | 3 | 52 |
-| place | 3 | 19 |
-| watch | 2 | 22 |
-| movie | 2 | 3 |
-| start | 2 | 16 |
-| yah | 2 | 15 |
-| look | 2 | 32 |
-| book | 2 | 1 |
-| nah | 2 | 28 |
-| money | 2 | 14 |
-| back | 2 | 40 |
+| tek | 4 | 29 |
+| dis | 3 | 60 |
+| place | 3 | 27 |
+| watch | 2 | 27 |
+| movie | 2 | 5 |
+| start | 2 | 26 |
+| yah | 2 | 19 |
+| look | 2 | 46 |
+| book | 2 | 2 |
+| nah | 2 | 40 |
+| money | 2 | 18 |
+| back | 2 | 60 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| movie | 2 | 3 |
-| book | 2 | 1 |
+| book | 2 | 2 |
 | owner | 2 | 1 |
 | payback | 2 | 2 |
 
@@ -153,11 +152,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -166,11 +168,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.1 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.083 |
-| [Golddigga treaty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-625fae6ea1-golddigga-treaty.md) | 0.078 |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.077 |
-| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.076 |
+| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.105 |
+| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.086 |
+| [Golddigga treaty](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-625fae6ea1-golddigga-treaty.md) | 0.083 |
+| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.081 |
+| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.08 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -208,3 +210,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > di movie start roll but dis a one yah mi did a seen
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

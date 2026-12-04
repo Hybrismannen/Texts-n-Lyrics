@@ -2,30 +2,18 @@
 
 **Källprincip (författarbeslut 2026-12-02):** En text som författaren själv skriver i en chatt är en primärkälla på samma nivå som Apple Anteckningar, Word, RTF, TXT eller en text i en samlingsfil. Ett separat originaldokument krävs inte. Varje identifierad text får ett eget verkshem, oberoende av källbärare. Källstatus beskriver åtkomst till texten, inte dess litterära status. AI-bearbetningar märks separat.
 
-## Status per 2026-12-02
+## Aktuell datastatus
 
-| Kontrollenhet | Verifierat mått | Källa |
-| --- | ---: | --- |
-| Fysiska originalfiler i GitHub-importen | 120 | `analytics/unique_text_index.json` |
-| Kanoniskt unika källtexter | 117 | `analytics/unique_text_index.json` |
-| Sammanförda dubbletter/versioner | 3 | `analytics/unique_text_index.csv` |
-| Individuella källanalyssidor | 117 | `analytics/deep_analysis_coverage.json` |
-| Segmenterade deltextblock i tre källor | 11 | `docs/data/atlas.json` |
-| AI-källkontrollerade litterära närläsningar | 117 | `analytics/editorial_quality_audit.json` |
-| Mänskligt godkända litterära tolkningar | 0 | `analytics/editorial_quality_audit.json` |
-| Katalogposter med individuella verkshem | 252 | `docs/data/work_homes.json` |
-| Verkshem med original/fulltext | 117 | `docs/data/work_homes.json` |
-| Verkshem med provisoriska deltexter | 11 | `docs/data/work_homes.json` |
-| Verkshem med enbart redaktionell transkription | 2 | `docs/data/work_homes.json` |
-| Verkshem med extern läst fulltext (ej återpublicerad) | 5 | `docs/data/work_homes.json` |
-| Sammansatta verk | 1 | `docs/data/work_homes.json` |
-| Verkshem som väntar på inhämtning av fulltext | 116 | `docs/data/work_homes.json` |
-| Historiska chattitlar i register | 62 | `docs/data/atlas.json` |
-| Titelobservationer från Apple Anteckningar | 94 | `catalog/apple_notes_screenshots.json` |
-| Observerade träffar i appens sökning #poesi | 72 | Skärmbildsmetadata; EJ antal unika verk |
-| Synliga titlar i appens sökning #lyrics | 22 | 20 under Anteckningar och två överst; EJ antal unika verk |
+| Mätetal | Antal |
+| --- | --- |
+| Kanoniska källtexter | 242 |
+| Verkshem | 258 |
+| Fulltextluckor | 2 |
+| Redaktionella transkriptioner | 2 |
+| Källfiler och läskopior med verifierad hash | 368 |
+| Källankrade AI-närläsningar | 117 |
 
-**OBS:** 117, 252, 94, 72, 22 och 62 betyder olika saker och får inte adderas eller likställas med ett verifierat antal litterära verk. Detta är en baslinje vid angivet datum. Dynamiskt kanoniskt antal ska alltid läsas ur de senaste genererade JSON-filerna.
+[WP01-kontrollrapport](reports/WP01-CORPUS-INTEGRITY.md) · [Datakvitto](analytics/wp01_integrity.json).
 
 ## Kanonisk arkitektur
 
@@ -33,7 +21,7 @@
 2. `readable/` – extraktioner för läsning och mätning; inte nya källor.
 3. `catalog/` – bibliografiska belägg, granskningsankare, skärmbildsobservationer och olösta luckor.
 4. `analytics/` – primärstatistik och kontrollrapporter, baserade på en unik källa per text.
-5. `docs/data/` – data till webbdashboarden, inklusive 252 verkshem.
+5. `docs/data/` – data till webbdashboarden, inklusive samtliga registrerade verkshem.
 6. `wiki/verk/` – källbaserad textanalys per kanonisk källa.
 7. `wiki/delverk/` – preliminära segment ur samlingsdokument; aldrig dubbelräknade.
 8. `wiki/referenser/`, `wiki/redaktionella/` – källkontroll för osäkrade original.
@@ -79,12 +67,12 @@ GitHub Actions `corpus-statistics.yml` kör om motsvarande pipeline och skriver 
 
 ## Inhämtning som ännu återstår
 
-- Apple Anteckningar: 72 observerade `#poesi`-träffar har inte exporterats till källfiler. Samtliga 72 observerade titlar finns dokumenterade från tio skärmbilder i katalogen och har individuella verkshem. Ytterligare 22 synliga #lyrics-titlar från tre skärmbilder är registrerade, med 14 nya verkshem och åtta tidigare registrerade. Fulltext är ännu inte inhämtad från Anteckningar.
-- Tidigare ChatGPT-chattar: 62 bibliografiska titlar kräver originaltext och versionskontroll. De ska inte räknas in som 62 nya självständiga verk.
-- Ytterligare Drive-källor: ingen fullständig traversering verifierad.
-- Samlingsdokument: elva preliminära textblock har avgränsats; fullständig verifiering av individuella verk saknas.
-- Mänsklig granskning och originaldatering: 117 källankrade AI-närläsningar har inte godkänts av författaren och datum måste verifieras från originalmetadata.
-- Artistattribuering: skilj titelkreditering från omnämnande i låttext och från upphov.
+- Any many wanna know how we complete
+- Utter disregard for petulant subtleties
+- Nu är det så här!
+- Trubadur O – En kastanj faller sällan ensam
+
+Övriga källversioner och samlingsgränser kan behöva ytterligare kontroll. Se källmanifest och WP01-rapport.
 
 ### Auktoritetsprincip
 

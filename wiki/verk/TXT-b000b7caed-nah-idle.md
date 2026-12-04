@@ -11,7 +11,7 @@
 | Enhet | TXT-b000b7caed |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Nah idle.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Nah%20idle.rtf) |
@@ -42,16 +42,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | whoy | 12 | 2 |
 | aha | 8 | 1 |
-| walk | 8 | 26 |
-| nah | 7 | 28 |
-| man | 5 | 53 |
-| hardship | 4 | 3 |
-| live | 4 | 30 |
+| walk | 8 | 31 |
+| nah | 7 | 40 |
+| man | 5 | 72 |
+| hardship | 4 | 4 |
+| live | 4 | 44 |
 | relative | 4 | 1 |
-| head | 4 | 13 |
-| seem | 4 | 4 |
+| head | 4 | 14 |
+| seem | 4 | 7 |
 | gloomy | 4 | 1 |
-| stop | 4 | 25 |
+| stop | 4 | 32 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,7 +59,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | whoy | 12 | 2 |
-| hardship | 4 | 3 |
 | relative | 4 | 1 |
 | gloomy | 4 | 1 |
 | yaaoww | 4 | 1 |
@@ -158,11 +157,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
-_Ingen artistkredit återfanns i den definierade modellen._
+| Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
+| --- | --- | --- | --- |
+| daddy-ferma | author_rule_applied | provisional | Ja |
+
 
 _Inga namn ur det begränsade referenslexikonet identifierades._
 Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
@@ -171,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.09 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.072 |
-| [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | 0.067 |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.061 |
-| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.056 |
+| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.089 |
+| [Daddy Ferma - Future passion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747a621e04-daddy-ferma-future-passion.md) | 0.071 |
+| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.07 |
+| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.062 |
+| [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.061 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -213,3 +215,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Nah idle
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

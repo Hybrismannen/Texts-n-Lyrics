@@ -11,7 +11,7 @@
 | Enhet | TXT-fe77c291ca |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Interrogation X.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Interrogation%20X.rtf) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| nah | 6 | 28 |
-| again | 3 | 24 |
-| anyting | 3 | 8 |
-| man | 3 | 53 |
-| riddim | 2 | 44 |
+| nah | 6 | 40 |
+| again | 3 | 36 |
+| anyting | 3 | 9 |
+| man | 3 | 72 |
+| riddim | 2 | 47 |
 | doo | 2 | 1 |
 | goo | 2 | 2 |
-| done | 2 | 19 |
-| simple | 2 | 7 |
-| ting | 2 | 31 |
-| try | 2 | 21 |
-| play | 2 | 19 |
+| done | 2 | 25 |
+| simple | 2 | 9 |
+| ting | 2 | 48 |
+| try | 2 | 32 |
+| play | 2 | 32 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,7 +59,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | harbour | 2 | 2 |
-| shock | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -158,7 +157,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
@@ -174,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.115 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.092 |
-| [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | 0.086 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.085 |
-| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.084 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.122 |
+| [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.106 |
+| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.098 |
+| [Black belt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c13b677b6e-black-belt.md) | 0.092 |
+| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.088 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -216,3 +215,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Interrogation X
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

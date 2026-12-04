@@ -11,7 +11,7 @@
 | Enhet | TXT-8b7ffed0fd |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dubplate |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/dubplates/Oversize selecta dubplate cut.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/dubplates/Oversize%20selecta%20dubplate%20cut.doc) |
@@ -41,26 +41,23 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | oversize | 22 | 4 |
-| kill | 17 | 14 |
-| sound | 14 | 17 |
-| million | 12 | 6 |
-| vibes | 12 | 11 |
-| gonna | 12 | 13 |
-| selecta | 8 | 10 |
-| loose | 6 | 14 |
-| weight | 5 | 9 |
-| maybe | 5 | 17 |
+| kill | 17 | 23 |
+| sound | 14 | 22 |
+| million | 12 | 7 |
+| vibes | 12 | 14 |
+| gonna | 12 | 18 |
+| selecta | 8 | 11 |
+| loose | 6 | 18 |
+| weight | 5 | 10 |
+| maybe | 5 | 29 |
 | select | 5 | 6 |
-| betta | 5 | 14 |
+| betta | 5 | 16 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| blend | 5 | 2 |
-| skill | 5 | 3 |
-| sence | 2 | 3 |
 | selectabwy | 2 | 3 |
 
 
@@ -164,13 +161,14 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
 | daddy-ferma | body_mention_only | low | Nej |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -183,11 +181,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.612 |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.494 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.22 |
-| [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5fed7d636c-dubplate-80s.md) | 0.159 |
-| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.154 |
+| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.623 |
+| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.507 |
+| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.23 |
+| [Dubplate 80s](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5fed7d636c-dubplate-80s.md) | 0.165 |
+| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.161 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -225,3 +223,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Million Vibes Sound gwaan teach dem soundbwy who are to lazy to learn dem trade
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -11,7 +11,7 @@
 | Enhet | TXT-41fc4014eb |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/Pikant är livet.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Pikant%20%C3%A4r%20livet.rtf) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| vara | 5 | 6 |
-| fan | 3 | 1 |
+| vara | 5 | 26 |
+| fan | 3 | 6 |
 | pikant | 2 | 1 |
-| livet | 2 | 2 |
-| sant | 2 | 2 |
+| livet | 2 | 14 |
+| sant | 2 | 4 |
 | vunnit | 2 | 1 |
 | priset | 2 | 1 |
 | singlar | 2 | 1 |
 | slant | 2 | 1 |
 | konturen | 2 | 1 |
-| visa | 1 | 3 |
-| dikt | 1 | 3 |
+| visa | 1 | 4 |
+| dikt | 1 | 4 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -59,8 +59,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | pikant | 2 | 1 |
-| livet | 2 | 2 |
-| sant | 2 | 2 |
 | vunnit | 2 | 1 |
 | priset | 2 | 1 |
 | singlar | 2 | 1 |
@@ -153,7 +151,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -169,11 +167,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.062 |
-| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.051 |
-| [Triumf för é allt. - dikt-visa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-46d27d708d-triumf-for-e-allt-dikt-visa.md) | 0.034 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.03 |
-| [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d440497706-hostrost-hostrusk.md) | 0.026 |
+| [En mittfältare mitt i livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.061 |
+| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.059 |
+| [Bygg en bro till vår mentala Ö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 0.044 |
+| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.043 |
+| [Till alla er som har grattt och kommer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ce61002937-till-alla-er-som-har-grattt-och-kommer.md) | 0.041 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -212,3 +210,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Pikant är livet.
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Närläsningskö – redaktionell validering
 
-**Status:** 117 av 117 har fått källankrad AI-tolkning; 0 återstår. Alla 117 har redan kvantitativa analyssidor.
+**Status:** 117 av 242 har fått källankrad AI-tolkning; 125 återstår. Alla 242 har redan kvantitativa analyssidor.
 
 Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en rangordning av verkens litterära värde.
 
@@ -130,5 +130,130 @@ Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en ra
 
 | Text | Ord | Prioritet | Obekräftad artistidentitet |
 | --- | --- | --- | --- |
+| [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md) | 1043 | P2: längre text / blandad form | — |
+| [Etiqutour and the Empriciation Manifesto](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-941b7264da-etiqutour-and-the-empriciation-manifesto.md) | 914 | P2: längre text / blandad form | — |
+| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 831 | P2: längre text / blandad form | — |
+| [Anywhere we go there is a story to be heard  -  Volver mere atoma](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 596 | P2: längre text / blandad form | — |
+| [Wondering Heights](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a6b5cc5415-wondering-heights.md) | 559 | P2: längre text / blandad form | — |
+| [AI models are less fun than models](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0f6e4e2cab-ai-models-are-less-fun-than-models.md) | 552 | P2: längre text / blandad form | — |
+| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 542 | P3: närläsning | — |
+| [Julen värmer vissa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ae5766bcd-julen-varmer-vissa.md) | 535 | P3: närläsning | — |
+| [The Death of the Golden Tooth Fairy  -  The Dental Plague](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b3021f45e0-the-death-of-the-golden-tooth-fairy-the-dental-plague.md) | 523 | P3: närläsning | — |
+| [Sippin on sin n juice](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-82fe38c60d-sippin-on-sin-n-juice.md) | 483 | P3: närläsning | — |
+| [Trespassing my odds](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-74f45f0cb1-trespassing-my-odds.md) | 482 | P3: närläsning | — |
+| [Front Row Hideout](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b5bbc29660-front-row-hideout.md) | 478 | P3: närläsning | — |
+| [En typis obelisk i arslet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 475 | P3: närläsning | — |
+| [En mittfältare mitt i livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 464 | P3: närläsning | — |
+| [The Homo Sapian involuntarily Arsonist](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-497eb9076b-the-homo-sapian-involuntarily-arsonist.md) | 463 | P3: närläsning | — |
+| [Glitch](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-48d68e4c95-glitch.md) | 454 | P3: närläsning | — |
+| [Bakom orden intet nytt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b560443641-bakom-orden-intet-nytt.md) | 422 | P3: närläsning | — |
+| [Lyrical Bonde – Brand ny stil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 414 | P3: närläsning | — |
+| [So they say  -  I been around since early one day](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 411 | P3: närläsning | — |
+| [Contemporary Killing Seasons](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c734e2586a-contemporary-killing-seasons.md) | 382 | P3: närläsning | — |
+| [Ögon som fryser  -  Blickar som värmer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 382 | P3: närläsning | — |
+| [To her - To hear - To here (to Jabou)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3aac2f653b-to-her-to-hear-to-here-to-jabou.md) | 379 | P3: närläsning | — |
+| [The Grace of it all](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dc2c8a2a89-the-grace-of-it-all.md) | 376 | P3: närläsning | — |
+| [She made it  -  A girl and a boy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ea3afb073-she-made-it-a-girl-and-a-boy.md) | 370 | P3: närläsning | — |
+| [Länge sen tre](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-52dd3823d6-lange-sen-tre.md) | 364 | P3: närläsning | — |
+| [An aboundance of love](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a25453c465-an-aboundance-of-love.md) | 362 | P3: närläsning | — |
+| [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | 357 | P3: närläsning | — |
+| [The C that is me](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bd6808c5eb-the-c-that-is-me.md) | 355 | P3: närläsning | — |
+| [Ovanför kansliet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-17bd37ed64-ovanfor-kansliet.md) | 352 | P3: närläsning | — |
+| [Sjurätters matprosa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-794a2b5d48-sjuratters-matprosa.md) | 349 | P3: närläsning | — |
+| [On Gaza – In Gaza – Being Gaza](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-18b91ff660-on-gaza-in-gaza-being-gaza.md) | 345 | P3: närläsning | — |
+| [A unused gun wins the battle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 340 | P3: närläsning | — |
+| [En text till en youghurt (blåbär)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 332 | P3: närläsning | — |
+| [Diamonds & Fruit](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-584007e182-diamonds-fruit.md) | 329 | P3: närläsning | — |
+| [It would actually have been resolved](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e42fca8d36-it-would-actually-have-been-resolved.md) | 329 | P3: närläsning | — |
+| [Illusionist varannan fredag](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 324 | P3: närläsning | — |
+| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 318 | P3: närläsning | — |
+| [Ett moment klockan 22](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4d447a72be-ett-moment-klockan-22.md) | 318 | P3: närläsning | — |
+| [To a friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ed7029ee7-to-a-friend.md) | 314 | P3: närläsning | — |
+| [Alla sover sött](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cfe4e6fa1d-alla-sover-sott.md) | 306 | P3: närläsning | — |
+| [Lyrics till Wolverine dans](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 304 | P3: närläsning | — |
+| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8824f6283b-wonder-and-get-lost-please.md) | 300 | P3: närläsning | — |
+| [Bromsmedicinen som försvann](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e4d5dcfc68-bromsmedicinen-som-forsvann.md) | 299 | P3: närläsning | — |
+| [En tidafördriven lexikån](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-90917703d0-en-tidafordriven-lexikan.md) | 298 | P3: närläsning | — |
+| [Reder ut oreda…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0222a5f1c2-reder-ut-oreda.md) | 294 | P3: närläsning | — |
+| [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e10810c35f-atlas-to-di-wap.md) | 280 | P3: närläsning | — |
+| [Strength of a QCMBR  -  A poem about a Poem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md) | 276 | P3: närläsning | — |
+| [Varför äter vi ofta oss själva](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 267 | P3: närläsning | — |
+| [Kärlekens plasticitet - i en tid av åderl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-677b39b0bf-karlekens-plasticitet-i-en-tid-av-aderl.md) | 266 | P3: närläsning | — |
+| [Bygg en bro till vår mentala Ö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 264 | P3: närläsning | — |
+| [Travers -](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e55d6a24bb-travers.md) | 260 | P3: närläsning | — |
+| [Det bästa är  -  Blodigeln distanslöpning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 257 | P3: närläsning | — |
+| [Däribland en smula stillhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1abba2a508-daribland-en-smula-stillhet.md) | 254 | P3: närläsning | — |
+| [The Awakening](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-091db5a18d-the-awakening.md) | 249 | P3: närläsning | — |
+| [Unboxing heist, a cypher wid a far out schematic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b0dd4476be-unboxing-heist-a-cypher-wid-a-far-out-schematic.md) | 246 | P3: närläsning | — |
+| [Rund smak & Tvärs kast](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ba5e445e16-rund-smak-tvars-kast.md) | 245 | P3: närläsning | — |
+| [How aboy that](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-caa6bdff47-how-aboy-that.md) | 244 | P3: närläsning | — |
+| [Slöseriet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d62c9a848f-sloseriet.md) | 242 | P3: närläsning | — |
+| [Waking up to the sound of the ancient](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-511d80bc35-waking-up-to-the-sound-of-the-ancient.md) | 241 | P3: närläsning | — |
+| [Crea](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-89a4617568-crea.md) | 240 | P3: närläsning | — |
+| [Emmalj -  Så särsdeles](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bec8f15d53-emmalj-sa-sarsdeles.md) | 240 | P3: närläsning | — |
+| [The Whisperer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-45124a8221-the-whisperer.md) | 239 | P3: närläsning | — |
+| [Nya tider är alltid här](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 238 | P3: närläsning | — |
+| [Tremble](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-04f1cb07d0-tremble.md) | 237 | P3: närläsning | — |
+| [Vad betyder förlåt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6eb475bb7-vad-betyder-forlat.md) | 234 | P3: närläsning | — |
+| [Önskar vitt och brett](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-11d3553a56-onskar-vitt-och-brett.md) | 229 | P3: närläsning | — |
+| [Sit dun pon di riddm introduce dynamite](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 226 | P3: närläsning | — |
+| [Now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7551c4afb4-now.md) | 225 | P3: närläsning | — |
+| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 221 | P3: närläsning | — |
+| [We love when we be dancing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 214 | P3: närläsning | — |
+| [Min första punk-text (typ) om julen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5db20d97cf-min-forsta-punk-text-typ-om-julen.md) | 213 | P3: närläsning | — |
+| [Delicately addressing temptations](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad34978ad4-delicately-addressing-temptations.md) | 211 | P3: närläsning | — |
+| [Folk-Mord-Slut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-87dae4e603-folk-mord-slut.md) | 209 | P3: närläsning | — |
+| [Modern Angel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6cdc109dd4-modern-angel.md) | 209 | P3: närläsning | — |
+| [Till Salu](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-599a4b0ed4-till-salu.md) | 207 | P3: närläsning | — |
+| [Love Algebra](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2802354c93-love-algebra.md) | 203 | P3: närläsning | — |
+| [Går på glas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ed33ec4de0-gar-pa-glas.md) | 202 | P3: närläsning | — |
+| [Gemener](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-519575a5e3-gemener.md) | 200 | P3: närläsning | — |
+| [Wealth inside](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bee1fe127d-wealth-inside.md) | 197 | P3: närläsning | — |
+| [Message from di yard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2fd39b40e2-message-from-di-yard.md) | 196 | P3: närläsning | — |
+| [There is no benevolent benefits](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a2d365fa16-there-is-no-benevolent-benefits.md) | 195 | P3: närläsning | — |
+| [Hantverket: Nervlåtning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2239e8cb76-hantverket-nervlatning.md) | 194 | P3: närläsning | — |
+| [Eventually](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6b99c85795-eventually.md) | 188 | P3: närläsning | — |
+| [A warriors interior](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5d96c0ded5-a-warriors-interior.md) | 184 | P3: närläsning | — |
+| [Hrämndeologi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f65b1b5b99-hramndeologi.md) | 178 | P3: närläsning | — |
+| [Ett medikament för is](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b483eb4f62-ett-medikament-for-is.md) | 177 | P3: närläsning | — |
+| [I do think…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b50dbfd541-i-do-think.md) | 177 | P3: närläsning | — |
+| [Spirulina from the Ironclad city](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-07f0949c87-spirulina-from-the-ironclad-city.md) | 176 | P3: närläsning | — |
+| [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-12bc5cd9b4-i-am-lyrically-gifted.md) | 171 | P3: närläsning | — |
+| [Ironisk Yoga](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d7aab959f4-ironisk-yoga.md) | 166 | P3: närläsning | — |
+| [Pappa Panda Pilot](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-edc8517eda-pappa-panda-pilot.md) | 159 | P3: närläsning | — |
+| [The Tilt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a99da70df0-the-tilt.md) | 156 | P3: närläsning | — |
+| [Trance Europe Express](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f846dcc782-trance-europe-express.md) | 155 | P3: närläsning | — |
+| [Allt eller tinget](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e234f9848c-allt-eller-tinget.md) | 150 | P3: närläsning | — |
+| [Till alla er som har grattt och kommer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ce61002937-till-alla-er-som-har-grattt-och-kommer.md) | 148 | P3: närläsning | — |
+| [Täljer & Yxar](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0255499d37-taljer-yxar.md) | 148 | P3: närläsning | — |
+| [Tellusen & Terrängen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6dc196d309-tellusen-terrangen.md) | 142 | P3: närläsning | — |
+| [The graunlarity of you](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d39022fa09-the-graunlarity-of-you.md) | 141 | P3: närläsning | — |
+| [A woman who feeds from the shadow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-df84452431-a-woman-who-feeds-from-the-shadow.md) | 139 | P3: närläsning | — |
+| [Mr Mayhem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5ba891f4d3-mr-mayhem.md) | 129 | P3: närläsning | — |
+| [Vårätt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be320978c7-varatt.md) | 128 | P3: närläsning | — |
+| [Drift](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d04718489d-drift.md) | 124 | P3: närläsning | — |
+| [Undran om var gränsen går -](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0261f4d89f-undran-om-var-gransen-gar.md) | 118 | P3: närläsning | — |
+| [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b19171bdf6-ohm.md) | 116 | P3: närläsning | — |
+| [Tema -  Jag Vill Också Ha!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cab310f9ad-tema-jag-vill-ocksa-ha.md) | 116 | P3: närläsning | — |
+| [Flätar och flätar](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0091fcc71d-flatar-och-flatar.md) | 114 | P3: närläsning | — |
+| [Ashe: Hem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee36e6e025-ashe-hem.md) | 111 | P3: närläsning | — |
+| [Välkommen till dig](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-867138343d-valkommen-till-dig.md) | 110 | P3: närläsning | — |
+| [Just a…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d699ea9f0d-just-a.md) | 108 | P3: närläsning | — |
+| [Angles of Licorice](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0bc50cc8ea-angles-of-licorice.md) | 107 | P3: närläsning | — |
+| [Coura est un vent qui fait respirer le cœur](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cde4b9daa9-coura-est-un-vent-qui-fait-respirer-le-c-ur.md) | 106 | P3: närläsning | — |
+| [Whirlwind lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c25662311d-whirlwind-lovin.md) | 97 | P3: närläsning | — |
+| [Battle of two royales](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e368653230-battle-of-two-royales.md) | 94 | P3: närläsning | — |
+| [Emberance](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f80ea9da86-emberance.md) | 93 | P3: närläsning | — |
+| [Circles](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c51cc96bc3-circles.md) | 88 | P3: närläsning | — |
+| [Natten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cc3783022d-natten.md) | 73 | P3: närläsning | — |
+| [Den där](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6ab4e56dfc-den-dar.md) | 67 | P3: närläsning | — |
+| [Vårsådd  -  Höstsådd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-71ee9bc861-varsadd-hostsadd.md) | 51 | P3: närläsning | — |
+| [The lumnious haze is now upon](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6b1505357-the-lumnious-haze-is-now-upon.md) | 47 | P3: närläsning | — |
+| [Tempura](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e23877c948-tempura.md) | 40 | P3: närläsning | — |
+| [Talar tillbaka](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06e3209f5-talar-tillbaka.md) | 36 | P3: närläsning | — |
+| [Trägen terräng](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65427b2079-tragen-terrang.md) | 29 | P3: närläsning | — |
+| [A bit of a tragedy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4a952b7b2d-a-bit-of-a-tragedy.md) | 27 | P3: närläsning | — |
+| [When inna di studio](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-336beb69bb-when-inna-di-studio.md) | 23 | P3: närläsning | — |
+| [Spiller](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-747266c6f8-spiller.md) | 17 | P3: närläsning | — |
 
 Framtida granskning ska dokumentera faktisk rubrik, textrader som evidens, tolkningens status och redaktionell säkerhet. Ingen text bör förses med påhittad upphovsperson eller originaldatering.

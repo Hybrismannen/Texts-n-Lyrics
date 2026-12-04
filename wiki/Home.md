@@ -1,6 +1,10 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
-- [HARP / RefA – käll- och referensaudit](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp)
+- [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
+
+- [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
+
+- [WP01 – korpusintegritet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/reports/WP01-CORPUS-INTEGRITY.md)
 
 - [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
@@ -18,7 +22,7 @@
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 117 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+- [Alla 242 unika källtexter med individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
 - [Analysmetod och tolv dimensioner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
 - [Genre- och formgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
 - [Artistidentiteter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
@@ -32,14 +36,14 @@
 
 | Mått | Verdi |
 | --- | --- |
-| Unika källtexter | 117 |
-| Fysiska originalfiler | 120 |
-| Dubbletter eller versioner (ej räknade) | 3 |
+| Unika källtexter | 242 |
+| Fysiska originalfiler | 252 |
+| Dubbletter eller versioner (ej räknade) | 10 |
 | Läskopior (räknas ej separat) | 116 |
-| Ordförekomster (inklusive upprepade refränger) | 37,971 |
-| Ordförekomster efter upprepade rader tagits bort | 32,091 |
-| Distinkta ordformer | 5,941 |
-| Sammanslagna textfamiljer | 3 |
+| Ordförekomster (inklusive upprepade refränger) | 70,884 |
+| Ordförekomster efter upprepade rader tagits bort | 64,403 |
+| Distinkta ordformer | 12,478 |
+| Sammanslagna textfamiljer | 10 |
 
 ## Genre och ursprunglig form
 
@@ -47,16 +51,16 @@
 
 | Form/källfamilj | Filer | Andel |
 | --- | --- | --- |
-| Musiklyrik / dancehall-reggae (blandat) | 64 | 54.7 % |
-| Inspelningslyrik (blandat) | 18 | 15.4 % |
-| Dikt och prosalyrik | 13 | 11.1 % |
-| Dubplate | 6 | 5.1 % |
-| Fristående text | 5 | 4.3 % |
-| Fristående låtprojekt | 5 | 4.3 % |
-| Grime / junglist | 2 | 1.7 % |
-| Övrig sångtext | 2 | 1.7 % |
-| Dikt i samtalsarkiv | 1 | 0.9 % |
-| Svensk rap / visa | 1 | 0.9 % |
+| Dikt och prosalyrik | 103 | 42.6 % |
+| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.6 % |
+| Inspelningslyrik (blandat) | 18 | 7.4 % |
+| Fristående text | 13 | 5.4 % |
+| Dubplate | 6 | 2.5 % |
+| Fristående låtprojekt | 5 | 2.1 % |
+| Grime / junglist | 2 | 0.8 % |
+| Övrig sångtext | 2 | 0.8 % |
+| Dikt i samtalsarkiv | 1 | 0.4 % |
+| Svensk rap / visa | 1 | 0.4 % |
 
 ## Tematiska signaler
 
@@ -64,16 +68,16 @@
 
 | Tematisk dimension | Filer | Andel | Fördelning |
 | --- | --- | --- | --- |
-| Musik, ljud och dans | 43 | 36.8 % | ▰▰▰▰▰▰ |
-| Liv, existens och identitet | 37 | 31.6 % | ▰▰▰▰▰ |
-| Tid, minne och förändring | 28 | 23.9 % | ▰▰▰▰ |
-| Språk, kunskap och tänkande | 28 | 23.9 % | ▰▰▰▰ |
-| Vardag, hem och arbete | 15 | 12.8 % | ▰▰ |
-| Konflikt, hot och våld | 14 | 12.0 % | ▰▰ |
-| Natur, rum och kosmos | 13 | 11.1 % | ▰▰ |
-| Kärlek och relationer | 13 | 11.1 % | ▰▰ |
-| Solidaritet och gemenskap | 8 | 6.8 % | ▰ |
-| Politik, makt och ojämlikhet | 5 | 4.3 % | ▰ |
+| Liv, existens och identitet | 60 | 24.8 % | ▰▰▰▰ |
+| Musik, ljud och dans | 51 | 21.1 % | ▰▰▰ |
+| Tid, minne och förändring | 40 | 16.5 % | ▰▰ |
+| Språk, kunskap och tänkande | 40 | 16.5 % | ▰▰ |
+| Konflikt, hot och våld | 21 | 8.7 % | ▰ |
+| Kärlek och relationer | 19 | 7.9 % | ▰ |
+| Vardag, hem och arbete | 18 | 7.4 % | ▰ |
+| Natur, rum och kosmos | 15 | 6.2 % | ▰ |
+| Solidaritet och gemenskap | 9 | 3.7 % | ▰ |
+| Politik, makt och ojämlikhet | 6 | 2.5 % | ▰ |
 
 ## Vidare analys
 

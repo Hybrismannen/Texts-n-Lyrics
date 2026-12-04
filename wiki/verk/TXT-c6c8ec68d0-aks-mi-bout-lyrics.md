@@ -11,7 +11,7 @@
 | Enhet | TXT-c6c8ec68d0 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Aks mi bout lyrics.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Aks%20mi%20bout%20lyrics.doc) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| lyrics | 4 | 23 |
-| fine | 4 | 7 |
-| tek | 3 | 24 |
-| same | 3 | 24 |
+| lyrics | 4 | 30 |
+| fine | 4 | 9 |
+| tek | 3 | 29 |
+| same | 3 | 31 |
 | aks | 2 | 6 |
-| bout | 2 | 28 |
+| bout | 2 | 46 |
 | waant | 2 | 1 |
 | peter | 2 | 2 |
 | tosh | 2 | 1 |
-| daddy | 1 | 43 |
-| ferma | 1 | 41 |
-| chat | 1 | 13 |
+| daddy | 1 | 49 |
+| ferma | 1 | 45 |
+| chat | 1 | 15 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -153,7 +153,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **daddy-ferma**.
 
@@ -172,11 +172,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | 0.09 |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.074 |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.074 |
-| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.073 |
-| [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | 0.071 |
+| [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | 0.092 |
+| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.081 |
+| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.08 |
+| [Ovastand](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16cce504b6-ovastand.md) | 0.078 |
+| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.073 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -214,3 +214,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > If yuh a aks mi bout lyrics! What is dat?
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

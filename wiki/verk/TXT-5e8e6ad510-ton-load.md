@@ -11,7 +11,7 @@
 | Enhet | TXT-5e8e6ad510 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående text |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/other/Ton Load.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt) |
@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| ton | 9 | 3 |
-| load | 9 | 4 |
-| non | 7 | 1 |
-| bad | 6 | 24 |
+| ton | 9 | 4 |
+| load | 9 | 8 |
+| non | 7 | 20 |
+| bad | 6 | 29 |
 | whut | 5 | 1 |
-| full | 5 | 12 |
+| full | 5 | 25 |
 | aks | 4 | 6 |
 | coppa | 4 | 2 |
 | fret | 4 | 4 |
-| ask | 4 | 21 |
+| ask | 4 | 39 |
 | how’s | 4 | 1 |
-| bet | 4 | 2 |
+| bet | 4 | 5 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -61,12 +61,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | whut | 5 | 1 |
 | coppa | 4 | 2 |
 | how’s | 4 | 1 |
-| what’s | 2 | 2 |
-| taste | 2 | 3 |
-| read | 2 | 3 |
-| joke | 2 | 3 |
+| what’s | 2 | 3 |
 | facist | 2 | 2 |
-| can’t | 2 | 3 |
 | jimmy | 2 | 2 |
 
 
@@ -179,7 +175,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -192,11 +188,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.111 |
-| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.098 |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.097 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.094 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.091 |
+| [Contemporary Killing Seasons](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c734e2586a-contemporary-killing-seasons.md) | 0.125 |
+| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.116 |
+| [Glitch](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-48d68e4c95-glitch.md) | 0.108 |
+| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.107 |
+| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.106 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -234,3 +230,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > When you aks me, whut yuh get
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

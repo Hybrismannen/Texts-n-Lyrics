@@ -71,11 +71,17 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Verks-ID | W-2c1dfb33f0ab |
 | Källstatus | Verifierad kanonisk källtext |
 | Identitet | Titelbaserad katalogpost; inte verifierad självständig verkidentitet |
-| Författarskap | Linus Fast enligt arkivkontext; individuellt upphov ej kontrollerat |
+| Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
+| Källans titel | A mans life is woeful |
 | Arkivgrupp | Dikt och prosalyrik |
-| Artistkreditering | Ingen fastställd |
+| Artist-/författarkreditering | Linus Fast |
+| Attribueringsregel | existing_literary_scope |
+| Attribueringsstatus | provisional_source_routed |
+| Språk-/genrebasis | en / poetry |
+| Historisk källkreditering | Ingen |
+| Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
 | Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20mans%20life%20is%20woeful.rtf) |
 | Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3afd022d49-a-mans-life-is-woeful.md) |

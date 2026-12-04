@@ -11,7 +11,7 @@
 | Enhet | TXT-961cf9a9b1 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Fristående text |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/other/Svensk text.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Svensk%20text.txt) |
@@ -40,26 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| ofta | 2 | 1 |
-| gräver | 2 | 1 |
-| varannan | 1 | 1 |
-| ser | 1 | 2 |
-| lika | 1 | 6 |
+| ofta | 2 | 9 |
+| gräver | 2 | 2 |
+| varannan | 1 | 3 |
+| ser | 1 | 16 |
+| lika | 1 | 18 |
 | snacka | 1 | 1 |
 | makter | 1 | 1 |
 | högre | 1 | 2 |
-| upp | 1 | 8 |
-| vissa | 1 | 2 |
-| lyssna | 1 | 4 |
-| mitt | 1 | 3 |
+| upp | 1 | 41 |
+| vissa | 1 | 12 |
+| lyssna | 1 | 7 |
+| mitt | 1 | 16 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| ofta | 2 | 1 |
-| gräver | 2 | 1 |
+| gräver | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -129,7 +128,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -142,11 +141,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.088 |
-| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.055 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.049 |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.044 |
-| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.043 |
+| [Varför äter vi ofta oss själva](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.076 |
+| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.073 |
+| [Slöseriet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d62c9a848f-sloseriet.md) | 0.073 |
+| [Illusionist varannan fredag](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.064 |
+| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.063 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -184,3 +183,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Alltid lika ofta, snacka ofta
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

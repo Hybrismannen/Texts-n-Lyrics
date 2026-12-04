@@ -40,18 +40,18 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| waiting | 12 | 6 |
+| waiting | 12 | 15 |
 | critical | 9 | 2 |
 | hi-fi | 9 | 6 |
-| time | 9 | 35 |
-| night | 9 | 16 |
-| moon | 6 | 4 |
-| dis | 5 | 52 |
-| tune | 4 | 11 |
-| tunes | 4 | 6 |
-| sound | 4 | 17 |
+| time | 9 | 56 |
+| night | 9 | 24 |
+| moon | 6 | 7 |
+| dis | 5 | 60 |
+| tune | 4 | 14 |
+| tunes | 4 | 7 |
+| sound | 4 | 22 |
 | citical | 3 | 1 |
-| arrive | 3 | 3 |
+| arrive | 3 | 4 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -60,10 +60,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | critical | 9 | 2 |
 | citical | 3 | 1 |
-| arrive | 3 | 3 |
 | loyal | 2 | 1 |
-| royal | 2 | 3 |
-| dress | 2 | 3 |
 | casual | 2 | 1 |
 
 
@@ -173,13 +170,13 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **daddy-ferma**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **daddy-ferma**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
 | Artist | Källkoppling | Säkerhetsnivå | Påverkar artiststatistiken |
 | --- | --- | --- | --- |
-| daddy-ferma | source_header_or_persona_declaration | medium | Ja |
+| daddy-ferma | author_rule_applied | provisional | Ja |
 
 
 | Namn i den fördefinierade figurordlistan | Klass | Nämningar |
@@ -192,11 +189,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.13 |
-| [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | 0.122 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.107 |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.106 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.106 |
+| [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.14 |
+| [Jungelist massive - Live Lyrics bleeps](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-857d22aaab-jungelist-massive-live-lyrics-bleeps.md) | 0.128 |
+| [So they say  -  I been around since early one day](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.116 |
+| [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.111 |
+| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.11 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -234,3 +231,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Waiting for the moon, yuh know its dat time of the night
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -11,7 +11,7 @@
 | Enhet | TXT-3e25471c6a |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Musiklyrik / dancehall-reggae (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/lyrics/Picknick rende vouz.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Picknick%20rende%20vouz.doc) |
@@ -43,15 +43,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | laa | 8 | 1 |
 | lalala | 6 | 1 |
 | lala | 5 | 1 |
-| time | 3 | 35 |
-| day | 2 | 16 |
-| upp | 2 | 8 |
-| ton | 2 | 3 |
-| stay | 2 | 17 |
-| little | 2 | 6 |
-| longer | 2 | 6 |
-| way | 2 | 26 |
-| let | 2 | 20 |
+| time | 3 | 56 |
+| day | 2 | 27 |
+| upp | 2 | 41 |
+| ton | 2 | 4 |
+| stay | 2 | 23 |
+| little | 2 | 10 |
+| longer | 2 | 10 |
+| way | 2 | 48 |
+| let | 2 | 37 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -155,7 +155,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -169,10 +169,10 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.081 |
-| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 0.076 |
+| [Tremble](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-04f1cb07d0-tremble.md) | 0.079 |
+| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 0.074 |
 | [Tellus sound](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-60d1964ad8-tellus-sound.md) | 0.072 |
-| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.072 |
-| [Daddy Ferma - Social we Social](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.071 |
+| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.07 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -210,3 +210,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Love is spelt with a big K in the beginning
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

@@ -11,7 +11,7 @@
 | Enhet | TXT-46d27d708d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Dikt och prosalyrik |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/poetry/Triumf för é allt. - dikt-visa.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf) |
@@ -40,28 +40,25 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| människan | 2 | 1 |
-| dom | 2 | 5 |
-| säger | 2 | 1 |
-| lite | 2 | 4 |
+| människan | 2 | 4 |
+| dom | 2 | 12 |
+| säger | 2 | 10 |
+| lite | 2 | 21 |
 | hink | 2 | 1 |
-| men | 2 | 10 |
-| långt | 2 | 2 |
-| slut | 2 | 5 |
+| men | 2 | 60 |
+| långt | 2 | 5 |
+| slut | 2 | 18 |
 | triumf | 1 | 1 |
-| allt | 1 | 4 |
-| dikt | 1 | 3 |
-| visa | 1 | 3 |
+| allt | 1 | 26 |
+| dikt | 1 | 4 |
+| visa | 1 | 4 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| människan | 2 | 1 |
-| säger | 2 | 1 |
 | hink | 2 | 1 |
-| långt | 2 | 2 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -147,7 +144,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -160,11 +157,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.075 |
-| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.065 |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.059 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.037 |
-| [Pikant är livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-41fc4014eb-pikant-ar-livet.md) | 0.034 |
+| [Folk-Mord-Slut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-87dae4e603-folk-mord-slut.md) | 0.067 |
+| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.063 |
+| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.057 |
+| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.055 |
+| [Reder ut oreda…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0222a5f1c2-reder-ut-oreda.md) | 0.054 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -202,3 +199,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Människan dom säger är lite som en hink
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

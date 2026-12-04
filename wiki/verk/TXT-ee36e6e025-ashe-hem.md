@@ -1,0 +1,212 @@
+# Ashe: Hem
+
+[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt)
+
+> **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
+
+## 1. Källidentitet och textenhet
+
+| Fält | Belägg |
+| --- | --- |
+| Enhet | TXT-ee36e6e025 |
+| Dokumenttyp | Kanonisk textkälla |
+| Arkivfamilj | Dikt och prosalyrik |
+| Artist-/röstmarkör som får statistikpåverkan | linus-fast |
+| Möjligt artistomnämnande utan upphovsattribuering | Inga |
+| Upphovsstatus | not_independently_verified |
+| Original | [originals/poetry/Ashe: Hem.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt) |
+| Läsbar text | [originals/poetry/Ashe: Hem.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt) |
+| Källtextstatus | full_text |
+| Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
+| Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
+
+## 2. Struktur och lexikal profil
+
+| Mätning | Resultat |
+| --- | --- |
+| Ord och ordformer | 111 / 74 |
+| MATTR (50 ord) | 0.695 |
+| Hapax – unika engångsformer | 54 |
+| Icke-tomma textrader | 31 |
+| Median ord per textrad | 3 |
+| Längsta textrad | 8 ord |
+| Frågetecken / utropstecken | 0 / 1 |
+| Upprepade textrader | 2 |
+| Liknande slutändelse på intilliggande rader | 1 / 14 analyserbara par |
+
+MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan påverkas av export från Word eller RTF. Trestavig ändelselikhet är ett **ortografiskt experiment**, inte fonetisk rimbestämning.
+
+### Mest frekventa innehållsord
+
+| Ordform | Antal | Källfiler med ordformen |
+| --- | --- | --- |
+| inte | 5 | 52 |
+| val | 3 | 3 |
+| hur | 3 | 40 |
+| allt | 3 | 26 |
+| rötter | 3 | 1 |
+| ashe | 2 | 2 |
+| ditt | 2 | 8 |
+| lite | 2 | 21 |
+| lämna | 2 | 1 |
+| din | 2 | 17 |
+| frihet | 2 | 2 |
+| ser | 2 | 16 |
+
+
+### Ordformer som är sällsynta i den nuvarande korpusen
+
+| Ordform | Antal här | Dokumentfrekvens |
+| --- | --- | --- |
+| rötter | 3 | 1 |
+| ashe | 2 | 2 |
+| lämna | 2 | 1 |
+| frihet | 2 | 2 |
+| öppnar | 2 | 3 |
+
+
+## 3. Flerspråkighet och kodväxling
+
+### Språkliga signalord
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Svenska funktionsord | 23 | som, är, inte, jag, den, ett, det, med |
+
+
+Detta är **markörer**, inte säker språkidentifiering: bland annat kan stavningarna *i* och *mi* ha olika grammatiska roller mellan svenska, engelska och patois. Kodväxling måste granskas på radnivå.
+
+## 4. Rytm, rim, upprepningar och framförande
+
+### Ordagrann repetition
+
+| Kort källbelägg | Antal identiska rader |
+| --- | --- |
+| det är inte ett val | 2 |
+| ser du hur allt öppnar sig | 2 |
+
+
+### Slutordens skrivna likheter
+
+Exempel på intilliggande slutord med gemensamma tre sista bokstäver: jorden / orden.
+
+### Återkommande tvåordsföljder
+
+| Ordföljd | Förekomster |
+| --- | --- |
+| det är | 3 |
+| är inte | 3 |
+| hur allt | 3 |
+| inte ett | 2 |
+| ett val | 2 |
+| lämna aldrig | 2 |
+| du är | 2 |
+| din frihet | 2 |
+| ser du | 2 |
+| du hur | 2 |
+
+
+## 5. Röst, relationer och retorik
+
+### Pronomen- och positionsmarkörer
+
+| Indikator | Förekomster | Former som gav utslag |
+| --- | --- | --- |
+| Duposition – ordindikatorer | 9 | du, dig, din, ditt |
+| Jagposition – ordindikatorer | 1 | jag |
+| Viposition – ordindikatorer | 1 | oss |
+
+
+Negationsmarkörer: **5**. Frågetecken: **0**. Dessa tal säger inte på egen hand vem som talar, vem som får agera eller vem texten kritiserar.
+
+## 6. Teman och sakområden – explicita träffar
+
+_Inga teman passerade regelns tröskel; detta betyder inte att texten saknar teman._
+
+### Sakområdesindikatorer
+
+_Inget sakområde passerade tröskeln._
+
+## 7. Föremål, miljöer och möjliga bildfält
+
+### Kandidater till källdomäner i bildspråket
+
+_Inga av lexikonets bilddomäner identifierades._
+
+
+**Obs:** En förekomst av exempelvis *forest* eller *heart* är inte bevis för en metafor. Det krävs närläsning för att skilja bokstavlig beskrivning från symbol och allegori.
+
+## 8. Känslovokabulär och uttryckets valör
+
+### Känsloassocierade ordformer
+
+_Inga av lexikonets ordformer identifierades._
+
+
+Denna nivå anger endast användning av ord kopplade till känslor. Ingen automatisk känslodiagnos eller psykologisk profil görs.
+
+## 9. Figurer, röster och upphov
+
+Artist-/röstmarkör enligt författarregel eller källkredit: **linus-fast**.
+
+Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
+
+_Ingen artistkredit återfanns i den definierade modellen._
+
+_Inga namn ur det begränsade referenslexikonet identifierades._
+Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. En omnämning är inte belägg för central huvudroll.
+
+## 10. Samband med andra källtexter
+
+| Annan källtext | Lexikal TF–IDF-likhet |
+| --- | --- |
+| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.109 |
+| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.102 |
+| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.079 |
+| [Reder ut oreda…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0222a5f1c2-reder-ut-oreda.md) | 0.072 |
+| [En text till en youghurt (blåbär)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.071 |
+
+
+Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
+
+## 11. Redaktionell tolkning och osäkerhet
+
+_Ingen individuellt validerad litterär närläsning är ännu registrerad. Lexikala etiketter ovan ersätter inte en sådan._
+
+## 12. Kronologi och verkets dokumenterade utveckling
+
+Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är listat i källidentiteten om det finns, men det går **inte** att belägga en kronologisk stilutveckling enbart utifrån Git-importdatum eller textens innehåll.
+
+### Källkontroll och begränsningar
+
+- Analysen beräknas ur den tillgängliga läsversionen av den kanoniska källfilen.
+- Ursprunglig datering, medförfattare och upphovsrätt är **inte verifierade** av dessa mätningar.
+- Samlingsdokument kan innehålla flera individuella verk och analyseras här också som behållare.
+- Manus- och artistroller är skilda dimensioner. Namn i ett sångvers är inte i sig belägg för upphov.
+- Ordformer och korta kontexter får **inte** översättas, normaliseras bort eller rättas i originalen.
+- Inga slutsatser om människors verkliga beteende eller författarens psykologi följer av orden.
+
+### Första textpositionen – kontrollutdrag
+
+> Ashe: Hem
+> Prolog: Paja inte festen med ditt oförstånd
+
+**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

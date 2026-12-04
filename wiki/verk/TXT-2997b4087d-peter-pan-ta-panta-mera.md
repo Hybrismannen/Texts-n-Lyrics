@@ -11,7 +11,7 @@
 | Enhet | TXT-2997b4087d |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Övrig sångtext |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/misc/Peter Pan-ta - Panta mera.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf) |
@@ -40,34 +40,31 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| mera | 21 | 2 |
+| mera | 21 | 3 |
 | panta | 19 | 1 |
-| alla | 8 | 5 |
+| alla | 8 | 37 |
 | peter | 7 | 2 |
 | pan-ta | 7 | 1 |
-| inte | 6 | 6 |
-| göra | 4 | 2 |
-| oss | 4 | 5 |
-| vet | 3 | 3 |
+| inte | 6 | 52 |
+| göra | 4 | 13 |
+| oss | 4 | 33 |
+| vet | 3 | 20 |
 | ida | 3 | 1 |
 | väx | 3 | 1 |
-| din | 3 | 3 |
+| din | 3 | 17 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| mera | 21 | 2 |
+| mera | 21 | 3 |
 | panta | 19 | 1 |
 | peter | 7 | 2 |
 | pan-ta | 7 | 1 |
-| göra | 4 | 2 |
 | själ | 3 | 1 |
-| vilja | 3 | 1 |
-| världen | 2 | 2 |
-| staden | 2 | 1 |
-| plockar | 2 | 2 |
+| vilja | 3 | 2 |
+| plockar | 2 | 3 |
 
 
 ## 3. Flerspråkighet och kodväxling
@@ -161,7 +158,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -177,11 +174,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.158 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.131 |
-| [Sudda bort](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-494efebe3e-sudda-bort.md) | 0.109 |
-| [Höströst - Höstrusk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d440497706-hostrost-hostrusk.md) | 0.102 |
-| [Skrattkommitén](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-16062f66b7-skrattkommiten.md) | 0.102 |
+| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.121 |
+| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.11 |
+| [Alla sover sött](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.11 |
+| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.109 |
+| [Julen värmer vissa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.106 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -219,3 +216,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Ohh wohoyya yahya yahe
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

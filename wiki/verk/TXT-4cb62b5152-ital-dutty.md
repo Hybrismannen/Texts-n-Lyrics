@@ -11,7 +11,7 @@
 | Enhet | TXT-4cb62b5152 |
 | Dokumenttyp | Kanonisk textkälla |
 | Arkivfamilj | Inspelningslyrik (blandat) |
-| Artist-/röstmarkör som får statistikpåverkan | Ingen styrkt titel-/rubrikattribuering |
+| Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
 | Original | [originals/recording/Ital dutty.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Ital%20dutty.rtf) |
@@ -43,15 +43,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | dutty | 5 | 4 |
 | ital | 4 | 1 |
 | italy | 2 | 1 |
-| style | 2 | 17 |
+| style | 2 | 22 |
 | born | 2 | 8 |
-| nah | 2 | 28 |
-| everybody | 1 | 14 |
-| buss | 1 | 4 |
-| called | 1 | 8 |
-| matta | 1 | 3 |
-| earth | 1 | 3 |
-| back | 1 | 40 |
+| nah | 2 | 40 |
+| everybody | 1 | 15 |
+| buss | 1 | 11 |
+| called | 1 | 19 |
+| matta | 1 | 5 |
+| earth | 1 | 4 |
+| back | 1 | 60 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -143,7 +143,7 @@ Denna nivå anger endast användning av ord kopplade till känslor. Ingen automa
 
 ## 9. Figurer, röster och upphov
 
-Artist-/röstmarkör med titel- eller rubrikbelägg: **Ingen styrkt titel-/rubrikattribuering**.
+Artist-/röstmarkör enligt författarregel eller källkredit: **Ingen fastställd kreditering**.
 
 Artistnamn som bara nämns eller vars koppling är osäker: **Inga**.
 
@@ -156,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Fruitmasta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) | 0.107 |
-| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | 0.07 |
-| [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | 0.067 |
-| [Music is life](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f17d336141-music-is-life.md) | 0.066 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.062 |
+| [Fruitmasta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b06dacfe04-fruitmasta.md) | 0.096 |
+| [Bad bwy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1e5ca598d0-bad-bwy.md) | 0.075 |
+| [The Hatter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-742671dc47-the-hatter.md) | 0.069 |
+| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.066 |
+| [Sit dun pon di riddm introduce dynamite](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.062 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -198,3 +198,21 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Ital dutty, Italy dutty
 
 **Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+
+## Rättighetsdeklaration
+
+<!-- rights-notice:v1 -->
+**© Linus Fast. Alla rättigheter förbehållna / All rights reserved.**
+
+Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära text enligt författardeklarationen den 2 december 2026. Ingen generell licens för kopiering, återpublicering, bearbetning, översättning, kommersiell användning eller AI-träning upplåts. Rätten till exemplarframställning för text- och datautvinning förbehålls i den mån lagen medger. Lagstadgade undantag, gällande avtal och bindande plattformsvillkor respekteras. Tredjepartsmaterial omfattas inte.
+
+**AUTHOR LOCK · LINUS FAST ONLY · ORIGINALTEXT LÅST**
+
+Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
+
+[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+
+[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+
+_Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
+<!-- /rights-notice -->

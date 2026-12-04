@@ -1,6 +1,10 @@
 # Texts-n-Lyrics
 
-- [HARP / RefA – käll- och referensaudit](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp)
+- [Publika verk och medverkanden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publika-verk.md)
+
+- [Artistattribuering – regel och granskningskö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Artist-Routing.md)
+
+- [WP01 – korpusintegritet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/reports/WP01-CORPUS-INTEGRITY.md)
 
 - [Drift, uppdatering och publiceringsstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/REPO_OPERATIONS.md) – realtidskontroller, källluckor och aktivering av GitHub Pages/Wiki.
 
