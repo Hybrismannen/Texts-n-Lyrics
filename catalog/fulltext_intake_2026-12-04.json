@@ -1157,7 +1157,19 @@
       "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
       "source_status": "full_export_text_available",
       "match_status": "existing_home_title_match",
-      "title_match_note": null
+      "title_match_note": null,
+      "additional_source_evidence": [
+        {
+          "source": {
+            "type": "author_supplied_pdf",
+            "archive": "Nya 22.zip",
+            "filename": "“Trespassing my odds”.pdf",
+            "pdf_sha256": "37fb41e9b3d3a95d9a381ccb2cc407152cf85ae289408ac5b9a8a4c89829524a",
+            "pages": 2
+          },
+          "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+        }
+      ]
     },
     {
       "title": "”Ett Julevademekum: Julen värmer vissa”",
@@ -1687,7 +1699,19 @@
       "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks; original PDF retained in supplied archive",
       "source_status": "full_export_text_available",
       "match_status": "existing_home_title_match",
-      "title_match_note": null
+      "title_match_note": null,
+      "additional_source_evidence": [
+        {
+          "source": {
+            "type": "author_supplied_pdf",
+            "archive": "Nya 22.zip",
+            "filename": "”Ett moment klockan 22”.pdf",
+            "pdf_sha256": "4cb31487695055a5c0f5dbf3c89a573c613d09e586f6dd3feddfda8256df486c",
+            "pages": 2
+          },
+          "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+        }
+      ]
     },
     {
       "title": "”Bromsmedicinen som försvann”",
@@ -1793,6 +1817,381 @@
       "source_status": "full_export_text_available",
       "match_status": "existing_home_title_match",
       "title_match_note": null
+    },
+    {
+      "title": "Kärlekens plasticitet - i en tid av åderlåtning",
+      "work_home_title": "Kärlekens plasticitet - i en tid av åderl...",
+      "path": "originals/poetry/Kärlekens plasticitet - i en tid av åderl.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Kärlekens plasticitet - i en tid av åderlåtning.pdf",
+        "pdf_sha256": "4c5a1a01dd98ea26dd1783dcd34f3db8e0fe11348b092ad431d668a8be82e5f8",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "To a friend",
+      "work_home_title": "To a friend",
+      "path": "originals/poetry/To a friend.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "To a friend.pdf",
+        "pdf_sha256": "044b0ac5ba46bd948af3e7b06b7eaecec3833f6735f2ad75bd3f81b79548122e",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Wondering heights",
+      "work_home_title": "Wondering Heights",
+      "path": "originals/poetry/Wondering Heights.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Wondering heights.pdf",
+        "pdf_sha256": "a562fc294293baf05fd3ea43b4e61ac7543a69b69247e643a03f0d726f5072e9",
+        "pages": 3
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "“Just a…”",
+      "work_home_title": "Just a…",
+      "path": "originals/poetry/Just a….txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "“Just a…”.pdf",
+        "pdf_sha256": "c50681dee2634046550b99f2c5c996985ee74cf39fe3e24e731af17af1080a37",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Daddy Ferma - Tools and Unrest",
+      "work_home_title": "Unboxing heist, a cypher wid a far out schematic",
+      "path": "originals/lyrics/Unboxing heist, a cypher wid a far out schematic.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - Tools and Unrest.pdf",
+        "pdf_sha256": "98607bf538105eea741a4ee723d490a3ecb4ba0592f29311ac26e45b0d459d81",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Alla sover sött”",
+      "work_home_title": "Alla sover sött",
+      "path": "originals/poetry/Alla sover sött.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Alla sover sött”.pdf",
+        "pdf_sha256": "e23ae71ac7ce0bee29e9d84ec804963dae92a9ad0304bd791eecd3084ffb1d64",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Coura est un vent qui fait respirer le cœur",
+      "work_home_title": "Coura est un vent qui fait respirer le cœur",
+      "path": "originals/poetry/Coura est un vent qui fait respirer le cœur.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Coura est un vent qui fait respirer le cœur.pdf",
+        "pdf_sha256": "d39903a391de7bccc6c9c601ee6fe02ed008470e2f8fbe1bf77e45d64fde8b45",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Front Row Hideout",
+      "work_home_title": "Front Row Hideout",
+      "path": "originals/poetry/Front Row Hideout.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Front Row Hideout.pdf",
+        "pdf_sha256": "347f523e63557579dbfa52472766f7f8991e5cb5dde8cdadf109c5343f299065",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "Hämden röda tråd",
+      "work_home_title": "Hämden röda tråd",
+      "path": "originals/poetry/Hämden röda tråd.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Hämden röda tråd.pdf",
+        "pdf_sha256": "5aad79939780ca11ac3f47203173639b2641b4369b7d42a3e2c9e2b56b487b11",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": null
+    },
+    {
+      "title": "“It would actually have been resolved”",
+      "work_home_title": "It would actually have been resolved",
+      "path": "originals/poetry/It would actually have been resolved.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "“It would actually have been resolved”.pdf",
+        "pdf_sha256": "8c79a64a2b0a099c81e8492f7a69d69233564342dd8b14385fa4507223f1fa02",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Ett medikament för is”",
+      "work_home_title": "Ett medikament för is",
+      "path": "originals/poetry/Ett medikament för is.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Ett medikament för is”.pdf",
+        "pdf_sha256": "321fe7751483d70611c077e0e787afbbab67e0bc3dd9cb7c7ebb0da24799a0fb",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”",
+      "work_home_title": "So they say / I been around since early one day",
+      "path": "originals/lyrics/So they say  -  I been around since early one day.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”.pdf",
+        "pdf_sha256": "ca00c5aa4052e8ca092c5dfea828a609e173a013cf7f6633be4f9335c02b9734",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Contemporary Seasons",
+      "work_home_title": "Contemporary Killing Seasons",
+      "path": "originals/poetry/Contemporary Killing Seasons.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Contemporary Seasons.pdf",
+        "pdf_sha256": "1e9e52f1d02b65d0d172d015bf089b09c28025c5c05eb0db2eb258e2fe60e598",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Ofärdig text::",
+      "work_home_title": "The lumnious haze is now upon",
+      "path": "originals/poetry/The lumnious haze is now upon.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Ofärdig text::.pdf",
+        "pdf_sha256": "e577efc7e18ff22264fcecd04ef1b17d7fd7f879d3c1911f803dfc606d8aaace",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Explicit unfinished text, identified by opening line; do not mark as a finished literary work."
+    },
+    {
+      "title": "Version 1",
+      "work_home_title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "path": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Version 1.pdf",
+        "pdf_sha256": "047aa9deaed865209cef14ead1770c03f501b3bde061227df1c8caef93f4fcb3",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Explicit Version 1 in supplied PDF. Version 2 separately preserved. Source split at explicit slash / Version 2 boundary."
+    },
+    {
+      "title": "Version 1",
+      "work_home_title": "The Death of the Golden Tooth Fairy / The Dental Plague",
+      "path": "originals/poetry/_versions/The Death of the Golden Tooth Fairy  -  The Dental Plague - version 2.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Version 1.pdf",
+        "pdf_sha256": "047aa9deaed865209cef14ead1770c03f501b3bde061227df1c8caef93f4fcb3",
+        "pages": 4
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "version_of": "originals/poetry/The Death of the Golden Tooth Fairy  -  The Dental Plague.txt",
+      "note": "Explicit Version 2 supplied in same PDF. Origin of this revision (author or editorial/AI) not established. Excluded from canonical corpus pending author review."
+    },
+    {
+      "title": "Vårsådd : Höstsådd",
+      "work_home_title": "Vårsådd / Höstsådd",
+      "path": "originals/poetry/Vårsådd  -  Höstsådd.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Vårsådd : Höstsådd.pdf",
+        "pdf_sha256": "865fcff8f3ad6112f61633391313e11e3130b9e5b2442bf04f0861b6bdef95be",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Battle of two royales",
+      "work_home_title": "Battle of two royales",
+      "path": "originals/poetry/Battle of two royales.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Battle of two royales.pdf",
+        "pdf_sha256": "3fbbaaf4491397964606ad02a2aa644ba1a16bb0cf5afaf18bb6c2f9ac35d80b",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "new_home",
+      "title_match_note": null
+    },
+    {
+      "title": "An aboundance of love",
+      "work_home_title": "An aboundance of love",
+      "path": "originals/other/An aboundance of love.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "An aboundance of love.pdf",
+        "pdf_sha256": "d52e7048f475ba2b11dfc3edd1e768a65c46660a40eedb4c10f662d9e2bcf816",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "new_home",
+      "title_match_note": null,
+      "note": "Author-supplied incomplete opening of the existing literary development project; retain development home and link manuscript separately; exact Author Lock approval still required."
+    },
+    {
+      "title": "”Dukat för längtan”",
+      "work_home_title": "Dukat för längtan",
+      "path": "originals/other/Dukat för längtan.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Dukat för längtan”.pdf",
+        "pdf_sha256": "cb17e7e071f9e36181a9adb32c5e10d37cfe4face5c30240e1e96339c058c9be",
+        "pages": 3
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "Reading-order extraction differed in placement of dialogue dashes; layout extraction chosen, first page checked visually against PDF. No wording revised."
+    },
+    {
+      "title": "Daddy Ferma - D just mite",
+      "work_home_title": "Sit dun pon di riddm introduce dynamite",
+      "path": "originals/lyrics/Sit dun pon di riddm introduce dynamite.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "Daddy Ferma - D just mite.pdf",
+        "pdf_sha256": "93d7b85f4e0e00affad6c6c6e4ca136deb4cd2b01f12f4d0b970674ddf61422c",
+        "pages": 1
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "”Illusionist varannan fredag”",
+      "work_home_title": "Illusionist varannan fredag",
+      "path": "originals/poetry/Illusionist varannan fredag.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "Nya 22.zip",
+        "filename": "”Illusionist varannan fredag”.pdf",
+        "pdf_sha256": "67c73bbd7e16e49d691b6bf4c386bf652bf906f7c110930c4c56ff346d553abc",
+        "pages": 2
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared."
+    },
+    {
+      "title": "Etiqotour and the Empriciation Manifesto (2025)",
+      "work_home_title": "Etiqutour and the Empriciation Manifesto",
+      "path": "originals/other/Etiqutour and the Empriciation Manifesto.txt",
+      "source": {
+        "type": "author_supplied_pdf",
+        "archive": "separate upload",
+        "filename": "Etiqotour and the Empriciation Manifesto (2025).pdf",
+        "pdf_sha256": "f881fc0b3beb5236b3bc62981599c6ddc4d3816d6ade97b315df72652e62d3ad",
+        "pages": 5
+      },
+      "format": "UTF-8 layout extraction from PDF; page separators converted to line breaks",
+      "source_status": "full_export_text_available",
+      "match_status": "existing_home_title_match",
+      "title_match_note": "Existing catalog identity retained; title and wording in supplied source are not changed. Prior chat version not independently compared.",
+      "note": "PDF contains manifesto, keywords and Lexicon of the Empriciation Field; preserved as complete supplied document. Internal title Etiqutour differs from filename Etiqotour."
     }
   ],
   "excluded": "No reconstructed chat text; third-party comparison lyrics excluded; source documents unchanged.",
@@ -1810,6 +2209,52 @@
     ],
     "extract_method": "Poppler pdftotext -layout; whitespace-normalized text cross-checked against PyMuPDF extraction for each PDF",
     "image_note": "Only selectable text is ingested; embedded images and original typography remain in supplied PDFs.",
+    "status": "proposed; exact author approval required"
+  },
+  "additional_pdf_intake": {
+    "archive": "Nya 22.zip plus separately uploaded manifesto",
+    "pdf_count": 24,
+    "pages": 50,
+    "new_text_files": 23,
+    "duplicate_source_exports": [
+      {
+        "title": "“Trespassing my odds”",
+        "existing_path": "originals/lyrics/Trespassing my odds.txt",
+        "source": {
+          "type": "author_supplied_pdf",
+          "archive": "Nya 22.zip",
+          "filename": "“Trespassing my odds”.pdf",
+          "pdf_sha256": "37fb41e9b3d3a95d9a381ccb2cc407152cf85ae289408ac5b9a8a4c89829524a",
+          "pages": 2
+        },
+        "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+      },
+      {
+        "title": "”Ett moment klockan 22”",
+        "existing_path": "originals/poetry/Ett moment klockan 22.txt",
+        "source": {
+          "type": "author_supplied_pdf",
+          "archive": "Nya 22.zip",
+          "filename": "”Ett moment klockan 22”.pdf",
+          "pdf_sha256": "4cb31487695055a5c0f5dbf3c89a573c613d09e586f6dd3feddfda8256df486c",
+          "pages": 2
+        },
+        "comparison": "Whitespace-normalized extracted text identical to existing proposed source; no new canonical text file."
+      }
+    ],
+    "existing_gaps_matched": 20,
+    "new_catalog_titles": [
+      "Battle of two royales",
+      "An aboundance of love"
+    ],
+    "remaining_title_gaps": [
+      "Any many wanna know how we complete",
+      "Utter disregard for petulant subtleties"
+    ],
+    "editorial_only_unresolved": [
+      "Nu är det så här!",
+      "Trubadur O – En kastanj faller sällan ensam"
+    ],
     "status": "proposed; exact author approval required"
   }
 }
