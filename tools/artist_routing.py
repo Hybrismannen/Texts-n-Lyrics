@@ -75,7 +75,7 @@ def route(original,title,text,source_attribution):
     # Keep one effective credit, and keep historical/source evidence without promoting mentions.
     evidence=[]
     for e in source_attribution["attribution_evidence"]:
-        evidence.append(dict(e,count_in_artist_profile=False,status="historical_source_credit" if e["count_in_artist_profile"] else e["status"]))
+        if not e["count_in_artist_profile"]:evidence.append(dict(e))
     if credit and credit!="linus-fast":
         evidence.append({"artist":credit,"status":"author_rule_applied" if rule.startswith(("DF-","LB-")) else "effective_source_credit","confidence":"provisional" if rule.startswith(("DF-","LB-")) else "source_credit","count_in_artist_profile":True,"basis":rule})
     # One row per artist/status, tentative counts must only count names once per document.
@@ -85,5 +85,5 @@ def route(original,title,text,source_attribution):
         if k not in seen:seen.add(k);dedup.append(e)
     tentative=sorted({e["artist"] for e in dedup if not e["count_in_artist_profile"]})
     return dict(source_attribution,performer_ids=[credit] if credit and credit!="linus-fast" else [],tentative_performer_ids=tentative,attribution_evidence=dedup,
-      source_credit_ids=direct,publication_credit_id=credit,literary_voice="linus-fast" if credit=="linus-fast" else None,
+      source_credit_ids=direct,historical_attribution_evidence=source_attribution["attribution_evidence"],publication_credit_id=credit,literary_voice="linus-fast" if credit=="linus-fast" else None,
       identity_routing={"rule":rule,"form":form,"form_basis":genre_basis,"tags":sorted(tags),"source_tags":sorted(observed),"screenshot_tags":sorted(inherited),"language_base":base,"patwa_present":pat,"patwa_substantial":substantial,"sv_marker_count":sv,"en_marker_count":en,"patwa_distinctive":distinctive,"patwa_ambiguous":ambiguous,"flags":flags,"status":"review_required" if flags else "author_rule_routed" if rule and rule.startswith(("DF-","LB-","LF-")) else "provisional_source_routed"})

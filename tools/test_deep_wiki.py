@@ -39,7 +39,7 @@ for id,page in coverage["section_pages"].items():
     assert "Delverk från samlingsdokument" in (ROOT/page).read_text(encoding="utf-8")
 for id,page in coverage["pending_pages"].items():
     text=(ROOT/page).read_text(encoding="utf-8")
-    assert "utan verifierad originalfulltext" in text
+    assert "utan verifierad originalfulltext" in text or "Chattens exakta version är inte verifierad" in text
     assert "Ingen ordstatistik" in text
 assert coverage["page_count"]==coverage["canonical"]+coverage["sections"]+coverage["references_without_fulltext"]+coverage["editorial_only"]
 for req in ("wiki/Texts-Index.md","wiki/Deep-Method.md","wiki/Deep-Genres.md","wiki/Deep-Artists.md","wiki/_Sidebar.md"):

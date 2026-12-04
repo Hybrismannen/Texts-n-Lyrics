@@ -418,6 +418,8 @@ def main():
       "[Ladda ned hela spårbarhetsregistret](../analytics/unique_text_index.csv) · [JSON med detaljer](../analytics/unique_text_index.json)\n")
     # Non-wiki GitHub README (generated)
     readme=("# Texts-n-Lyrics · Linus Fast\n\n"
+      "**© Linus Fast – [Alla rättigheter förbehållna](COPYRIGHT.md).** [Author Lock](AUTHOR-LOCK.md) · [HARP](harp/README.md) · [Publika verk och medverkanden](wiki/Publika-verk.md) · [WP01](reports/WP01-CORPUS-INTEGRITY.md) · [Artistregel](catalog/artist-routing-policy.json).\n\n"
+      "## Litterära utvecklingsprojekt\n\n- [An aboundance of love](wiki/hem/an-aboundance-of-love.md) · [Production Home](production/an-aboundance-of-love/README.md).\n\n"
       "> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Apple Anteckningar och historiska chattreferenser är delvis avstämda; ytterligare fulltexter återstår. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).\n\n"
 
       "Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.\n\n"

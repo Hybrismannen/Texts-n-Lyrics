@@ -118,6 +118,10 @@ def main():
     original_paths=[ROOT/r["original"] for r in canonical_records]
     index_by_original={r["original"]:r for r in canonical_records}
     readable_paths=sorted([p for p in (ROOT/"readable").rglob("*") if p.is_file()])
+    old_atlas=json.loads((OUT/"atlas.json").read_text(encoding="utf-8")) if (OUT/"atlas.json").exists() else {"documents":[],"subworks":[]}
+    old_ids={d["original"]:d["id"] for d in old_atlas["documents"]}
+    old_sections={(d["source"],d["title"]):d["id"] for d in old_atlas["subworks"]}
+    import hashlib
     documents=[];wordcounts={};subworks=[];missing=[];mappings=[]
     for index,p in enumerate(original_paths,1):
         raw=rel(p)
@@ -140,7 +144,7 @@ def main():
         auto_subjects=A.tags(text,A.SUBJECTS,2,2) if text else {}
         editorial_note=reviewed_note(raw,text)
         document={
-          "id":f"source-{index:03d}","title":title,"original":raw,"readable":rpath,
+          "id":old_ids.get(raw,"source-"+hashlib.sha256(raw.encode()).hexdigest()[:16]),"title":title,"original":raw,"readable":rpath,
           "original_url":link(raw),"text_url":link(rpath or raw),
           "genre":genre,"source_group":p.relative_to(ROOT/"originals").parts[0],
           "role":lineage,"text_status":"full_text" if ok else "unparsed_binary",
@@ -166,7 +170,7 @@ def main():
             subtokens=tokens(segment["text"])
             overlap=validate_overlap(segment,text)
             subworks.append({
-              "id":f"fragment-{index:03d}-{i:02d}","title":segment["title"],"source_id":document["id"],
+              "id":old_sections.get((raw,segment["title"]),"fragment-"+hashlib.sha256((raw+"#"+segment["title"]).encode()).hexdigest()[:16]),"title":segment["title"],"source_id":document["id"],
               "source":raw,"text_url":link(rpath or raw),"text_status":"extracted_section",
               "editorial_status":segment["segment_status"],"boundary_type":segment["boundary"],
               "boundary_confidence":segment["confidence"],

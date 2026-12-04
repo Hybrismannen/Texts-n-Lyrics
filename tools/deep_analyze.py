@@ -371,6 +371,11 @@ def section_page(item,source):
         "[Till samlingsdokumentets analys]("+parent+") · [Analysmetod]("+source_url("wiki/Deep-Method.md")+")"])
 
 def pending_page(name,idx,source_lookup):
+    from artist_routing import inputs,norm
+    intake,_=inputs()
+    hits=[d for d in source_lookup.values() if norm(intake.get(d["original"],{}).get("work_home_title",d["title"]))==norm(name)]
+    if hits:
+        return "\n".join(["# "+name,"","> Historisk chattreferens; en fulltext finns i annan källbärare. Chattens exakta version är inte verifierad.","","## Källkoppling","",*[markdown_link(d["title"],output_url("verk",d["wiki_name"])) for d in hits],"","Ingen ordstatistik dubbelräknas på referenssidan. Identifierad källtext analyseras på sin egen sida.","","[Källregister]("+source_url("catalog/chat-register-2024-2026.md")+")"])
     return "\n".join(["# "+name,"",
     "> **Status: bibliografisk uppgift utan verifierad originalfulltext i denna korpus.** Titeln kommer från ett tidigare samtalsbaserat register. Den ska inte räknas som ett nytt unikt verk förrän originalet är åtkomligt och kontrollerat.","",
     "## Förteckningsuppgifter","",
@@ -465,7 +470,7 @@ def main():
     part_rows=[[markdown_link(x["title"],output_url("delverk",slug)),
                 markdown_link(bypath[x["source"]]["title"],output_url("verk",bypath[x["source"]]["wiki_name"])),
                 str(x["tokens"])] for x,slug in section_links]
-    ref_rows=[[markdown_link(x["title"],output_url("referenser",slug)),"Ingen verifierad fulltext"]
+    ref_rows=[[markdown_link(x["title"],output_url("referenser",slug)),"Annan källtext matchad; chattversion ej verifierad" if x.get("possibly_in_sources") else "Ingen verifierad fulltext i denna källa"]
               for x,slug in pending_links]
     ed_rows=[[markdown_link(x["title"],output_url("redaktionella",slug)),"Redaktionell transkription"]
              for x,slug in editorial_links]
@@ -476,14 +481,14 @@ def main():
         md_table(["Enhet","Antal","Betydelse"],[
         ["Kanoniskt unika textkällor",len(docs),"Individuella analyssidor; totalstatistik bygger enbart på dessa"],
         ["Identifierade delverk",len(section_links),"Separat analys men redan del av ett källdokument"],
-        ["Historiska chattreferenser",len(pending_links),"Bibliografi utan verifierad fulltext, ej nya korpusposter"],
+        ["Historiska chattreferenser",len(pending_links),"Bibliografiska chattbelägg, inte antal saknade verktexter"],
         ["Redaktionella transkriptioner",len(editorial_links),"Ej kanoniska original och ingår ej i totalsiffrorna"],
         ["Dubbelräknade originalversioner",canon["excluded_duplicate_or_version"],"Länkade till kanonisk analys; ingen fil raderad"],
         ]),"",
         "## Unika källtexter – individuell analys","",
         md_table(["Verk/källa","Arkivfamilj","Ord","Artistindikation","Versioner"],source_rows),"",
         "## Delverk i samlingsdokument","",md_table(["Identifierad deltext","Samlingsdokument","Ord"],part_rows),"",
-        "## Referenser utan fulltext","",md_table(["Identifierande titel","Status"],ref_rows),"",
+        "## Historiska chattreferenser","",md_table(["Identifierande titel","Status"],ref_rows),"",
         "## Redaktionellt transkriberade texter","",md_table(["Text","Status"],ed_rows),"",
         "## Begränsningar och utbyggnad","",
         "- Ett källdokument kan innehålla flera verk. Delverksidentifieringen är **ofullständig**.",
@@ -609,7 +614,7 @@ def main():
         raise SystemExit("FATAL: repeated Markdown basename – native wiki would overwrite content")
     output={"method_version":VERSION,
         "canonical":len(docs),"sections":len(section_links),
-        "references_without_fulltext":len(pending_links),"editorial_only":len(editorial_links),
+        "references_without_fulltext":len(pending_links),"reference_pages":len(pending_links),"reference_pages_without_matched_source":sum(not x.get("possibly_in_sources") for x,_ in pending_links),"editorial_only":len(editorial_links),
         "page_count":len(generated),"files":[str(x.relative_to(ROOT)) for x in generated],
         "source_pages":{d["original"]:str((WIKI/"verk"/d["wiki_name"]).relative_to(ROOT)) for d in docs},
         "section_pages":{x["id"]:str((WIKI/"delverk"/slug).relative_to(ROOT)) for x,slug in section_links},

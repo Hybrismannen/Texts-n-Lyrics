@@ -75,7 +75,8 @@ def build_bridge(tax):
         works.append({"work_id":w["id"],"title":w["title"],"source_status":w["status"],
                       "form_suggestions":tax["mapping_rules"].get(group,[]),
                       "theme_suggestions":list(dict.fromkeys(themes[x["tag"]] for x in t if x["dimension"]=="theme" and x["tag"] in themes)),
-                      "author_confirmed":False,"version_id":None,"language":None,
+                      "author_confirmed":False,"version_id":None,"language":(w.get("identity_routing") or {}).get("language_base"),
+                      "publication_credit_id":w.get("publication_credit_id"),
                       "public_exposure":w.get("public_exposure") or ("potentially_public" if w["status"] in ("source_available","section_available") else None),"source_page":w["page"],
                       "classification_basis":{"path":p,"form_source":group,"scope":"source_file_not_work_confirmed"} if doc else None})
     return {"generated_from":"work_homes.json + unique_text_index.csv + documents.csv + document_tags.csv","status":"discovery_only","works":works}

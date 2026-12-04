@@ -108,12 +108,12 @@ def build(root:Path=ROOT)->dict:
         records.append(record)
     # Explicit, source-checked intake version relationships take precedence over fuzzy similarity.
     intake_manifest=root/"catalog/fulltext_intake_2026-12-04.json"
-    explicit_versions={}
-    if intake_manifest.exists():
-        explicit_versions={x["path"]:x["version_of"] for x in json.loads(intake_manifest.read_text(encoding="utf-8"))["records"] if x.get("version_of")}
+    intake_records=json.loads(intake_manifest.read_text(encoding="utf-8"))["records"] if intake_manifest.exists() else []
+    intake_paths={x["path"] for x in intake_records}
+    explicit_versions={x["path"]:x["version_of"] for x in intake_records if x.get("version_of")}
     # Higher-priority originals take precedence over explicitly marked backups.
     # Prefer the existing protected canonical baseline to new candidates; explicit variants follow their parent.
-    candidates=sorted([r for r in records if r["status"]=="pending"],key=lambda r:(r["is_version"],r["original"] in explicit_versions,r["original"]))
+    candidates=sorted([r for r in records if r["status"]=="pending"],key=lambda r:(r["original"] in intake_paths,r["is_version"],r["original"] in explicit_versions,r["original"]))
     canonical=[]
     by_hash={}
     merged=[]
@@ -128,6 +128,7 @@ def build(root:Path=ROOT)->dict:
         else:
             # Safe high-overlap heuristic: most five-token sequences must match.
             for other in canonical:
+                if record["original"] in intake_paths:continue  # new non-exact overlaps are review candidates, not automatic merges
                 if abs(record["tokens"]-other["tokens"])>max(20,other["tokens"]*0.20):continue
                 similarity=likeness(record["source_text"],other["source_text"])
                 if similarity>=NEAR_SIMILARITY:

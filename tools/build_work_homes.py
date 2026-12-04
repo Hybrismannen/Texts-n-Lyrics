@@ -73,6 +73,7 @@ def page(h,coverage):
        "## Texten",""]
     if src:
         p=src["readable"] or src["original"]
+        rows.append(["Källans titel",h.get("intake_sources",{}).get(src["original"],{}).get("title",src["title"])])
         result+=["**Fulltext från:** "+link(p,"läskopia")+" · "+link(src["original"],"originalfil"),"",
                  fence(src["full_text"]) if src.get("full_text","").strip() else "_Textfilen är tom._",""]
         rows += [["Arkivgrupp",src["genre"]],
