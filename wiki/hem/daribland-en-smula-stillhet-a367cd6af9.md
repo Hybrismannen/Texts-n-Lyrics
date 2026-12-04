@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-a367cd6af9c1 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt) · [originalfil](../../originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt)
 
 ````text
 ”Däribland en smula stillhet”
@@ -80,9 +80,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -104,8 +104,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1abba2a508-daribland-en-smula-stillhet.md) |
+| Källtext | [Original](../../originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-1abba2a508-daribland-en-smula-stillhet.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | ”Däribland en smula stillhet” |
 | Källfil | ”Däribland en smula stillhet”.pdf |
@@ -137,7 +137,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Ante
 **254 ord**, **158 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1abba2a508-daribland-en-smula-stillhet.md)
+[Öppna fördjupad textanalys](../verk/TXT-1abba2a508-daribland-en-smula-stillhet.md)
 
 ## Taggar
 
@@ -145,9 +145,9 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Däribland en smula stillhet.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Däribland en smula stillhet.txt](../../originals/poetry/D%C3%A4ribland%20en%20smula%20stillhet.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

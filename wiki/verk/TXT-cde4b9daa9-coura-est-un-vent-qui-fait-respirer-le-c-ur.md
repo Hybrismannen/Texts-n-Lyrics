@@ -1,6 +1,6 @@
 # Coura est un vent qui fait respirer le cœur
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
-| Läsbar text | [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
+| Original | [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
+| Läsbar text | [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -141,11 +141,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.061 |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.058 |
-| [Bromsmedicinen som försvann](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e4d5dcfc68-bromsmedicinen-som-forsvann.md) | 0.054 |
-| [Vad betyder förlåt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.053 |
-| [Vårätt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be320978c7-varatt.md) | 0.051 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.061 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.058 |
+| [Bromsmedicinen som försvann](TXT-e4d5dcfc68-bromsmedicinen-som-forsvann.md) | 0.054 |
+| [Vad betyder förlåt](TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.053 |
+| [Vårätt](TXT-be320978c7-varatt.md) | 0.051 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -183,7 +183,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Coura est un vent qui fait respirer le cœur
 > Efter tycke och smak
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -196,9 +196,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Only one I need
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Only%20one%20I%20need.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/recording/Only%20one%20I%20need.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/recording/Only one I need.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/recording/Only%20one%20I%20need.rtf) |
-| Läsbar text | [readable/recording/Only one I need.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/recording/Only%20one%20I%20need.rtf.txt) |
+| Original | [originals/recording/Only one I need.rtf](../../originals/recording/Only%20one%20I%20need.rtf) |
+| Läsbar text | [readable/recording/Only one I need.rtf.txt](../../readable/recording/Only%20one%20I%20need.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -183,11 +183,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.124 |
-| [Do somthing](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dfbaf807a2-do-somthing.md) | 0.115 |
-| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.107 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.097 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.094 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.124 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.115 |
+| [Ton Load](TXT-5e8e6ad510-ton-load.md) | 0.107 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.097 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.094 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -224,7 +224,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Island breeze
 > Dis is a counteraction fi all a di man who say
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -237,9 +237,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

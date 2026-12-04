@@ -1,6 +1,6 @@
 # Places ought to parade
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Places%20ought%20to%20parade.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Places ought to parade.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Places%20ought%20to%20parade.rtf) |
-| Läsbar text | [readable/poetry/Places ought to parade.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Places%20ought%20to%20parade.rtf.txt) |
+| Original | [originals/poetry/Places ought to parade.rtf](../../originals/poetry/Places%20ought%20to%20parade.rtf) |
+| Läsbar text | [readable/poetry/Places ought to parade.rtf.txt](../../readable/poetry/Places%20ought%20to%20parade.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -156,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Draft by tenicious settings of raw](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | 0.055 |
-| [Daddy Ferma - Ice cold old friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.045 |
-| [Eventually](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6b99c85795-eventually.md) | 0.045 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.041 |
-| [Waking up to the sound of the ancient](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-511d80bc35-waking-up-to-the-sound-of-the-ancient.md) | 0.04 |
+| [Draft by tenicious settings of raw](TXT-aec5d1092a-draft-by-tenicious-settings-of-raw.md) | 0.055 |
+| [Daddy Ferma - Ice cold old friend](TXT-3887596db4-daddy-ferma-ice-cold-old-friend.md) | 0.045 |
+| [Eventually](TXT-6b99c85795-eventually.md) | 0.045 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.041 |
+| [Waking up to the sound of the ancient](TXT-511d80bc35-waking-up-to-the-sound-of-the-ancient.md) | 0.04 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -197,7 +197,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Places ought to parade -The Ranccon
 > Wind unravel draped mint squeeze
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -210,9 +210,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

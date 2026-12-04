@@ -1,6 +1,6 @@
 # Drift
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Drift.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Drift.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Drift.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Drift.txt) |
-| Läsbar text | [originals/poetry/Drift.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Drift.txt) |
+| Original | [originals/poetry/Drift.txt](../../originals/poetry/Drift.txt) |
+| Läsbar text | [originals/poetry/Drift.txt](../../originals/poetry/Drift.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -153,11 +153,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ashe: Hem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee36e6e025-ashe-hem.md) | 0.068 |
-| [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md) | 0.06 |
-| [Bakom orden intet nytt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b560443641-bakom-orden-intet-nytt.md) | 0.06 |
-| [Varför äter vi ofta oss själva](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.053 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.05 |
+| [Ashe: Hem](TXT-ee36e6e025-ashe-hem.md) | 0.068 |
+| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.06 |
+| [Bakom orden intet nytt](TXT-b560443641-bakom-orden-intet-nytt.md) | 0.06 |
+| [Varför äter vi ofta oss själva](TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.053 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.05 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -195,7 +195,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Drift
 > Kättingen
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -208,9 +208,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

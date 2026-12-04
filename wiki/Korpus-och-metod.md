@@ -31,9 +31,9 @@ Refränger driver upp frekvenser. Källornas stavningsvariation och flerspråkig
 
 ## Reproducerbarhet
 
-- [Fullt analysprogram](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/analyze_archive.py)
-- [Maskinläsbar sammanfattning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/summary.json)
-- [Fullständig dokumentmatris](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/documents.csv)
-- [Källmanifest med Git-hashar](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/SOURCE_MANIFEST.md)
+- [Fullt analysprogram](../tools/analyze_archive.py)
+- [Maskinläsbar sammanfattning](../analytics/summary.json)
+- [Fullständig dokumentmatris](../analytics/documents.csv)
+- [Källmanifest med Git-hashar](../catalog/SOURCE_MANIFEST.md)
 
 Det går att köra analysen lokalt med kommandot 'python3 tools/analyze_archive.py'.

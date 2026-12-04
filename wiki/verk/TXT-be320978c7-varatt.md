@@ -1,6 +1,6 @@
 # Vårätt
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5r%C3%A4tt.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/V%C3%A5r%C3%A4tt.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Vårätt.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5r%C3%A4tt.txt) |
-| Läsbar text | [originals/poetry/Vårätt.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5r%C3%A4tt.txt) |
+| Original | [originals/poetry/Vårätt.txt](../../originals/poetry/V%C3%A5r%C3%A4tt.txt) |
+| Läsbar text | [originals/poetry/Vårätt.txt](../../originals/poetry/V%C3%A5r%C3%A4tt.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Vårätt - version 2.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/V%C3%A5r%C3%A4tt%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9435.
+- [originals/poetry/_versions/Vårätt - version 2.txt](../../originals/poetry/_versions/V%C3%A5r%C3%A4tt%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9435.
 
 ## 2. Struktur och lexikal profil
 
@@ -161,11 +161,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Önskar vitt och brett](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.116 |
-| [Ögon som fryser  -  Blickar som värmer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.11 |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.105 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.096 |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.087 |
+| [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.116 |
+| [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.11 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.105 |
+| [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.096 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.087 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -203,7 +203,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Vårätt
 > [Text: Linus Fast]
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -216,9 +216,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

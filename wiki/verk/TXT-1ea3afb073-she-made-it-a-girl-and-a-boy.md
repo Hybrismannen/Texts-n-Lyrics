@@ -1,6 +1,6 @@
 # She made it  -  A girl and a boy
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/She made it  -  A girl and a boy.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt) |
-| Läsbar text | [originals/poetry/She made it  -  A girl and a boy.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt) |
+| Original | [originals/poetry/She made it  -  A girl and a boy.txt](../../originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt) |
+| Läsbar text | [originals/poetry/She made it  -  A girl and a boy.txt](../../originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -173,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a525a69118-watering-my-inner.md) | 0.087 |
-| [It would actually have been resolved](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e42fca8d36-it-would-actually-have-been-resolved.md) | 0.086 |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.083 |
-| [On Gaza – In Gaza – Being Gaza](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-18b91ff660-on-gaza-in-gaza-being-gaza.md) | 0.082 |
-| [To a friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ed7029ee7-to-a-friend.md) | 0.069 |
+| [Watering my inner](TXT-a525a69118-watering-my-inner.md) | 0.087 |
+| [It would actually have been resolved](TXT-e42fca8d36-it-would-actually-have-been-resolved.md) | 0.086 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.083 |
+| [On Gaza – In Gaza – Being Gaza](TXT-18b91ff660-on-gaza-in-gaza-being-gaza.md) | 0.082 |
+| [To a friend](TXT-1ed7029ee7-to-a-friend.md) | 0.069 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -215,7 +215,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > She made it
 > A girl and a boy
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -228,9 +228,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

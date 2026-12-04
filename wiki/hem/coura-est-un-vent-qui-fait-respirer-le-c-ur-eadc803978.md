@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-eadc8039786c · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) · [originalfil](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt)
 
 ````text
 Coura est un vent qui fait respirer le cœur
@@ -48,9 +48,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -72,8 +72,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cde4b9daa9-coura-est-un-vent-qui-fait-respirer-le-c-ur.md) |
+| Källtext | [Original](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-cde4b9daa9-coura-est-un-vent-qui-fait-respirer-le-c-ur.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Coura est un vent qui fait respirer le cœur |
 | Källfil | Coura est un vent qui fait respirer le cœur.pdf |
@@ -95,7 +95,7 @@ Tematiska förslag: Mat, Hyllning, Kultur.
 **106 ord**, **92 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cde4b9daa9-coura-est-un-vent-qui-fait-respirer-le-c-ur.md)
+[Öppna fördjupad textanalys](../verk/TXT-cde4b9daa9-coura-est-un-vent-qui-fait-respirer-le-c-ur.md)
 
 ## Taggar
 
@@ -103,8 +103,8 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Coura est un vent qui fait respirer le cœur.txt](../../originals/poetry/Coura%20est%20un%20vent%20qui%20fait%20respirer%20le%20c%C5%93ur.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

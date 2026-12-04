@@ -1,6 +1,6 @@
 # Trance Europe Express
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Trance%20Europe%20Express.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Trance%20Europe%20Express.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Trance Europe Express.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Trance%20Europe%20Express.txt) |
-| Läsbar text | [originals/poetry/Trance Europe Express.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Trance%20Europe%20Express.txt) |
+| Original | [originals/poetry/Trance Europe Express.txt](../../originals/poetry/Trance%20Europe%20Express.txt) |
+| Läsbar text | [originals/poetry/Trance Europe Express.txt](../../originals/poetry/Trance%20Europe%20Express.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -159,11 +159,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - Love is sky high](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.077 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.074 |
-| [A unused gun wins the battle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.073 |
-| [The Awakening](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-091db5a18d-the-awakening.md) | 0.07 |
-| [Anywhere we go there is a story to be heard  -  Volver mere atoma](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.07 |
+| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.077 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.074 |
+| [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.073 |
+| [The Awakening](TXT-091db5a18d-the-awakening.md) | 0.07 |
+| [Anywhere we go there is a story to be heard  -  Volver mere atoma](TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.07 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -201,7 +201,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > “Trance Europe Express”
 > I dont want to dream
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -214,9 +214,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

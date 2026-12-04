@@ -1,6 +1,6 @@
 # Triumf för é allt. - dikt-visa
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Triumf för é allt. - dikt-visa.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf) |
-| Läsbar text | [readable/poetry/Triumf för é allt. - dikt-visa.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf.txt) |
+| Original | [originals/poetry/Triumf för é allt. - dikt-visa.rtf](../../originals/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf) |
+| Läsbar text | [readable/poetry/Triumf för é allt. - dikt-visa.rtf.txt](../../readable/poetry/Triumf%20f%C3%B6r%20%C3%A9%20allt.%20-%20dikt-visa.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -157,11 +157,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Folk-Mord-Slut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-87dae4e603-folk-mord-slut.md) | 0.067 |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.063 |
-| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.057 |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.055 |
-| [Reder ut oreda…](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0222a5f1c2-reder-ut-oreda.md) | 0.054 |
+| [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.067 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.063 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.057 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.055 |
+| [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.054 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -198,7 +198,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Triumf för é allt. - dikt/visa
 > Människan dom säger är lite som en hink
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -211,9 +211,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

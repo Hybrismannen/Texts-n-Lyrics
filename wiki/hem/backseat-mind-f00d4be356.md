@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-f00d4be3563b · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Backseat%20mind.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf)
+**Fulltext från:** [läskopia](../../readable/lyrics/Backseat%20mind.rtf.txt) · [originalfil](../../originals/lyrics/Backseat%20mind.rtf)
 
 ````text
 
@@ -85,9 +85,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -109,8 +109,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) |
+| Källtext | [Original](../../originals/lyrics/Backseat%20mind.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-1f0c73e147-backseat-mind.md) |
 
 
 ## Om verket
@@ -126,7 +126,7 @@ Tematiska förslag: Samarbete, Prestige, Dancehall.
 **316 ord**, **108 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md)
+[Öppna fördjupad textanalys](../verk/TXT-1f0c73e147-backseat-mind.md)
 
 ## Taggar
 
@@ -135,6 +135,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/Backseat mind.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Backseat%20mind.rtf).
+- Originalfil: [originals/lyrics/Backseat mind.rtf](../../originals/lyrics/Backseat%20mind.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

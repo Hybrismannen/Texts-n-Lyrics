@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-1542bf9fa235 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt) · [originalfil](../../originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt)
 
 ````text
 Täljer & Yxar
@@ -56,9 +56,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -80,8 +80,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0255499d37-taljer-yxar.md) |
+| Källtext | [Original](../../originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-0255499d37-taljer-yxar.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | Täljer & Yxar |
 | Källfil | Täljer & Yxar.pdf |
@@ -113,7 +113,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Ante
 **148 ord**, **106 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0255499d37-taljer-yxar.md)
+[Öppna fördjupad textanalys](../verk/TXT-0255499d37-taljer-yxar.md)
 
 ## Taggar
 
@@ -121,9 +121,9 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Täljer & Yxar.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Täljer & Yxar.txt](../../originals/poetry/T%C3%A4ljer%20%26%20Yxar.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -1,6 +1,6 @@
 # Draftlyrics
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Draftlyrics.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf) |
-| Läsbar text | [readable/lyrics/Draftlyrics.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Draftlyrics.rtf.txt) |
+| Original | [originals/lyrics/Draftlyrics.rtf](../../originals/lyrics/Draftlyrics.rtf) |
+| Läsbar text | [readable/lyrics/Draftlyrics.rtf.txt](../../readable/lyrics/Draftlyrics.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -178,11 +178,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Handbook for mercy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-9a36ab31b3-handbook-for-mercy.md) | 0.858 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.072 |
-| [Wad is di meaning of lovin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.068 |
-| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.062 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.059 |
+| [Handbook for mercy](TXT-9a36ab31b3-handbook-for-mercy.md) | 0.858 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.072 |
+| [Wad is di meaning of lovin](TXT-a7e43f76bb-wad-is-di-meaning-of-lovin.md) | 0.068 |
+| [Not so much of anything-moment is now](TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.062 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.059 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -219,7 +219,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Ward 21 hård mörk dancehall
 > I draw lyrics straight from mi belly, look a dem a look n look how dem a stare
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -232,9 +232,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

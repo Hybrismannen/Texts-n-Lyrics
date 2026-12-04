@@ -1,6 +1,6 @@
 # Vårsådd  -  Höstsådd
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Vårsådd  -  Höstsådd.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt) |
-| Läsbar text | [originals/poetry/Vårsådd  -  Höstsådd.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt) |
+| Original | [originals/poetry/Vårsådd  -  Höstsådd.txt](../../originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt) |
+| Läsbar text | [originals/poetry/Vårsådd  -  Höstsådd.txt](../../originals/poetry/V%C3%A5rs%C3%A5dd%20%20-%20%20H%C3%B6sts%C3%A5dd.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -135,11 +135,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Natten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cc3783022d-natten.md) | 0.036 |
-| [Travers -](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e55d6a24bb-travers.md) | 0.034 |
-| [Triumf för é allt. - dikt-visa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-46d27d708d-triumf-for-e-allt-dikt-visa.md) | 0.034 |
-| [Pikant är livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-41fc4014eb-pikant-ar-livet.md) | 0.029 |
-| [Däribland en smula stillhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1abba2a508-daribland-en-smula-stillhet.md) | 0.024 |
+| [Natten](TXT-cc3783022d-natten.md) | 0.036 |
+| [Travers -](TXT-e55d6a24bb-travers.md) | 0.034 |
+| [Triumf för é allt. - dikt-visa](TXT-46d27d708d-triumf-for-e-allt-dikt-visa.md) | 0.034 |
+| [Pikant är livet](TXT-41fc4014eb-pikant-ar-livet.md) | 0.029 |
+| [Däribland en smula stillhet](TXT-1abba2a508-daribland-en-smula-stillhet.md) | 0.024 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -177,7 +177,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Vårsådd / Höstsådd
 > Sedemera
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -190,9 +190,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

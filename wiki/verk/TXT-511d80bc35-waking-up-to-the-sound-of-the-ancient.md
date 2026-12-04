@@ -1,6 +1,6 @@
 # Waking up to the sound of the ancient
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Waking up to the sound of the ancient.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt) |
-| Läsbar text | [originals/lyrics/Waking up to the sound of the ancient.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt) |
+| Original | [originals/lyrics/Waking up to the sound of the ancient.txt](../../originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt) |
+| Läsbar text | [originals/lyrics/Waking up to the sound of the ancient.txt](../../originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -160,11 +160,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.075 |
-| [When inna di studio](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-336beb69bb-when-inna-di-studio.md) | 0.074 |
-| [tyy](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-efeb6bffe0-tyy.md) | 0.071 |
-| [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e10810c35f-atlas-to-di-wap.md) | 0.07 |
-| [So they say  -  I been around since early one day](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.069 |
+| [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.075 |
+| [When inna di studio](TXT-336beb69bb-when-inna-di-studio.md) | 0.074 |
+| [tyy](TXT-efeb6bffe0-tyy.md) | 0.071 |
+| [Atlas to di wap](TXT-e10810c35f-atlas-to-di-wap.md) | 0.07 |
+| [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.069 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -202,7 +202,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Waking up to the sound of the ancient
 > Waling to the sound of the magnificent
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -215,9 +215,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

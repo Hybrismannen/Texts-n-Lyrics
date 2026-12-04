@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-0df4fcc411d5 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Fast%20are%20my%20last%20name.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20are%20my%20last%20name.doc)
+**Fulltext från:** [läskopia](../../readable/lyrics/Fast%20are%20my%20last%20name.doc.txt) · [originalfil](../../originals/lyrics/Fast%20are%20my%20last%20name.doc)
 
 ````text
 
@@ -145,9 +145,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -169,8 +169,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | daddy-ferma |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20are%20my%20last%20name.doc) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) |
+| Källtext | [Original](../../originals/lyrics/Fast%20are%20my%20last%20name.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-951f28e42a-fast-are-my-last-name.md) |
 
 
 ## Om verket
@@ -186,7 +186,7 @@ Tematiska förslag: Hastighet, Artistpersona, Språk.
 **478 ord**, **247 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md)
+[Öppna fördjupad textanalys](../verk/TXT-951f28e42a-fast-are-my-last-name.md)
 
 ## Taggar
 
@@ -195,6 +195,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/Fast are my last name.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Fast%20are%20my%20last%20name.doc).
+- Originalfil: [originals/lyrics/Fast are my last name.doc](../../originals/lyrics/Fast%20are%20my%20last%20name.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -1,6 +1,6 @@
 # Untitled-archive-01
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Untitled-archive-01.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Untitled-archive-01.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Untitled-archive-01.rtf) |
-| Läsbar text | [readable/lyrics/----.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/----.rtf.txt) |
+| Original | [originals/lyrics/Untitled-archive-01.rtf](../../originals/lyrics/Untitled-archive-01.rtf) |
+| Läsbar text | [readable/lyrics/----.rtf.txt](../../readable/lyrics/----.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -155,11 +155,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.127 |
-| [Daddy Ferma - More than ever](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.121 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.117 |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.11 |
-| [Sit dun pon di riddm introduce dynamite](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.109 |
+| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.127 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.121 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.117 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.11 |
+| [Sit dun pon di riddm introduce dynamite](TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.109 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -196,7 +196,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > One man a aks me bout pressure, mi tell him seh life it is hard
 > He aks who put on di pressure, it is di system who try fi play god
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -209,9 +209,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

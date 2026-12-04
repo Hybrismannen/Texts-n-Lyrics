@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-73cef0eb7840 · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -54,9 +54,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -69,11 +69,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf) |
+| Samlingsfil | [Original](../../originals/lyrics/Draftlyrics.rtf) |
 | Verkgräns | source_working_note |
 | Avgränsningssäkerhet | medium |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) |
+| Delverksanalys | [Analys](../delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md) |
 | Artist-/författarkreditering | daddy-ferma |
 | Historisk källkreditering | Ingen |
 | Attribueringsregel | DF-PAT-LYR |
@@ -87,7 +87,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **178 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md)
+[Öppna delverksanalys](../delverk/SEG-5143440e3a-handbook-for-mercery-utkastvariant.md)
 
 ## Taggar
 
@@ -95,7 +95,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf).
+- Del av: [originals/lyrics/Draftlyrics.rtf](../../originals/lyrics/Draftlyrics.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
 

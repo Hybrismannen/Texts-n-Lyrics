@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-6fc450eff8ad · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -93,9 +93,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -108,11 +108,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc) |
 | Verkgräns | explicit_heading |
 | Avgränsningssäkerhet | high |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) |
+| Delverksanalys | [Analys](../delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md) |
 | Artist-/författarkreditering | daddy-ferma |
 | Historisk källkreditering | lyrical-bonde |
 | Attribueringsregel | DF-EN-PAT-LYR |
@@ -126,7 +126,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **280 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md)
+[Öppna delverksanalys](../delverk/SEG-f0bff86832-lyrical-bonde-ta-ta.md)
 
 ## Taggar
 
@@ -134,7 +134,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
+- Del av: [originals/lyrics/Lyrical Bonde Rhymes.doc](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
 

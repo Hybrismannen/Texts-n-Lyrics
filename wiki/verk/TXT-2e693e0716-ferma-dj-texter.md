@@ -1,6 +1,6 @@
 # Ferma DJ - texter
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
-| Läsbar text | [readable/lyrics/Ferma DJ - texter.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Ferma%20DJ%20-%20texter.doc.txt) |
+| Original | [originals/lyrics/Ferma DJ - texter.doc](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
+| Läsbar text | [readable/lyrics/Ferma DJ - texter.doc.txt](../../readable/lyrics/Ferma%20DJ%20-%20texter.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -205,11 +205,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.374 |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.23 |
-| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.214 |
-| [Ovasize selecta](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-37251a5a89-ovasize-selecta.md) | 0.205 |
-| [Fast are my last name](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-951f28e42a-fast-are-my-last-name.md) | 0.201 |
+| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.374 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.23 |
+| [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.214 |
+| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.205 |
+| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.201 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -246,7 +246,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Parnraparnaparapan…
 > Million Vibes Story
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -259,9 +259,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

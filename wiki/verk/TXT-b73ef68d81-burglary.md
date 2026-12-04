@@ -1,6 +1,6 @@
 # Burglary
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Burglary.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Burglary.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Burglary.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Burglary.rtf) |
-| Läsbar text | [readable/lyrics/Burglary.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Burglary.rtf.txt) |
+| Original | [originals/lyrics/Burglary.rtf](../../originals/lyrics/Burglary.rtf) |
+| Läsbar text | [readable/lyrics/Burglary.rtf.txt](../../readable/lyrics/Burglary.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -189,11 +189,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Watering my inner](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.087 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.082 |
-| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 0.076 |
-| [Lyrics till Wolverine dans](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.072 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.071 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.087 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.082 |
+| [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.076 |
+| [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.072 |
+| [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.071 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -230,7 +230,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Burglary - ickei
 > Round headspin talk, lost freely in tender motzeltov
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -243,9 +243,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

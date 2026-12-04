@@ -1,6 +1,6 @@
 # So they say  -  I been around since early one day
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/So they say  -  I been around since early one day.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
-| Läsbar text | [originals/lyrics/So they say  -  I been around since early one day.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
+| Original | [originals/lyrics/So they say  -  I been around since early one day.txt](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
+| Läsbar text | [originals/lyrics/So they say  -  I been around since early one day.txt](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -184,11 +184,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.142 |
-| [People dance again](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c8e9a43626-people-dance-again.md) | 0.12 |
-| [Lyrics till Wolverine dans](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.119 |
-| [Critical Hi-Fi - TXT](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.116 |
-| [Oversize selecta dubplate cut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.11 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.142 |
+| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.12 |
+| [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.119 |
+| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.116 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.11 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -226,7 +226,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”
 > So they say
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -239,9 +239,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

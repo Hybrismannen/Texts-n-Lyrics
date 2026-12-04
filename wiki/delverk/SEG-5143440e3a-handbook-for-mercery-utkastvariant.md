@@ -9,8 +9,8 @@
 - Säkerhet i avgränsningen: medium
 - Avgränsning i lästext (teckenpositioner): 190–1170
 - Individuellt unikt verk verifierat: **Nej**
-- Kanonisk källa: [Draftlyrics](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md)
-- Källdokument: [originals/lyrics/Draftlyrics.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Draftlyrics.rtf)
+- Kanonisk källa: [Draftlyrics](../verk/TXT-30afe4fd1d-draftlyrics.md)
+- Källdokument: [originals/lyrics/Draftlyrics.rtf](../../originals/lyrics/Draftlyrics.rtf)
 - Antal ord i deltext: 178
 - Artistindikation: daddy-ferma
 - Möjlig återanvändning: originals/lyrics/Handbook for mercy.rtf (123 gemensamma 4-gramsfraser)
@@ -32,7 +32,7 @@ Den här texten är **inte separat tillagd till korpusens totalordantal**, efter
 > Kaptenens Old time something riddim-be fixxa en längre
 > Namn: Handbook for mercery
 
-[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-30afe4fd1d-draftlyrics.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+[Till samlingsdokumentets analys](../verk/TXT-30afe4fd1d-draftlyrics.md) · [Analysmetod](../Deep-Method.md)
 
 ## Rättighetsdeklaration
 
@@ -45,9 +45,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

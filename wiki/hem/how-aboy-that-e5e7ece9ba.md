@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-e5e7ece9ba60 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20that.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20that.txt)
+**Fulltext från:** [läskopia](../../originals/lyrics/How%20aboy%20that.txt) · [originalfil](../../originals/lyrics/How%20aboy%20that.txt)
 
 ````text
 How aboy that
@@ -63,9 +63,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -87,8 +87,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | manual_attribution_required |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20that.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-caa6bdff47-how-aboy-that.md) |
+| Källtext | [Original](../../originals/lyrics/How%20aboy%20that.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-caa6bdff47-how-aboy-that.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | How aboy that |
 | Källfil | How aboy that.pdf |
@@ -118,7 +118,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #lyrics i Apple Ant
 **244 ord**, **117 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-caa6bdff47-how-aboy-that.md)
+[Öppna fördjupad textanalys](../verk/TXT-caa6bdff47-how-aboy-that.md)
 
 ## Taggar
 
@@ -126,8 +126,8 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/lyrics/How aboy that.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20that.txt).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/lyrics/How aboy that.txt](../../originals/lyrics/How%20aboy%20that.txt).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-cad428ac08a2 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
+**Fulltext från:** [läskopia](../../readable/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf.txt) · [originalfil](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf)
 
 ````text
 
@@ -72,9 +72,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -96,8 +96,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | manual_attribution_required |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) |
+| Källtext | [Original](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) |
 
 
 ## Om verket
@@ -113,7 +113,7 @@ Tematiska förslag: Jul, Närhet, Förgänglighet.
 **293 ord**, **140 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md)
+[Öppna fördjupad textanalys](../verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md)
 
 ## Taggar
 
@@ -121,6 +121,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/The shine is able, the loss is stable.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf).
+- Originalfil: [originals/lyrics/The shine is able, the loss is stable.rtf](../../originals/lyrics/The%20shine%20is%20able%2C%20the%20loss%20is%20stable.rtf).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

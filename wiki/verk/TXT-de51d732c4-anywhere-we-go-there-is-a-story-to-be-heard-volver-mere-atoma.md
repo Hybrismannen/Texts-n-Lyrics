@@ -1,6 +1,6 @@
 # Anywhere we go there is a story to be heard  -  Volver mere atoma
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
-| Läsbar text | [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
+| Original | [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
+| Läsbar text | [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -169,11 +169,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Strength of a QCMBR  -  A poem about a Poem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md) | 0.093 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.091 |
-| [The C that is me](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bd6808c5eb-the-c-that-is-me.md) | 0.08 |
-| [Trance Europe Express](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f846dcc782-trance-europe-express.md) | 0.07 |
-| [Wondering Heights](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a6b5cc5415-wondering-heights.md) | 0.068 |
+| [Strength of a QCMBR  -  A poem about a Poem](TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md) | 0.093 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.091 |
+| [The C that is me](TXT-bd6808c5eb-the-c-that-is-me.md) | 0.08 |
+| [Trance Europe Express](TXT-f846dcc782-trance-europe-express.md) | 0.07 |
+| [Wondering Heights](TXT-a6b5cc5415-wondering-heights.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -211,7 +211,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Volver mere atoma
 > Anywhere we go there is a story to be heard
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -224,9 +224,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

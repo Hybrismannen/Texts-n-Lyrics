@@ -1,8 +1,5 @@
 # Texts-n-Lyrics
 
-- [Aktuell repostatistik](../reports/REPOSITORY-STATUS.md)
-- [WP02 – författarskapsanalys](../reports/WP02/README.md)
-
 - [Publika verk och medverkanden](Publika-verk.md)
 
 - [Artistattribuering – regel och granskningskö](Artist-Routing.md)

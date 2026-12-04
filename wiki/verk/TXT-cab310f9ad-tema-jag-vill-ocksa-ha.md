@@ -1,6 +1,6 @@
 # Tema -  Jag Vill Också Ha!
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Tema -  Jag Vill Också Ha!.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt) |
-| Läsbar text | [originals/poetry/Tema -  Jag Vill Också Ha!.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt) |
+| Original | [originals/poetry/Tema -  Jag Vill Också Ha!.txt](../../originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt) |
+| Läsbar text | [originals/poetry/Tema -  Jag Vill Också Ha!.txt](../../originals/poetry/Tema%20-%20%20Jag%20Vill%20Ocks%C3%A5%20Ha%21.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -143,11 +143,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ovanför kansliet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-17bd37ed64-ovanfor-kansliet.md) | 0.082 |
-| [Nya tider är alltid här](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.077 |
-| [Bygg en bro till vår mentala Ö](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 0.073 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.071 |
-| [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b19171bdf6-ohm.md) | 0.066 |
+| [Ovanför kansliet](TXT-17bd37ed64-ovanfor-kansliet.md) | 0.082 |
+| [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.077 |
+| [Bygg en bro till vår mentala Ö](TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 0.073 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.071 |
+| [Ohm](TXT-b19171bdf6-ohm.md) | 0.066 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -185,7 +185,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Tema: Jag Vill Också Ha!
 > Mercado
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -198,9 +198,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

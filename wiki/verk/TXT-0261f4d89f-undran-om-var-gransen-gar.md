@@ -1,6 +1,6 @@
 # Undran om var gränsen går -
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Undran om var gränsen går -.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
-| Läsbar text | [originals/poetry/Undran om var gränsen går -.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
+| Original | [originals/poetry/Undran om var gränsen går -.txt](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
+| Läsbar text | [originals/poetry/Undran om var gränsen går -.txt](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -140,11 +140,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.106 |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.098 |
-| [Den där](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6ab4e56dfc-den-dar.md) | 0.091 |
-| [En typis obelisk i arslet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.073 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.073 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.106 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.098 |
+| [Den där](TXT-6ab4e56dfc-den-dar.md) | 0.091 |
+| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.073 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.073 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -182,7 +182,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > ”Undran om var gränsen går?”
 > Hur stort måste ett äggskal vara för att bry sig om att plocka upp det ur
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -195,9 +195,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

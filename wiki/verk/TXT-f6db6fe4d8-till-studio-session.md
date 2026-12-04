@@ -1,6 +1,6 @@
 # Till studio session--
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Till%20studio%20session--.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Till%20studio%20session--.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Till studio session--.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Till%20studio%20session--.rtf) |
-| Läsbar text | [readable/lyrics/Till studio session--.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Till%20studio%20session--.rtf.txt) |
+| Original | [originals/lyrics/Till studio session--.rtf](../../originals/lyrics/Till%20studio%20session--.rtf) |
+| Läsbar text | [readable/lyrics/Till studio session--.rtf.txt](../../readable/lyrics/Till%20studio%20session--.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -154,11 +154,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.121 |
-| [Wordz and tinker](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-22b752f2e1-wordz-and-tinker.md) | 0.082 |
-| [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e10810c35f-atlas-to-di-wap.md) | 0.072 |
-| [Workmanlike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7331e3c761-workmanlike.md) | 0.07 |
-| [Not so much of anything-moment is now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.068 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.121 |
+| [Wordz and tinker](TXT-22b752f2e1-wordz-and-tinker.md) | 0.082 |
+| [Atlas to di wap](TXT-e10810c35f-atlas-to-di-wap.md) | 0.072 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.07 |
+| [Not so much of anything-moment is now](TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -195,7 +195,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Take the hand from my mouth
 > at least thats a start
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -208,9 +208,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

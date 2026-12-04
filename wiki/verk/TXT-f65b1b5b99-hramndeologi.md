@@ -1,6 +1,6 @@
 # Hrämndeologi
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Hr%C3%A4mndeologi.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Hrämndeologi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt) |
-| Läsbar text | [originals/poetry/Hrämndeologi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt) |
+| Original | [originals/poetry/Hrämndeologi.txt](../../originals/poetry/Hr%C3%A4mndeologi.txt) |
+| Läsbar text | [originals/poetry/Hrämndeologi.txt](../../originals/poetry/Hr%C3%A4mndeologi.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -156,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.067 |
-| [Folk-Mord-Slut](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-87dae4e603-folk-mord-slut.md) | 0.066 |
-| [Det bästa är  -  Blodigeln distanslöpning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.064 |
-| [Bakom orden intet nytt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b560443641-bakom-orden-intet-nytt.md) | 0.061 |
-| [Ögon som fryser  -  Blickar som värmer](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.061 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.067 |
+| [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.066 |
+| [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.064 |
+| [Bakom orden intet nytt](TXT-b560443641-bakom-orden-intet-nytt.md) | 0.061 |
+| [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.061 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -198,7 +198,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Hrämndeologi
 > Vågar inte ruska av dammet
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -211,9 +211,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

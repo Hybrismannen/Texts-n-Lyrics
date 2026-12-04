@@ -1,6 +1,6 @@
 # Sound roam silence
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sound%20roam%20silence.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Sound%20roam%20silence.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | daddy-ferma |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Sound roam silence.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sound%20roam%20silence.rtf) |
-| Läsbar text | [readable/lyrics/Sound roam silence.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Sound%20roam%20silence.rtf.txt) |
+| Original | [originals/lyrics/Sound roam silence.rtf](../../originals/lyrics/Sound%20roam%20silence.rtf) |
+| Läsbar text | [readable/lyrics/Sound roam silence.rtf.txt](../../readable/lyrics/Sound%20roam%20silence.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -185,11 +185,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Any Kind of](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5d244d2cb-any-kind-of.md) | 0.087 |
-| [The Hy The Man the story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.085 |
-| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.073 |
-| [The Grace of it all](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.07 |
-| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.068 |
+| [Any Kind of](TXT-f5d244d2cb-any-kind-of.md) | 0.087 |
+| [The Hy The Man the story](TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.085 |
+| [Daddy Ferma - Its all Santastic](TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.073 |
+| [The Grace of it all](TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.07 |
+| [Como Nation](TXT-ee68bd114a-como-nation.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -226,7 +226,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Sound roam silence
 > Champion riddim - Ragga attack
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -239,9 +239,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

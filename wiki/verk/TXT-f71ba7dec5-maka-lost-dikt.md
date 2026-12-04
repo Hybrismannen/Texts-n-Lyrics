@@ -1,6 +1,6 @@
 # Maka Löst dikt
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Maka%20L%C3%B6st%20dikt.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Maka%20L%C3%B6st%20dikt.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Maka Löst dikt.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Maka%20L%C3%B6st%20dikt.doc) |
-| Läsbar text | [readable/poetry/Maka Löst dikt.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/Maka%20L%C3%B6st%20dikt.doc.txt) |
+| Original | [originals/poetry/Maka Löst dikt.doc](../../originals/poetry/Maka%20L%C3%B6st%20dikt.doc) |
+| Läsbar text | [readable/poetry/Maka Löst dikt.doc.txt](../../readable/poetry/Maka%20L%C3%B6st%20dikt.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Säkerhetskopia avMaka Löst dikt.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/S%C3%A4kerhetskopia%20avMaka%20L%C3%B6st%20dikt.doc) — near_identical_text, textlikhet 0.9429.
+- [originals/poetry/_versions/Säkerhetskopia avMaka Löst dikt.doc](../../originals/poetry/_versions/S%C3%A4kerhetskopia%20avMaka%20L%C3%B6st%20dikt.doc) — near_identical_text, textlikhet 0.9429.
 
 ## 2. Struktur och lexikal profil
 
@@ -159,11 +159,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.082 |
-| [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md) | 0.08 |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.075 |
-| [En typis obelisk i arslet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.067 |
-| [Önskar vitt och brett](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.067 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.082 |
+| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.08 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.075 |
+| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.067 |
+| [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.067 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -200,7 +200,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Maka löst det på det heliga tär
 > Maka Löst
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -213,9 +213,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

@@ -1,6 +1,6 @@
 # Ton Load
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/other/Ton%20Load.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/other/Ton Load.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt) |
-| Läsbar text | [originals/other/Ton Load.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Ton%20Load.txt) |
+| Original | [originals/other/Ton Load.txt](../../originals/other/Ton%20Load.txt) |
+| Läsbar text | [originals/other/Ton Load.txt](../../originals/other/Ton%20Load.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -191,11 +191,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Contemporary Killing Seasons](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c734e2586a-contemporary-killing-seasons.md) | 0.125 |
-| [Daddy Ferma - What a ting](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.116 |
-| [Glitch](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-48d68e4c95-glitch.md) | 0.108 |
-| [Only one I need](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee9f6a3c3f-only-one-i-need.md) | 0.107 |
-| [Untitled-archive-01](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-69e058af61-untitled-archive-01.md) | 0.106 |
+| [Contemporary Killing Seasons](TXT-c734e2586a-contemporary-killing-seasons.md) | 0.125 |
+| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.116 |
+| [Glitch](TXT-48d68e4c95-glitch.md) | 0.108 |
+| [Only one I need](TXT-ee9f6a3c3f-only-one-i-need.md) | 0.107 |
+| [Untitled-archive-01](TXT-69e058af61-untitled-archive-01.md) | 0.106 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -232,7 +232,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Ton Load
 > When you aks me, whut yuh get
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -245,9 +245,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

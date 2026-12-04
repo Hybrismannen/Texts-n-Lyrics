@@ -2,13 +2,13 @@
 
 > Eget verkshem · W-c82a4475373b · **Redaktionell transkription; författartext ännu ej inhämtad**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
 _En redaktionell transkription finns. Författarens egen formulering i chatten har ännu inte kunnat kontrolleras; inget separat originaldokument krävs._
 
-Redaktionellt material: [Nu är det så här!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt)
+Redaktionellt material: [Nu är det så här!](../../readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt)
 
 **Redaktionell transkription (ej verifierad författartext):**
 
@@ -64,9 +64,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egen ursprungliga text, inte en obestyrkt redaktionell transkription eller AI-genererat tillägg._
 <!-- /rights-notice -->
@@ -100,8 +100,8 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Redaktionell transkription: [Nu är det så här!](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Redaktionell transkription: [Nu är det så här!](../../readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
 

@@ -1,7 +1,7 @@
 # Texts-n-Lyrics · Linus Fast
 
 <!-- repo-status:start -->
-> **Aktuell korpus i denna förslagsrevision:** 242 kanoniska källtexter · 258 verkshem · 70 884 ordförekomster · 12 478 distinkta ordformer. 119/119 unika PDF-källor i den senaste leveransen är innehållsavstämda. Två titelposter saknar verifierad fulltext; två ytterligare är redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json) · [PR #11](https://github.com/Hybrismannen/Texts-n-Lyrics/pull/11). Author Lock / RefA HOLD.
+> **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
 
 - [WP02 – författarskapsanalys och tio rapporter](reports/WP02/README.md)
@@ -28,7 +28,7 @@
 
 - [An aboundance of love](wiki/hem/an-aboundance-of-love.md) · [Production Home](production/an-aboundance-of-love/README.md).
 
-> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext hålls separata. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
+> **Täckning – ofullständig:** Kanoniska källtexter är inte ett verifierat antal skrivna verk. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext hålls separata. Se aktuell inventering. [Källluckor och kontrollstatus](catalog/COVERAGE_GAPS.md).
 
 Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, prosalyrik, reggae-/dancehalltexter, rap, grime, dubplates och musikaliska berättelser.
 

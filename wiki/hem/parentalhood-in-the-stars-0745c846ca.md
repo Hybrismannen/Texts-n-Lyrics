@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-0745c846ca44 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt)
+**Fulltext från:** [läskopia](../../originals/other/Parentalhood%20in%20the%20stars.txt) · [originalfil](../../originals/other/Parentalhood%20in%20the%20stars.txt)
 
 ````text
 PARENTHOOD IN THE STARS
@@ -95,9 +95,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -119,8 +119,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) |
+| Källtext | [Original](../../originals/other/Parentalhood%20in%20the%20stars.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) |
 
 
 ## Om verket
@@ -136,7 +136,7 @@ Tematiska förslag: Föräldraskap, Tid, Science fiction.
 **473 ord**, **266 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md)
+[Öppna fördjupad textanalys](../verk/TXT-3c7a54be89-parentalhood-in-the-stars.md)
 
 ## Taggar
 
@@ -145,6 +145,6 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/other/Parentalhood in the stars.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Parentalhood%20in%20the%20stars.txt).
+- Originalfil: [originals/other/Parentalhood in the stars.txt](../../originals/other/Parentalhood%20in%20the%20stars.txt).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

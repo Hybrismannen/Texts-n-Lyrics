@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-8393d06f2faa · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt) · [originalfil](../../originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt)
 
 ````text
 Ofärdig text//
@@ -32,9 +32,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -56,8 +56,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6b1505357-the-lumnious-haze-is-now-upon.md) |
+| Källtext | [Original](../../originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-c6b1505357-the-lumnious-haze-is-now-upon.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Ofärdig text:: |
 | Källfil | Ofärdig text::.pdf |
@@ -79,7 +79,7 @@ Tematiska förslag: Utkast, Ljud, Önskan.
 **47 ord**, **43 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c6b1505357-the-lumnious-haze-is-now-upon.md)
+[Öppna fördjupad textanalys](../verk/TXT-c6b1505357-the-lumnious-haze-is-now-upon.md)
 
 ## Taggar
 
@@ -87,8 +87,8 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/The lumnious haze is now upon.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/The lumnious haze is now upon.txt](../../originals/poetry/The%20lumnious%20haze%20is%20now%20upon.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

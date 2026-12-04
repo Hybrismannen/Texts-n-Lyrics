@@ -9,8 +9,8 @@
 - Säkerhet i avgränsningen: low
 - Avgränsning i lästext (teckenpositioner): 4278–6692
 - Individuellt unikt verk verifierat: **Nej**
-- Kanonisk källa: [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md)
-- Källdokument: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc)
+- Kanonisk källa: [Ferma DJ - texter](../verk/TXT-2e693e0716-ferma-dj-texter.md)
+- Källdokument: [originals/lyrics/Ferma DJ - texter.doc](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc)
 - Antal ord i deltext: 475
 - Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
@@ -32,7 +32,7 @@ Den här texten är **inte separat tillagd till korpusens totalordantal**, efter
 > Oversize oversize oversize selecta
 > If you loose weight maybe yuh select betta
 
-[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+[Till samlingsdokumentets analys](../verk/TXT-2e693e0716-ferma-dj-texter.md) · [Analysmetod](../Deep-Method.md)
 
 ## Rättighetsdeklaration
 
@@ -45,9 +45,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-ebb5d277260f · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
+**Fulltext från:** [läskopia](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) · [originalfil](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
 
 ````text
 Etiqutour and the Empriciation Manifesto
@@ -223,9 +223,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -247,8 +247,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-941b7264da-etiqutour-and-the-empriciation-manifesto.md) |
+| Källtext | [Original](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-941b7264da-etiqutour-and-the-empriciation-manifesto.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Etiqotour and the Empriciation Manifesto (2025) |
 | Källfil | Etiqotour and the Empriciation Manifesto (2025).pdf |
@@ -270,7 +270,7 @@ Tematiska förslag: Begreppsbildning, Etik, Kropp.
 **914 ord**, **375 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-941b7264da-etiqutour-and-the-empriciation-manifesto.md)
+[Öppna fördjupad textanalys](../verk/TXT-941b7264da-etiqutour-and-the-empriciation-manifesto.md)
 
 ## Taggar
 
@@ -278,8 +278,8 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/other/Etiqutour and the Empriciation Manifesto.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/other/Etiqutour and the Empriciation Manifesto.txt](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

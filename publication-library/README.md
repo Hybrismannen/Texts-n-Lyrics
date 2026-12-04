@@ -2,7 +2,7 @@
 
 [Copyright och rättighetsdeklaration](../COPYRIGHT.md) – författardeklarerat ägande är inte samma sak som behörighet för en viss utlysning.
 
-- [HARP / RefA – käll- och referensaudit](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/harp)
+- [HARP / RefA – käll- och referensaudit](../harp)
 
 **Operational source build / discovery only** · 2026-12-02
 

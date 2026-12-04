@@ -4,7 +4,7 @@
 
 ## Arkivreferens
 
-- Text: [readable/chat-poetry/_editorial/Nu är det så här!.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt)
+- Text: [readable/chat-poetry/_editorial/Nu är det så här!.txt](../../readable/chat-poetry/_editorial/Nu%20%C3%A4r%20det%20s%C3%A5%20h%C3%A4r%21.txt)
 - Källstatus: editorial_transcription_not_original
 - Inkluderas i analysens kanoniska källtexter: **Nej**.
 
@@ -12,7 +12,7 @@
 
 Transkriptionen kan läsas och jämföras redaktionellt, men ordmängd, stavning och radbrytningar kan ha påverkats av tidigare layoutarbete. Ingen säker kvantitativ jämförelse görs mot huvudkorpusen innan det ursprungliga materialet har verifierats.
 
-[Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+[Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -25,9 +25,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egen ursprungliga text, inte en obestyrkt redaktionell transkription eller AI-genererat tillägg._
 <!-- /rights-notice -->

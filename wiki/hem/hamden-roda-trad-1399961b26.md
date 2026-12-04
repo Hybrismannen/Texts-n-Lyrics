@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-1399961b2670 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt) · [originalfil](../../originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt)
 
 ````text
 Hämden röda tråd
@@ -183,9 +183,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -207,8 +207,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md) |
+| Källtext | [Original](../../originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-b4bf382af6-hamden-roda-trad.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Hämden röda tråd |
 | Källfil | Hämden röda tråd.pdf |
@@ -230,7 +230,7 @@ Tematiska förslag: Hämnd, Historia, Våld.
 **1043 ord**, **586 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md)
+[Öppna fördjupad textanalys](../verk/TXT-b4bf382af6-hamden-roda-trad.md)
 
 ## Taggar
 
@@ -239,8 +239,8 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Hämden röda tråd.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Hämden röda tråd.txt](../../originals/poetry/H%C3%A4mden%20r%C3%B6da%20tr%C3%A5d.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

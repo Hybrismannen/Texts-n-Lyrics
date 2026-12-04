@@ -1,6 +1,6 @@
 # Lyrical Bonde - Periodiska systemfel
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | lyrical-bonde |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf) |
-| Läsbar text | [readable/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf.txt) |
+| Original | [originals/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf](../../originals/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf) |
+| Läsbar text | [readable/lyrical-bonde/Lyrical Bonde - Periodiska systemfel.rtf.txt](../../readable/lyrical-bonde/Lyrical%20Bonde%20-%20Periodiska%20systemfel.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -175,11 +175,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.116 |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.11 |
-| [Illusionist varannan fredag](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.109 |
-| [Lyrical Bonde – Brand ny stil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 0.1 |
-| [En text till en youghurt (blåbär)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.095 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.116 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.11 |
+| [Illusionist varannan fredag](TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.109 |
+| [Lyrical Bonde – Brand ny stil](TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 0.1 |
+| [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.095 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -217,7 +217,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Lyrical Bonde - Periodiska systemfel - Vinternattens tid är vår.
 > Utmärkande för tidens vila, att fler och fler måste kila
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -230,9 +230,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

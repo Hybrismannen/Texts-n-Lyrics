@@ -28,7 +28,7 @@
 
 ## Spårbarhet och status
 
-- Enheternas titel och fil härstammar direkt från [originalarkivet](https://github.com/Hybrismannen/Texts-n-Lyrics/tree/main/originals).
+- Enheternas titel och fil härstammar direkt från [originalarkivet](../originals).
 - Ordförekomster analyseras från kanoniska lästexter, inte både Wordfil och export.
 - _Ingen registrerad manuell närläsning_ är en tillåten slutsats. Den ersätts inte med ett genererat resonemang.
 - Allt som märks 'indikator' är mätbart inom den angivna ordlistan, inte litterär sanning.
@@ -38,10 +38,10 @@
 
 ## Fördjupningsregister
 
-- [Alla individuella textenheter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Genrer och arkivgrupper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Genres.md)
-- [Artistprofiler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Artists.md)
-- [Äldre register och källstatus](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Unika-texter.md)
+- [Alla individuella textenheter](Texts-Index.md)
+- [Genrer och arkivgrupper](Deep-Genres.md)
+- [Artistprofiler](Deep-Artists.md)
+- [Äldre register och källstatus](Unika-texter.md)
 
 ## Dokumenterad kontroll
 
@@ -50,4 +50,4 @@
 - **62** registerreferenser → **62** metadata-only sidor.
 - **2** redaktionella transkriptioner → **2** status-/källsidor.
 
-Kvalitetskontrollerna ska kontrollera unik sid-ID, fysiskt existerande fil, status och full källbindning. [Källkoden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/tools/deep_analyze.py) utför de reproducerbara beräkningarna.
+Kvalitetskontrollerna ska kontrollera unik sid-ID, fysiskt existerande fil, status och full källbindning. [Källkoden](../tools/deep_analyze.py) utför de reproducerbara beräkningarna.

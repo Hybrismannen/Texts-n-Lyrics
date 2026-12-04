@@ -1,6 +1,6 @@
 # Modern Angel
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Modern%20Angel.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Modern%20Angel.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Modern Angel.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Modern%20Angel.txt) |
-| Läsbar text | [originals/lyrics/Modern Angel.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Modern%20Angel.txt) |
+| Original | [originals/lyrics/Modern Angel.txt](../../originals/lyrics/Modern%20Angel.txt) |
+| Läsbar text | [originals/lyrics/Modern Angel.txt](../../originals/lyrics/Modern%20Angel.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -183,11 +183,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [I see lyrics seh anywhere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | 0.096 |
-| [So they say  -  I been around since early one day](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.068 |
-| [Parentalhood in the stars](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-3c7a54be89-parentalhood-in-the-stars.md) | 0.065 |
-| [Tell soo](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e65970e871-tell-soo.md) | 0.064 |
-| [I am lyrically gifted](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-12bc5cd9b4-i-am-lyrically-gifted.md) | 0.06 |
+| [I see lyrics seh anywhere](TXT-e6b45051ec-i-see-lyrics-seh-anywhere.md) | 0.096 |
+| [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.068 |
+| [Parentalhood in the stars](TXT-3c7a54be89-parentalhood-in-the-stars.md) | 0.065 |
+| [Tell soo](TXT-e65970e871-tell-soo.md) | 0.064 |
+| [I am lyrically gifted](TXT-12bc5cd9b4-i-am-lyrically-gifted.md) | 0.06 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -225,7 +225,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Modern Angel
 > Intro:
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -238,9 +238,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

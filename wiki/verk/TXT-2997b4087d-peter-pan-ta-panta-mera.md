@@ -1,6 +1,6 @@
 # Peter Pan-ta - Panta mera
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/misc/Peter Pan-ta - Panta mera.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf) |
-| Läsbar text | [readable/misc/Peter Pan-ta - Panta mera.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf.txt) |
+| Original | [originals/misc/Peter Pan-ta - Panta mera.rtf](../../originals/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf) |
+| Läsbar text | [readable/misc/Peter Pan-ta - Panta mera.rtf.txt](../../readable/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -174,11 +174,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.121 |
-| [Lyrical Bonde - Periodiska systemfel](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.11 |
-| [Alla sover sött](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.11 |
-| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.109 |
-| [Julen värmer vissa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.106 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.121 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.11 |
+| [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.11 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.109 |
+| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.106 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -215,7 +215,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Peter Pan-ta - Panta mera
 > Ohh wohoyya yahya yahe
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -228,9 +228,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

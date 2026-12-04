@@ -14,13 +14,13 @@
 | Titelposter utan fulltext | 2 |
 | Redaktionella transkriptioner | 2 |
 | Sammansatta verk | 1 |
-| Ordförekomster | 70 884 |
-| Distinkta ordformer | 12 478 |
+| Ordförekomster | 70884 |
+| Distinkta ordformer | 12478 |
 | Källankrade AI-läsningar | 242 |
 | Författargodkända | 0 |
 | Historiska chattreferenser | 62 |
 | Skyddade käll- och läsfilshashar | 368 |
-| Unika PDF-källor i ny leverans, avstämda | 119/119 |
+| Unika PDF-källor i senaste avstämning | 119 |
 
 [Maskinell status](../analytics/repository_status.json) · [PDF-avstämning](../catalog/upload_reconciliation_2026-12-04.json) · [Verkshem](../wiki/Verkshem.md) · [Fullständigt textindex](../wiki/Texts-Index.md) · [WP02](WP02/README.md).
 

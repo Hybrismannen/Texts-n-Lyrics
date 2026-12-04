@@ -198,78 +198,73 @@
 
 ### love
 
-- [Love her, evy morning she wake up like new](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Diamonds%20%26%20Fruit.txt)
-- [I dive right in, love her sweaty fragrances](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20that.txt)
-- [Daddy Ferma - “Love Algebra”](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Love%20Algebra.txt)
-- [I get paid in love before any one so](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Love%20Algebra.txt)
-- [Subject A “love algebra”](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Love%20Algebra.txt)
-- [Love me Tinder x 3 dimensional gyal](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrics%
+- [Love her, evy morning she wake up like new](../originals/lyrics/Diamonds%20%26%20Fruit.txt)
+- [I dive right in, love her sweaty fragrances](../originals/lyrics/How%20aboy%20that.txt)
+- [Daddy Ferma - “Love Algebra”](../originals/lyrics/Love%20Algebra.txt)
+- [I get paid in love before any one so](../originals/lyrics/Love%20Algebra.txt)
+- [Subject A “love algebra”](../originals/lyrics/Love%20Algebra.txt)
+- [Love me 
 
 ### life
 
-- [Nothing as my core life strategy, a genuine feminine atmosphere](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Atlas%20to%20di%20wap.txt)
-- [Forever life embrace the beauty n fair](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Atlas%20to%20di%20wap.txt)
-- [Manoeuvre life with friendships on a hike](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Atlas%20to%20di%20wap.txt)
-- [Grim a life gwaan a macho shock](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Couteraction%20Housecleaning.txt)
-- [The sense that life untangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Modern%20Angel.txt)
-- [The sense that life untangle](https://github.com/Hybrismannen/Text
+- [Nothing as my core life strategy, a genuine feminine atmosphere](../originals/lyrics/Atlas%20to%20di%20wap.txt)
+- [Forever life embrace the beauty n fair](../originals/lyrics/Atlas%20to%20di%20wap.txt)
+- [Manoeuvre life with friendships on a hike](../originals/lyrics/Atlas%20to%20di%20wap.txt)
+- [Grim a life gwaan a macho shock](../originals/lyrics/Couteraction%20Housecleaning.txt)
+- [The sense that life untangle](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12
 
 ### people
 
-- [People dead like livestock](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Crea.txt)
-- [Drench people - no sprinkler](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [Grossly overrated, white people](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [Grossly underrated, black people](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [Give it up now people](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/I%20am%20lyrically%20gifted.txt)
-- [People](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Tremble.txt)
-- [Di whole ting over - people talk already like it a folklore](https://github.com/Hybrism
+- [People dead like livestock](../originals/lyrics/Crea.txt)
+- [Drench people - no sprinkler](../originals/lyrics/Glitch.txt)
+- [Grossly overrated, white people](../originals/lyrics/Glitch.txt)
+- [Grossly underrated, black people](../originals/lyrics/Glitch.txt)
+- [Give it up now people](../originals/lyrics/I%20am%20lyrically%20gifted.txt)
+- [People](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext
 
 ### music
 
-- [But mi nuh badda to much, caw music good yah](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Message%20from%20di%20yard.txt)
-- [Play the music sweet… boo we ride on](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Wonder%20and%20get%20lost%20please.txt)
-- [Inna Folk music liberation styla,](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/We%20are%20the%20Fungi.txt)
-- [The music when you moan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20Tilt.txt)
-- [Dem say, music is a disturbance](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf.txt)
-- [Good music fi good people mantra inna we life](https://github.com/Hybrismannen/Tex
+- [But mi nuh badda to much, caw music good yah](../originals/lyrics/Message%20from%20di%20yard.txt)
+- [Play the music sweet… boo we ride on](../originals/lyrics/Wonder%20and%20get%20lost%20please.txt)
+- [Inna Folk music liberation styla,](../originals/other/We%20are%20the%20Fungi.txt)
+- [The music when you moan](../originals/poetry/The%20Tilt.txt)
+- [Dem say, music is a disturbance](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/readable/dubplates/Critical%20
 
 ### power
 
-- [Grave is the power](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt)
-- [This is Totalitré: The undivided moment. The calm of power. The quiet certainty that you no](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
-- [Never underestimate the power of a balloon](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt)
-- [Never underestimate the will - that’s power](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/There%20is%20no%20benevolent%20benefits.txt)
-- [Lit up a light and solare power come flare](https://github.com/Hybrismanne
+- [Grave is the power](../originals/lyrics/Waking%20up%20to%20the%20sound%20of%20the%20ancient.txt)
+- [This is Totalitré: The undivided moment. The calm of power. The quiet certainty that you no](../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
+- [Never underestimate the power of a balloon](../originals/poetry/She%20made%20it%20%20-%20%20A%20girl%20and%20a%20boy.txt)
+- [Never underestimate the will - that’s power](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/intake/fulltext-2026-12-04/originals/poetry/There%20is%20no%20benevolent%20ben
 
 ### time
 
-- [Don’t wear di ring hun if yuh cant do di time](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Diamonds%20%26%20Fruit.txt)
-- [By time dem same way run healthy couple](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Diamonds%20%26%20Fruit.txt)
-- [This is no old time takeover](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [Cos new time and opening hours](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [The new world order mean time is ours](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [Im thick, I know, took some time to knew](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/How%20aboy%20th
+- [Don’t wear di ring hun if yuh cant do di time](../originals/lyrics/Diamonds%20%26%20Fruit.txt)
+- [By time dem same way run healthy couple](../originals/lyrics/Diamonds%20%26%20Fruit.txt)
+- [This is no old time takeover](../originals/lyrics/Glitch.txt)
+- [Cos new time and opening hours](../originals/lyrics/Glitch.txt)
+- [The new world order mean time is ours](../originals/lyrics/Glitch.txt)
+- [Im thick, I know, too
 
 ### world
 
-- [Check di world whats gwaanin gwaanin](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Crea.txt)
-- [Glitch - evyting itch inna di world](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [The new world order mean time is ours](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [No world border are di new order come](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Glitch.txt)
-- [All around the world the show goes on](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Love%20Algebra.txt)
-- [Round di world dem shout Mayhem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Mr%20Mayhem.txt)
-- [aboundance of love ventures
+- [Check di world whats gwaanin gwaanin](../originals/lyrics/Crea.txt)
+- [Glitch - evyting itch inna di world](../originals/lyrics/Glitch.txt)
+- [The new world order mean time is ours](../originals/lyrics/Glitch.txt)
+- [No world border are di new order come](../originals/lyrics/Glitch.txt)
+- [All around the world the show goes on](../originals/lyrics/Love%20Algebra.txt)
+- [Round di world dem shout Mayhem](https://git
 
 ## Underliggande rådata
 
-- [Alla ordformer och dokumentfrekvens](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words.csv)
-- [Bigrams](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/bigrams.csv)
-- [Trigrams](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/trigrams.csv)
-- [Konkordans – exempelrader med källor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/concordance.csv)
-- [Ordgrannar inom tre token](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/semantic_neighbors.csv)
-- [Dokument och tematiska etiketter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/document_tags.csv)
-- [Ordfrekvens per källfamilj](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/words_by_genre.csv)
-- [Ordfrekvens på verknivå](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/top_words_by_work.csv)
-- [Ämnen per genre](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/topic_by_genre.csv)
+- [Alla ordformer och dokumentfrekvens](../analytics/words.csv)
+- [Bigrams](../analytics/bigrams.csv)
+- [Trigrams](../analytics/trigrams.csv)
+- [Konkordans – exempelrader med källor](../analytics/concordance.csv)
+- [Ordgrannar inom tre token](../analytics/semantic_neighbors.csv)
+- [Dokument och tematiska etiketter](../analytics/document_tags.csv)
+- [Ordfrekvens per källfamilj](../analytics/words_by_genre.csv)
+- [Ordfrekvens på verknivå](../analytics/top_words_by_work.csv)
+- [Ämnen per genre](../analytics/topic_by_genre.csv)
 
 **Viktigt:** 'Semantisk analys' betyder här spårbar, regelbaserad betydelse- och kontextindexering, inte en språkmodells djupsemantiska klassning. Ord utan uppenbar synonymi har inte automatiskt slagits ihop. Fullständiga lemmatiseringar för svenska, engelska och jamaicansk patois skulle kräva separat språkvetenskaplig validering.

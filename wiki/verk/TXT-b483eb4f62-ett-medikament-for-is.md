@@ -1,6 +1,6 @@
 # Ett medikament för is
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Ett medikament för is.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt) |
-| Läsbar text | [originals/poetry/Ett medikament för is.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt) |
+| Original | [originals/poetry/Ett medikament för is.txt](../../originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt) |
+| Läsbar text | [originals/poetry/Ett medikament för is.txt](../../originals/poetry/Ett%20medikament%20f%C3%B6r%20is.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -149,11 +149,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Gemener](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-519575a5e3-gemener.md) | 0.096 |
-| [Hämden röda tråd](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b4bf382af6-hamden-roda-trad.md) | 0.072 |
-| [Natten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cc3783022d-natten.md) | 0.068 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.063 |
-| [Vad betyder förlåt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.063 |
+| [Gemener](TXT-519575a5e3-gemener.md) | 0.096 |
+| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.072 |
+| [Natten](TXT-cc3783022d-natten.md) | 0.068 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.063 |
+| [Vad betyder förlåt](TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.063 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -191,7 +191,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > ”Ett medikament för is”
 > Jag har aldrig fastnat i tankarna
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -204,9 +204,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

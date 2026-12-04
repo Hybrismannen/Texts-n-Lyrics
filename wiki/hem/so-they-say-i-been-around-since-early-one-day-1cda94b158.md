@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-1cda94b15856 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt)
+**Fulltext från:** [läskopia](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) · [originalfil](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt)
 
 ````text
 Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”
@@ -88,9 +88,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -112,8 +112,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | daddy-ferma |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) |
+| Källtext | [Original](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…” |
 | Källfil | Daddy Ferma - Celebration lyric A: “A likkle piece a lyrics…”.pdf |
@@ -135,7 +135,7 @@ Tematiska förslag: Musikhistoria, Vänskap, Minne.
 **411 ord**, **233 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md)
+[Öppna fördjupad textanalys](../verk/TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md)
 
 ## Taggar
 
@@ -144,8 +144,8 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/lyrics/So they say  -  I been around since early one day.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/lyrics/So they say  -  I been around since early one day.txt](../../originals/lyrics/So%20they%20say%20%20-%20%20I%20been%20around%20since%20early%20one%20day.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-8d201c88a982 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/Ashe%3A%20Hem.txt) · [originalfil](../../originals/poetry/Ashe%3A%20Hem.txt)
 
 ````text
 Ashe: Hem
@@ -53,9 +53,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -77,8 +77,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee36e6e025-ashe-hem.md) |
+| Källtext | [Original](../../originals/poetry/Ashe%3A%20Hem.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-ee36e6e025-ashe-hem.md) |
 | Källbärare | Google Drive: BLÄCK 2024 – Texterna utan - manus text |
 | Källtitel | 5. Ashe: Hem |
 | Scenbelägg | Ingår i fyrdelat cue-manus daterat 3 dec; faktiskt framförande av denna version ej oberoende verifierat. |
@@ -98,7 +98,7 @@ Tematiska förslag: Frihet, Kropp, Tillhörighet.
 **111 ord**, **74 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee36e6e025-ashe-hem.md)
+[Öppna fördjupad textanalys](../verk/TXT-ee36e6e025-ashe-hem.md)
 
 ## Taggar
 
@@ -106,9 +106,9 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Publik produktion: [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
-- Del av: [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md).
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Ashe: Hem.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ashe%3A%20Hem.txt).
+- Publik produktion: [BLACK-2024](../Publikt-BLACK-2024.md).
+- Del av: [[Pre-Sens]](pre-sens-ff8a8b7309.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Ashe: Hem.txt](../../originals/poetry/Ashe%3A%20Hem.txt).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

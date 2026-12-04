@@ -1,7 +1,7 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
 <!-- repo-status:start -->
-> **Aktuell korpus i denna förslagsrevision:** 242 kanoniska källtexter · 258 verkshem · 70 884 ordförekomster · 12 478 distinkta ordformer. 119/119 unika PDF-källor i den senaste leveransen är innehållsavstämda. Två titelposter saknar verifierad fulltext; två ytterligare är redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json) · [PR #11](https://github.com/Hybrismannen/Texts-n-Lyrics/pull/11). Author Lock / RefA HOLD.
+> **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
 
 - [WP02 – författarskapsanalys och tio rapporter](../reports/WP02/README.md)
@@ -36,7 +36,7 @@
 
 [Hem](Home.md) · [Unika texter](Unika-texter.md) · [Verkindex](Verkindex.md) · [Genre och form](Genre-och-form.md) · [Teman](Teman-och-motiv.md) · [Ämnen och fokus](Amnen-och-fokus.md) · [Figurer](Figurer.md) · [Semantik](Semantik.md) · [Redaktionell analys](Redaktionell-analys.md) · [Metod](Korpus-och-metod.md)
 
-> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext räknas inte. [Källluckor](../catalog/COVERAGE_GAPS.md).
+> **OBS: ofullständigt författararkiv.** Statistik här gäller de källor som faktiskt importerats till GitHub. Importerade anteckningsexporter ingår; historiska titelreferenser utan verifierad fulltext räknas inte. Aktuell källtäckning redovisas i verksregistret. [Källluckor](../catalog/COVERAGE_GAPS.md).
 
 ## Översikt
 

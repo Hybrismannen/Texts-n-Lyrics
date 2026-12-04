@@ -1,6 +1,6 @@
 # Golddigga treaty
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Golddigga%20treaty.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Golddigga treaty.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Golddigga%20treaty.rtf) |
-| Läsbar text | [readable/lyrics/Golddigga treaty.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Golddigga%20treaty.rtf.txt) |
+| Original | [originals/lyrics/Golddigga treaty.rtf](../../originals/lyrics/Golddigga%20treaty.rtf) |
+| Läsbar text | [readable/lyrics/Golddigga treaty.rtf.txt](../../readable/lyrics/Golddigga%20treaty.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -182,11 +182,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.101 |
-| [Daddy Ferma - To narrow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.093 |
-| [Sippin on sin n juice](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-82fe38c60d-sippin-on-sin-n-juice.md) | 0.09 |
-| [Cinemamurda](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-75f315118a-cinemamurda.md) | 0.083 |
-| [Couteraction Housecleaning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.082 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.101 |
+| [Daddy Ferma - To narrow](TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.093 |
+| [Sippin on sin n juice](TXT-82fe38c60d-sippin-on-sin-n-juice.md) | 0.09 |
+| [Cinemamurda](TXT-75f315118a-cinemamurda.md) | 0.083 |
+| [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.082 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -223,7 +223,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Gal yuh to greedy, pick off mi limb like john crow
 > How mi fi live, if mi nuh cyaan eat soo
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -236,9 +236,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

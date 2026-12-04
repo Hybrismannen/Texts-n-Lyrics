@@ -1,6 +1,6 @@
 # Ingen blöt filt vid bästfronten
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Ingen blöt filt vid bästfronten.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt) |
-| Läsbar text | [originals/poetry/Ingen blöt filt vid bästfronten.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt) |
+| Original | [originals/poetry/Ingen blöt filt vid bästfronten.txt](../../originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt) |
+| Läsbar text | [originals/poetry/Ingen blöt filt vid bästfronten.txt](../../originals/poetry/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9286.
+- [originals/poetry/_versions/Ingen blöt filt vid bästfronten - version 2.txt](../../originals/poetry/_versions/Ingen%20bl%C3%B6t%20filt%20vid%20b%C3%A4stfronten%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9286.
 
 ## 2. Struktur och lexikal profil
 
@@ -161,11 +161,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.152 |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.142 |
-| [Peter Pan-ta - Panta mera](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.121 |
-| [Nya tider är alltid här](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.121 |
-| [Varför äter vi ofta oss själva](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.114 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.152 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.142 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.121 |
+| [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.121 |
+| [Varför äter vi ofta oss själva](TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.114 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -203,7 +203,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Ingen blöt filt vid bästfronten
 > [Text: Linus Fast]
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -216,9 +216,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

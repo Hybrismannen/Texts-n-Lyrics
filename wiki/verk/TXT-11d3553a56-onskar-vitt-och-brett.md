@@ -1,6 +1,6 @@
 # Önskar vitt och brett
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Önskar vitt och brett.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt) |
-| Läsbar text | [originals/poetry/Önskar vitt och brett.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt) |
+| Original | [originals/poetry/Önskar vitt och brett.txt](../../originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt) |
+| Läsbar text | [originals/poetry/Önskar vitt och brett.txt](../../originals/poetry/%C3%96nskar%20vitt%20och%20brett.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Önskar vitt och brett - version 2.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/%C3%96nskar%20vitt%20och%20brett%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9231.
+- [originals/poetry/_versions/Önskar vitt och brett - version 2.txt](../../originals/poetry/_versions/%C3%96nskar%20vitt%20och%20brett%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9231.
 
 ## 2. Struktur och lexikal profil
 
@@ -155,11 +155,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.123 |
-| [Vårätt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be320978c7-varatt.md) | 0.116 |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.113 |
-| [Välkommen till dig](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-867138343d-valkommen-till-dig.md) | 0.111 |
-| [Varför äter vi ofta oss själva](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.088 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.123 |
+| [Vårätt](TXT-be320978c7-varatt.md) | 0.116 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.113 |
+| [Välkommen till dig](TXT-867138343d-valkommen-till-dig.md) | 0.111 |
+| [Varför äter vi ofta oss själva](TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.088 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -197,7 +197,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > ”Önskar vitt och brett”
 > [Text: Linus Fast]
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -210,9 +210,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

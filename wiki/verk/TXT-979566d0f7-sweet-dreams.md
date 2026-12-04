@@ -1,6 +1,6 @@
 # Sweet dreams
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sweet%20dreams.rtf)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Sweet%20dreams.rtf)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | daddy-ferma |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Sweet dreams.rtf](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sweet%20dreams.rtf) |
-| Läsbar text | [readable/lyrics/Sweet dreams.rtf.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/Sweet%20dreams.rtf.txt) |
+| Original | [originals/lyrics/Sweet dreams.rtf](../../originals/lyrics/Sweet%20dreams.rtf) |
+| Läsbar text | [readable/lyrics/Sweet dreams.rtf.txt](../../readable/lyrics/Sweet%20dreams.rtf.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -147,11 +147,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Como Nation](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ee68bd114a-como-nation.md) | 0.067 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.062 |
-| [The Death of the Golden Tooth Fairy  -  The Dental Plague](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b3021f45e0-the-death-of-the-golden-tooth-fairy-the-dental-plague.md) | 0.048 |
-| [Backseat mind](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1f0c73e147-backseat-mind.md) | 0.047 |
-| [Wonder and get lost please](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8824f6283b-wonder-and-get-lost-please.md) | 0.047 |
+| [Como Nation](TXT-ee68bd114a-como-nation.md) | 0.067 |
+| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.062 |
+| [The Death of the Golden Tooth Fairy  -  The Dental Plague](TXT-b3021f45e0-the-death-of-the-golden-tooth-fairy-the-dental-plague.md) | 0.048 |
+| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.047 |
+| [Wonder and get lost please](TXT-8824f6283b-wonder-and-get-lost-please.md) | 0.047 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -188,7 +188,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Tek up di offer of
 > Just like Jah Cure mi say what Im longing for
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -201,9 +201,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

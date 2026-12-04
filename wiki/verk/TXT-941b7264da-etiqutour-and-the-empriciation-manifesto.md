@@ -1,6 +1,6 @@
 # Etiqutour and the Empriciation Manifesto
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/other/Etiqutour and the Empriciation Manifesto.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
-| Läsbar text | [originals/other/Etiqutour and the Empriciation Manifesto.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
+| Original | [originals/other/Etiqutour and the Empriciation Manifesto.txt](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
+| Läsbar text | [originals/other/Etiqutour and the Empriciation Manifesto.txt](../../originals/other/Etiqutour%20and%20the%20Empriciation%20Manifesto.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -174,11 +174,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [The Homo Sapian involuntarily Arsonist](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-497eb9076b-the-homo-sapian-involuntarily-arsonist.md) | 0.055 |
-| [Atlas to di wap](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e10810c35f-atlas-to-di-wap.md) | 0.053 |
-| [The Awakening](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-091db5a18d-the-awakening.md) | 0.047 |
-| [Oral quest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-178a8ed89c-oral-quest.md) | 0.046 |
-| [You and Mr Pan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-d36c2d30e5-you-and-mr-pan.md) | 0.045 |
+| [The Homo Sapian involuntarily Arsonist](TXT-497eb9076b-the-homo-sapian-involuntarily-arsonist.md) | 0.055 |
+| [Atlas to di wap](TXT-e10810c35f-atlas-to-di-wap.md) | 0.053 |
+| [The Awakening](TXT-091db5a18d-the-awakening.md) | 0.047 |
+| [Oral quest](TXT-178a8ed89c-oral-quest.md) | 0.046 |
+| [You and Mr Pan](TXT-d36c2d30e5-you-and-mr-pan.md) | 0.045 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -216,7 +216,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Etiqutour and the Empriciation Manifesto
 > Worship Without Claim. Read Thyself Through and Through.
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -229,9 +229,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

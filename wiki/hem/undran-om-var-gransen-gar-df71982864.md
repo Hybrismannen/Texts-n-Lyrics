@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-df7198286473 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) · [originalfil](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt)
 
 ````text
 ”Undran om var gränsen går?”
@@ -52,9 +52,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -76,8 +76,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0261f4d89f-undran-om-var-gransen-gar.md) |
+| Källtext | [Original](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-0261f4d89f-undran-om-var-gransen-gar.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | ”Undran om var gränsen går?” |
 | Källfil | ”Undran om var gränsen går?”.pdf |
@@ -107,7 +107,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Ante
 **118 ord**, **87 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-0261f4d89f-undran-om-var-gransen-gar.md)
+[Öppna fördjupad textanalys](../verk/TXT-0261f4d89f-undran-om-var-gransen-gar.md)
 
 ## Taggar
 
@@ -115,8 +115,8 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Undran om var gränsen går -.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Undran om var gränsen går -.txt](../../originals/poetry/Undran%20om%20var%20gr%C3%A4nsen%20g%C3%A5r%20-.txt).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

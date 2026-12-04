@@ -1,6 +1,6 @@
 # Trains show us!
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Trains%20show%20us%21.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/lyrics/Trains%20show%20us%21.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | Ingen fastställd kreditering |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/lyrics/Trains show us!.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Trains%20show%20us%21.txt) |
-| Läsbar text | [originals/lyrics/Trains show us!.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Trains%20show%20us%21.txt) |
+| Original | [originals/lyrics/Trains show us!.txt](../../originals/lyrics/Trains%20show%20us%21.txt) |
+| Läsbar text | [originals/lyrics/Trains show us!.txt](../../originals/lyrics/Trains%20show%20us%21.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -148,11 +148,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - From one to another](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.066 |
-| [DnB Lyrics cuts each for](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.064 |
-| [Three Citys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-e43a1c5f19-three-citys.md) | 0.053 |
-| [A woman who feeds from the shadow](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-df84452431-a-woman-who-feeds-from-the-shadow.md) | 0.051 |
-| [Daddy Ferma - Endless story](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-726ada876e-daddy-ferma-endless-story.md) | 0.049 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.066 |
+| [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.064 |
+| [Three Citys](TXT-e43a1c5f19-three-citys.md) | 0.053 |
+| [A woman who feeds from the shadow](TXT-df84452431-a-woman-who-feeds-from-the-shadow.md) | 0.051 |
+| [Daddy Ferma - Endless story](TXT-726ada876e-daddy-ferma-endless-story.md) | 0.049 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -189,7 +189,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Passing thru the country quiet souls comply
 > passing thru a ruffy humbled staged land so shy
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -202,9 +202,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

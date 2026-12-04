@@ -1,6 +1,6 @@
 # Kvalitetsdashboard – redaktionell granskningsstatus
 
-**Datagrund:** [kanoniskt originalregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/unique_text_index.json) · [sidtäckning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/analytics/deep_analysis_coverage.json).
+**Datagrund:** [kanoniskt originalregister](../analytics/unique_text_index.json) · [sidtäckning](../analytics/deep_analysis_coverage.json).
 
 | Kontrollerbar status | Antal | Innebörd |
 | --- | --- | --- |
@@ -22,11 +22,11 @@
 
 ## Granskningsvägar
 
-- [0 textenheter att närläsa](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Review-Queue.md)
-- [Artistattribuering – belägg och osäkerhet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Attribution-Review.md)
-- [Verkgränser och textåteranvändning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Segmentation-Review.md)
-- [Möjliga textvarianter och återbruk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Version-Candidates.md)
-- [Alla individuella Markdown-sidor](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
-- [Analysramverk](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+- [0 textenheter att närläsa](Review-Queue.md)
+- [Artistattribuering – belägg och osäkerhet](Attribution-Review.md)
+- [Verkgränser och textåteranvändning](Segmentation-Review.md)
+- [Möjliga textvarianter och återbruk](Version-Candidates.md)
+- [Alla individuella Markdown-sidor](Texts-Index.md)
+- [Analysramverk](Deep-Method.md)
 
 **Kvalitetsprincip:** artistnämning ≠ artistkredit, fil ≠ litterärt verk, dokumentversion ≠ nytt verk, ordträff ≠ bevisad tolkning.

@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-6cb4dfe24feb · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt)
+**Fulltext från:** [läskopia](../../originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt) · [originalfil](../../originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt)
 
 ````text
 Daddy Ferma - D just mite
@@ -58,9 +58,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -82,8 +82,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | daddy-ferma |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) |
+| Källtext | [Original](../../originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) |
 | Källbärare | Författarens uppladdade PDF |
 | Källtitel | Daddy Ferma - D just mite |
 | Källfil | Daddy Ferma - D just mite.pdf |
@@ -105,7 +105,7 @@ Tematiska förslag: Identitet, Begär, Ordlek.
 **226 ord**, **139 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md)
+[Öppna fördjupad textanalys](../verk/TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md)
 
 ## Taggar
 
@@ -113,8 +113,8 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/lyrics/Sit dun pon di riddm introduce dynamite.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/lyrics/Sit dun pon di riddm introduce dynamite.txt](../../originals/lyrics/Sit%20dun%20pon%20di%20riddm%20introduce%20dynamite.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

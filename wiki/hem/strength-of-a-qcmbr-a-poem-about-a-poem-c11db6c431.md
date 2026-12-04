@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-c11db6c43122 · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt)
+**Fulltext från:** [läskopia](../../originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt) · [originalfil](../../originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt)
 
 ````text
 ”Strength of a QCMBR” - A poem about a Poem
@@ -81,9 +81,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -105,8 +105,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md) |
+| Källtext | [Original](../../originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | ”Strength of a QCMBR” - A poem about a Poem |
 | Källfil | ”Strength of a QCMBR” - A poem about a Poem.pdf |
@@ -139,7 +139,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Ante
 **276 ord**, **178 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md)
+[Öppna fördjupad textanalys](../verk/TXT-15912bd25c-strength-of-a-qcmbr-a-poem-about-a-poem.md)
 
 ## Taggar
 
@@ -148,9 +148,9 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/other/Strength of a QCMBR  -  A poem about a Poem.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/other/Strength of a QCMBR  -  A poem about a Poem.txt](../../originals/other/Strength%20of%20a%20QCMBR%20%20-%20%20A%20poem%20about%20a%20Poem.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

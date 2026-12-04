@@ -1,6 +1,6 @@
 # There is no benevolent benefits
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/There%20is%20no%20benevolent%20benefits.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/There%20is%20no%20benevolent%20benefits.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/There is no benevolent benefits.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/There%20is%20no%20benevolent%20benefits.txt) |
-| Läsbar text | [originals/poetry/There is no benevolent benefits.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/There%20is%20no%20benevolent%20benefits.txt) |
+| Original | [originals/poetry/There is no benevolent benefits.txt](../../originals/poetry/There%20is%20no%20benevolent%20benefits.txt) |
+| Läsbar text | [originals/poetry/There is no benevolent benefits.txt](../../originals/poetry/There%20is%20no%20benevolent%20benefits.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -150,11 +150,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Wondering Heights](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a6b5cc5415-wondering-heights.md) | 0.06 |
-| [Now](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-7551c4afb4-now.md) | 0.056 |
-| [The C that is me](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-bd6808c5eb-the-c-that-is-me.md) | 0.051 |
-| [Front Row Hideout](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b5bbc29660-front-row-hideout.md) | 0.05 |
-| [Generation fo´](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ccadd8e74e-generation-fo.md) | 0.046 |
+| [Wondering Heights](TXT-a6b5cc5415-wondering-heights.md) | 0.06 |
+| [Now](TXT-7551c4afb4-now.md) | 0.056 |
+| [The C that is me](TXT-bd6808c5eb-the-c-that-is-me.md) | 0.051 |
+| [Front Row Hideout](TXT-b5bbc29660-front-row-hideout.md) | 0.05 |
+| [Generation fo´](TXT-ccadd8e74e-generation-fo.md) | 0.046 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -192,7 +192,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > There is no benevolent benefits
 > Nothing is new
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -205,9 +205,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

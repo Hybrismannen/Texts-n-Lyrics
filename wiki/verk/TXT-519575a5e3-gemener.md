@@ -1,6 +1,6 @@
 # Gemener
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Gemener.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Gemener.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Gemener.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Gemener.txt) |
-| Läsbar text | [originals/poetry/Gemener.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Gemener.txt) |
+| Original | [originals/poetry/Gemener.txt](../../originals/poetry/Gemener.txt) |
+| Läsbar text | [originals/poetry/Gemener.txt](../../originals/poetry/Gemener.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Gemener - version 2.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/Gemener%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9643.
+- [originals/poetry/_versions/Gemener - version 2.txt](../../originals/poetry/_versions/Gemener%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9643.
 
 ## 2. Struktur och lexikal profil
 
@@ -156,11 +156,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ett medikament för is](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b483eb4f62-ett-medikament-for-is.md) | 0.096 |
-| [Vårätt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-be320978c7-varatt.md) | 0.087 |
-| [Önskar vitt och brett](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.083 |
-| [Att vara tjenixen med Fenixen](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.074 |
-| [En mittfältare mitt i livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.074 |
+| [Ett medikament för is](TXT-b483eb4f62-ett-medikament-for-is.md) | 0.096 |
+| [Vårätt](TXT-be320978c7-varatt.md) | 0.087 |
+| [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.083 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.074 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.074 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -198,7 +198,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > ”Gemener”
 > [Text: Linus Fast]
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -211,9 +211,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

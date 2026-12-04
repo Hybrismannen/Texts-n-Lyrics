@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-b1c3fd7fab4e · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/Hr%C3%A4mndeologi.txt) · [originalfil](../../originals/poetry/Hr%C3%A4mndeologi.txt)
 
 ````text
 Hrämndeologi
@@ -55,9 +55,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -79,8 +79,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f65b1b5b99-hramndeologi.md) |
+| Källtext | [Original](../../originals/poetry/Hr%C3%A4mndeologi.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-f65b1b5b99-hramndeologi.md) |
 | Källbärare | Google Drive: BLÄCK 2024 – Texterna utan - manus text |
 | Källtitel | 3. Hrämndeologi |
 | Scenbelägg | Ingår i den ursprungliga femdelade kompositionen och har separat manus, men framfördes aldrig inom BLÄCK 2024. Texten utgick av dramaturgiska skäl efter beslut av regissören och den konstnärliga ledaren (författarens egen uppgift 2026-12-02). |
@@ -100,7 +100,7 @@ Tematiska förslag: Hämnd, Läkning, Dramaturgi.
 **178 ord**, **133 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f65b1b5b99-hramndeologi.md)
+[Öppna fördjupad textanalys](../verk/TXT-f65b1b5b99-hramndeologi.md)
 
 ## Taggar
 
@@ -108,9 +108,9 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Produktionsanknytning (ej framförd): [BLACK-2024](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Publikt-BLACK-2024.md).
-- Del av: [[Pre-Sens]](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/hem/pre-sens-ff8a8b7309.md).
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Hrämndeologi.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Hr%C3%A4mndeologi.txt).
+- Produktionsanknytning (ej framförd): [BLACK-2024](../Publikt-BLACK-2024.md).
+- Del av: [[Pre-Sens]](pre-sens-ff8a8b7309.md).
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Hrämndeologi.txt](../../originals/poetry/Hr%C3%A4mndeologi.txt).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

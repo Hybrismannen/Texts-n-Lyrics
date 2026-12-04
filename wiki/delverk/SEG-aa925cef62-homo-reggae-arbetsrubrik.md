@@ -9,8 +9,8 @@
 - Säkerhet i avgränsningen: high
 - Avgränsning i lästext (teckenpositioner): 3968–4566
 - Individuellt unikt verk verifierat: **Nej**
-- Kanonisk källa: [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
-- Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
+- Kanonisk källa: [Lyrical Bonde Rhymes](../verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md)
+- Källdokument: [originals/lyrics/Lyrical Bonde Rhymes.doc](../../originals/lyrics/Lyrical%20Bonde%20Rhymes.doc)
 - Antal ord i deltext: 117
 - Artistindikation: daddy-ferma
 - Möjlig återanvändning: Ingen belagd länk i underlaget
@@ -32,7 +32,7 @@ Den här texten är **inte separat tillagd till korpusens totalordantal**, efter
 > Homo reggae!!! controversal
 > A how do yuh feel if yuh wake up one day/seaman in yuh mouth some battyman a spray/yuh feel dat yuh reall…
 
-[Till samlingsdokumentets analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) · [Analysmetod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md)
+[Till samlingsdokumentets analys](../verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) · [Analysmetod](../Deep-Method.md)
 
 ## Rättighetsdeklaration
 
@@ -45,9 +45,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

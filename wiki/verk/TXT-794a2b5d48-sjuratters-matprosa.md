@@ -1,6 +1,6 @@
 # Sjurätters matprosa
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Sjur%C3%A4tters%20matprosa.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Sjur%C3%A4tters%20matprosa.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,15 +14,15 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Sjurätters matprosa.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Sjur%C3%A4tters%20matprosa.txt) |
-| Läsbar text | [originals/poetry/Sjurätters matprosa.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Sjur%C3%A4tters%20matprosa.txt) |
+| Original | [originals/poetry/Sjurätters matprosa.txt](../../originals/poetry/Sjur%C3%A4tters%20matprosa.txt) |
+| Läsbar text | [originals/poetry/Sjurätters matprosa.txt](../../originals/poetry/Sjur%C3%A4tters%20matprosa.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
 
 **Bevarade versioner/kopior** (ej dubbelräknade):
 
-- [originals/poetry/_versions/Sjurätters matprosa - version 2.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/_versions/Sjur%C3%A4tters%20matprosa%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9741.
+- [originals/poetry/_versions/Sjurätters matprosa - version 2.txt](../../originals/poetry/_versions/Sjur%C3%A4tters%20matprosa%20-%20version%202.txt) — explicit_source_version, textlikhet 0.9741.
 
 ## 2. Struktur och lexikal profil
 
@@ -159,11 +159,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ingen blöt filt vid bästfronten](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.097 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.083 |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.081 |
-| [Alla sover sött](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.079 |
-| [Ohm](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b19171bdf6-ohm.md) | 0.078 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.097 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.083 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.081 |
+| [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.079 |
+| [Ohm](TXT-b19171bdf6-ohm.md) | 0.078 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -201,7 +201,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Sjurätters matprosa
 > [Text: Linus Fast]
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -214,9 +214,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

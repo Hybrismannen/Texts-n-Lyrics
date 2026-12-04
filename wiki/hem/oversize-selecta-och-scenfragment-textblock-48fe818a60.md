@@ -2,7 +2,7 @@
 
 > Eget verkshem · W-48fe818a60bd · **Deltext i samlingsdokument; avgränsning preliminär**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
@@ -140,9 +140,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -155,11 +155,11 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Författarskap | Linus Fast enligt egen författardeklaration 2026-12-02; individuell käll- och versionskontroll separat |
 | Skrivdatum | Ej fastställt |
 | Genre och språk | Ej fastställt utan källbaserad textklassning |
-| Samlingsfil | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
+| Samlingsfil | [Original](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc) |
 | Verkgräns | inferred_start_from_lyric |
 | Avgränsningssäkerhet | low |
 | Individuellt verk slutligt verifierat | Nej |
-| Delverksanalys | [Analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) |
+| Delverksanalys | [Analys](../delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md) |
 | Artist-/författarkreditering | daddy-ferma |
 | Historisk källkreditering | daddy-ferma |
 | Attribueringsregel | DF-PAT-LYR |
@@ -173,7 +173,7 @@ _Individuell, redaktionellt verifierad litterär närläsning återstår. Automa
 
 **475 ord** i det källavgränsade textblocket.
 
-[Öppna delverksanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md)
+[Öppna delverksanalys](../delverk/SEG-4897ae9a3e-oversize-selecta-och-scenfragment-textblock.md)
 
 ## Taggar
 
@@ -181,7 +181,7 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Del av: [originals/lyrics/Ferma DJ - texter.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/Ferma%20DJ%20-%20texter.doc).
+- Del av: [originals/lyrics/Ferma DJ - texter.doc](../../originals/lyrics/Ferma%20DJ%20-%20texter.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.
 

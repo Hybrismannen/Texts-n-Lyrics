@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-7daa717d238c · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/lyrics/refr%C3%A4ng.doc.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/refr%C3%A4ng.doc)
+**Fulltext från:** [läskopia](../../readable/lyrics/refr%C3%A4ng.doc.txt) · [originalfil](../../originals/lyrics/refr%C3%A4ng.doc)
 
 ````text
 
@@ -28,9 +28,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -52,8 +52,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/refr%C3%A4ng.doc) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md) |
+| Källtext | [Original](../../originals/lyrics/refr%C3%A4ng.doc) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-6c2a0c9164-refrang.md) |
 
 
 ## Om verket
@@ -69,7 +69,7 @@ Tematiska förslag: Refräng, Artistidentitet, Tempo.
 **64 ord**, **37 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-6c2a0c9164-refrang.md)
+[Öppna fördjupad textanalys](../verk/TXT-6c2a0c9164-refrang.md)
 
 ## Taggar
 
@@ -77,6 +77,6 @@ _Inga verifierade innehållstaggar._
 
 ## Källor och versionsrelationer
 
-- Originalfil: [originals/lyrics/refräng.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/lyrics/refr%C3%A4ng.doc).
+- Originalfil: [originals/lyrics/refräng.doc](../../originals/lyrics/refr%C3%A4ng.doc).
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

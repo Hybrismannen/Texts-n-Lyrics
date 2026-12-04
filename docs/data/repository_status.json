@@ -9,11 +9,11 @@
   "readable_representations": 116,
   "work_homes": 258,
   "home_status": {
+    "composite_work": 1,
     "source_available": 242,
-    "section_available": 11,
-    "editorial_only": 2,
     "awaiting_original": 2,
-    "composite_work": 1
+    "section_available": 11,
+    "editorial_only": 2
   },
   "word_tokens": 70884,
   "distinct_wordforms": 12478,
@@ -34,5 +34,10 @@
   "editorial_only": [
     "Nu är det så här!",
     "Trubadur O – En kastanj faller sällan ensam"
-  ]
+  ],
+  "link_review": {
+    "scanned_markdown_pages": 607,
+    "rewritten_pages": 599,
+    "unresolved_same_revision_links": []
+  }
 }

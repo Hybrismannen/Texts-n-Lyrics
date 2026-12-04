@@ -1,6 +1,6 @@
 # Flätar och flätar
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Flätar och flätar.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt) |
-| Läsbar text | [originals/poetry/Flätar och flätar.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt) |
+| Original | [originals/poetry/Flätar och flätar.txt](../../originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt) |
+| Läsbar text | [originals/poetry/Flätar och flätar.txt](../../originals/poetry/Fl%C3%A4tar%20och%20fl%C3%A4tar.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -153,11 +153,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [En text till en youghurt (blåbär)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.066 |
-| [Det bästa är  -  Blodigeln distanslöpning](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.065 |
-| [Däret Bort-anden](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-142ed8427d-daret-bort-anden.md) | 0.065 |
-| [Rund smak & Tvärs kast](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.059 |
-| [Nya tider är alltid här](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.057 |
+| [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.066 |
+| [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.065 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.065 |
+| [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.059 |
+| [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.057 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -195,7 +195,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > Flätar och flätar
 > Trump tullar på sanningen
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -208,9 +208,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

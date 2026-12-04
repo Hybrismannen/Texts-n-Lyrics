@@ -1,6 +1,6 @@
 # AI models are less fun than models
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/AI models are less fun than models.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt) |
-| Läsbar text | [originals/poetry/AI models are less fun than models.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt) |
+| Original | [originals/poetry/AI models are less fun than models.txt](../../originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt) |
+| Läsbar text | [originals/poetry/AI models are less fun than models.txt](../../originals/poetry/AI%20models%20are%20less%20fun%20than%20models.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -168,11 +168,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Fast is my last name - Part 2 - The Seagull](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.068 |
-| [Message from di yard](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2fd39b40e2-message-from-di-yard.md) | 0.067 |
-| [Never never](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-a389d21127-never-never.md) | 0.067 |
-| [Ton Load](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-5e8e6ad510-ton-load.md) | 0.066 |
-| [Anywhere we go there is a story to be heard  -  Volver mere atoma](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.064 |
+| [Fast is my last name - Part 2 - The Seagull](TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.068 |
+| [Message from di yard](TXT-2fd39b40e2-message-from-di-yard.md) | 0.067 |
+| [Never never](TXT-a389d21127-never-never.md) | 0.067 |
+| [Ton Load](TXT-5e8e6ad510-ton-load.md) | 0.066 |
+| [Anywhere we go there is a story to be heard  -  Volver mere atoma](TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.064 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -210,7 +210,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > “AI models are less fun than models”
 > This morning my yoghurt felt stale
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -223,9 +223,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

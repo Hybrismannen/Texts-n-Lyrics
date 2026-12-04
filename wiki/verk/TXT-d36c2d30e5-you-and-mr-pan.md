@@ -1,6 +1,6 @@
 # You and Mr Pan
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/You%20and%20Mr%20Pan.doc)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/You%20and%20Mr%20Pan.doc)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/You and Mr Pan.doc](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/You%20and%20Mr%20Pan.doc) |
-| Läsbar text | [readable/poetry/You and Mr Pan.doc.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/readable/poetry/You%20and%20Mr%20Pan.doc.txt) |
+| Original | [originals/poetry/You and Mr Pan.doc](../../originals/poetry/You%20and%20Mr%20Pan.doc) |
+| Läsbar text | [readable/poetry/You and Mr Pan.doc.txt](../../readable/poetry/You%20and%20Mr%20Pan.doc.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -166,11 +166,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [On Gaza – In Gaza – Being Gaza](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-18b91ff660-on-gaza-in-gaza-being-gaza.md) | 0.085 |
-| [Lyrical Bonde Rhymes](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.079 |
-| [Ferma DJ - texter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-2e693e0716-ferma-dj-texter.md) | 0.076 |
-| [Mr Dearhunter](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-42a169520a-mr-dearhunter.md) | 0.072 |
-| [Oh Girl](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-988cfd0337-oh-girl.md) | 0.064 |
+| [On Gaza – In Gaza – Being Gaza](TXT-18b91ff660-on-gaza-in-gaza-being-gaza.md) | 0.085 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.079 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.076 |
+| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.072 |
+| [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.064 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -207,7 +207,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > What is going on
 > You and Mr Pan
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -220,9 +220,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

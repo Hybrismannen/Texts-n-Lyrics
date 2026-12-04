@@ -2,11 +2,11 @@
 
 > Eget verkshem · W-5093794dd06e · **Verifierad kanonisk källtext**
 
-[Alla verkshem](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Verkshem.md) · [Atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Home.md)
+[Alla verkshem](../Verkshem.md) · [Atlas](../Home.md)
 
 ## Texten
 
-**Fulltext från:** [läskopia](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) · [originalfil](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt)
+**Fulltext från:** [läskopia](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) · [originalfil](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt)
 
 ````text
 Volver mere atoma
@@ -111,9 +111,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 <!-- /rights-notice -->
 
 ## Metadata
@@ -135,8 +135,8 @@ Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel ell
 | Historisk källkreditering | Ingen |
 | Kontrollflaggor | Inga |
 | Obestyrkta artistomnämnanden | Inga registrerade |
-| Källtext | [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
-| Detaljerad analys | [Tolvdimensionell analys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) |
+| Källtext | [Original](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt) |
+| Detaljerad analys | [Tolvdimensionell analys](../verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) |
 | Källbärare | Apple Anteckningar — PDF-export |
 | Källtitel | Volver mere atoma |
 | Källfil | Volver mere atoma.pdf |
@@ -169,7 +169,7 @@ Skärmbildsbelägg: posten förekommer i sökresultatet för #poesi i Apple Ante
 **596 ord**, **345 ordformer** i källtexten.
 Detta är källfilens mätvärden och inte nödvändigtvis värden för ett enskilt verk i en samlingsfil.
 
-[Öppna fördjupad textanalys](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md)
+[Öppna fördjupad textanalys](../verk/TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md)
 
 ## Taggar
 
@@ -178,9 +178,9 @@ Detta är källfilens mätvärden och inte nödvändigtvis värden för ett ensk
 
 ## Källor och versionsrelationer
 
-- Källspårning: [Importmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/fulltext_intake_2026-12-04.json).
-- Originalfil: [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt).
-- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/chat-register-2024-2026.md).
-- Skärmbildens metadata: [titelmanifest](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
+- Källspårning: [Importmanifest](../../catalog/fulltext_intake_2026-12-04.json).
+- Originalfil: [originals/poetry/Anywhere we go there is a story to be heard  -  Volver mere atoma.txt](../../originals/poetry/Anywhere%20we%20go%20there%20is%20a%20story%20to%20be%20heard%20%20-%20%20Volver%20mere%20atoma.txt).
+- Primärkälla: författarens chattmeddelande; tidigare inventerat chattverk: [källregister](../../catalog/chat-register-2024-2026.md).
+- Skärmbildens metadata: [titelmanifest](../../catalog/apple_notes_screenshots.json). Skärmbilderna har ännu inte arkiverats binärt i repot.
 
 **Identitet:** liknande eller identiska titlar ger en preliminär registerkoppling, inte bevis för innehållsligt identiska verk.

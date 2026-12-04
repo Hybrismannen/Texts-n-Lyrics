@@ -1,6 +1,6 @@
 # The graunlarity of you
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20graunlarity%20of%20you.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/The%20graunlarity%20of%20you.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/The graunlarity of you.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20graunlarity%20of%20you.txt) |
-| Läsbar text | [originals/poetry/The graunlarity of you.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/The%20graunlarity%20of%20you.txt) |
+| Original | [originals/poetry/The graunlarity of you.txt](../../originals/poetry/The%20graunlarity%20of%20you.txt) |
+| Läsbar text | [originals/poetry/The graunlarity of you.txt](../../originals/poetry/The%20graunlarity%20of%20you.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -146,11 +146,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [To a friend](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-1ed7029ee7-to-a-friend.md) | 0.064 |
-| [Dead manners, Blood banners](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-58bf719314-dead-manners-blood-banners.md) | 0.057 |
-| [How aboy that](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-caa6bdff47-how-aboy-that.md) | 0.054 |
-| [Circles](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c51cc96bc3-circles.md) | 0.053 |
-| [Not a whisper](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-b9960eb2b2-not-a-whisper.md) | 0.047 |
+| [To a friend](TXT-1ed7029ee7-to-a-friend.md) | 0.064 |
+| [Dead manners, Blood banners](TXT-58bf719314-dead-manners-blood-banners.md) | 0.057 |
+| [How aboy that](TXT-caa6bdff47-how-aboy-that.md) | 0.054 |
+| [Circles](TXT-c51cc96bc3-circles.md) | 0.053 |
+| [Not a whisper](TXT-b9960eb2b2-not-a-whisper.md) | 0.047 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -188,7 +188,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > The graunlarity of you
 > Encompassing amazing
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -201,9 +201,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

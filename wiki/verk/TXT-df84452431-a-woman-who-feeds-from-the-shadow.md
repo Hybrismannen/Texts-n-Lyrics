@@ -1,6 +1,6 @@
 # A woman who feeds from the shadow
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/A woman who feeds from the shadow.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt) |
-| Läsbar text | [originals/poetry/A woman who feeds from the shadow.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt) |
+| Original | [originals/poetry/A woman who feeds from the shadow.txt](../../originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt) |
+| Läsbar text | [originals/poetry/A woman who feeds from the shadow.txt](../../originals/poetry/A%20woman%20who%20feeds%20from%20the%20shadow.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -161,11 +161,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [The shine is able, the loss is stable](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.071 |
-| [Daddy Ferma - Devotion](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.059 |
-| [Daddy Ferma - Its all Santastic](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.056 |
-| [The Grace of it all](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.053 |
-| [Tremble](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-04f1cb07d0-tremble.md) | 0.052 |
+| [The shine is able, the loss is stable](TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.071 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.059 |
+| [Daddy Ferma - Its all Santastic](TXT-c5c3fcc575-daddy-ferma-its-all-santastic.md) | 0.056 |
+| [The Grace of it all](TXT-dc2c8a2a89-the-grace-of-it-all.md) | 0.053 |
+| [Tremble](TXT-04f1cb07d0-tremble.md) | 0.052 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -203,7 +203,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > A woman who feeds from the shadow
 > There is no secrets
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -216,9 +216,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->

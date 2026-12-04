@@ -1,6 +1,6 @@
 # Pappa Panda Pilot
 
-[Författarskapets atlas](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md) · [Original](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Pappa%20Panda%20Pilot.txt)
+[Författarskapets atlas](../Texts-Index.md) · [Original](../../originals/poetry/Pappa%20Panda%20Pilot.txt)
 
 > **Underlag:** en källbevarande, algoritmiskt framtagen närläsningsprofil. Mätvärden nedan beskriver den hämtade texten, inte en definitiv tolkning av författarens intention, känslotillstånd eller upphov.
 
@@ -14,8 +14,8 @@
 | Artist-/röstmarkör som får statistikpåverkan | linus-fast |
 | Möjligt artistomnämnande utan upphovsattribuering | Inga |
 | Upphovsstatus | not_independently_verified |
-| Original | [originals/poetry/Pappa Panda Pilot.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Pappa%20Panda%20Pilot.txt) |
-| Läsbar text | [originals/poetry/Pappa Panda Pilot.txt](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/originals/poetry/Pappa%20Panda%20Pilot.txt) |
+| Original | [originals/poetry/Pappa Panda Pilot.txt](../../originals/poetry/Pappa%20Panda%20Pilot.txt) |
+| Läsbar text | [originals/poetry/Pappa Panda Pilot.txt](../../originals/poetry/Pappa%20Panda%20Pilot.txt) |
 | Källtextstatus | full_text |
 | Belagt tillkomstdatum | Ej verifierat i det normaliserade registret |
 | Upphovskontroll | Öppen; artistpersona är inte liktydigt med författarskap |
@@ -153,11 +153,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Illusionist varannan fredag](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.099 |
-| [Dukat för längtan](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-f5b1213886-dukat-for-langtan.md) | 0.094 |
-| [En mittfältare mitt i livet](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.085 |
-| [Blickar möts](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-cf767db9e2-blickar-mots.md) | 0.079 |
-| [En text till en youghurt (blåbär)](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/verk/TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.068 |
+| [Illusionist varannan fredag](TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.099 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.094 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.085 |
+| [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.079 |
+| [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.
@@ -195,7 +195,7 @@ Inget verifierat originaldatum finns i denna korpuspost. Versionsmaterialet är 
 > ”Pappa Panda Pilot”
 > av: Pan de Mi Mucho
 
-**Analysversion:** 2.0 · [Metod](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Deep-Method.md) · [Korpusregister](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/wiki/Texts-Index.md)
+**Analysversion:** 2.0 · [Metod](../Deep-Method.md) · [Korpusregister](../Texts-Index.md)
 
 ## Rättighetsdeklaration
 
@@ -208,9 +208,9 @@ Linus Fast är upphovsperson och rättighetsinnehavare till sin egen litterära 
 
 Ingen ändring av ord, stavning, interpunktion, radbrytning, struktur, titel eller litterär formulering, genom AI eller människa, får införas som auktoriserad text utan Linus Fasts uttryckliga, versionsspecifika godkännande. Analys och ändringsförslag hålls åtskilda från originalet. Låset är en styrregel; teknisk verkställighet beror på aktiverad granskningsgrind och branch protection.
 
-[Author Lock – ändringsprotokoll](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/AUTHOR-LOCK.md)
+[Author Lock – ändringsprotokoll](../../AUTHOR-LOCK.md)
 
-[Fullständig rättighetsdeklaration](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/COPYRIGHT.md) · [HARP – författarintyg](https://github.com/Hybrismannen/Texts-n-Lyrics/blob/main/harp/AUTHORSHIP-AND-RIGHTS.json).
+[Fullständig rättighetsdeklaration](../../COPYRIGHT.md) · [HARP – författarintyg](../../harp/AUTHORSHIP-AND-RIGHTS.json).
 
 _Deklarationen avser författarens egna litterära formuleringar, inte citerat tredjepartsmaterial._
 <!-- /rights-notice -->
