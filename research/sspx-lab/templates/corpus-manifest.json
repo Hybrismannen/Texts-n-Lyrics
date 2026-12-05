@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "population_id": null,
+  "revision": null,
+  "seed": null,
+  "selection_rules": null,
+  "rights_reviewer": null,
+  "custodian": null,
+  "records": [],
+  "required_record_fields": [
+    "source_id",
+    "edition",
+    "source_url",
+    "retrieved_at",
+    "sha256",
+    "author_group",
+    "work_family",
+    "document_id",
+    "language",
+    "genre",
+    "rights_status",
+    "split",
+    "lemma_group",
+    "modality",
+    "selection_probability",
+    "case_id",
+    "offsets"
+  ],
+  "status": "TEMPLATE_ONLY"
+}

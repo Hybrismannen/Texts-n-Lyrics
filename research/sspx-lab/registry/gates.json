@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-05",
+  "gates": [
+    {
+      "id": "L0",
+      "status": "SOURCE_INSPECTED_DECISION_PENDING",
+      "evidence": [
+        "GENEALOGY.md"
+      ],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L1",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L2",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L3",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L4",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L5",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L6",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    },
+    {
+      "id": "L7",
+      "status": "HOLD",
+      "evidence": [],
+      "reviewer": null,
+      "decision": null
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "D1",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D2",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D3",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D4",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D5",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D6",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D7",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D8",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D9",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    },
+    {
+      "id": "D10",
+      "construct": "PROPOSED",
+      "human_gold": "NOT_STARTED",
+      "classifier": "NOT_IMPLEMENTED",
+      "test": "NOT_STARTED"
+    }
+  ],
+  "empirical_runs": 0,
+  "refa": "HOLD",
+  "hcc": "HOLD"
+}

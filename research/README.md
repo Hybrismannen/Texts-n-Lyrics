@@ -32,6 +32,10 @@ Källa: [WP02](../reports/WP02/README.md), basrevision [6da64b6b7ad3d3a7a426eb5d
 | G · Genetisk kritik och skapandeprocess | WP07 | [Fyra studier](fields/G.md) |
 | H · Musiklyrik och performance | WP07 | [Fyra studier](fields/H.md) |
 
+## SSPx Lab — fristående metodlaboratorium
+
+[**Öppna SSPx Lab**](sspx-lab/README.md) · Separat validering av D1–D10, kodkontrakt, oberoende populationer, modellgenealogi och hård extern nyttoprövning. Inga SSPx-resultat godkända.
+
 ## Arbetsyta
 
 - [Studieportfölj](STUDIES.md) · [Maskinregister](registry/studies.json)

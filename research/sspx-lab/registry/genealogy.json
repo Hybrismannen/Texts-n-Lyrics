@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "id": "G0",
+    "title": "Pius System Codex 5.0",
+    "sha256": "6721ded6009bd771a22d0ed87444386b3a11d69c740d69828e357f1120abce20",
+    "locator": "pp.29–36",
+    "access_date": "2026-12-05",
+    "public_url": null
+  },
+  "nodes": [
+    {
+      "id": "G1",
+      "parent": "G0",
+      "version": "0.1",
+      "status": "PROPOSED",
+      "review": null,
+      "change": "isolated ten candidate constructs; architecture undecided",
+      "evidence": [
+        {
+          "id": "P01",
+          "locator": "2.6.2.10.2–.3, pp.29–30",
+          "source": "Atmos 10; ten-item table D1–D10; same heading D1–D9",
+          "transform": "Preserve ten separately testable candidate dimensions",
+          "status": "OPEN: count inconsistency"
+        },
+        {
+          "id": "P02",
+          "locator": "2.6.2.10.3, p.30",
+          "source": "P-arch π position, ϕ m1 rising/major or m0 falling/minor",
+          "transform": "Test acoustic contrast independently; allow missing and non-binary contour",
+          "status": "OPEN: typological adequacy"
+        },
+        {
+          "id": "P03",
+          "locator": "2.6.2.10.6–.7, p.31",
+          "source": "Nine-vector Hilbert space, Π-gate, entropy, registry x≥2; 0.85 alert",
+          "transform": "Compare classical multilabel vs constrained/projective model; no entropy claim from label count",
+          "status": "OPEN: mathematical specification and thresholds"
+        },
+        {
+          "id": "P04",
+          "locator": "2.6.2.10.8–.9, p.31–32",
+          "source": "Over-collapse, confidence threshold, cultural mis-profiling, HCC consent, non-extraction, transparency",
+          "transform": "Abstention, evidence trace, rights and cultural gate",
+          "status": "PRESERVED as constraints"
+        },
+        {
+          "id": "P05",
+          "locator": "2.6.2.10.10, p.32",
+          "source": "maskerad, gunga, rök, avatar signatures; cross-lingual passes declared",
+          "transform": "Use examples as design probes, not gold or verified cross-language results",
+          "status": "OPEN: source context and replication"
+        },
+        {
+          "id": "P06",
+          "locator": "2.6.2.10.11, p.33",
+          "source": "Eight-amplitude equation; later nine-amplitude equation plus prosody operator; ten stated but nine listed; predicts reaction time",
+          "transform": "Architecture comparison; independent psycholinguistic hypothesis",
+          "status": "OPEN: conflicting specification; no quantum mechanism established"
+        },
+        {
+          "id": "P07",
+          "locator": "2.6.2.11–.12, pp.33–34",
+          "source": "HCC report and SSPxn[word] :: {Di}; interpretation freedom",
+          "transform": "Preserve original notation for historical signatures; distinguish lab context signature and lexical inventory",
+          "status": "OPEN: no independent validation inferred"
+        },
+        {
+          "id": "P08",
+          "locator": "2.6.2.10.13–.14, p.35",
+          "source": "Classifier ten dimensions; metrics labelled recalculate v3.0; ≤0.70 entropy, <120ms latency, top 25% lemmas",
+          "transform": "Measure latency and coverage; do not inherit unvalidated numerical targets",
+          "status": "OPEN: claimed metrics and deployment"
+        },
+        {
+          "id": "P09",
+          "locator": "2.6.2.10.15–.19, pp.35–36",
+          "source": "Classifier 1–8 said live; top 10k Swedish lemmas; D9 acoustic ingestion; morphology, embedding clusters, rules+ML",
+          "transform": "Reimplement as candidates, check original deployment evidence separately; compare to rules and embedding baselines",
+          "status": "OPEN: no code/artifacts verified"
+        }
+      ]
+    }
+  ],
+  "future_nodes": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "checked": "2026-12-05",
+  "scope": "catalogue/landing-page discovery, not full source/rights clearance",
+  "sources": [
+    {
+      "id": "S01",
+      "name": "Texts-n-Lyrics frozen WP02",
+      "url": "https://github.com/Hybrismannen/Texts-n-Lyrics/tree/6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a",
+      "use": "Internal development; not blind, author corpus permission and original lock",
+      "status": "SOURCE_IDENTIFIED",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S02",
+      "name": "Språkbanken Text, Swedish Literature Bank: Free Works",
+      "url": "https://www.sprakbanken.se/en/resources/lb-open",
+      "use": "Swedish literature sampling frame; verify individual edition/rights",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S03",
+      "name": "Project Gutenberg, Poetry",
+      "url": "https://www.gutenberg.org/ebooks/bookshelf/637",
+      "use": "English poetry sampling frame; check edition, territory and terms; US copyright not Swedish clearance",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S04",
+      "name": "SUC 3.0",
+      "url": "https://spraakbanken.gu.se/resurser/suc3",
+      "use": "Swedish nonliterary controls; full ordered SUC requires signed licence, shuffled SUCX not suitable for discourse",
+      "status": "ACCESS_GATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S05",
+      "name": "Universal Dependencies Swedish Talbanken",
+      "url": "https://github.com/UniversalDependencies/UD_Swedish-Talbanken",
+      "use": "Morphosyntax control, CC BY-SA 4.0 indicated; not semantic gold",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S06",
+      "name": "VU Amsterdam Metaphor Corpus",
+      "url": "https://metaphorlab.org/metaphor-corpus/",
+      "use": "D8 MIPVU annotation; https://www.vismet.org/metcor/license.html notes CC BY-SA 3.0 online with exceptions",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S07",
+      "name": "Raganato et al. (2017), WSD unified framework",
+      "url": "https://aclanthology.org/E17-1010/",
+      "use": "English sense benchmark, dataset-specific access and licences",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S08",
+      "name": "WiC",
+      "url": "https://aclanthology.org/N19-1128/",
+      "use": "English same/different sense task; not SSPx gold",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S09",
+      "name": "SweWiC 2.0",
+      "url": "https://spraakbanken.gu.se/resurser/swewic",
+      "use": "Swedish 1000 sentence pairs, independent sense challenge; confirm version/licence",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S10",
+      "name": "SweDia 2000",
+      "url": "https://researchdata.se/en/catalogue/dataset/ext0020-1",
+      "use": "Swedish dialect speech/stress/accent resource; access and aligned sense contrast to verify",
+      "status": "ACCESS_GATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S11",
+      "name": "Boston University Radio Speech Corpus",
+      "url": "https://catalog.ldc.upenn.edu/LDC96S36",
+      "use": "English audio/annotation, LDC licence gate; semantic contrast not guaranteed",
+      "status": "ACCESS_GATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S12",
+      "name": "Abu Farha et al. (2022), iSarcasmEval",
+      "url": "https://aclanthology.org/2022.semeval-1.111/",
+      "use": "Intended sarcasm benchmark, subset of D10; verify data rights/access",
+      "status": "CANDIDATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S13",
+      "name": "ICE-Jamaica",
+      "url": "https://www.ice-corpora.uzh.ch/en/joinice/Teams/icejam.html",
+      "use": "Jamaican English comparison, NOT proxy for Patwa; verify access and dialect classification",
+      "status": "ACCESS_GATE",
+      "access_date": "2026-12-05",
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    },
+    {
+      "id": "S14",
+      "name": "New consented texts and audio",
+      "url": null,
+      "use": "Independent contemporary lyrics, poetry, Patwa and audio; permission and recruitment not yet obtained",
+      "status": "BLOCKED",
+      "access_date": null,
+      "license_verified": false,
+      "acquired": false,
+      "refa": "HOLD"
+    }
+  ]
+}
