@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | Läsa en särskild text | [Verkshem A–Ö](../wiki/Verkshem.md) | Textens centrala hem; metadata, status, tolkning och taggar |
 | Söka efter titel eller ord | [Texts-Index](../wiki/Texts-Index.md) · [GitHub-sökning](https://github.com/Hybrismannen/Texts-n-Lyrics/search) | Titelindex eller sökning i repot |
+| Bedriva litterär forskning | [Research Hub](../research/README.md) | 32 studier, metod, hypoteser och roadmap |
 | Undersöka mitt författarskap | [WP02](../reports/WP02/README.md) | Tio tematiska analysrapporter och deras begränsningar |
 | Utforska artister och former | [Artistidentiteter](../wiki/Deep-Artists.md) · [Genrer](../wiki/Deep-Genres.md) | Avgränsade kredit- och genreperspektiv |
 | Undersöka språk och motiv | [Semantik](../wiki/Semantik.md) · [Teman](../wiki/Teman-och-motiv.md) | Korpusbaserade mönster, inte kvalitetsdomar |

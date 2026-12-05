@@ -6,6 +6,8 @@
 
 ## Starta här · navigera i GitHub
 
+[**Research Hub — 32 forskningsstudier och fem hypoteser**](research/README.md) · Fördjupad forskning efter WP02 (förslag; inga nya resultat).
+
 > **Detta repository är arbetsytan. Ingen separat webbplats behövs.** Välj en ingång nedan; den öppnas som vanlig, läsbar GitHub Markdown. [Fullständig användarguide och karta](repository/NAVIGATOR.md).
 
 | Läs och upptäck | Fördjupa och analysera | Granska och förvalta |
