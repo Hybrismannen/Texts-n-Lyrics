@@ -12,10 +12,10 @@
 | Deklarerade primärprofiler | 17 |
 | Registrerade rutter | 28 |
 | Verifierat öppna calls | 0 |
-| Verkshem screenade | 258 |
-| Källverk med formkandidater | 111 |
-| Kandidatpar | 15541 |
-| Par med deklarerad primärprofil | 1641 |
+| Verkshem screenade | 259 |
+| Källverk med formkandidater | 112 |
+| Kandidatpar | 15682 |
+| Par med deklarerad primärprofil | 1656 |
 | READY | 0 |
 
 Kandidater hämtas ur det lokala registret, med exakt form/överordnad form och tematiska signaler. Sju källnära provisoriska formförslag prövas; de ersätter inte användarens genretagg eller WP01-metadata. Redaktionella transkriptioner och preliminära delverk får inga självständiga inskickningsförslag. Ingen kandidat har kvalitetsrang, sannolikhet för acceptans eller aktuell behörighetscertifiering.

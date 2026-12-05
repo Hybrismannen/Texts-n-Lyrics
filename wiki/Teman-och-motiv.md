@@ -6,12 +6,12 @@ Ett tema markeras när minst **tre ordträffar och två olika indikatorord** fin
 
 | Tema | Antal källfiler | Andel |
 | --- | --- | --- |
-| Liv, existens och identitet | 60 | 24.8 % |
-| Musik, ljud och dans | 51 | 21.1 % |
+| Liv, existens och identitet | 60 | 24.7 % |
+| Musik, ljud och dans | 51 | 21.0 % |
 | Tid, minne och förändring | 40 | 16.5 % |
 | Språk, kunskap och tänkande | 40 | 16.5 % |
-| Konflikt, hot och våld | 21 | 8.7 % |
-| Kärlek och relationer | 19 | 7.9 % |
+| Konflikt, hot och våld | 21 | 8.6 % |
+| Kärlek och relationer | 19 | 7.8 % |
 | Vardag, hem och arbete | 18 | 7.4 % |
 | Natur, rum och kosmos | 15 | 6.2 % |
 | Solidaritet och gemenskap | 9 | 3.7 % |

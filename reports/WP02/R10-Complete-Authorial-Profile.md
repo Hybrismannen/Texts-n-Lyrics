@@ -72,7 +72,7 @@ Bevara en tydlig uppdelning mellan konstnärliga personae, genre och verkstatus.
 
 ## Slutsats
 
-WP02 ger ett heltäckande första analytiskt lager över den faktiskt tillgängliga kanoniska korpusen, inte en slutgiltig värdering av ett fullständigt livsverk. 242 individuella källanalyser, 11 delverksläsningar, två transkriptionsläsningar, tio versionsläsningar och en sammansatt kompositionsläsning är olika evidensnivåer. Två texter utan fulltext förblir obeskrivna. Före extern publicering krävs mänsklig litterär och rättslig kontroll, giltiga dateringar där relevanta, och RefA.
+WP02 ger ett heltäckande första analytiskt lager över den faktiskt tillgängliga kanoniska korpusen, inte en slutgiltig värdering av ett fullständigt livsverk. 243 individuella källanalyser, 11 delverksläsningar, två transkriptionsläsningar, tio versionsläsningar och en sammansatt kompositionsläsning är olika evidensnivåer. Två texter utan fulltext förblir obeskrivna. Före extern publicering krävs mänsklig litterär och rättslig kontroll, giltiga dateringar där relevanta, och RefA.
 
 ## References / Källor
 

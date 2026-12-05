@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | daddy-ferma | 117 | 38 034 | 297 | 0.804 | 115 | 8.0 | 23.3 |
 | hy-the-man | 1 | 556 | 556 | 0.832 | 1 | 56.5 | 0.0 |
-| linus-fast | 112 | 29 056 | 226.5 | 0.843 | 106 | 6 | 12.8 |
+| linus-fast | 113 | 29 229 | 225 | 0.844 | 107 | 6 | 12.8 |
 | lyrical-bonde | 2 | 838 | 419.0 | 0.867 | 2 | 7.0 | 13.3 |
 | unassigned | 10 | 2 400 | 235.5 | 0.814 | 10 | 7 | 25.5 |
 
@@ -21,7 +21,7 @@
 | en | 152 | 48 242 | 295.0 | 0.811 | 151 | 7.0 | 20.1 |
 | mixed_or_undetermined | 1 | 51 | 51 | 0.84 | 1 | 2 | 0.0 |
 | patwa_or_en | 17 | 4 525 | 174 | 0.775 | 15 | 8.0 | 20.9 |
-| sv | 72 | 18 066 | 228.0 | 0.853 | 67 | 6 | 13.0 |
+| sv | 73 | 18 239 | 227 | 0.855 | 68 | 6 | 13.2 |
 
 Artistfördelning följer den uttryckliga författarregeln; den är inte ett bevis för framförande, upphov till varje enskild textrad eller en uttömmande språklig klassning. Särskilt små grupper (två Lyrical Bonde-källor och en The Hy The Man-källa) ger ingen säker statistisk populationsjämförelse.
 

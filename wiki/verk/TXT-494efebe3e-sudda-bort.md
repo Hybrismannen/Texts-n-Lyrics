@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | sudda | 14 | 2 |
-| alla | 10 | 37 |
+| alla | 10 | 38 |
 | bort | 6 | 15 |
 | diskrimineringsgrunder | 5 | 1 |
 | finns | 3 | 26 |
@@ -50,7 +50,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | vara | 3 | 26 |
 | liv | 2 | 14 |
 | skall | 2 | 4 |
-| upp | 2 | 41 |
+| upp | 2 | 42 |
 | svårt | 2 | 4 |
 
 
@@ -169,8 +169,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.096 |
 | [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.093 |
-| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.092 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.081 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.091 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.08 |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.079 |
 
 

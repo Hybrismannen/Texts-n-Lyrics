@@ -162,8 +162,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.075 |
 | [When inna di studio](TXT-336beb69bb-when-inna-di-studio.md) | 0.074 |
+| [Atlas to di wap](TXT-e10810c35f-atlas-to-di-wap.md) | 0.071 |
 | [tyy](TXT-efeb6bffe0-tyy.md) | 0.071 |
-| [Atlas to di wap](TXT-e10810c35f-atlas-to-di-wap.md) | 0.07 |
 | [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.069 |
 
 

@@ -43,7 +43,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | kärlek | 7 | 5 |
 | inte | 5 | 52 |
 | kärlekens | 3 | 1 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | kärleken | 3 | 3 |
 | plasticitet | 2 | 1 |
 | skapar | 2 | 6 |

@@ -41,14 +41,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | oss | 4 | 33 |
-| vad | 4 | 35 |
+| vad | 4 | 36 |
 | inte | 4 | 52 |
 | liv | 3 | 14 |
-| alla | 3 | 37 |
+| alla | 3 | 38 |
 | ingen | 3 | 25 |
 | stat | 3 | 1 |
 | räknas | 3 | 2 |
-| driver | 3 | 3 |
+| driver | 3 | 4 |
 | från | 2 | 34 |
 | endast | 2 | 11 |
 | längst | 2 | 3 |
@@ -60,7 +60,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | stat | 3 | 1 |
 | räknas | 3 | 2 |
-| driver | 3 | 3 |
 | längst | 2 | 3 |
 
 

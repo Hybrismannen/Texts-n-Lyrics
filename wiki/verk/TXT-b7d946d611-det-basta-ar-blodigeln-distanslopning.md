@@ -45,7 +45,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | sår | 3 | 4 |
 | makten | 3 | 1 |
 | genom | 3 | 10 |
-| alla | 3 | 37 |
+| alla | 3 | 38 |
 | samma | 3 | 22 |
 | blodigelns | 2 | 1 |
 | distanslöpning | 2 | 1 |
@@ -167,7 +167,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Kärlekens plasticitet - i en tid av åderl](TXT-677b39b0bf-karlekens-plasticitet-i-en-tid-av-aderl.md) | 0.101 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.093 |
 | [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.089 |
-| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.084 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.083 |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.079 |
 
 

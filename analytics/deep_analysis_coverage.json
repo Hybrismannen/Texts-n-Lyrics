@@ -1,13 +1,14 @@
 {
   "method_version": "2.0",
-  "canonical": 242,
+  "canonical": 243,
   "sections": 11,
   "references_without_fulltext": 62,
   "reference_pages": 62,
   "reference_pages_without_matched_source": 5,
   "editorial_only": 2,
-  "page_count": 317,
+  "page_count": 318,
   "files": [
+    "wiki/verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md",
     "wiki/verk/TXT-d440497706-hostrost-hostrusk.md",
     "wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md",
     "wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md",
@@ -327,6 +328,7 @@
     "wiki/redaktionella/EDT-0b7c914d3e-trubadur-o-en-kastanj-faller-sallan-ensam.md"
   ],
   "source_pages": {
+    "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt": "wiki/verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md",
     "originals/chat-poetry/Höströst - Höstrusk.txt": "wiki/verk/TXT-d440497706-hostrost-hostrusk.md",
     "originals/dubplates/Critical Hi-Fi - TXT.rtf": "wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md",
     "originals/dubplates/Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf": "wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md",

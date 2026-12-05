@@ -166,7 +166,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.107 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.108 |
 | [Never never](TXT-a389d21127-never-never.md) | 0.093 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.091 |
 | [Daddy Ferma - Social we Social](TXT-83ec8c4c81-daddy-ferma-social-we-social.md) | 0.088 |

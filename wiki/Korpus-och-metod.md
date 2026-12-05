@@ -5,7 +5,7 @@
 ## Analysenhet och täckning
 
 - Enheten är **en kanoniskt unik källtext**, inte ett fysiskt filobjekt eller säkert ett litterärt verk.
-- Omfattning: **242 unika källtexter** från 252 originalfiler. Editoriala transkriptioner ingår inte.
+- Omfattning: **243 unika källtexter** från 253 originalfiler. Editoriala transkriptioner ingår inte.
 - Sammanslagna källversioner: **10**; läskopior räknas inte igen.
 - Läsbara versioner analyseras; originalformaten förblir oförändrade i originals/.
 - Dokument i samlingsfiler kan motsvara flera verk. Inga upphov har gissats fram.

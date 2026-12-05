@@ -42,9 +42,9 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | förlåt | 16 | 2 |
 | inte | 5 | 52 |
-| vad | 3 | 35 |
+| vad | 3 | 36 |
 | vara | 3 | 26 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | betyder | 2 | 1 |
 | ord | 2 | 10 |
 | igen | 2 | 13 |

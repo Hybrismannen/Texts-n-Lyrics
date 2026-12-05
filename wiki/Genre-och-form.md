@@ -6,15 +6,15 @@ Genre här är en **provisorisk formklassning från ursprunglig arkivplacering**
 
 | Form/källfamilj | Källfiler | Andel |
 | --- | --- | --- |
-| Dikt och prosalyrik | 103 | 42.6 % |
-| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.6 % |
+| Dikt och prosalyrik | 103 | 42.4 % |
+| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.4 % |
 | Inspelningslyrik (blandat) | 18 | 7.4 % |
-| Fristående text | 13 | 5.4 % |
+| Fristående text | 13 | 5.3 % |
 | Dubplate | 6 | 2.5 % |
 | Fristående låtprojekt | 5 | 2.1 % |
+| Dikt i samtalsarkiv | 2 | 0.8 % |
 | Grime / junglist | 2 | 0.8 % |
 | Övrig sångtext | 2 | 0.8 % |
-| Dikt i samtalsarkiv | 1 | 0.4 % |
 | Svensk rap / visa | 1 | 0.4 % |
 
 ## Tema per källfamilj
@@ -90,6 +90,10 @@ oversize (50), sound (44), kill (40), gonna (24), selecta (22), loose (18), danc
 
 off (21), tree (20), top (17), ease (16), gonna (15), watch (13), lyrics (13), live (11), sky (10), lie (10), together (10), ana (10), love (9), soo (9), tek (9), right (9), dung (8), anything (8), stand (8), ting (8), ferma (7), dis (7), wanna (7), ohh (7), girl (7), daddy (6), walk (6), time (6), ova (6), fine (6), day (6), tell (5), tun (5), corner (5), man (5), back (5), social (5), free (5), night (5), don't (5), set (5), narrow (5), need (5), blue (4), chosen (4), few (4), way (4), betta (4), please (4), thru (4), spot (4), place (4), talk (4), want (4), gravi-tation (4), hold (4), force (4), barrier (4), move (4), give (4), send (4), nuttin (4), makks (4), riddim (3), look (3), proud (3), real (3), world (3), seat (3), done (3), lets (3), it's (3), peace (3), open (3), hide (3), work (3), think (3), wide (3), plan (3), include (3), promise (3), land (3), haf (3), stay (3), put (3), bed (3), body (3), ways (3), choose (3), words (3), line (3), describe (3), finesse (3), realm (3), encompass (3), slip (3), note (3), door (3), answer (3), ill (3), looking (3), standing (3), waiting (3), hope (3), nobody (3), tune (3), hi-fi (2), cuss (2), original (2), touch (2), arrange (2), red (2), thing (2), beauty (2), dats (2), around (2), food (2), good (2), heat (2), warm (2), dessert
 
+### Dikt i samtalsarkiv
+
+skogen (5), men (4), oss (4), äro (3), vad (2), rummet (2), ser (2), hur (2), upp (2), denna (2), blå (2), allas (2), folket (2), svamp (2), gula (2), inte (2), röda (2), något (2), toppslätskivling (2), visar (2), vara (2), svampar (2), foten (2), finna (2), känns (2), machiavelliske (1), häradsbetäckarens (1), härdsmälta (1), val (1), utombordare (1), borde (1), fått (1), stanna (1), inombords (1), fadäs (1), motor (1), driver (1), tidstypisk (1), frånvaro (1), samvetskval (1), elefanten (1), brunsmetad (1), blåval (1), alla (1), sinnet (1), behåll (1), lämnade (1), helikopter (1), miljoner (1), lämnar (1), vandrar (1), ogint (1), förklarande (1), våtmarkerna (1), erkänns (1), fullvärdig (1), apokalyps (1), slående (1), likt (1), förmäten (1), calypso (1), liknar (1), röran (1), halväten (1), calzone (1), rörande (1), lik (1), vålnader (1), emfas (1), bjuden (1), hin (1), håle (1), röstlängden (1), fastnat (1), framför (1), kanon (1), navarone (1), dricker (1), redlös (1), amarone (1), lavarna (1), vaknar (1), folkligt (1), tyst (1), kalabalik (1), biter (1), vinpinad (1), noir (1), nooshiseriskt (1), charmant (1), nonchalerad (1), anderssonskt (1), galvaniserad (1), missförsåt (1), hydra (1), två (1), gröngöling (1), kåt (1), central (1), misantrop (1), ansamlar (1), korn (1),
+
 ### Grime / junglist
 
 lyrics (5), dead (3), kill (3), tek (3), badman (3), mental (2), brain (2), life (2), bout (2), reaper (2), done (2), lets (2), tell (2), massive (2), ting (2), dis (2), junglist (2), since (2), ties (2), ova (2), real (2), night (2), strong (2), heavy (2), blue (2), dance (2), man (2), grime (1), dubstep (1), manners (1), blood (1), banners (1), basic (1), adjective (1), perspective (1), plea (1), course (1), effective (1), attack (1), passive (1), issue (1), blow (1), tissue (1), sure (1), corps (1), fine (1), statue (1), easy (1), nifty (1), move (1), shadow (1), swiftly (1), fanatical (1), science (1), grim (1), alliance (1), pop (1), gun (1), splash (1), morning (1), sun (1), rise (1), fall (1), puzzle (1), bits (1), fit (1), misfits (1), claim (1), enter (1), sandman (1), hunt (1), desert (1), storm (1), armed (1), drummer (1), ply (1), trade (1), merchandize (1), head (1), spike (1), kids (1), mum (1), want (1), weekend (1), use (1), bird (1), chaser (1), birds (1), pick (1), face (1), sir (1), amazing (1), serenade (1), bring (1), same (1), time (1), sing (1), soundtrack (1), thy (1), called (1), weekly (1), shipment (1), installment (1), cash (1), register (1), decent (1), pleasant (1), yess (1), jungelist (1), live (1), bleeps (1), huh (1), act (1), bullish (1), pour (1
@@ -97,10 +101,6 @@ lyrics (5), dead (3), kill (3), tek (3), badman (3), mental (2), brain (2), life
 ### Övrig sångtext
 
 mera (21), panta (19), walk (16), feel (16), right (9), home (9), something (8), alone (8), alla (8), peter (7), pan-ta (7), inte (6), town (4), never (4), göra (4), oss (4), irie (3), yah (3), tell (3), dis (3), vet (3), ida (3), väx (3), din (3), själ (3), vilja (3), men (3), ting (2), daddy (2), ferma (2), stop (2), act (2), again (2), memba (2), låt (2), världen (2), staden (2), igen (2), plockar (2), flera (2), bort (2), vad (2), man (2), dom (2), kommer (2), många (2), slut (2), hur (2), bör (2), intro (1), special (1), dedication (1), hear (1), someting (1), original (1), soo (1), forever (1), decision (1), matta (1), effort (1), put (1), shoo (1), aid (1), need (1), try (1), horror (1), bleed (1), tek (1), lead (1), plan (1), please (1), speed (1), nuff (1), respect (1), everything (1), outta (1), greed (1), explain (1), human (1), prosperity (1), noo (1), lie (1), support (1), others (1), pass (1), high (1), dark (1), ages (1), comes (1), goes (1), aids (1), medicine (1), shows (1), walked (1), bad (1), roads (1), want (1), clean (1), blood (1), flows (1), skit (1), iries (1), supporting (1), ride (1), place (1), heart (1), follow (1), beads (1), keep (1), trace (1), track (1), skank (1), check (1), give (1), project (1), shout (1), reason (1), jus (1), galang (1), lets 
-
-### Dikt i samtalsarkiv
-
-oss (4), men (3), skogen (3), svamp (2), gula (2), inte (2), röda (2), något (2), toppslätskivling (2), visar (2), vara (2), svampar (2), foten (2), finna (2), känns (2), höströst (1), höstrusk (1), dagens (1), demokratiska (1), baluns (1), inväntad (1), stadgans (1), pardon (1), inbjudna (1), dans (1), befolkning (1), trans (1), vad (1), önskar (1), min (1), kära (1), vän (1), fred (1), jorden (1), vänstertrafik (1), billigare (1), kaffe (1), närmsta (1), fik (1), prästerskapet (1), lyssnar (1), intakt (1), agenda (1), varaktigt (1), plockar (1), folket (1), står (1), ingenstans (1), hur (1), intet (1), heller (1), upp (1), kamp (1), skogens (1), tama (1), frestelse (1), ger (1), tur (1), kantarellens (1), söta (1), önskvärda (1), lockelse (1), förväxlas (1), brun (1), flugsvamp (1), noga (1), plock (1), flugsvampens (1), hatt (1), inger (1), skrämsel (1), likaså (1), ser (1), dock (1), papegojvaxing (1), gröning (1), centrerar (1), bild (1), liten (1), rock (1), omhuldade (1), gröna (1), kremlor (1), svajar (1), stolta (1), dolda (1), gällande (1), dess (1), betydelse (1), skock (1), blåmusseron (1), tenderar (1), blekna (1), anta (1), brunvit (1), nyans (1), åldern (1), höst (1), nock (1), tydligt (1), blå (1), vid (1), tryck (1), även (1), brungrann (1), färgskala (1), äro (1
 
 ### Svensk rap / visa
 
@@ -132,6 +132,10 @@ men (8), inte (7), tid (6), vår (6), vad (4), kalla (4), rädda (4), dom (4), e
 
 [Daddy Ferma  - Love is sky high](../readable/songs/Daddy%20Ferma%20%20-%20Love%20is%20sky%20high.rtf.txt), [Daddy Ferma - Social Gravitation](../readable/songs/Daddy%20Ferma%20-%20Social%20Gravitation.rtf.txt), [Daddy Ferma - To narrow](../readable/songs/Daddy%20Ferma%20-%20To%20narrow.rtf.txt), [Daddy Ferma - Watering my inner](../readable/songs/Daddy%20Ferma%20-%20Watering%20my%20inner.rtf.txt), [Daddy Ferma - What a ting](../readable/songs/Daddy%20Ferma%20-%20What%20a%20ting.rtf.txt)
 
+### Dikt i samtalsarkiv (2)
+
+[Den machiavelliske häradsbetäckarens härdsmälta](../originals/chat-poetry/Den%20machiavelliske%20h%C3%A4radsbet%C3%A4ckarens%20h%C3%A4rdsm%C3%A4lta.txt), [Höströst - Höstrusk](../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt)
+
 ### Grime / junglist (2)
 
 [Dead manners, Blood banners](../readable/grime/Dead%20manners%2C%20Blood%20banners.rtf.txt), [Jungelist massive - Live Lyrics bleeps](../readable/grime/Jungelist%20massive%20-%20Live%20Lyrics%20bleeps.rtf.txt)
@@ -139,10 +143,6 @@ men (8), inte (7), tid (6), vår (6), vad (4), kalla (4), rädda (4), dom (4), e
 ### Övrig sångtext (2)
 
 [Do somthing](../readable/misc/Do%20somthing.rtf.txt), [Peter Pan-ta - Panta mera](../readable/misc/Peter%20Pan-ta%20-%20Panta%20mera.rtf.txt)
-
-### Dikt i samtalsarkiv (1)
-
-[Höströst - Höstrusk](../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt)
 
 ### Svensk rap / visa (1)
 

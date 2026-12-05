@@ -45,10 +45,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | gemener | 3 | 1 |
-| likt | 3 | 28 |
-| men | 3 | 60 |
+| likt | 3 | 29 |
+| men | 3 | 61 |
 | slut | 3 | 18 |
-| vad | 2 | 35 |
+| vad | 2 | 36 |
 | vissa | 2 | 12 |
 | kriget | 2 | 2 |
 | får | 2 | 22 |

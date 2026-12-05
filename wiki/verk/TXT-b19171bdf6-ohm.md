@@ -42,7 +42,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | frågan | 4 | 9 |
 | inte | 3 | 52 |
-| hur | 2 | 40 |
+| hur | 2 | 41 |
 | oss | 2 | 33 |
 | ohm | 1 | 1 |
 | svaret | 1 | 8 |
@@ -144,7 +144,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.088 |
 | [Sjurätters matprosa](TXT-794a2b5d48-sjuratters-matprosa.md) | 0.078 |
-| [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.074 |
+| [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.073 |
 | [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.072 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.071 |
 

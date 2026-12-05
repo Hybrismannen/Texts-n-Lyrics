@@ -9,8 +9,8 @@
     "catalog/public_works.json",
     "harp/AUTHORSHIP-AND-RIGHTS.json"
   ],
-  "work_count": 258,
-  "version_count": 252,
+  "work_count": 259,
+  "version_count": 253,
   "rules": "Null = unknown, not false; source and composition dates remain distinct; no individual rights or author approval inferred.",
   "works": [
     {
@@ -3181,6 +3181,56 @@
         }
       ],
       "source_date_observations": [],
+      "composition_date": null,
+      "revision_date": null,
+      "publication_date": null,
+      "development_status": null,
+      "parent_work": null,
+      "child_works": [],
+      "public_events": [],
+      "performance_status": null,
+      "public_exposure": null,
+      "rights_declaration": "AUTHOR-RIGHTS-2026-12-02",
+      "individual_legal_status": "not_independently_verified",
+      "editorial_analysis_status": "source_checked_ai_interpretation",
+      "author_approval_status": "not_established_for_current_version"
+    },
+    {
+      "work_id": "W-cce782513836",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "source_title_observations": [
+        "Den machiavelliske häradsbetäckarens härdsmälta"
+      ],
+      "work_home": "wiki/hem/den-machiavelliske-haradsbetackarens-hardsmalta-cce7825138.md",
+      "work_identity_status": "catalog_identity_not_independent_work_certification",
+      "source_status": "source_available",
+      "source_id": "source-e54236a2e49011b9",
+      "source_path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "segment_source": null,
+      "version_ids": [
+        "V-e54236a2e49011b92ab7"
+      ],
+      "historical_chat_refs": [],
+      "editorial_paths": [],
+      "archival_author": "Linus Fast",
+      "authorship_basis": "collection_level_author_declaration; individual verification pending",
+      "publication_credit_id": "linus-fast",
+      "historical_source_credit_ids": [],
+      "credit_review_note": null,
+      "genre_family": "Dikt i samtalsarkiv",
+      "form": "poetry",
+      "language_base": "sv",
+      "patwa_signal": false,
+      "routing_rule": "existing_literary_scope",
+      "routing_flags": [],
+      "tags": [],
+      "date_observations": [],
+      "source_date_observations": [
+        {
+          "date_iso": "2026-12-05",
+          "meaning": "author_chat_submission_date"
+        }
+      ],
       "composition_date": null,
       "revision_date": null,
       "publication_date": null,
@@ -13448,6 +13498,27 @@
     }
   ],
   "versions": [
+    {
+      "version_id": "V-e54236a2e49011b92ab7",
+      "source_path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "git_blob": "f1cf58d58b1502ed12cb1c950c391d49ab4588b8",
+      "text_hash": "ba0721e2694afc7e0b2dcee35968ee2f36ecc0d53c6074b5a1ea99ba5138418c",
+      "canonical_source_path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "status": "canonical",
+      "relationship_reason": "unique_source_text",
+      "source_title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "carrier": "author_chat",
+      "provenance_manifest": "catalog/fulltext_intake_2026-12-04.json",
+      "explicit_version_of": null,
+      "source_format": "UTF-8 textual representation",
+      "source_date_observations": [
+        {
+          "date_iso": "2026-12-05",
+          "meaning": "author_chat_submission_date"
+        }
+      ],
+      "rights_status": "individual_review_required"
+    },
     {
       "version_id": "V-d4404977064e8631d0d6",
       "source_path": "originals/chat-poetry/Höströst - Höstrusk.txt",

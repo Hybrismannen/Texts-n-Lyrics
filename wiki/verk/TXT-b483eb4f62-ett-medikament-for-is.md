@@ -41,9 +41,9 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | dock | 4 | 20 |
-| fastnat | 2 | 1 |
+| fastnat | 2 | 2 |
 | mig | 2 | 30 |
-| upp | 2 | 41 |
+| upp | 2 | 42 |
 | ord | 2 | 10 |
 | valhänt | 2 | 1 |
 | medikament | 1 | 1 |
@@ -58,7 +58,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| fastnat | 2 | 1 |
+| fastnat | 2 | 2 |
 | valhänt | 2 | 1 |
 
 
@@ -151,8 +151,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Gemener](TXT-519575a5e3-gemener.md) | 0.096 |
 | [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.072 |
-| [Natten](TXT-cc3783022d-natten.md) | 0.068 |
-| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.063 |
+| [Natten](TXT-cc3783022d-natten.md) | 0.067 |
+| [Täljer & Yxar](TXT-0255499d37-taljer-yxar.md) | 0.063 |
 | [Vad betyder förlåt](TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.063 |
 
 

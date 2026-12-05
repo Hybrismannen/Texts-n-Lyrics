@@ -168,7 +168,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Daddy Ferma - Future passion](TXT-747a621e04-daddy-ferma-future-passion.md) | 0.121 |
-| [ChorusChanging the way of my life my life my life](TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | 0.108 |
+| [ChorusChanging the way of my life my life my life](TXT-462eb2f7ec-choruschanging-the-way-of-my-life-my-life-my-life.md) | 0.109 |
 | [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.101 |
 | [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.1 |
 | [slackness Lish](TXT-9d06147e22-slackness-lish.md) | 0.1 |

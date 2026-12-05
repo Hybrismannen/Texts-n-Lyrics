@@ -47,11 +47,11 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | trubbigare | 2 | 1 |
 | någorlunda | 2 | 2 |
 | låter | 2 | 4 |
-| hur | 2 | 40 |
+| hur | 2 | 41 |
 | mycket | 2 | 14 |
-| alla | 2 | 37 |
+| alla | 2 | 38 |
 | smaken | 2 | 1 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -157,8 +157,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.094 |
-| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.078 |
-| [Ohm](TXT-b19171bdf6-ohm.md) | 0.074 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.077 |
+| [Ohm](TXT-b19171bdf6-ohm.md) | 0.073 |
 | [Bygg en bro till vår mentala Ö](TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 0.071 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.069 |
 

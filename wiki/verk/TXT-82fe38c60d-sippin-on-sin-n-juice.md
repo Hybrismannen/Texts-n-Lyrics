@@ -49,7 +49,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | sippin | 2 | 1 |
 | juice | 2 | 6 |
 | milfs | 2 | 1 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | way | 2 | 48 |
 | neva | 2 | 45 |
 

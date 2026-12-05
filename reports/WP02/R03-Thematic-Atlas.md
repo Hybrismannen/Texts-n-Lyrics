@@ -6,7 +6,7 @@
 
 ## Tematisk täckning och räckvidd
 
-De redaktionella etiketterna beskriver läsningar, inte objektiva uttömmande temakategorier. 257 olika exakta etiketter; flera kan förekomma i en text. Närliggande etiketter (t.ex. Kärlek/Relationer) har inte tyst slagits samman. De 30 vanligaste visas nedan; alla etiketter, källkopplingar och samförekomster finns i [maskinregistret](../../analytics/wp02_theme_atlas.json).
+De redaktionella etiketterna beskriver läsningar, inte objektiva uttömmande temakategorier. 258 olika exakta etiketter; flera kan förekomma i en text. Närliggande etiketter (t.ex. Kärlek/Relationer) har inte tyst slagits samman. De 30 vanligaste visas nedan; alla etiketter, källkopplingar och samförekomster finns i [maskinregistret](../../analytics/wp02_theme_atlas.json).
 
 | Etikett | Källtexter |
 | --- | --- |
@@ -17,8 +17,8 @@ De redaktionella etiketterna beskriver läsningar, inte objektiva uttömmande te
 | Begär | 16 |
 | Ordlek | 16 |
 | Kunskap | 14 |
+| Satir | 14 |
 | Språk | 14 |
-| Satir | 13 |
 | Tid | 13 |
 | Kärlek | 11 |
 | Humor | 10 |
@@ -91,6 +91,9 @@ Belägg: ”detta är agrar-dancehall”; ”ingen skillnad på en svensk socken
 | Konsumtion | Satir | 3 |
 | Metapoetik | Ordlek | 3 |
 | Gemenskap | Språk | 3 |
+| Kollektivt val | Politisk allegori | 2 |
+| Kollektivt val | Satir | 2 |
+| Politisk allegori | Satir | 2 |
 | Förlöjligande | Soundclash | 2 |
 | Musik | Samarbete | 2 |
 | Krig | Makt | 2 |
@@ -102,9 +105,6 @@ Belägg: ”detta är agrar-dancehall”; ”ingen skillnad på en svensk socken
 | Historia | Musik | 2 |
 | Politik | Satir | 2 |
 | Erotik | Scenpersona | 2 |
-| Begär | Persona | 2 |
-| Hopp | Kunskap | 2 |
-| Förändring | Tid | 2 |
 
 Samförekomst är inte kausalitet eller betydelselikhet.
 

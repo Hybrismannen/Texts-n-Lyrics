@@ -1,12 +1,92 @@
 {
   "baseline": "6da64b6b7ad3d3a7a426eb5dd20367408e9eb85a",
   "counts": {
+    "new_close_reading": 126,
+    "canonical_anchors": 382,
     "prior_reading_anchor_revalidated": 117,
-    "canonical_anchors": 379,
-    "new_close_reading": 125,
     "supplementary_anchors": 37
   },
   "sources": [
+    {
+      "source_id": "source-e54236a2e49011b9",
+      "path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "analysis_page": "wiki/verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md",
+      "cohort": "new_close_reading",
+      "evidence": [
+        "Elefanten i rummet är en brunsmetad blåval",
+        "Folkligt tyst kalabalik biter sig på",
+        "Sakta signar samhällskroppen ned"
+      ],
+      "themes": [
+        "Politisk allegori",
+        "Satir",
+        "Kollektivt val",
+        "Samhällskritik",
+        "Språklig lek"
+      ],
+      "focus": "Politisk drivkraft, grotesk och kollektiv utmattning",
+      "image": "Val/blåval och motor; samhällskroppens sista suck",
+      "interpretation": "En möjlig läsning är att diktens fem strofer förflyttar sig från valets drivkraft via moralisk frånvaro och fonetiskt driven grotesk till samhällskroppens utmattning. Val/blåval/samvetskval binder samman demokrati, djurbild och moral; politiska karikatyrer i fjärde strofen kan anspela på partier men de exakta referenterna är inte författarbekräftade. Slutets nedtoning kontrasterar mot den tidigare rimtätheten. Signar och Karl Ljungande lämnas oavgjorda som tolkningsfrågor.",
+      "artist_credit": "linus-fast",
+      "language_base": "sv",
+      "form": "poetry",
+      "genre": "Dikt i samtalsarkiv",
+      "tokens": 173,
+      "types": 146,
+      "mattr50": 0.913,
+      "hapax": 135,
+      "lines": 36,
+      "median_line_words": 5.0,
+      "questions": 1,
+      "exclamations": 0,
+      "repeated_line_count": 0,
+      "suffix_matches": 5,
+      "suffix_pairs": 21,
+      "semantic_domains": [
+        [
+          "Kropp och sinnen",
+          1,
+          "blod"
+        ]
+      ],
+      "voice_markers": [
+        [
+          "Jagposition – ordindikatorer",
+          5,
+          "i"
+        ],
+        [
+          "Viposition – ordindikatorer",
+          1,
+          "vår"
+        ]
+      ],
+      "language_markers": [
+        [
+          "Svenska funktionsord",
+          15,
+          "som, är, den, ett, på, med"
+        ]
+      ],
+      "emotive_markers": [],
+      "status": "source_checked_ai_interpretation",
+      "human_approved": false,
+      "dimension_status": {
+        "form_composition": "source_specific_reading_and_line_metrics",
+        "language_style": "markers_and_source_reading",
+        "rhetoric": "repetition_question_indicators_and_reading",
+        "voice_perspective": "pronoun_markers_and_reading",
+        "theme": "editorial_multi_label",
+        "motif_symbol": "editorial_image_and_domain_candidates",
+        "semantics": "lexicon_and_qualitative_focus",
+        "affect": "word_markers_not_emotional_diagnosis",
+        "ideas": "source_specific_interpretation",
+        "aesthetics_rhythm": "written_proxies_no_audio",
+        "intertextuality": "lexical_candidates_and_selected_source_anchors",
+        "chronology": "metadata_observations_not_verified_composition"
+      }
+    },
     {
       "source_id": "source-001",
       "path": "originals/chat-poetry/Höströst - Höstrusk.txt",

@@ -158,7 +158,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Sit dun pon di riddm introduce dynamite](TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.09 |
 | [Trance Europe Express](TXT-f846dcc782-trance-europe-express.md) | 0.07 |
 | [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.065 |
-| [Como Nation](TXT-ee68bd114a-como-nation.md) | 0.056 |
+| [Como Nation](TXT-ee68bd114a-como-nation.md) | 0.057 |
 | [The Tilt](TXT-a99da70df0-the-tilt.md) | 0.056 |
 
 

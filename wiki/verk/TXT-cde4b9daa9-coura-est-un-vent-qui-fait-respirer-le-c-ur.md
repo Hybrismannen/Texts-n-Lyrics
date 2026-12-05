@@ -145,7 +145,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.058 |
 | [Bromsmedicinen som försvann](TXT-e4d5dcfc68-bromsmedicinen-som-forsvann.md) | 0.054 |
 | [Vad betyder förlåt](TXT-d6eb475bb7-vad-betyder-forlat.md) | 0.053 |
-| [Vårätt](TXT-be320978c7-varatt.md) | 0.051 |
+| [Hrämndeologi](TXT-f65b1b5b99-hramndeologi.md) | 0.051 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

@@ -46,7 +46,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | sätta | 3 | 5 |
 | punkt | 3 | 1 |
 | livet | 2 | 14 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | mans | 2 | 3 |
 | själv | 2 | 10 |
 | drift | 1 | 2 |
@@ -153,9 +153,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ashe: Hem](TXT-ee36e6e025-ashe-hem.md) | 0.068 |
-| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.06 |
+| [Ashe: Hem](TXT-ee36e6e025-ashe-hem.md) | 0.067 |
 | [Bakom orden intet nytt](TXT-b560443641-bakom-orden-intet-nytt.md) | 0.06 |
+| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.06 |
 | [Varför äter vi ofta oss själva](TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.053 |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.05 |
 

@@ -1,7 +1,7 @@
 {
   "policy": "catalog/artist-routing-policy.json",
   "credits": {
-    "linus-fast": 112,
+    "linus-fast": 113,
     "daddy-ferma": 117,
     "lyrical-bonde": 2,
     "unassigned": 10,
@@ -9,6 +9,29 @@
   },
   "review_count": 11,
   "records": [
+    {
+      "source_id": "source-e54236a2e49011b9",
+      "path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "credit": "linus-fast",
+      "source_credit_ids": [],
+      "rule": "existing_literary_scope",
+      "form": "poetry",
+      "form_basis": "archive_family_or_structure",
+      "tags": [],
+      "source_tags": [],
+      "screenshot_tags": [],
+      "language_base": "sv",
+      "patwa_present": false,
+      "patwa_substantial": false,
+      "sv_marker_count": 27,
+      "en_marker_count": 0,
+      "patwa_distinctive": {},
+      "patwa_ambiguous": {},
+      "flags": [],
+      "manual_review": null,
+      "status": "provisional_source_routed"
+    },
     {
       "source_id": "source-001",
       "path": "originals/chat-poetry/Höströst - Höstrusk.txt",
@@ -52,26 +75,26 @@
       "sv_marker_count": 24,
       "en_marker_count": 44,
       "patwa_distinctive": {
-        "yuh": 10,
+        "waah": 2,
         "seh": 1,
+        "gwaan": 1,
+        "haffi": 1,
         "inna": 1,
         "caw": 3,
-        "likkle": 2,
-        "haffi": 1,
-        "gwaan": 1,
         "nuh": 5,
-        "waah": 2
+        "yuh": 10,
+        "likkle": 2
       },
       "patwa_ambiguous": {
         "di": 21,
-        "wid": 3,
-        "nah": 1,
+        "fi": 16,
         "dem": 24,
+        "mi": 2,
         "dat": 6,
         "dun": 1,
-        "mi": 2,
-        "fi": 16,
-        "pon": 1
+        "pon": 1,
+        "wid": 3,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -95,21 +118,21 @@
       "sv_marker_count": 6,
       "en_marker_count": 58,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 2,
         "ting": 2,
         "gwaan": 2,
-        "neva": 1,
+        "inna": 2,
         "uno": 1,
         "yah": 1,
+        "neva": 1,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 7,
-        "dem": 5,
-        "dat": 1,
-        "mi": 9,
         "fi": 7,
+        "dem": 5,
+        "mi": 9,
+        "dat": 1,
         "pon": 2
       },
       "flags": [],
@@ -134,26 +157,26 @@
       "sv_marker_count": 8,
       "en_marker_count": 61,
       "patwa_distinctive": {
-        "yuh": 19,
-        "inna": 3,
-        "caw": 2,
+        "waah": 2,
+        "gwaan": 2,
         "cyaan": 1,
         "haffi": 2,
-        "gwaan": 2,
+        "inna": 3,
+        "caw": 2,
+        "bwy": 1,
         "neva": 2,
         "nuh": 7,
-        "nuff": 1,
-        "waah": 2,
-        "bwy": 1
+        "yuh": 19,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 10,
-        "wid": 1,
-        "dem": 8,
-        "dat": 3,
-        "mi": 3,
         "fi": 12,
-        "pon": 1
+        "dem": 8,
+        "mi": 3,
+        "dat": 3,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -179,26 +202,26 @@
       "sv_marker_count": 1,
       "en_marker_count": 44,
       "patwa_distinctive": {
-        "yuh": 4,
-        "inna": 7,
-        "caw": 5,
-        "likkle": 1,
-        "gwaan": 2,
-        "mek": 1,
-        "nuff": 2,
-        "uno": 2,
         "waah": 2,
+        "mek": 1,
+        "gwaan": 2,
+        "inna": 7,
+        "uno": 2,
+        "caw": 5,
         "bwy": 1,
+        "yuh": 4,
+        "likkle": 1,
+        "nuff": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 30,
-        "wid": 2,
-        "dem": 1,
-        "dat": 2,
-        "mi": 4,
         "fi": 4,
-        "pon": 5
+        "dem": 1,
+        "mi": 4,
+        "dat": 2,
+        "pon": 5,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -222,20 +245,20 @@
       "sv_marker_count": 4,
       "en_marker_count": 74,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 7,
         "gwaan": 2,
+        "inna": 7,
         "neva": 1,
+        "yuh": 2,
         "nuff": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 41,
-        "wid": 6,
+        "fi": 3,
         "dem": 4,
         "mi": 2,
-        "fi": 3,
-        "pon": 1
+        "pon": 1,
+        "wid": 6
       },
       "flags": [],
       "manual_review": null,
@@ -259,25 +282,25 @@
       "sv_marker_count": 16,
       "en_marker_count": 72,
       "patwa_distinctive": {
-        "yuh": 20,
+        "waah": 1,
         "seh": 1,
+        "gwaan": 7,
         "inna": 3,
         "caw": 2,
-        "gwaan": 7,
+        "bwy": 1,
         "neva": 1,
         "nuh": 6,
-        "waah": 1,
-        "bwy": 1,
+        "yuh": 20,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 11,
-        "wid": 1,
-        "dem": 16,
-        "dat": 4,
-        "mi": 5,
         "fi": 7,
-        "pon": 1
+        "dem": 16,
+        "mi": 5,
+        "dat": 4,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -301,14 +324,14 @@
       "sv_marker_count": 0,
       "en_marker_count": 25,
       "patwa_distinctive": {
-        "inna": 1,
         "tek": 1,
+        "inna": 1,
         "bwy": 3
       },
       "patwa_ambiguous": {
         "di": 3,
-        "wid": 2,
-        "mi": 1
+        "mi": 1,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -332,24 +355,24 @@
       "sv_marker_count": 2,
       "en_marker_count": 20,
       "patwa_distinctive": {
-        "yuh": 1,
-        "inna": 2,
-        "caw": 3,
         "ting": 2,
         "gwaan": 4,
-        "nuh": 3,
+        "tek": 2,
+        "inna": 2,
         "uno": 4,
+        "caw": 3,
         "gyal": 1,
-        "tek": 2
+        "nuh": 3,
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 9,
-        "nah": 1,
-        "dem": 2,
-        "dun": 1,
-        "mi": 10,
         "fi": 3,
-        "pon": 1
+        "dem": 2,
+        "mi": 10,
+        "dun": 1,
+        "pon": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -438,21 +461,21 @@
       "sv_marker_count": 14,
       "en_marker_count": 19,
       "patwa_distinctive": {
-        "yuh": 4,
         "seh": 4,
+        "tek": 3,
         "caw": 1,
         "neva": 1,
         "nuh": 10,
-        "tek": 3
+        "yuh": 4
       },
       "patwa_ambiguous": {
         "di": 7,
-        "wid": 1,
-        "dem": 12,
-        "dat": 7,
-        "mi": 19,
         "fi": 7,
-        "pon": 1
+        "dem": 12,
+        "mi": 19,
+        "dat": 7,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": {
@@ -488,18 +511,18 @@
       "sv_marker_count": 5,
       "en_marker_count": 81,
       "patwa_distinctive": {
-        "yuh": 9,
-        "wuk": 1,
-        "seh": 7,
-        "nuh": 1,
         "waah": 6,
+        "seh": 7,
+        "wuk": 1,
+        "nuh": 1,
+        "yuh": 9,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "dat": 4,
+        "fi": 8,
         "mi": 7,
-        "fi": 8
+        "dat": 4
       },
       "flags": [],
       "manual_review": null,
@@ -523,17 +546,17 @@
       "sv_marker_count": 1,
       "en_marker_count": 7,
       "patwa_distinctive": {
-        "yuh": 2,
+        "waah": 1,
         "seh": 2,
-        "waah": 1
+        "yuh": 2
       },
       "patwa_ambiguous": {
         "di": 2,
-        "wid": 1,
+        "fi": 2,
         "dem": 1,
         "mi": 3,
-        "fi": 2,
-        "pon": 1
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -561,17 +584,17 @@
       "sv_marker_count": 6,
       "en_marker_count": 35,
       "patwa_distinctive": {
+        "deh": 1,
         "neva": 1,
-        "nuh": 1,
-        "deh": 1
+        "nuh": 1
       },
       "patwa_ambiguous": {
         "di": 8,
-        "nah": 1,
         "dem": 5,
-        "dat": 1,
         "mi": 4,
-        "pon": 1
+        "dat": 1,
+        "pon": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -595,24 +618,24 @@
       "sv_marker_count": 7,
       "en_marker_count": 22,
       "patwa_distinctive": {
-        "seh": 6,
-        "caw": 1,
-        "ting": 7,
-        "likkle": 2,
-        "nuh": 6,
-        "nuff": 6,
         "waah": 1,
+        "ting": 7,
+        "seh": 6,
         "tek": 1,
+        "caw": 1,
         "weh": 1,
+        "nuh": 6,
+        "likkle": 2,
+        "nuff": 6,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 22,
-        "nah": 2,
+        "fi": 9,
         "dem": 7,
-        "dat": 6,
         "mi": 6,
-        "fi": 9
+        "dat": 6,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -636,26 +659,26 @@
       "sv_marker_count": 2,
       "en_marker_count": 20,
       "patwa_distinctive": {
-        "yuh": 7,
+        "waah": 4,
         "seh": 1,
+        "gwaan": 1,
         "inna": 1,
         "caw": 2,
-        "likkle": 3,
-        "gwaan": 1,
+        "bwy": 5,
+        "deh": 1,
         "neva": 3,
         "nuh": 2,
-        "waah": 4,
-        "deh": 1,
-        "bwy": 5
+        "yuh": 7,
+        "likkle": 3
       },
       "patwa_ambiguous": {
         "di": 5,
-        "wid": 1,
+        "fi": 5,
         "dem": 2,
+        "mi": 14,
         "dat": 5,
         "dun": 1,
-        "mi": 14,
-        "fi": 5
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -679,19 +702,19 @@
       "sv_marker_count": 7,
       "en_marker_count": 71,
       "patwa_distinctive": {
-        "nuttin": 1,
         "seh": 4,
-        "gwaan": 1,
         "mek": 1,
+        "nuttin": 1,
+        "gwaan": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 7,
-        "wid": 1,
+        "fi": 12,
         "dem": 6,
         "dat": 2,
-        "fi": 12,
-        "pon": 1
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -715,20 +738,20 @@
       "sv_marker_count": 0,
       "en_marker_count": 88,
       "patwa_distinctive": {
-        "caw": 1,
-        "ting": 1,
-        "nuh": 3,
         "waah": 1,
+        "ting": 1,
+        "caw": 1,
         "yah": 1,
+        "nuh": 3,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 6,
-        "wid": 1,
-        "dat": 3,
-        "mi": 5,
         "fi": 3,
-        "pon": 2
+        "mi": 5,
+        "dat": 3,
+        "pon": 2,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -752,20 +775,20 @@
       "sv_marker_count": 0,
       "en_marker_count": 29,
       "patwa_distinctive": {
-        "yuh": 1,
-        "inna": 1,
         "ting": 1,
         "haffi": 2,
+        "inna": 1,
         "nuh": 1,
+        "yuh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 6,
-        "nah": 2,
-        "dat": 2,
-        "mi": 1,
         "fi": 3,
-        "pon": 2
+        "mi": 1,
+        "dat": 2,
+        "pon": 2,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -794,8 +817,8 @@
       },
       "patwa_ambiguous": {
         "di": 5,
-        "dat": 1,
-        "fi": 3
+        "fi": 3,
+        "dat": 1
       },
       "flags": [],
       "manual_review": null,
@@ -851,27 +874,27 @@
       "sv_marker_count": 2,
       "en_marker_count": 31,
       "patwa_distinctive": {
-        "yuh": 2,
+        "waah": 5,
+        "tek": 4,
         "inna": 5,
         "caw": 1,
-        "likkle": 1,
-        "nuh": 5,
-        "waah": 5,
-        "deh": 1,
+        "yah": 2,
         "gyal": 2,
-        "tek": 4,
         "bwy": 1,
-        "yah": 2
+        "deh": 1,
+        "nuh": 5,
+        "yuh": 2,
+        "likkle": 1
       },
       "patwa_ambiguous": {
         "di": 15,
-        "wid": 2,
-        "nah": 2,
-        "dem": 2,
-        "dat": 3,
-        "mi": 19,
         "fi": 7,
-        "pon": 5
+        "dem": 2,
+        "mi": 19,
+        "dat": 3,
+        "pon": 5,
+        "wid": 2,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -895,28 +918,28 @@
       "sv_marker_count": 19,
       "en_marker_count": 34,
       "patwa_distinctive": {
-        "yuh": 2,
+        "waah": 1,
+        "ting": 1,
+        "gwaan": 1,
+        "tek": 1,
         "inna": 5,
         "caw": 1,
-        "ting": 1,
-        "likkle": 1,
-        "gwaan": 1,
+        "gyal": 2,
         "neva": 1,
         "nuh": 2,
-        "waah": 1,
-        "gyal": 2,
-        "tek": 1,
+        "yuh": 2,
+        "likkle": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 14,
-        "wid": 4,
-        "nah": 1,
-        "dem": 2,
-        "dat": 1,
-        "mi": 2,
         "fi": 4,
-        "pon": 1
+        "dem": 2,
+        "mi": 2,
+        "dat": 1,
+        "pon": 1,
+        "wid": 4,
+        "nah": 1
       },
       "flags": [],
       "manual_review": {
@@ -950,22 +973,22 @@
       "sv_marker_count": 0,
       "en_marker_count": 17,
       "patwa_distinctive": {
-        "yuh": 7,
-        "nuttin": 3,
-        "seh": 4,
-        "caw": 2,
-        "likkle": 3,
-        "nuh": 4,
-        "nuff": 1,
-        "uno": 2,
         "waah": 1,
-        "tek": 1
+        "seh": 4,
+        "nuttin": 3,
+        "tek": 1,
+        "uno": 2,
+        "caw": 2,
+        "nuh": 4,
+        "yuh": 7,
+        "likkle": 3,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 5,
-        "wid": 1,
+        "mi": 10,
         "dat": 4,
-        "mi": 10
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -989,27 +1012,27 @@
       "sv_marker_count": 8,
       "en_marker_count": 38,
       "patwa_distinctive": {
-        "yuh": 14,
-        "inna": 4,
+        "waah": 3,
         "ting": 6,
+        "mek": 2,
+        "gwaan": 1,
         "cyaan": 5,
         "haffi": 2,
-        "gwaan": 1,
-        "mek": 2,
+        "tek": 3,
+        "inna": 4,
+        "bwy": 1,
         "neva": 1,
         "nuh": 10,
-        "waah": 3,
-        "tek": 3,
-        "bwy": 1
+        "yuh": 14
       },
       "patwa_ambiguous": {
         "di": 3,
-        "wid": 4,
-        "nah": 1,
+        "fi": 7,
         "dem": 8,
         "dat": 5,
-        "fi": 7,
-        "pon": 1
+        "pon": 1,
+        "wid": 4,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -1037,9 +1060,9 @@
       "sv_marker_count": 1,
       "en_marker_count": 51,
       "patwa_distinctive": {
+        "waah": 1,
         "ting": 2,
-        "wah": 1,
-        "waah": 1
+        "wah": 1
       },
       "patwa_ambiguous": {
         "di": 1,
@@ -1071,17 +1094,17 @@
       "sv_marker_count": 0,
       "en_marker_count": 9,
       "patwa_distinctive": {
-        "caw": 1,
         "ting": 1,
         "gwaan": 2,
+        "caw": 1,
         "neva": 8,
         "nuh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "mi": 5,
-        "fi": 4
+        "fi": 4,
+        "mi": 5
       },
       "flags": [],
       "manual_review": null,
@@ -1107,25 +1130,25 @@
       "sv_marker_count": 8,
       "en_marker_count": 60,
       "patwa_distinctive": {
-        "yuh": 4,
+        "waah": 1,
+        "ting": 1,
         "seh": 1,
+        "mek": 1,
         "inna": 1,
         "caw": 1,
-        "ting": 1,
-        "mek": 1,
+        "yah": 2,
         "neva": 1,
         "nuh": 4,
-        "waah": 1,
-        "yah": 2
+        "yuh": 4
       },
       "patwa_ambiguous": {
         "di": 20,
-        "wid": 4,
-        "dem": 7,
-        "dat": 1,
-        "mi": 4,
         "fi": 5,
-        "pon": 1
+        "dem": 7,
+        "mi": 4,
+        "dat": 1,
+        "pon": 1,
+        "wid": 4
       },
       "flags": [],
       "manual_review": null,
@@ -1153,25 +1176,25 @@
       "sv_marker_count": 7,
       "en_marker_count": 48,
       "patwa_distinctive": {
-        "yuh": 3,
-        "seh": 1,
-        "inna": 1,
+        "waah": 1,
         "ting": 1,
+        "seh": 1,
         "cyaan": 4,
-        "likkle": 1,
+        "inna": 1,
+        "deh": 2,
         "neva": 3,
         "nuh": 1,
-        "waah": 1,
-        "deh": 2
+        "yuh": 3,
+        "likkle": 1
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 1,
-        "nah": 1,
+        "fi": 1,
         "dem": 7,
-        "dat": 1,
         "mi": 3,
-        "fi": 1
+        "dat": 1,
+        "wid": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -1195,27 +1218,27 @@
       "sv_marker_count": 9,
       "en_marker_count": 46,
       "patwa_distinctive": {
-        "yuh": 2,
+        "waah": 3,
+        "ting": 1,
+        "mek": 2,
+        "gwaan": 2,
         "inna": 1,
         "caw": 1,
-        "ting": 1,
-        "gwaan": 2,
-        "mek": 2,
-        "nuh": 6,
-        "nuff": 1,
-        "waah": 3,
+        "yah": 1,
         "bwy": 1,
-        "yah": 1
+        "nuh": 6,
+        "yuh": 2,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 9,
-        "wid": 3,
+        "fi": 1,
         "dem": 9,
+        "mi": 7,
         "dat": 2,
         "dun": 1,
-        "mi": 7,
-        "fi": 1,
-        "pon": 1
+        "pon": 1,
+        "wid": 3
       },
       "flags": [],
       "manual_review": null,
@@ -1244,10 +1267,10 @@
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 4,
         "dem": 2,
+        "mi": 1,
         "dat": 1,
-        "mi": 1
+        "wid": 4
       },
       "flags": [],
       "manual_review": null,
@@ -1271,23 +1294,23 @@
       "sv_marker_count": 5,
       "en_marker_count": 49,
       "patwa_distinctive": {
-        "yuh": 5,
-        "nuttin": 1,
+        "waah": 2,
         "seh": 1,
-        "gwaan": 3,
         "mek": 1,
+        "nuttin": 1,
+        "gwaan": 3,
         "neva": 1,
         "nuh": 3,
-        "waah": 2
+        "yuh": 5
       },
       "patwa_ambiguous": {
         "di": 8,
-        "wid": 2,
-        "dem": 5,
-        "dat": 3,
-        "mi": 1,
         "fi": 6,
-        "pon": 3
+        "dem": 5,
+        "mi": 1,
+        "dat": 3,
+        "pon": 3,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -1311,29 +1334,29 @@
       "sv_marker_count": 6,
       "en_marker_count": 34,
       "patwa_distinctive": {
-        "yuh": 5,
+        "waah": 4,
         "seh": 4,
+        "gwaan": 1,
+        "cyaan": 1,
+        "tek": 1,
         "inna": 7,
         "caw": 1,
-        "cyaan": 1,
-        "likkle": 1,
-        "gwaan": 1,
-        "neva": 5,
-        "nuh": 3,
-        "waah": 4,
-        "deh": 2,
-        "tek": 1,
         "yah": 1,
         "weh": 1,
+        "deh": 2,
+        "neva": 5,
+        "nuh": 3,
+        "yuh": 5,
+        "likkle": 1,
         "riddim": 4
       },
       "patwa_ambiguous": {
         "di": 20,
-        "wid": 1,
+        "fi": 9,
         "dem": 6,
         "mi": 31,
-        "fi": 9,
-        "pon": 6
+        "pon": 6,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -1357,25 +1380,25 @@
       "sv_marker_count": 2,
       "en_marker_count": 10,
       "patwa_distinctive": {
-        "yuh": 3,
-        "seh": 3,
-        "inna": 1,
-        "caw": 1,
+        "waah": 9,
         "ting": 1,
-        "sumting": 1,
+        "seh": 3,
+        "mek": 1,
         "cyaan": 1,
         "haffi": 2,
-        "mek": 1,
+        "sumting": 1,
+        "inna": 1,
+        "caw": 1,
         "nuh": 2,
+        "yuh": 3,
         "nuff": 1,
-        "waah": 9,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 9,
+        "fi": 6,
         "dem": 1,
-        "mi": 3,
-        "fi": 6
+        "mi": 3
       },
       "flags": [],
       "manual_review": null,
@@ -1401,36 +1424,36 @@
       "sv_marker_count": 14,
       "en_marker_count": 141,
       "patwa_distinctive": {
-        "yuh": 22,
-        "seh": 5,
-        "inna": 3,
-        "caw": 7,
+        "waah": 4,
         "ting": 1,
-        "cyaan": 1,
-        "likkle": 1,
-        "haffi": 3,
-        "gwaan": 3,
+        "seh": 5,
         "mek": 2,
+        "gwaan": 3,
+        "cyaan": 1,
+        "haffi": 3,
+        "inna": 3,
+        "uno": 2,
+        "caw": 7,
+        "yah": 1,
+        "bwy": 2,
+        "yuhr": 1,
+        "deh": 4,
         "neva": 3,
         "nuh": 21,
+        "yuh": 22,
+        "likkle": 1,
         "nuff": 10,
-        "uno": 2,
-        "waah": 4,
-        "deh": 4,
-        "bwy": 2,
-        "yah": 1,
-        "riddim": 1,
-        "yuhr": 1
+        "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 33,
-        "wid": 3,
+        "fi": 21,
         "dem": 13,
+        "mi": 63,
         "dat": 16,
         "dun": 3,
-        "mi": 63,
-        "fi": 21,
-        "pon": 9
+        "pon": 9,
+        "wid": 3
       },
       "flags": [],
       "manual_review": null,
@@ -1454,16 +1477,16 @@
       "sv_marker_count": 8,
       "en_marker_count": 13,
       "patwa_distinctive": {
+        "waah": 2,
         "caw": 1,
         "nuh": 1,
-        "waah": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 13,
+        "fi": 5,
         "dem": 8,
-        "mi": 2,
-        "fi": 5
+        "mi": 2
       },
       "flags": [],
       "manual_review": {
@@ -1497,18 +1520,18 @@
       "sv_marker_count": 12,
       "en_marker_count": 17,
       "patwa_distinctive": {
-        "inna": 4,
-        "gwaan": 1,
-        "nuh": 4,
         "waah": 1,
-        "weh": 1
+        "gwaan": 1,
+        "inna": 4,
+        "weh": 1,
+        "nuh": 4
       },
       "patwa_ambiguous": {
         "di": 2,
-        "nah": 1,
+        "fi": 6,
         "dem": 12,
         "dat": 1,
-        "fi": 6
+        "nah": 1
       },
       "flags": [],
       "manual_review": {
@@ -1546,20 +1569,20 @@
       "sv_marker_count": 12,
       "en_marker_count": 57,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 1,
-        "caw": 1,
         "ting": 3,
         "gwaan": 2,
+        "inna": 1,
+        "caw": 1,
+        "yah": 1,
         "nuh": 1,
-        "yah": 1
+        "yuh": 2
       },
       "patwa_ambiguous": {
         "di": 9,
-        "wid": 1,
-        "nah": 1,
         "dem": 12,
-        "dat": 16
+        "dat": 16,
+        "wid": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -1583,25 +1606,25 @@
       "sv_marker_count": 1,
       "en_marker_count": 27,
       "patwa_distinctive": {
-        "yuh": 8,
-        "seh": 2,
-        "inna": 2,
-        "caw": 2,
-        "cyaan": 4,
-        "mek": 1,
-        "nuh": 9,
-        "uno": 1,
         "waah": 1,
-        "tek": 2
+        "seh": 2,
+        "mek": 1,
+        "cyaan": 4,
+        "tek": 2,
+        "inna": 2,
+        "uno": 1,
+        "caw": 2,
+        "nuh": 9,
+        "yuh": 8
       },
       "patwa_ambiguous": {
         "di": 8,
-        "wid": 3,
-        "dem": 1,
-        "dat": 1,
-        "mi": 16,
         "fi": 7,
-        "pon": 1
+        "dem": 1,
+        "mi": 16,
+        "dat": 1,
+        "pon": 1,
+        "wid": 3
       },
       "flags": [],
       "manual_review": null,
@@ -1687,21 +1710,21 @@
       "sv_marker_count": 0,
       "en_marker_count": 19,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 4,
-        "caw": 1,
         "cyaan": 1,
-        "neva": 1,
+        "inna": 4,
         "uno": 1,
+        "caw": 1,
         "yah": 1,
+        "neva": 1,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 13,
-        "wid": 2,
-        "dat": 3,
+        "fi": 2,
         "mi": 5,
-        "fi": 2
+        "dat": 3,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -1727,15 +1750,15 @@
       "patwa_distinctive": {
         "seh": 3,
         "inna": 4,
-        "nuff": 1,
-        "deh": 3
+        "deh": 3,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 8,
-        "dem": 1,
-        "dat": 1,
-        "mi": 8,
         "fi": 3,
+        "dem": 1,
+        "mi": 8,
+        "dat": 1,
         "pon": 2
       },
       "flags": [],
@@ -1764,8 +1787,8 @@
         "nuh": 2
       },
       "patwa_ambiguous": {
-        "dem": 4,
-        "fi": 1
+        "fi": 1,
+        "dem": 4
       },
       "flags": [],
       "manual_review": {
@@ -1799,27 +1822,27 @@
       "sv_marker_count": 9,
       "en_marker_count": 11,
       "patwa_distinctive": {
-        "yuh": 9,
-        "inna": 7,
-        "caw": 1,
+        "waah": 3,
         "ting": 2,
         "sumting": 1,
-        "nuff": 1,
+        "inna": 7,
         "uno": 1,
-        "waah": 3,
-        "bwy": 2,
+        "caw": 1,
         "yah": 1,
+        "bwy": 2,
         "weh": 2,
+        "yuh": 9,
+        "nuff": 1,
         "riddim": 2
       },
       "patwa_ambiguous": {
         "di": 2,
-        "nah": 6,
-        "dem": 9,
-        "dat": 1,
-        "mi": 2,
         "fi": 6,
-        "pon": 1
+        "dem": 9,
+        "mi": 2,
+        "dat": 1,
+        "pon": 1,
+        "nah": 6
       },
       "flags": [],
       "manual_review": {
@@ -1853,20 +1876,20 @@
       "sv_marker_count": 6,
       "en_marker_count": 31,
       "patwa_distinctive": {
-        "yuh": 1,
-        "inna": 1,
-        "sumting": 1,
         "mek": 2,
+        "sumting": 1,
+        "inna": 1,
         "neva": 2,
         "nuh": 2,
+        "yuh": 1,
         "riddim": 5
       },
       "patwa_ambiguous": {
         "di": 3,
-        "dem": 2,
-        "dat": 3,
-        "mi": 2,
         "fi": 3,
+        "dem": 2,
+        "mi": 2,
+        "dat": 3,
         "pon": 1
       },
       "flags": [],
@@ -1897,16 +1920,16 @@
       "sv_marker_count": 0,
       "en_marker_count": 29,
       "patwa_distinctive": {
-        "inna": 2,
         "ting": 2,
+        "mek": 1,
         "cyaan": 1,
-        "mek": 1
+        "inna": 2
       },
       "patwa_ambiguous": {
         "di": 5,
-        "dat": 4,
+        "fi": 1,
         "mi": 1,
-        "fi": 1
+        "dat": 4
       },
       "flags": [],
       "manual_review": null,
@@ -1932,31 +1955,31 @@
       "sv_marker_count": 4,
       "en_marker_count": 209,
       "patwa_distinctive": {
-        "yuh": 31,
+        "waah": 3,
         "seh": 5,
-        "inna": 5,
-        "caw": 2,
-        "sumting": 1,
-        "cyaan": 2,
-        "likkle": 1,
         "mek": 2,
+        "cyaan": 2,
+        "sumting": 1,
+        "inna": 5,
+        "uno": 1,
+        "caw": 2,
+        "yuhr": 6,
+        "deh": 1,
         "neva": 2,
         "nuh": 5,
-        "nuff": 4,
-        "uno": 1,
-        "waah": 3,
-        "deh": 1,
-        "yuhr": 6
+        "yuh": 31,
+        "likkle": 1,
+        "nuff": 4
       },
       "patwa_ambiguous": {
         "di": 31,
-        "wid": 4,
+        "fi": 14,
         "dem": 4,
+        "mi": 33,
         "dat": 14,
         "dun": 1,
-        "mi": 33,
-        "fi": 14,
-        "pon": 2
+        "pon": 2,
+        "wid": 4
       },
       "flags": [
         "author_rule_vs_historical_source_credit"
@@ -2026,18 +2049,18 @@
       "en_marker_count": 56,
       "patwa_distinctive": {
         "inna": 4,
-        "nuh": 1,
-        "gyal": 1
+        "gyal": 1,
+        "nuh": 1
       },
       "patwa_ambiguous": {
         "di": 7,
-        "wid": 2,
-        "nah": 1,
-        "dem": 2,
-        "dat": 1,
-        "mi": 3,
         "fi": 1,
-        "pon": 1
+        "dem": 2,
+        "mi": 3,
+        "dat": 1,
+        "pon": 1,
+        "wid": 2,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2061,21 +2084,21 @@
       "sv_marker_count": 0,
       "en_marker_count": 20,
       "patwa_distinctive": {
-        "yuh": 2,
+        "mek": 2,
+        "sumting": 1,
         "inna": 2,
         "caw": 2,
-        "sumting": 1,
-        "mek": 2,
-        "nuh": 2,
+        "yah": 1,
         "bwy": 1,
-        "yah": 1
+        "nuh": 2,
+        "yuh": 2
       },
       "patwa_ambiguous": {
         "di": 3,
-        "nah": 1,
-        "mi": 11,
         "fi": 4,
-        "pon": 1
+        "mi": 11,
+        "pon": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2132,16 +2155,16 @@
       "sv_marker_count": 0,
       "en_marker_count": 56,
       "patwa_distinctive": {
-        "yuh": 1,
+        "waah": 1,
         "ting": 2,
         "cyaan": 1,
-        "waah": 1
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "nah": 1,
+        "mi": 3,
         "dat": 2,
-        "mi": 3
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2165,24 +2188,24 @@
       "sv_marker_count": 8,
       "en_marker_count": 59,
       "patwa_distinctive": {
-        "yuh": 11,
-        "likkle": 1,
+        "waah": 3,
         "mek": 2,
+        "tek": 4,
         "neva": 2,
         "nuh": 6,
+        "yuh": 11,
+        "likkle": 1,
         "nuff": 1,
-        "waah": 3,
-        "tek": 4,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 9,
-        "wid": 4,
-        "dem": 7,
-        "dat": 3,
-        "mi": 31,
         "fi": 12,
-        "pon": 2
+        "dem": 7,
+        "mi": 31,
+        "dat": 3,
+        "pon": 2,
+        "wid": 4
       },
       "flags": [],
       "manual_review": null,
@@ -2206,19 +2229,19 @@
       "sv_marker_count": 0,
       "en_marker_count": 63,
       "patwa_distinctive": {
-        "nuttin": 4,
+        "ting": 1,
         "seh": 1,
+        "mek": 2,
+        "nuttin": 4,
         "inna": 1,
         "caw": 4,
-        "ting": 1,
-        "mek": 2,
         "deh": 1
       },
       "patwa_ambiguous": {
-        "wid": 1,
-        "dat": 4,
         "mi": 4,
-        "pon": 1
+        "dat": 4,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2246,17 +2269,17 @@
       "sv_marker_count": 2,
       "en_marker_count": 23,
       "patwa_distinctive": {
+        "waah": 1,
+        "ting": 1,
         "seh": 1,
         "inna": 3,
-        "ting": 1,
-        "nuh": 1,
-        "waah": 1
+        "nuh": 1
       },
       "patwa_ambiguous": {
         "di": 2,
         "dem": 2,
-        "dat": 2,
-        "mi": 3
+        "mi": 3,
+        "dat": 2
       },
       "flags": [],
       "manual_review": null,
@@ -2284,8 +2307,8 @@
       },
       "patwa_ambiguous": {
         "di": 8,
-        "nah": 7,
-        "dat": 7
+        "dat": 7,
+        "nah": 7
       },
       "flags": [],
       "manual_review": null,
@@ -2310,9 +2333,9 @@
       "en_marker_count": 60,
       "patwa_distinctive": {
         "seh": 1,
+        "haffi": 1,
         "inna": 1,
         "caw": 2,
-        "haffi": 1,
         "nuh": 1,
         "riddim": 1
       },
@@ -2343,21 +2366,21 @@
       "sv_marker_count": 5,
       "en_marker_count": 67,
       "patwa_distinctive": {
-        "yuh": 1,
         "nuttin": 1,
+        "cyaan": 1,
         "inna": 1,
         "caw": 1,
-        "cyaan": 1,
+        "yah": 1,
         "neva": 13,
         "nuh": 1,
-        "yah": 1
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 12,
-        "wid": 2,
         "dem": 2,
         "mi": 6,
-        "pon": 2
+        "pon": 2,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -2385,10 +2408,10 @@
       },
       "patwa_ambiguous": {
         "di": 2,
-        "wid": 1,
-        "dat": 2,
         "mi": 3,
-        "pon": 3
+        "dat": 2,
+        "pon": 3,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2412,22 +2435,22 @@
       "sv_marker_count": 1,
       "en_marker_count": 45,
       "patwa_distinctive": {
-        "yuh": 5,
-        "inna": 1,
         "ting": 1,
         "gwaan": 1,
-        "nuh": 4,
+        "inna": 1,
         "uno": 1,
         "bwy": 1,
+        "nuh": 4,
+        "yuh": 5,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 2,
+        "fi": 4,
         "dem": 1,
-        "dat": 1,
         "mi": 8,
-        "fi": 4
+        "dat": 1,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -2451,25 +2474,25 @@
       "sv_marker_count": 7,
       "en_marker_count": 63,
       "patwa_distinctive": {
-        "yuh": 11,
+        "waah": 1,
         "seh": 2,
+        "gwaan": 5,
         "inna": 3,
         "caw": 2,
-        "gwaan": 5,
+        "bwy": 1,
         "neva": 1,
         "nuh": 7,
+        "yuh": 11,
         "nuff": 1,
-        "waah": 1,
-        "bwy": 1,
         "riddim": 2
       },
       "patwa_ambiguous": {
         "di": 23,
-        "wid": 1,
+        "fi": 6,
         "dem": 7,
-        "dat": 4,
         "mi": 15,
-        "fi": 6
+        "dat": 4,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2493,21 +2516,21 @@
       "sv_marker_count": 8,
       "en_marker_count": 88,
       "patwa_distinctive": {
-        "inna": 1,
         "cyaan": 1,
-        "nuh": 2,
-        "nuff": 3,
+        "tek": 1,
+        "inna": 1,
         "uno": 1,
         "deh": 1,
-        "tek": 1
+        "nuh": 2,
+        "nuff": 3
       },
       "patwa_ambiguous": {
         "di": 3,
-        "wid": 1,
-        "nah": 2,
+        "fi": 9,
         "dem": 8,
         "mi": 1,
-        "fi": 9
+        "wid": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -2531,25 +2554,25 @@
       "sv_marker_count": 9,
       "en_marker_count": 43,
       "patwa_distinctive": {
+        "waah": 3,
+        "mek": 2,
+        "gwaan": 4,
+        "sumting": 1,
         "inna": 3,
         "caw": 1,
-        "sumting": 1,
-        "gwaan": 4,
-        "mek": 2,
-        "nuh": 6,
-        "waah": 3,
+        "yah": 1,
         "deh": 1,
-        "yah": 1
+        "nuh": 6
       },
       "patwa_ambiguous": {
         "di": 15,
-        "wid": 1,
+        "fi": 8,
         "dem": 9,
+        "mi": 14,
         "dat": 1,
         "dun": 1,
-        "mi": 14,
-        "fi": 8,
-        "pon": 2
+        "pon": 2,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2598,18 +2621,18 @@
       "sv_marker_count": 1,
       "en_marker_count": 41,
       "patwa_distinctive": {
-        "yuh": 5,
+        "waah": 6,
         "gwaan": 3,
+        "tek": 3,
         "neva": 4,
         "nuh": 2,
-        "nuff": 3,
-        "waah": 6,
-        "tek": 3
+        "yuh": 5,
+        "nuff": 3
       },
       "patwa_ambiguous": {
         "di": 5,
-        "dat": 2,
-        "mi": 2
+        "mi": 2,
+        "dat": 2
       },
       "flags": [],
       "manual_review": null,
@@ -2637,25 +2660,25 @@
       "sv_marker_count": 10,
       "en_marker_count": 58,
       "patwa_distinctive": {
-        "yuh": 18,
-        "inna": 2,
         "ting": 4,
-        "wah": 2,
         "mek": 2,
+        "wah": 2,
+        "tek": 2,
+        "inna": 2,
+        "uno": 2,
+        "weh": 2,
         "neva": 2,
         "nuh": 4,
-        "uno": 2,
-        "tek": 2,
-        "weh": 2
+        "yuh": 18
       },
       "patwa_ambiguous": {
         "di": 18,
-        "wid": 1,
-        "nah": 1,
+        "fi": 5,
         "dem": 10,
-        "dat": 4,
         "mi": 7,
-        "fi": 5
+        "dat": 4,
+        "wid": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2681,20 +2704,20 @@
       "sv_marker_count": 0,
       "en_marker_count": 50,
       "patwa_distinctive": {
-        "yuh": 3,
-        "seh": 1,
         "ting": 1,
-        "likkle": 1,
+        "seh": 1,
         "mek": 1,
-        "riddm": 1
+        "riddm": 1,
+        "yuh": 3,
+        "likkle": 1
       },
       "patwa_ambiguous": {
         "di": 5,
-        "wid": 1,
+        "mi": 6,
         "dat": 1,
         "dun": 1,
-        "mi": 6,
-        "pon": 2
+        "pon": 2,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2745,20 +2768,20 @@
       "sv_marker_count": 10,
       "en_marker_count": 60,
       "patwa_distinctive": {
-        "yuh": 1,
-        "inna": 1,
-        "likkle": 3,
+        "waah": 1,
         "gwaan": 1,
-        "neva": 5,
+        "inna": 1,
         "uno": 1,
-        "waah": 1
+        "neva": 5,
+        "yuh": 1,
+        "likkle": 3
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 5,
+        "fi": 1,
         "dem": 10,
         "mi": 3,
-        "fi": 1
+        "wid": 5
       },
       "flags": [],
       "manual_review": null,
@@ -2782,18 +2805,18 @@
       "sv_marker_count": 9,
       "en_marker_count": 23,
       "patwa_distinctive": {
-        "seh": 1,
+        "waah": 4,
         "ting": 2,
+        "seh": 1,
         "sumting": 2,
         "nuh": 6,
-        "waah": 4,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 2,
+        "fi": 3,
         "dem": 5,
-        "dat": 3,
-        "fi": 3
+        "dat": 3
       },
       "flags": [],
       "manual_review": null,
@@ -2846,18 +2869,18 @@
       "en_marker_count": 97,
       "patwa_distinctive": {
         "seh": 1,
-        "caw": 3,
         "haffi": 1,
+        "caw": 3,
         "nuh": 3,
         "nuff": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "wid": 1,
+        "fi": 1,
         "dem": 4,
         "mi": 3,
-        "fi": 1
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2911,18 +2934,18 @@
       "en_marker_count": 63,
       "patwa_distinctive": {
         "inna": 1,
-        "nuh": 1,
         "deh": 2,
+        "nuh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 6,
-        "wid": 1,
-        "dem": 1,
-        "dat": 1,
-        "mi": 2,
         "fi": 1,
-        "pon": 1
+        "dem": 1,
+        "mi": 2,
+        "dat": 1,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -2946,10 +2969,10 @@
       "sv_marker_count": 0,
       "en_marker_count": 4,
       "patwa_distinctive": {
-        "inna": 1,
-        "nuh": 2,
         "waah": 1,
-        "tek": 2
+        "tek": 2,
+        "inna": 1,
+        "nuh": 2
       },
       "patwa_ambiguous": {
         "di": 2,
@@ -2981,8 +3004,8 @@
       "sv_marker_count": 0,
       "en_marker_count": 58,
       "patwa_distinctive": {
-        "inna": 1,
         "ting": 1,
+        "inna": 1,
         "uno": 1
       },
       "patwa_ambiguous": {
@@ -3012,23 +3035,23 @@
       "sv_marker_count": 9,
       "en_marker_count": 14,
       "patwa_distinctive": {
-        "bway": 1,
         "seh": 3,
         "inna": 3,
+        "uno": 1,
         "caw": 1,
+        "bway": 1,
         "neva": 1,
-        "nuh": 5,
-        "uno": 1
+        "nuh": 5
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 2,
-        "nah": 1,
-        "dem": 8,
-        "dat": 2,
-        "mi": 10,
         "fi": 1,
-        "pon": 1
+        "dem": 8,
+        "mi": 10,
+        "dat": 2,
+        "pon": 1,
+        "wid": 2,
+        "nah": 1
       },
       "flags": [],
       "manual_review": {
@@ -3066,20 +3089,20 @@
       "sv_marker_count": 0,
       "en_marker_count": 32,
       "patwa_distinctive": {
-        "yuh": 1,
+        "waah": 1,
         "ting": 1,
+        "gyal": 2,
         "neva": 1,
         "nuh": 3,
-        "nuff": 2,
-        "waah": 1,
-        "gyal": 2
+        "yuh": 1,
+        "nuff": 2
       },
       "patwa_ambiguous": {
         "di": 6,
-        "wid": 2,
-        "dat": 1,
+        "fi": 1,
         "mi": 12,
-        "fi": 1
+        "dat": 1,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3128,25 +3151,25 @@
       "sv_marker_count": 9,
       "en_marker_count": 34,
       "patwa_distinctive": {
-        "yuh": 1,
-        "nuttin": 1,
         "seh": 11,
+        "nuttin": 1,
         "inna": 6,
         "caw": 1,
-        "likkle": 1,
         "neva": 6,
         "nuh": 3,
+        "yuh": 1,
+        "likkle": 1,
         "nuff": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 18,
-        "wid": 2,
-        "dem": 7,
-        "dat": 8,
-        "mi": 62,
         "fi": 10,
-        "pon": 2
+        "dem": 7,
+        "mi": 62,
+        "dat": 8,
+        "pon": 2,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3171,18 +3194,18 @@
       "en_marker_count": 22,
       "patwa_distinctive": {
         "seh": 1,
-        "inna": 1,
         "gwaan": 2,
+        "inna": 1,
+        "deh": 1,
         "nuh": 1,
         "nuff": 1,
-        "deh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 5,
-        "wid": 3,
+        "fi": 1,
         "mi": 5,
-        "fi": 1
+        "wid": 3
       },
       "flags": [],
       "manual_review": null,
@@ -3235,25 +3258,25 @@
       "sv_marker_count": 0,
       "en_marker_count": 35,
       "patwa_distinctive": {
-        "yuh": 5,
-        "inna": 2,
         "ting": 2,
-        "haffi": 2,
         "mek": 1,
+        "haffi": 2,
+        "tek": 1,
+        "inna": 2,
+        "uno": 1,
+        "weh": 2,
+        "deh": 1,
         "neva": 2,
         "nuh": 1,
-        "uno": 1,
-        "deh": 1,
-        "tek": 1,
-        "weh": 2
+        "yuh": 5
       },
       "patwa_ambiguous": {
         "di": 5,
-        "nah": 1,
+        "fi": 2,
         "dat": 3,
         "dun": 1,
-        "fi": 2,
-        "pon": 1
+        "pon": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3281,20 +3304,20 @@
       "sv_marker_count": 0,
       "en_marker_count": 94,
       "patwa_distinctive": {
-        "yuh": 1,
-        "seh": 1,
-        "inna": 1,
         "ting": 1,
-        "neva": 1,
-        "deh": 1,
+        "seh": 1,
         "tek": 1,
+        "inna": 1,
+        "deh": 1,
+        "neva": 1,
+        "yuh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 1,
-        "nah": 1,
+        "fi": 1,
         "mi": 1,
-        "fi": 1
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3318,30 +3341,30 @@
       "sv_marker_count": 12,
       "en_marker_count": 64,
       "patwa_distinctive": {
-        "yuh": 2,
+        "waah": 1,
+        "ting": 1,
         "cyaa": 1,
+        "mek": 1,
+        "gwaan": 1,
+        "haffi": 1,
+        "tek": 1,
         "inna": 4,
         "caw": 2,
-        "ting": 1,
-        "haffi": 1,
-        "gwaan": 1,
-        "mek": 1,
+        "yah": 1,
+        "gyal": 1,
         "neva": 1,
         "nuh": 4,
-        "waah": 1,
-        "gyal": 1,
-        "tek": 1,
-        "yah": 1,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 12,
-        "wid": 1,
-        "nah": 1,
+        "fi": 9,
         "dem": 12,
-        "dat": 1,
         "mi": 19,
-        "fi": 9
+        "dat": 1,
+        "wid": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3367,16 +3390,16 @@
       "sv_marker_count": 1,
       "en_marker_count": 29,
       "patwa_distinctive": {
-        "yuh": 1,
         "ting": 2,
-        "weh": 1
+        "weh": 1,
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 10,
-        "wid": 1,
-        "nah": 2,
         "dem": 1,
-        "mi": 2
+        "mi": 2,
+        "wid": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3400,19 +3423,19 @@
       "sv_marker_count": 0,
       "en_marker_count": 13,
       "patwa_distinctive": {
-        "yuh": 1,
+        "ting": 1,
         "seh": 1,
         "inna": 1,
-        "ting": 1,
+        "bwy": 1,
         "nuh": 2,
-        "bwy": 1
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 2,
-        "dun": 1,
+        "fi": 1,
         "mi": 4,
-        "fi": 1
+        "dun": 1,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3440,9 +3463,9 @@
       },
       "patwa_ambiguous": {
         "di": 9,
+        "fi": 1,
         "dem": 1,
-        "mi": 1,
-        "fi": 1
+        "mi": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3466,28 +3489,28 @@
       "sv_marker_count": 3,
       "en_marker_count": 54,
       "patwa_distinctive": {
-        "yuh": 12,
-        "nuttin": 1,
+        "waah": 2,
+        "ting": 4,
         "seh": 1,
+        "mek": 4,
+        "nuttin": 1,
+        "gwaan": 2,
+        "haffi": 1,
+        "sumting": 2,
         "inna": 2,
         "caw": 1,
-        "ting": 4,
-        "sumting": 2,
-        "haffi": 1,
-        "gwaan": 2,
-        "mek": 4,
         "neva": 1,
         "nuh": 3,
-        "waah": 2
+        "yuh": 12
       },
       "patwa_ambiguous": {
         "di": 22,
-        "wid": 6,
-        "dem": 3,
-        "dat": 11,
-        "mi": 15,
         "fi": 10,
-        "pon": 2
+        "dem": 3,
+        "mi": 15,
+        "dat": 11,
+        "pon": 2,
+        "wid": 6
       },
       "flags": [],
       "manual_review": null,
@@ -3520,10 +3543,10 @@
       },
       "patwa_ambiguous": {
         "di": 6,
-        "wid": 2,
-        "dat": 2,
         "mi": 3,
-        "pon": 2
+        "dat": 2,
+        "pon": 2,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3547,16 +3570,16 @@
       "sv_marker_count": 0,
       "en_marker_count": 12,
       "patwa_distinctive": {
-        "yuh": 2,
         "gwaan": 1,
         "nuh": 6,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "dat": 1,
+        "fi": 5,
         "mi": 7,
-        "fi": 5
+        "dat": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3585,8 +3608,8 @@
       "en_marker_count": 1,
       "patwa_distinctive": {
         "inna": 1,
-        "nuh": 1,
-        "yah": 1
+        "yah": 1,
+        "nuh": 1
       },
       "patwa_ambiguous": {
         "di": 4
@@ -3681,25 +3704,25 @@
       "sv_marker_count": 3,
       "en_marker_count": 69,
       "patwa_distinctive": {
-        "yuh": 5,
-        "nuttin": 2,
-        "inna": 1,
-        "ting": 1,
-        "gwaan": 1,
-        "mek": 1,
-        "nuh": 5,
-        "nuff": 1,
         "waah": 2,
+        "ting": 1,
+        "mek": 1,
+        "nuttin": 2,
+        "gwaan": 1,
+        "inna": 1,
         "bwy": 1,
-        "yuhr": 2
+        "yuhr": 2,
+        "nuh": 5,
+        "yuh": 5,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 5,
-        "wid": 1,
+        "fi": 1,
         "dem": 3,
-        "dat": 5,
         "mi": 1,
-        "fi": 1
+        "dat": 5,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -3725,30 +3748,30 @@
       "sv_marker_count": 1,
       "en_marker_count": 74,
       "patwa_distinctive": {
-        "yuh": 5,
         "seh": 6,
-        "caw": 1,
-        "sumting": 3,
-        "cyaan": 3,
-        "likkle": 3,
-        "haffi": 1,
-        "gwaan": 3,
         "mek": 5,
+        "gwaan": 3,
+        "cyaan": 3,
+        "haffi": 1,
+        "tek": 1,
+        "sumting": 3,
+        "caw": 1,
         "neva": 2,
         "nuh": 7,
+        "yuh": 5,
+        "likkle": 3,
         "nuff": 1,
-        "tek": 1,
         "riddim": 4
       },
       "patwa_ambiguous": {
         "di": 17,
-        "wid": 4,
-        "nah": 2,
+        "fi": 7,
+        "mi": 22,
         "dat": 7,
         "dun": 1,
-        "mi": 22,
-        "fi": 7,
-        "pon": 5
+        "pon": 5,
+        "wid": 4,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -3772,11 +3795,11 @@
       "sv_marker_count": 2,
       "en_marker_count": 6,
       "patwa_distinctive": {
-        "yuh": 1,
         "seh": 1,
+        "gwaan": 1,
         "inna": 1,
-        "likkle": 1,
-        "gwaan": 1
+        "yuh": 1,
+        "likkle": 1
       },
       "patwa_ambiguous": {
         "di": 1,
@@ -3805,10 +3828,10 @@
       "sv_marker_count": 0,
       "en_marker_count": 13,
       "patwa_distinctive": {
-        "yuh": 2,
         "seh": 2,
         "haffi": 1,
-        "nuh": 1
+        "nuh": 1,
+        "yuh": 2
       },
       "patwa_ambiguous": {
         "di": 1,
@@ -3836,15 +3859,15 @@
       "sv_marker_count": 2,
       "en_marker_count": 9,
       "patwa_distinctive": {
-        "yuh": 3,
         "mek": 1,
-        "nuh": 1
+        "nuh": 1,
+        "yuh": 3
       },
       "patwa_ambiguous": {
         "di": 3,
+        "fi": 2,
         "dem": 2,
         "mi": 14,
-        "fi": 2,
         "pon": 1
       },
       "flags": [],
@@ -3869,19 +3892,19 @@
       "sv_marker_count": 2,
       "en_marker_count": 70,
       "patwa_distinctive": {
-        "yuh": 1,
-        "seh": 1,
-        "inna": 1,
         "ting": 1,
+        "seh": 1,
         "gwaan": 2,
-        "nuff": 1,
         "tek": 1,
-        "yah": 3
+        "inna": 1,
+        "yah": 3,
+        "yuh": 1,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "dem": 2,
-        "fi": 6
+        "fi": 6,
+        "dem": 2
       },
       "flags": [],
       "manual_review": null,
@@ -4179,22 +4202,22 @@
       "sv_marker_count": 14,
       "en_marker_count": 155,
       "patwa_distinctive": {
-        "yuh": 6,
-        "seh": 1,
-        "inna": 2,
         "ting": 4,
+        "seh": 1,
         "gwaan": 1,
+        "inna": 2,
+        "uno": 1,
         "nuh": 2,
-        "uno": 1
+        "yuh": 6
       },
       "patwa_ambiguous": {
         "di": 17,
-        "wid": 1,
-        "dem": 14,
-        "dat": 9,
-        "mi": 10,
         "fi": 3,
-        "pon": 1
+        "dem": 14,
+        "mi": 10,
+        "dat": 9,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": {
@@ -4266,8 +4289,8 @@
         "waah": 1
       },
       "patwa_ambiguous": {
-        "dat": 1,
-        "mi": 1
+        "mi": 1,
+        "dat": 1
       },
       "flags": [],
       "manual_review": null,
@@ -4320,15 +4343,15 @@
       "sv_marker_count": 3,
       "en_marker_count": 67,
       "patwa_distinctive": {
+        "waah": 1,
         "ting": 1,
-        "cyaan": 1,
         "gwaan": 1,
-        "waah": 1
+        "cyaan": 1
       },
       "patwa_ambiguous": {
+        "fi": 1,
         "dem": 3,
-        "mi": 2,
-        "fi": 1
+        "mi": 2
       },
       "flags": [],
       "manual_review": {
@@ -4781,10 +4804,10 @@
       },
       "patwa_ambiguous": {
         "di": 3,
-        "wid": 3,
         "dat": 6,
         "dun": 1,
-        "pon": 1
+        "pon": 1,
+        "wid": 3
       },
       "flags": [
         "manual_attribution_required"
@@ -6343,10 +6366,10 @@
       },
       "patwa_ambiguous": {
         "di": 2,
-        "wid": 1,
-        "nah": 2,
         "fi": 3,
-        "pon": 1
+        "pon": 1,
+        "wid": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -6998,21 +7021,21 @@
       "sv_marker_count": 0,
       "en_marker_count": 27,
       "patwa_distinctive": {
-        "yuh": 5,
+        "waah": 2,
         "seh": 2,
         "inna": 2,
-        "nuh": 5,
         "uno": 1,
-        "waah": 2,
         "gyal": 3,
-        "bwy": 1
+        "bwy": 1,
+        "nuh": 5,
+        "yuh": 5
       },
       "patwa_ambiguous": {
         "di": 11,
-        "wid": 3,
-        "nah": 2,
+        "fi": 4,
         "mi": 4,
-        "fi": 4
+        "wid": 3,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -7066,24 +7089,24 @@
       "sv_marker_count": 5,
       "en_marker_count": 47,
       "patwa_distinctive": {
-        "yuh": 4,
         "seh": 2,
+        "gwaan": 2,
         "inna": 3,
         "caw": 1,
-        "gwaan": 2,
-        "neva": 1,
-        "deh": 3,
         "weh": 2,
+        "deh": 3,
+        "neva": 1,
+        "yuh": 4,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 10,
-        "wid": 1,
-        "nah": 1,
+        "fi": 10,
         "dem": 4,
-        "dun": 1,
         "mi": 9,
-        "fi": 10
+        "dun": 1,
+        "wid": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7109,26 +7132,26 @@
       "sv_marker_count": 6,
       "en_marker_count": 101,
       "patwa_distinctive": {
-        "seh": 1,
-        "inna": 2,
         "ting": 1,
-        "likkle": 1,
-        "gwaan": 1,
+        "seh": 1,
         "mek": 1,
-        "nuh": 1,
-        "deh": 1,
+        "gwaan": 1,
         "tek": 1,
+        "inna": 2,
+        "deh": 1,
+        "nuh": 1,
+        "likkle": 1,
         "riddim": 3
       },
       "patwa_ambiguous": {
         "di": 26,
-        "wid": 6,
-        "nah": 2,
-        "dem": 5,
-        "dat": 3,
-        "mi": 9,
         "fi": 11,
-        "pon": 2
+        "dem": 5,
+        "mi": 9,
+        "dat": 3,
+        "pon": 2,
+        "wid": 6,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -7154,17 +7177,17 @@
       "sv_marker_count": 2,
       "en_marker_count": 55,
       "patwa_distinctive": {
-        "yuh": 2,
         "inna": 2,
-        "nuh": 1,
         "deh": 1,
+        "nuh": 1,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 6,
+        "fi": 1,
         "dem": 2,
         "dat": 1,
-        "fi": 1,
         "pon": 1
       },
       "flags": [],
@@ -7191,23 +7214,23 @@
       "sv_marker_count": 4,
       "en_marker_count": 84,
       "patwa_distinctive": {
-        "yuh": 11,
         "seh": 1,
+        "gwaan": 1,
+        "haffi": 1,
+        "tek": 6,
         "inna": 7,
         "caw": 5,
-        "haffi": 1,
-        "gwaan": 1,
-        "tek": 6,
-        "bwy": 6
+        "bwy": 6,
+        "yuh": 11
       },
       "patwa_ambiguous": {
         "di": 30,
-        "nah": 3,
-        "dem": 4,
-        "dat": 1,
-        "mi": 29,
         "fi": 11,
-        "pon": 1
+        "dem": 4,
+        "mi": 29,
+        "dat": 1,
+        "pon": 1,
+        "nah": 3
       },
       "flags": [],
       "manual_review": null,
@@ -7233,22 +7256,22 @@
       "sv_marker_count": 4,
       "en_marker_count": 72,
       "patwa_distinctive": {
+        "waah": 1,
+        "ting": 3,
         "seh": 1,
         "inna": 8,
-        "ting": 3,
-        "nuff": 1,
-        "waah": 1,
         "yah": 1,
+        "nuff": 1,
         "riddim": 2
       },
       "patwa_ambiguous": {
         "di": 33,
-        "nah": 2,
-        "dem": 2,
-        "dat": 7,
-        "mi": 5,
         "fi": 12,
-        "pon": 1
+        "dem": 2,
+        "mi": 5,
+        "dat": 7,
+        "pon": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": null,
@@ -7274,28 +7297,28 @@
       "sv_marker_count": 8,
       "en_marker_count": 53,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 2,
-        "ting": 1,
-        "haffi": 1,
-        "mek": 2,
-        "neva": 5,
         "waah": 1,
+        "ting": 1,
+        "mek": 2,
+        "haffi": 1,
         "tek": 1,
+        "inna": 2,
         "yah": 1,
         "weh": 1,
+        "neva": 5,
+        "yuh": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 13,
-        "wid": 3,
-        "nah": 6,
+        "fi": 7,
         "dem": 8,
+        "mi": 9,
         "dat": 1,
         "dun": 2,
-        "mi": 9,
-        "fi": 7,
-        "pon": 1
+        "pon": 1,
+        "wid": 3,
+        "nah": 6
       },
       "flags": [],
       "manual_review": null,
@@ -7321,27 +7344,27 @@
       "sv_marker_count": 8,
       "en_marker_count": 46,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 1,
-        "caw": 2,
+        "waah": 2,
         "ting": 2,
         "haffi": 2,
-        "neva": 1,
-        "nuff": 2,
-        "uno": 2,
-        "waah": 2,
-        "deh": 1,
         "tek": 2,
+        "inna": 1,
+        "uno": 2,
+        "caw": 2,
+        "deh": 1,
+        "neva": 1,
+        "yuh": 2,
+        "nuff": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 13,
-        "nah": 1,
-        "dem": 5,
-        "dat": 8,
-        "mi": 5,
         "fi": 7,
-        "pon": 4
+        "dem": 5,
+        "mi": 5,
+        "dat": 8,
+        "pon": 4,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7373,9 +7396,9 @@
       },
       "patwa_ambiguous": {
         "di": 4,
+        "fi": 2,
         "dem": 5,
-        "mi": 5,
-        "fi": 2
+        "mi": 5
       },
       "flags": [],
       "manual_review": {
@@ -7409,26 +7432,26 @@
       "sv_marker_count": 6,
       "en_marker_count": 67,
       "patwa_distinctive": {
-        "yuh": 3,
+        "waah": 1,
         "seh": 3,
-        "inna": 4,
-        "likkle": 1,
         "gwaan": 5,
+        "inna": 4,
         "neva": 4,
         "nuh": 4,
+        "yuh": 3,
+        "likkle": 1,
         "nuff": 1,
-        "waah": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 18,
-        "wid": 2,
-        "nah": 1,
-        "dem": 6,
-        "dat": 4,
-        "mi": 14,
         "fi": 9,
-        "pon": 3
+        "dem": 6,
+        "mi": 14,
+        "dat": 4,
+        "pon": 3,
+        "wid": 2,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7452,22 +7475,22 @@
       "sv_marker_count": 5,
       "en_marker_count": 3,
       "patwa_distinctive": {
-        "yuh": 1,
+        "waah": 1,
         "seh": 3,
+        "mek": 1,
+        "gwaan": 3,
         "inna": 2,
         "caw": 1,
-        "gwaan": 3,
-        "mek": 1,
+        "deh": 4,
         "nuh": 2,
-        "waah": 1,
-        "deh": 4
+        "yuh": 1
       },
       "patwa_ambiguous": {
         "di": 3,
-        "wid": 1,
-        "nah": 2,
+        "fi": 2,
         "dem": 5,
-        "fi": 2
+        "wid": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": {
@@ -7501,23 +7524,23 @@
       "sv_marker_count": 2,
       "en_marker_count": 34,
       "patwa_distinctive": {
-        "yuh": 1,
         "seh": 3,
-        "inna": 2,
-        "likkle": 2,
         "mek": 1,
-        "nuh": 1,
-        "nuff": 1,
+        "inna": 2,
         "uno": 1,
         "bwy": 1,
+        "nuh": 1,
+        "yuh": 1,
+        "likkle": 2,
+        "nuff": 1,
         "riddim": 2
       },
       "patwa_ambiguous": {
         "di": 16,
-        "wid": 1,
         "dem": 2,
         "mi": 6,
-        "pon": 1
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7542,20 +7565,20 @@
       "en_marker_count": 11,
       "patwa_distinctive": {
         "seh": 1,
-        "caw": 1,
         "cyaan": 1,
+        "tek": 1,
+        "caw": 1,
         "neva": 2,
-        "nuff": 1,
-        "tek": 1
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 2,
-        "nah": 1,
-        "dem": 6,
-        "dat": 1,
-        "mi": 4,
         "fi": 7,
-        "pon": 1
+        "dem": 6,
+        "mi": 4,
+        "dat": 1,
+        "pon": 1,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7579,21 +7602,21 @@
       "sv_marker_count": 4,
       "en_marker_count": 4,
       "patwa_distinctive": {
-        "yuh": 2,
-        "inna": 2,
-        "haffi": 1,
         "gwaan": 1,
+        "haffi": 1,
+        "inna": 2,
+        "uno": 1,
         "neva": 2,
         "nuh": 3,
-        "uno": 1
+        "yuh": 2
       },
       "patwa_ambiguous": {
-        "wid": 1,
-        "nah": 2,
+        "fi": 3,
         "dem": 4,
-        "dat": 1,
         "mi": 6,
-        "fi": 3
+        "dat": 1,
+        "wid": 1,
+        "nah": 2
       },
       "flags": [],
       "manual_review": {
@@ -7627,27 +7650,27 @@
       "sv_marker_count": 9,
       "en_marker_count": 47,
       "patwa_distinctive": {
-        "yuh": 24,
-        "seh": 2,
-        "inna": 1,
+        "waah": 2,
         "ting": 9,
-        "haffi": 1,
+        "seh": 2,
         "mek": 1,
+        "haffi": 1,
+        "inna": 1,
+        "yah": 3,
+        "bwy": 1,
         "neva": 1,
         "nuh": 15,
-        "nuff": 1,
-        "waah": 2,
-        "bwy": 1,
-        "yah": 3
+        "yuh": 24,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 8,
-        "nah": 1,
-        "dem": 9,
-        "dat": 3,
-        "mi": 5,
         "fi": 9,
-        "pon": 4
+        "dem": 9,
+        "mi": 5,
+        "dat": 3,
+        "pon": 4,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7671,25 +7694,25 @@
       "sv_marker_count": 11,
       "en_marker_count": 8,
       "patwa_distinctive": {
-        "yuh": 11,
+        "ting": 3,
+        "mek": 1,
+        "gwaan": 6,
+        "cyaan": 6,
         "inna": 2,
         "caw": 2,
-        "ting": 3,
-        "cyaan": 6,
-        "gwaan": 6,
-        "mek": 1,
         "nuh": 9,
+        "yuh": 11,
         "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 4,
-        "wid": 6,
-        "nah": 1,
-        "dem": 11,
-        "dat": 2,
-        "mi": 6,
         "fi": 4,
-        "pon": 1
+        "dem": 11,
+        "mi": 6,
+        "dat": 2,
+        "pon": 1,
+        "wid": 6,
+        "nah": 1
       },
       "flags": [],
       "manual_review": {
@@ -7723,22 +7746,22 @@
       "sv_marker_count": 4,
       "en_marker_count": 95,
       "patwa_distinctive": {
-        "yuh": 7,
         "nuttin": 3,
-        "caw": 1,
-        "sumting": 1,
-        "haffi": 1,
         "gwaan": 1,
-        "riddim": 1,
-        "yuhr": 1
+        "haffi": 1,
+        "sumting": 1,
+        "caw": 1,
+        "yuhr": 1,
+        "yuh": 7,
+        "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 9,
-        "wid": 1,
-        "dat": 3,
-        "mi": 7,
         "fi": 3,
-        "pon": 2
+        "mi": 7,
+        "dat": 3,
+        "pon": 2,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7764,28 +7787,28 @@
       "sv_marker_count": 1,
       "en_marker_count": 78,
       "patwa_distinctive": {
-        "yuh": 11,
-        "caw": 2,
-        "wah": 1,
-        "likkle": 3,
-        "gwaan": 1,
-        "nuh": 2,
-        "nuff": 1,
-        "uno": 1,
         "waah": 9,
-        "deh": 1,
+        "gwaan": 1,
+        "wah": 1,
         "tek": 1,
+        "uno": 1,
+        "caw": 2,
+        "deh": 1,
+        "nuh": 2,
+        "yuh": 11,
+        "likkle": 3,
+        "nuff": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 39,
-        "wid": 2,
+        "fi": 19,
         "dem": 1,
+        "mi": 20,
         "dat": 3,
         "dun": 1,
-        "mi": 20,
-        "fi": 19,
-        "pon": 10
+        "pon": 10,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -7811,16 +7834,16 @@
       "sv_marker_count": 7,
       "en_marker_count": 71,
       "patwa_distinctive": {
+        "haffi": 1,
         "yuh": 1,
         "likkle": 1,
-        "haffi": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 8,
-        "nah": 1,
+        "fi": 2,
         "dem": 6,
-        "fi": 2
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7846,29 +7869,29 @@
       "sv_marker_count": 15,
       "en_marker_count": 73,
       "patwa_distinctive": {
-        "yuh": 9,
-        "nuttin": 1,
+        "waah": 1,
         "seh": 1,
-        "inna": 1,
-        "caw": 1,
-        "likkle": 1,
-        "haffi": 3,
         "mek": 1,
+        "nuttin": 1,
+        "haffi": 3,
+        "tek": 1,
+        "inna": 1,
+        "uno": 2,
+        "caw": 1,
+        "weh": 1,
         "neva": 1,
         "nuh": 1,
-        "uno": 2,
-        "waah": 1,
-        "tek": 1,
-        "weh": 1
+        "yuh": 9,
+        "likkle": 1
       },
       "patwa_ambiguous": {
         "di": 12,
-        "wid": 1,
-        "dem": 15,
-        "dat": 5,
-        "mi": 5,
         "fi": 2,
-        "pon": 1
+        "dem": 15,
+        "mi": 5,
+        "dat": 5,
+        "pon": 1,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7894,20 +7917,20 @@
       "sv_marker_count": 4,
       "en_marker_count": 114,
       "patwa_distinctive": {
-        "yuh": 9,
         "nuttin": 3,
         "inna": 6,
         "caw": 1,
+        "yuh": 9,
         "likkle": 2,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 10,
-        "nah": 1,
-        "dat": 2,
-        "mi": 8,
         "fi": 3,
-        "pon": 3
+        "mi": 8,
+        "dat": 2,
+        "pon": 3,
+        "nah": 1
       },
       "flags": [],
       "manual_review": null,
@@ -7933,27 +7956,27 @@
       "sv_marker_count": 7,
       "en_marker_count": 82,
       "patwa_distinctive": {
-        "yuh": 3,
+        "ting": 8,
         "seh": 1,
+        "mek": 1,
+        "gwaan": 1,
+        "haffi": 1,
+        "tek": 7,
         "inna": 2,
         "caw": 1,
-        "ting": 8,
-        "haffi": 1,
-        "gwaan": 1,
-        "mek": 1,
-        "neva": 1,
-        "tek": 7,
         "bwy": 1,
-        "weh": 1
+        "weh": 1,
+        "neva": 1,
+        "yuh": 3
       },
       "patwa_ambiguous": {
         "di": 31,
-        "wid": 3,
-        "dem": 4,
-        "dat": 2,
-        "mi": 22,
         "fi": 4,
-        "pon": 3
+        "dem": 4,
+        "mi": 22,
+        "dat": 2,
+        "pon": 3,
+        "wid": 3
       },
       "flags": [],
       "manual_review": null,
@@ -7982,8 +8005,8 @@
       "patwa_ambiguous": {
         "di": 1,
         "dem": 2,
-        "dat": 1,
-        "mi": 1
+        "mi": 1,
+        "dat": 1
       },
       "flags": [],
       "manual_review": {
@@ -8058,32 +8081,32 @@
       "sv_marker_count": 4,
       "en_marker_count": 69,
       "patwa_distinctive": {
-        "yuh": 17,
-        "seh": 2,
-        "inna": 1,
-        "caw": 5,
+        "waah": 1,
         "ting": 1,
-        "haffi": 3,
+        "seh": 2,
         "gwaan": 1,
+        "haffi": 3,
+        "inna": 1,
+        "uno": 1,
+        "caw": 5,
+        "yah": 1,
+        "bwy": 2,
+        "yuhr": 1,
+        "deh": 3,
         "neva": 1,
         "nuh": 12,
-        "nuff": 6,
-        "uno": 1,
-        "waah": 1,
-        "deh": 3,
-        "bwy": 2,
-        "yah": 1,
-        "yuhr": 1
+        "yuh": 17,
+        "nuff": 6
       },
       "patwa_ambiguous": {
         "di": 13,
-        "wid": 2,
+        "fi": 10,
         "dem": 4,
+        "mi": 29,
         "dat": 9,
         "dun": 2,
-        "mi": 29,
-        "fi": 10,
-        "pon": 5
+        "pon": 5,
+        "wid": 2
       },
       "flags": [],
       "manual_review": null,
@@ -8109,21 +8132,21 @@
       "sv_marker_count": 1,
       "en_marker_count": 19,
       "patwa_distinctive": {
-        "yuh": 1,
         "seh": 1,
+        "cyaan": 1,
         "inna": 2,
         "caw": 1,
-        "cyaan": 1,
         "nuh": 2,
+        "yuh": 1,
         "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 7,
+        "fi": 3,
         "dem": 1,
+        "mi": 5,
         "dat": 2,
         "dun": 1,
-        "mi": 5,
-        "fi": 3,
         "pon": 2
       },
       "flags": [],
@@ -8150,28 +8173,28 @@
       "sv_marker_count": 9,
       "en_marker_count": 53,
       "patwa_distinctive": {
-        "yuh": 4,
+        "waah": 3,
         "seh": 2,
-        "caw": 1,
-        "likkle": 1,
-        "gwaan": 2,
         "mek": 2,
+        "gwaan": 2,
+        "uno": 1,
+        "caw": 1,
+        "deh": 1,
         "neva": 2,
         "nuh": 7,
+        "yuh": 4,
+        "likkle": 1,
         "nuff": 3,
-        "uno": 1,
-        "waah": 3,
-        "deh": 1,
         "riddim": 1
       },
       "patwa_ambiguous": {
         "di": 13,
-        "wid": 1,
-        "dem": 8,
-        "dat": 5,
-        "mi": 29,
         "fi": 8,
-        "pon": 2
+        "dem": 8,
+        "mi": 29,
+        "dat": 5,
+        "pon": 2,
+        "wid": 1
       },
       "flags": [],
       "manual_review": null,
@@ -8197,22 +8220,22 @@
       "sv_marker_count": 2,
       "en_marker_count": 37,
       "patwa_distinctive": {
-        "yuh": 3,
+        "waah": 3,
+        "mek": 2,
+        "sumting": 1,
         "inna": 1,
         "caw": 1,
-        "sumting": 1,
-        "mek": 2,
         "neva": 1,
         "nuh": 1,
-        "waah": 3
+        "yuh": 3
       },
       "patwa_ambiguous": {
         "di": 2,
-        "wid": 1,
+        "fi": 3,
         "dem": 2,
-        "dat": 4,
         "mi": 13,
-        "fi": 3
+        "dat": 4,
+        "wid": 1
       },
       "flags": [
         "author_rule_vs_historical_source_credit"
@@ -8249,21 +8272,21 @@
       "sv_marker_count": 0,
       "en_marker_count": 28,
       "patwa_distinctive": {
-        "yuh": 9,
         "inna": 2,
-        "likkle": 1,
+        "yuhr": 2,
         "nuh": 1,
-        "nuff": 1,
-        "yuhr": 2
+        "yuh": 9,
+        "likkle": 1,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "di": 12,
-        "wid": 2,
+        "fi": 3,
+        "mi": 11,
         "dat": 3,
         "dun": 1,
-        "mi": 11,
-        "fi": 3,
-        "pon": 2
+        "pon": 2,
+        "wid": 2
       },
       "flags": [
         "author_rule_vs_historical_source_credit"
@@ -8342,10 +8365,10 @@
       "sv_marker_count": 1,
       "en_marker_count": 22,
       "patwa_distinctive": {
-        "yuh": 11,
         "inna": 1,
-        "nuff": 1,
-        "yuhr": 1
+        "yuhr": 1,
+        "yuh": 11,
+        "nuff": 1
       },
       "patwa_ambiguous": {
         "dem": 1,
@@ -8425,25 +8448,25 @@
       "sv_marker_count": 1,
       "en_marker_count": 23,
       "patwa_distinctive": {
-        "yuh": 7,
         "seh": 5,
-        "inna": 1,
-        "caw": 1,
         "cyaan": 2,
+        "inna": 1,
+        "uno": 1,
+        "caw": 1,
+        "yuhr": 3,
+        "deh": 1,
         "neva": 1,
         "nuh": 3,
-        "nuff": 2,
-        "uno": 1,
-        "deh": 1,
-        "yuhr": 3
+        "yuh": 7,
+        "nuff": 2
       },
       "patwa_ambiguous": {
         "di": 12,
-        "wid": 1,
+        "fi": 8,
         "dem": 1,
-        "dat": 5,
         "mi": 6,
-        "fi": 8
+        "dat": 5,
+        "wid": 1
       },
       "flags": [
         "author_rule_vs_historical_source_credit"

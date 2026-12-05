@@ -172,7 +172,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [She made it  -  A girl and a boy](TXT-1ea3afb073-she-made-it-a-girl-and-a-boy.md) | 0.082 |
 | [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.081 |
 | [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.071 |
-| [Contemporary Killing Seasons](TXT-c734e2586a-contemporary-killing-seasons.md) | 0.07 |
+| [Contemporary Killing Seasons](TXT-c734e2586a-contemporary-killing-seasons.md) | 0.071 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

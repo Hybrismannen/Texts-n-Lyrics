@@ -49,7 +49,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | själv | 5 | 10 |
 | din | 4 | 17 |
 | plats | 4 | 13 |
-| men | 4 | 60 |
+| men | 4 | 61 |
 | bort | 3 | 15 |
 | allt | 3 | 26 |
 
@@ -169,7 +169,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.152 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.116 |
 | [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.115 |
-| [Ashe: Hem](TXT-ee36e6e025-ashe-hem.md) | 0.109 |
+| [Ashe: Hem](TXT-ee36e6e025-ashe-hem.md) | 0.108 |
 | [Ett moment klockan 22](TXT-4d447a72be-ett-moment-klockan-22.md) | 0.104 |
 
 

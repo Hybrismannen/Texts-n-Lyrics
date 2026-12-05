@@ -1,6 +1,6 @@
 # Närläsningskö – redaktionell validering
 
-**Status:** 242 av 242 har fått källankrad AI-tolkning; 0 återstår. Alla 242 har redan kvantitativa analyssidor.
+**Status:** 243 av 243 har fått källankrad AI-tolkning; 0 återstår. Alla 243 har redan kvantitativa analyssidor.
 
 Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en rangordning av verkens litterära värde.
 
@@ -69,6 +69,7 @@ Prioritering är en **administrativ heuristik** för kvalitetsarbete, inte en ra
 | [Dead manners, Blood banners](verk/TXT-58bf719314-dead-manners-blood-banners.md) | I do kill wid perspective | AI-källkontrollerad / mänskligt ej godkänd |
 | [Delicately addressing temptations](verk/TXT-ad34978ad4-delicately-addressing-temptations.md) | My heart pays for a ticket with my worth; I treat them as my cells | AI-källkontrollerad / mänskligt ej godkänd |
 | [Den där](verk/TXT-6ab4e56dfc-den-dar.md) | En sam ling; Zumba tant | AI-källkontrollerad / mänskligt ej godkänd |
+| [Den machiavelliske häradsbetäckarens härdsmälta](verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md) | Elefanten i rummet är en brunsmetad blåval; Folkligt tyst kalabalik biter sig på; Sakta signar samhällskroppen ned | AI-källkontrollerad / mänskligt ej godkänd |
 | [Det bästa är  -  Blodigeln distanslöpning](verk/TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | Konturer är oläkta sår; Bara mötas utan att mätas | AI-källkontrollerad / mänskligt ej godkänd |
 | [Diamonds & Fruit](verk/TXT-584007e182-diamonds-fruit.md) | Diamonds shimmy, but worth nutting; Diamonds made of glass breaks like peanut | AI-källkontrollerad / mänskligt ej godkänd |
 | [DnB Lyrics cuts each for ](verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | Mission is to get you into di trance | AI-källkontrollerad / mänskligt ej godkänd |

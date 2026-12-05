@@ -6,13 +6,13 @@
 
 | Sidtyp | Antal |
 | --- | --- |
-| Kanoniska källtexter med fulltext | 242 |
+| Kanoniska källtexter med fulltext | 243 |
 | Deltexter i samlingsfiler | 11 |
 | Endast redaktionell transkription | 2 |
 | Titel belagd, fulltext saknas | 2 |
 | Fulltext läst i extern källa | 0 |
 | Sammansatta verk | 1 |
-| **Samtliga verkshem** | 258 |
+| **Samtliga verkshem** | 259 |
 
 
 **Viktigt:** detta är katalogposter, inte ett verifierat totalantal individuella litterära verk. Samma verk kan finnas i Apple Anteckningar, Drive och en äldre chatt.
@@ -191,6 +191,7 @@
 | [Dead manners, Blood banners](hem/dead-manners-blood-banners-e6aa61912b.md) | source_available | originals/grime/Dead manners, Blood banners.rtf |
 | [Delicately addressing temptations](hem/delicately-addressing-temptations-e42760c786.md) | source_available | originals/poetry/Delicately addressing temptations.txt |
 | [Den där](hem/den-dar-f7c419ba1f.md) | source_available | originals/poetry/Den där.txt |
+| [Den machiavelliske häradsbetäckarens härdsmälta](hem/den-machiavelliske-haradsbetackarens-hardsmalta-cce7825138.md) | source_available | originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt |
 | [Det bästa är / Blodigeln distanslöpning](hem/det-basta-ar-blodigeln-distanslopning-55be00a0e4.md) | source_available | originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt |
 | [Diamonds & Fruit](hem/diamonds-fruit-9806bede80.md) | source_available | originals/lyrics/Diamonds & Fruit.txt |
 | [DnB Lyrics cuts each for ](hem/dnb-lyrics-cuts-each-for-77259096d3.md) | source_available | originals/lyrics/DnB Lyrics cuts each for .doc |

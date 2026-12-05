@@ -1396,6 +1396,26 @@
       }
     },
     {
+      "work_id": "W-cce782513836",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "source_status": "source_available",
+      "form_suggestions": [
+        "poetry"
+      ],
+      "theme_suggestions": [],
+      "author_confirmed": false,
+      "version_id": null,
+      "language": "sv",
+      "publication_credit_id": "linus-fast",
+      "public_exposure": "potentially_public",
+      "source_page": "wiki/hem/den-machiavelliske-haradsbetackarens-hardsmalta-cce7825138.md",
+      "classification_basis": {
+        "path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+        "form_source": "Dikt i samtalsarkiv",
+        "scope": "source_file_not_work_confirmed"
+      }
+    },
+    {
       "work_id": "W-55be00a0e461",
       "title": "Det bästa är / Blodigeln distanslöpning",
       "source_status": "source_available",

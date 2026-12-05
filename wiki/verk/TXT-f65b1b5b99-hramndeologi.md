@@ -42,8 +42,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | ljud | 5 | 1 |
 | inte | 3 | 52 |
-| men | 3 | 60 |
-| likt | 3 | 28 |
+| men | 3 | 61 |
+| likt | 3 | 29 |
 | tolka | 3 | 2 |
 | rörelse | 3 | 2 |
 | hrämndeologi | 2 | 1 |
@@ -157,7 +157,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.067 |
-| [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.066 |
+| [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.065 |
 | [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.064 |
 | [Bakom orden intet nytt](TXT-b560443641-bakom-orden-intet-nytt.md) | 0.061 |
 | [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.061 |

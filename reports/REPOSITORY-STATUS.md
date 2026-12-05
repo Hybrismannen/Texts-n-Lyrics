@@ -4,22 +4,22 @@
 
 | Mått | Antal |
 | --- | ---: |
-| Kanoniska källtexter | 242 |
-| Fysiska originalfiler | 252 |
+| Kanoniska källtexter | 243 |
+| Fysiska originalfiler | 253 |
 | Exkluderade versioner/dubbletter | 10 |
 | Läsrepresentationer | 116 |
-| Verkshem | 258 |
-| Kanoniska källor med fulltext | 242 |
+| Verkshem | 259 |
+| Kanoniska källor med fulltext | 243 |
 | Delverk | 11 |
 | Titelposter utan fulltext | 2 |
 | Redaktionella transkriptioner | 2 |
 | Sammansatta verk | 1 |
-| Ordförekomster | 70884 |
-| Distinkta ordformer | 12478 |
-| Källankrade AI-läsningar | 242 |
+| Ordförekomster | 71057 |
+| Distinkta ordformer | 12553 |
+| Källankrade AI-läsningar | 243 |
 | Författargodkända | 0 |
 | Historiska chattreferenser | 62 |
-| Skyddade käll- och läsfilshashar | 368 |
+| Skyddade käll- och läsfilshashar | 369 |
 | Unika PDF-källor i senaste avstämning | 119 |
 
 [Maskinell status](../analytics/repository_status.json) · [PDF-avstämning](../catalog/upload_reconciliation_2026-12-04.json) · [Verkshem](../wiki/Verkshem.md) · [Fullständigt textindex](../wiki/Texts-Index.md) · [WP02](WP02/README.md).

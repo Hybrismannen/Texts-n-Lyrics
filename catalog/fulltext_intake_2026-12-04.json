@@ -2200,6 +2200,24 @@
           "meaning": "Explicit source byline; not a verified composition date."
         }
       ]
+    },
+    {
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "source": {
+        "type": "author_chat",
+        "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+        "locator": "Författarens meddelande 2026-12-05, inlett med Justerad/ och avslutat med #Poesi",
+        "observed_date": "2026-12-05"
+      },
+      "format": "UTF-8 textual representation",
+      "note": "Reviderad författartext. Justerad/ och #Poesi registreras som meddelandemarkörer, inte diktens versrader. Ingen språklig redigering. Datum är källobservation, inte verifierat kompositions- eller publiceringsdatum.",
+      "source_date_observations": [
+        {
+          "date_iso": "2026-12-05",
+          "meaning": "author_chat_submission_date"
+        }
+      ]
     }
   ],
   "excluded": "No reconstructed chat text; third-party comparison lyrics excluded; source documents unchanged.",

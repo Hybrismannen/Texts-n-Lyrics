@@ -1,7 +1,7 @@
 {
   "schema": "1.0",
-  "canonical_sources": 242,
-  "source_checked_interpretations": 242,
+  "canonical_sources": 243,
+  "source_checked_interpretations": 243,
   "unreviewed": 0,
   "human_approved": 0,
   "bounded_sources": 3,
@@ -76,6 +76,7 @@
     "originals/grime/Dead manners, Blood banners.rtf",
     "originals/poetry/Delicately addressing temptations.txt",
     "originals/poetry/Den där.txt",
+    "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
     "originals/poetry/Det bästa är  -  Blodigeln distanslöpning.txt",
     "originals/lyrics/Diamonds & Fruit.txt",
     "originals/lyrics/DnB Lyrics cuts each for .doc",

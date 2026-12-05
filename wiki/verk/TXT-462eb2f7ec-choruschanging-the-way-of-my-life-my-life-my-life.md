@@ -171,7 +171,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [We love when we be dancing](TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.108 |
+| [We love when we be dancing](TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.109 |
 | [Delicately addressing temptations](TXT-ad34978ad4-delicately-addressing-temptations.md) | 0.088 |
 | [Not so much of anything-moment is now](TXT-ffd6c0770a-not-so-much-of-anything-moment-is-now.md) | 0.08 |
 | [To a friend](TXT-1ed7029ee7-to-a-friend.md) | 0.076 |

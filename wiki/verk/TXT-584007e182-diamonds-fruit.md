@@ -163,7 +163,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.13 |
 | [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.114 |
 | [Tremble](TXT-04f1cb07d0-tremble.md) | 0.109 |
-| [Tell soo](TXT-e65970e871-tell-soo.md) | 0.1 |
+| [Tell soo](TXT-e65970e871-tell-soo.md) | 0.101 |
 | [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.081 |
 
 

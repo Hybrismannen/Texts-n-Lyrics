@@ -42,14 +42,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | mig | 6 | 30 |
 | vid | 3 | 23 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | känner | 2 | 10 |
-| alla | 2 | 37 |
-| vad | 2 | 35 |
+| alla | 2 | 38 |
+| vad | 2 | 36 |
 | undrar | 2 | 7 |
 | samma | 2 | 22 |
 | liv | 2 | 14 |
-| likt | 2 | 28 |
+| likt | 2 | 29 |
 | morse | 2 | 1 |
 | bli | 2 | 13 |
 

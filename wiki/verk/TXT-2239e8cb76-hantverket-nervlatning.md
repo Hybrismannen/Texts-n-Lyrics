@@ -46,7 +46,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | inte | 4 | 52 |
 | skillnad | 4 | 3 |
 | skillnaden | 4 | 2 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | vet | 3 | 20 |
 | nervlåtning | 2 | 1 |
 | hantverk | 2 | 1 |

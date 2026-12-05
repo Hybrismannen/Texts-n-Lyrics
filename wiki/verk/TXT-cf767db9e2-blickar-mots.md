@@ -44,10 +44,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | möter | 8 | 2 |
 | blick | 8 | 4 |
 | oss | 3 | 33 |
-| hur | 3 | 40 |
+| hur | 3 | 41 |
 | inte | 3 | 52 |
 | andra | 2 | 17 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | helt | 2 | 8 |
 | allting | 2 | 5 |
 | känner | 2 | 10 |
@@ -171,8 +171,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Hantverket: Nervlåtning](TXT-2239e8cb76-hantverket-nervlatning.md) | 0.125 |
 | [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.117 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.103 |
 | [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.103 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.102 |
 | [Vårätt](TXT-be320978c7-varatt.md) | 0.096 |
 
 

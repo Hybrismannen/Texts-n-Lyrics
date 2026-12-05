@@ -46,12 +46,12 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | mig | 2 | 30 |
 | dag | 2 | 17 |
 | oss | 2 | 33 |
-| två | 2 | 12 |
+| två | 2 | 13 |
 | dit | 2 | 4 |
 | bär | 2 | 10 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | inte | 2 | 52 |
-| alla | 2 | 37 |
+| alla | 2 | 38 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -150,8 +150,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.111 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.111 |
+| [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.111 |
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.097 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.097 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.083 |

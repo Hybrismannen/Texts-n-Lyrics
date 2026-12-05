@@ -8,7 +8,7 @@
 
 | Ämne | Källfiler | Andel |
 | --- | --- | --- |
-| Musik, scen och ljud | 47 | 19.4 % |
+| Musik, scen och ljud | 47 | 19.3 % |
 | Krig och våld | 17 | 7.0 % |
 | Kärlek och partnerskap | 17 | 7.0 % |
 | Natur, väder och årstider | 11 | 4.5 % |
@@ -22,7 +22,7 @@
 
 | Huvudsaklig etikett | Filer |
 | --- | --- |
-| Ej fastställt | 153 |
+| Ej fastställt | 154 |
 | Musik och scen | 42 |
 | Språk och reflektion | 22 |
 | Kärlek och relation | 19 |

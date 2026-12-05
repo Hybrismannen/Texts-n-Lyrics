@@ -42,14 +42,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | pendlar | 16 | 1 |
 | tårar | 3 | 3 |
-| likt | 2 | 28 |
+| likt | 2 | 29 |
 | stenmark | 2 | 1 |
 | staden | 2 | 4 |
 | solen | 2 | 8 |
 | mina | 2 | 8 |
 | från | 2 | 34 |
 | några | 2 | 4 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | travers | 1 | 3 |
 | ackompanjeras | 1 | 1 |
 
@@ -157,9 +157,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.072 |
 | [Slöseriet](TXT-d62c9a848f-sloseriet.md) | 0.068 |
-| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.066 |
+| [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.065 |
 | [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.064 |
-| [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.061 |
+| [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.06 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

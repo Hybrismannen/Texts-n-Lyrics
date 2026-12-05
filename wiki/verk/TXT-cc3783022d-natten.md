@@ -42,15 +42,15 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | natten | 12 | 3 |
 | nattens | 5 | 1 |
-| vad | 1 | 35 |
+| vad | 1 | 36 |
 | ger | 1 | 15 |
 | suktar | 1 | 4 |
-| hur | 1 | 40 |
-| ler | 1 | 8 |
+| hur | 1 | 41 |
+| ler | 1 | 9 |
 | fluktar | 1 | 1 |
 | önskar | 1 | 5 |
 | vilka | 1 | 4 |
-| ser | 1 | 16 |
+| ser | 1 | 17 |
 | ögnar | 1 | 1 |
 
 
@@ -141,7 +141,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Ett medikament för is](TXT-b483eb4f62-ett-medikament-for-is.md) | 0.068 |
+| [Ett medikament för is](TXT-b483eb4f62-ett-medikament-for-is.md) | 0.067 |
 | [Gemener](TXT-519575a5e3-gemener.md) | 0.055 |
 | [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.037 |
 | [Vårsådd  -  Höstsådd](TXT-71ee9bc861-varsadd-hostsadd.md) | 0.036 |

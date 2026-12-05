@@ -183,7 +183,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.109 |
 | [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.102 |
 | [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.1 |
-| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.097 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.098 |
 | [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.097 |
 
 

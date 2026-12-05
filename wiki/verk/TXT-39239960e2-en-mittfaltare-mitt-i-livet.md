@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inte | 6 | 52 |
-| men | 5 | 60 |
+| men | 5 | 61 |
 | säger | 4 | 10 |
 | får | 4 | 22 |
 | livet | 3 | 14 |
@@ -166,7 +166,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.198 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.141 |
 | [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.122 |
-| [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.12 |
+| [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.119 |
 | [En tidafördriven lexikån](TXT-90917703d0-en-tidafordriven-lexikan.md) | 0.113 |
 
 

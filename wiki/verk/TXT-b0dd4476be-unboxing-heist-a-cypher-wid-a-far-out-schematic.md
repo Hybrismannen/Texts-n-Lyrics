@@ -157,7 +157,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Glitch](TXT-48d68e4c95-glitch.md) | 0.087 |
+| [Glitch](TXT-48d68e4c95-glitch.md) | 0.088 |
 | [Diamonds & Fruit](TXT-584007e182-diamonds-fruit.md) | 0.075 |
 | [Como Nation](TXT-ee68bd114a-como-nation.md) | 0.074 |
 | [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.07 |

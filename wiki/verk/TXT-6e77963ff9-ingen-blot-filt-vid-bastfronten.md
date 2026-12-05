@@ -48,7 +48,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | dig | 4 | 25 |
 | kastar | 3 | 3 |
 | oss | 3 | 33 |
-| hur | 3 | 40 |
+| hur | 3 | 41 |
 | kallas | 2 | 5 |
 | ditt | 2 | 8 |
 | tänker | 2 | 7 |

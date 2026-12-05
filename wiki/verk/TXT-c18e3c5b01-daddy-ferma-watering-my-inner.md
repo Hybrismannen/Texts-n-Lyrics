@@ -196,7 +196,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Watering my inner](TXT-a525a69118-watering-my-inner.md) | 0.674 |
 | [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.12 |
 | [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.112 |
-| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.105 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.106 |
 | [Never never](TXT-a389d21127-never-never.md) | 0.104 |
 
 

@@ -50,7 +50,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | heliga | 2 | 2 |
 | tär | 2 | 2 |
 | lära | 2 | 3 |
-| vad | 2 | 35 |
+| vad | 2 | 36 |
 | bör | 2 | 7 |
 | fler | 2 | 7 |
 | ros | 2 | 1 |
@@ -161,9 +161,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.082 |
 | [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.08 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.075 |
-| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.067 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.074 |
 | [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.067 |
+| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.066 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

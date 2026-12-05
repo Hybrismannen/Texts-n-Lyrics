@@ -154,7 +154,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Illusionist varannan fredag](TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.099 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.094 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.093 |
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.085 |
 | [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.079 |
 | [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.068 |

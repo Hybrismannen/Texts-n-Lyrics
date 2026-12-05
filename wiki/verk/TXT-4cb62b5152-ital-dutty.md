@@ -161,7 +161,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Fruitmasta](TXT-b06dacfe04-fruitmasta.md) | 0.096 |
 | [Bad bwy](TXT-1e5ca598d0-bad-bwy.md) | 0.075 |
-| [The Hatter](TXT-742671dc47-the-hatter.md) | 0.069 |
+| [The Hatter](TXT-742671dc47-the-hatter.md) | 0.07 |
 | [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.066 |
 | [Sit dun pon di riddm introduce dynamite](TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.062 |
 

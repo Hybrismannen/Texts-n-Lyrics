@@ -187,8 +187,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.14 |
 | [The shine is able, the loss is stable](TXT-8cf23e840e-the-shine-is-able-the-loss-is-stable.md) | 0.105 |
 | [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.104 |
+| [It is such a bigga riddim](TXT-bfbd2f01eb-it-is-such-a-bigga-riddim.md) | 0.1 |
 | [Nah leave mi sound](TXT-1056b48ce5-nah-leave-mi-sound.md) | 0.1 |
-| [Sir Maximus](TXT-66d9137804-sir-maximus.md) | 0.1 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

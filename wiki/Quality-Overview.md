@@ -4,8 +4,8 @@
 
 | Kontrollerbar status | Antal | Innebörd |
 | --- | --- | --- |
-| Unika kanoniska källtexter | 242 | Primär analysenhet; original+läskopia räknas en gång |
-| Textenheter med source-checked AI-närläsning | 242 | Belagd mot källtext men inte godkänd av författaren |
+| Unika kanoniska källtexter | 243 | Primär analysenhet; original+läskopia räknas en gång |
+| Textenheter med source-checked AI-närläsning | 243 | Belagd mot källtext men inte godkänd av författaren |
 | Textenheter som väntar på textspecifik närläsning | 0 | Enbart regelbaserad analys finns |
 | Källfiler med segmenteringsregler | 3 | Textblock undersökta, inte säkra individuella verk |
 | Preliminära deltextblock | 11 | Har egna sidor och räknas inte som nya källor |
@@ -15,8 +15,8 @@
 
 ## Valideringsnivåer
 
-1. **Maskinkontrollerad fulltext:** för 242 källor; frekvens och struktur kan räknas om.
-2. **Källankrad AI-närläsning:** 242 specifika texter, med kontrollerade belägg.
+1. **Maskinkontrollerad fulltext:** för 243 källor; frekvens och struktur kan räknas om.
+2. **Källankrad AI-närläsning:** 243 specifika texter, med kontrollerade belägg.
 3. **Provisorisk verksegmentering:** elva textblock ur tre källor; en angiven återanvändning av text.
 4. **Författarens godkännande:** ännu inte registrerat, får aldrig antas.
 

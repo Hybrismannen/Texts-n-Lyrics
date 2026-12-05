@@ -165,8 +165,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [The Hy The Man the story](TXT-e1a3e6bb17-the-hy-the-man-the-story.md) | 0.087 |
 | [A unused gun wins the battle](TXT-b83438176a-a-unused-gun-wins-the-battle.md) | 0.074 |
 | [Sound roam silence](TXT-c10bef671d-sound-roam-silence.md) | 0.07 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.069 |
 | [To her - To hear - To here (to Jabou)](TXT-3aac2f653b-to-her-to-hear-to-here-to-jabou.md) | 0.069 |
-| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.068 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

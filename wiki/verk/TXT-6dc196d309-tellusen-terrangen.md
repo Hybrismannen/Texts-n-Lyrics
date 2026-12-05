@@ -146,7 +146,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Trägen terräng](TXT-65427b2079-tragen-terrang.md) | 0.087 |
-| [Gemener](TXT-519575a5e3-gemener.md) | 0.05 |
+| [Gemener](TXT-519575a5e3-gemener.md) | 0.049 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.042 |
 | [Sudda bort](TXT-494efebe3e-sudda-bort.md) | 0.041 |
 | [Kärlekens plasticitet - i en tid av åderl](TXT-677b39b0bf-karlekens-plasticitet-i-en-tid-av-aderl.md) | 0.039 |

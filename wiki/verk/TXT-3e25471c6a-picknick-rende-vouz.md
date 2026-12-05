@@ -45,7 +45,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | lala | 5 | 1 |
 | time | 3 | 56 |
 | day | 2 | 27 |
-| upp | 2 | 41 |
+| upp | 2 | 42 |
 | ton | 2 | 4 |
 | stay | 2 | 23 |
 | little | 2 | 10 |

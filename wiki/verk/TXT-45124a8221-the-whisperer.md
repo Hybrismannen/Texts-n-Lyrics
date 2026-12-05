@@ -157,8 +157,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Wonder and get lost please](TXT-8824f6283b-wonder-and-get-lost-please.md) | 0.071 |
 | [War end](TXT-e04b8c4ffe-war-end.md) | 0.061 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.056 |
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.056 |
-| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.055 |
 | [Three Citys](TXT-e43a1c5f19-three-citys.md) | 0.055 |
 
 

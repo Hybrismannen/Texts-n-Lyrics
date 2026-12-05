@@ -43,14 +43,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | inte | 5 | 52 |
 | allt | 5 | 26 |
 | ens | 4 | 6 |
-| ser | 4 | 16 |
+| ser | 4 | 17 |
 | slöseriet | 3 | 1 |
 | balanserar | 2 | 1 |
 | varenda | 2 | 3 |
 | livets | 2 | 10 |
 | ner | 2 | 18 |
 | mig | 2 | 30 |
-| alla | 2 | 37 |
+| alla | 2 | 38 |
 | upphört | 2 | 1 |
 
 

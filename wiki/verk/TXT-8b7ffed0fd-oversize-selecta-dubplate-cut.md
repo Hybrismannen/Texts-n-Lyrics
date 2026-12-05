@@ -182,7 +182,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.623 |
-| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.507 |
+| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.508 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.23 |
 | [Dubplate 80s](TXT-5fed7d636c-dubplate-80s.md) | 0.165 |
 | [tyy](TXT-efeb6bffe0-tyy.md) | 0.161 |

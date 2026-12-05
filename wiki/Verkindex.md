@@ -2,7 +2,7 @@
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 242 unika källtexter med individuella Markdown-sidor](Texts-Index.md)
+- [Alla 243 unika källtexter med individuella Markdown-sidor](Texts-Index.md)
 - [Analysmetod och tolv dimensioner](Deep-Method.md)
 - [Genre- och formgrupper](Deep-Genres.md)
 - [Artistidentiteter](Deep-Artists.md)
@@ -10,10 +10,11 @@
 
 [Hem](Home.md) · [Unika texter](Unika-texter.md) · [Verkindex](Verkindex.md) · [Genre och form](Genre-och-form.md) · [Teman](Teman-och-motiv.md) · [Ämnen och fokus](Amnen-och-fokus.md) · [Figurer](Figurer.md) · [Semantik](Semantik.md) · [Redaktionell analys](Redaktionell-analys.md) · [Metod](Korpus-och-metod.md)
 
-**242 unika källtexter** med spårbara länkar till själva texten. Original, alternativa versioner och läskopia räknas inte flera gånger. Ett samlingsdokument kan däremot innehålla flera verk.
+**243 unika källtexter** med spårbara länkar till själva texten. Original, alternativa versioner och läskopia räknas inte flera gånger. Ett samlingsdokument kan däremot innehålla flera verk.
 
 | Titel | Form/källfamilj | Ord | Fokus | Primär källa |
 | --- | --- | --- | --- | --- |
+| [Den machiavelliske häradsbetäckarens härdsmälta](../originals/chat-poetry/Den%20machiavelliske%20h%C3%A4radsbet%C3%A4ckarens%20h%C3%A4rdsm%C3%A4lta.txt) | Dikt i samtalsarkiv | 173 | Ej fastställt | Ja |
 | [Höströst - Höstrusk](../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) | Dikt i samtalsarkiv | 351 | Ej fastställt | Ja |
 | [A mans life is woeful](../readable/poetry/A%20mans%20life%20is%20woeful.rtf.txt) | Dikt och prosalyrik | 228 | Ej fastställt | Ja |
 | [A unused gun wins the battle](../originals/poetry/A%20unused%20gun%20wins%20the%20battle.txt) | Dikt och prosalyrik | 340 | Kärlek och relation | Ja |

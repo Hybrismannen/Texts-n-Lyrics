@@ -42,8 +42,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | drömmen | 6 | 1 |
 | från | 5 | 34 |
-| alla | 3 | 37 |
-| hur | 3 | 40 |
+| alla | 3 | 38 |
+| hur | 3 | 41 |
 | inte | 3 | 52 |
 | barnen | 2 | 5 |
 | dags | 2 | 13 |
@@ -161,7 +161,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.128 |
-| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.12 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.119 |
 | [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.11 |
 | [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.108 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.094 |

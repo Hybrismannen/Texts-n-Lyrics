@@ -40,11 +40,11 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| alla | 5 | 37 |
+| alla | 5 | 38 |
 | eller | 5 | 33 |
 | inte | 4 | 52 |
 | idag | 4 | 10 |
-| vad | 3 | 35 |
+| vad | 3 | 36 |
 | del | 2 | 8 |
 | max | 2 | 1 |
 | andra | 2 | 17 |
@@ -156,9 +156,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.103 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.103 |
 | [Lyrical Bonde – Brand ny stil](TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 0.102 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.102 |
 | [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.101 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.099 |
 

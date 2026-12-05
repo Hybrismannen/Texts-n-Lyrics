@@ -2,7 +2,7 @@
 
 **Ingen automatisk sammanslagning görs.** Överlapp kan bero på refräng, textvariant, dubplate-omskrivning eller flera olika verk som delar en musikalisk idé.
 
-242 kanoniska källtexter jämförda; 7 textpar passerar screeningtröskeln. Korpusens antal unika källtexter förblir oförändrat.
+243 kanoniska källtexter jämförda; 7 textpar passerar screeningtröskeln. Korpusens antal unika källtexter förblir oförändrat.
 
 | Text A | Text B | 5-gram | Överlapp i kortare | Jaccard |
 | --- | --- | --- | --- | --- |

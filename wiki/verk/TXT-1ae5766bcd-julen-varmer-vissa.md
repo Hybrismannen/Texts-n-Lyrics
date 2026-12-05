@@ -41,16 +41,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inte | 10 | 52 |
-| vad | 7 | 35 |
-| men | 7 | 60 |
+| vad | 7 | 36 |
+| men | 7 | 61 |
 | jul | 4 | 3 |
 | får | 4 | 22 |
 | barnen | 4 | 5 |
 | oss | 4 | 33 |
 | eller | 3 | 33 |
 | snart | 3 | 3 |
-| alla | 3 | 37 |
-| sista | 3 | 6 |
+| alla | 3 | 38 |
+| sista | 3 | 7 |
 | varje | 3 | 30 |
 
 
@@ -59,7 +59,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
 | snart | 3 | 3 |
-| julen | 2 | 2 |
+| julen | 2 | 3 |
 | skinkan | 2 | 1 |
 | fördel | 2 | 2 |
 | tomten | 2 | 1 |

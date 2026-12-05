@@ -41,8 +41,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | oss | 4 | 33 |
-| men | 3 | 60 |
-| skogen | 3 | 3 |
+| men | 3 | 61 |
+| skogen | 3 | 4 |
 | svamp | 2 | 2 |
 | gula | 2 | 1 |
 | inte | 2 | 52 |
@@ -58,7 +58,6 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal här | Dokumentfrekvens |
 | --- | --- | --- |
-| skogen | 3 | 3 |
 | svamp | 2 | 2 |
 | gula | 2 | 1 |
 | röda | 2 | 3 |
@@ -167,7 +166,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.08 |
 | [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.075 |
 | [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.07 |
-| [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.067 |
+| [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.066 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

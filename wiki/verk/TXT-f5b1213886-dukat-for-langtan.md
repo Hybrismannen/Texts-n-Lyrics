@@ -40,7 +40,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| men | 13 | 60 |
+| men | 13 | 61 |
 | tiden | 12 | 12 |
 | döden | 12 | 4 |
 | livet | 10 | 14 |
@@ -48,7 +48,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | inte | 7 | 52 |
 | något | 6 | 27 |
 | även | 5 | 15 |
-| alla | 5 | 37 |
+| alla | 5 | 38 |
 | kommer | 5 | 20 |
 | någon | 4 | 16 |
 | samtiden | 4 | 3 |
@@ -174,7 +174,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.198 |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.142 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.139 |
-| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.132 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.131 |
 | [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.123 |
 
 

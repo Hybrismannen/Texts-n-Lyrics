@@ -47,10 +47,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | från | 5 | 34 |
 | oss | 4 | 33 |
 | vid | 3 | 23 |
-| två | 3 | 12 |
+| två | 3 | 13 |
 | sjurätters | 2 | 1 |
 | gånger | 2 | 5 |
-| alla | 2 | 37 |
+| alla | 2 | 38 |
 | generation | 2 | 2 |
 | låt | 2 | 21 |
 | nummer | 2 | 2 |
@@ -161,7 +161,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.097 |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.083 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.081 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.08 |
 | [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.079 |
 | [Ohm](TXT-b19171bdf6-ohm.md) | 0.078 |
 

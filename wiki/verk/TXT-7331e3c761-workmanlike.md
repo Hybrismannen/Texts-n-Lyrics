@@ -188,7 +188,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.14 |
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.137 |
 | [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.135 |
-| [Untitled-archive-01](TXT-69e058af61-untitled-archive-01.md) | 0.117 |
+| [Untitled-archive-01](TXT-69e058af61-untitled-archive-01.md) | 0.118 |
 | [Bad bwy](TXT-1e5ca598d0-bad-bwy.md) | 0.109 |
 
 

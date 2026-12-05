@@ -8,7 +8,7 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 | --- | --- |
 | Daddy Ferma | 117 |
 | The Hy The Man | 1 |
-| Linus Fast | 112 |
+| Linus Fast | 113 |
 | Lyrical Bonde | 2 |
 | Ej tilldelad | 10 |
 
@@ -32,6 +32,7 @@ Krediteringen skiljer artistpersona från det överordnade författarskapet. Spr
 
 | Källa | Tilldelning | Regel |
 | --- | --- | --- |
+| Den machiavelliske häradsbetäckarens härdsmälta | Linus Fast | existing_literary_scope |
 | Höströst - Höstrusk | Linus Fast | existing_literary_scope |
 | Critical Hi-Fi - TXT | Daddy Ferma | DF-PAT-LYR |
 | Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi | Daddy Ferma | DF-PAT-LYR |

@@ -145,9 +145,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.072 |
-| [Sudda bort](TXT-494efebe3e-sudda-bort.md) | 0.067 |
-| [Ovanför kansliet](TXT-17bd37ed64-ovanfor-kansliet.md) | 0.066 |
+| [Sudda bort](TXT-494efebe3e-sudda-bort.md) | 0.066 |
 | [Rund smak & Tvärs kast](TXT-ba5e445e16-rund-smak-tvars-kast.md) | 0.066 |
+| [Ovanför kansliet](TXT-17bd37ed64-ovanfor-kansliet.md) | 0.066 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.065 |
 
 

@@ -42,7 +42,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | fredagsmys | 8 | 1 |
 | inte | 5 | 52 |
-| men | 5 | 60 |
+| men | 5 | 61 |
 | mig | 4 | 30 |
 | dom | 4 | 12 |
 | lite | 4 | 21 |

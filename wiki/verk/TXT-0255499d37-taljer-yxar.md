@@ -153,7 +153,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.073 |
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.071 |
 | [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.066 |
-| [En tidafördriven lexikån](TXT-90917703d0-en-tidafordriven-lexikan.md) | 0.062 |
+| [Ett medikament för is](TXT-b483eb4f62-ett-medikament-for-is.md) | 0.063 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

@@ -40,7 +40,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| vad | 5 | 35 |
+| vad | 5 | 36 |
 | fel | 4 | 10 |
 | året | 4 | 1 |
 | jävla | 3 | 2 |
@@ -173,11 +173,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.074 |
+| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.073 |
 | [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.066 |
 | [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.065 |
-| [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.062 |
 | [Bygg en bro till vår mentala Ö](TXT-cb1f994f2c-bygg-en-bro-till-var-mentala-o.md) | 0.062 |
+| [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.062 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

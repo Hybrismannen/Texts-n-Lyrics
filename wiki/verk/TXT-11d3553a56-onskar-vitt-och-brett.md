@@ -48,10 +48,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | dess | 5 | 15 |
 | inte | 3 | 52 |
 | önskar | 2 | 5 |
-| hur | 2 | 40 |
+| hur | 2 | 41 |
 | stark | 2 | 4 |
 | ofta | 2 | 9 |
-| likt | 2 | 28 |
+| likt | 2 | 29 |
 | skådespel | 2 | 2 |
 | dig | 2 | 25 |
 | vitt | 1 | 1 |
