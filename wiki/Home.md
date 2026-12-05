@@ -4,6 +4,21 @@
 > **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
 
+## Navigera direkt i repot
+
+> Denna sida används som Markdown-dashboard. Ingen separat webbplats krävs. [Översikt med användarresor](../repository/NAVIGATOR.md).
+
+| Ingång | Syfte |
+| --- | --- |
+| [**Alla verkshem**](Verkshem.md) | Varje textenhets hem och källstatus |
+| [**Titlar och analyser**](Texts-Index.md) | Individuella källankrade Markdown-analyser |
+| [**Författarskapets WP02**](../reports/WP02/README.md) | Rapporter, förbehåll och analysnivåer |
+| [**Kvalitetsstatus**](Quality-Overview.md) | Integritet och kvarstående granskning |
+| [**Källluckor**](../catalog/COVERAGE_GAPS.md) | Vad som saknas eller är osäkert |
+| [**Rättigheter**](../AUTHOR-LOCK.md) | Originaltext och godkännanderegler |
+
+
+
 - [WP02 – författarskapsanalys och tio rapporter](../reports/WP02/README.md)
 
 - [Publika verk och medverkanden](Publika-verk.md)
