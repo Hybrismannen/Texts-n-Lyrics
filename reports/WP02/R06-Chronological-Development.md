@@ -14,7 +14,7 @@ Inget kompositionsdatum skapas från filimport, modifieringsdatum, skärmbild el
 | 2025 | 32 | 32 | Makt (7), Ordlek (5), Krig (4), Gemenskap (4), Begär (4) |
 | 2026 | 28 | 28 | Relationer (6), Sensorik (5), Begär (4), Tid (4), Gemenskap (3) |
 
-Flerårsfall: 0. Utan exakt appdatum: 175. Belagda kompositionsdatum i strukturerad metadata: 0.
+Flerårsfall: 0. Utan exakt appdatum: 176. Belagda kompositionsdatum i strukturerad metadata: 0.
 
 ## Daterade hållpunkter
 

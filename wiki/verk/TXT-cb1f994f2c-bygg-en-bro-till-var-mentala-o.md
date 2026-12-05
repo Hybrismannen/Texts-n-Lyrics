@@ -46,10 +46,10 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | maskerade | 4 | 1 |
 | demaskerade | 4 | 1 |
 | livet | 3 | 14 |
-| alla | 3 | 37 |
+| alla | 3 | 38 |
 | oss | 3 | 33 |
 | bro | 2 | 3 |
-| vår | 2 | 16 |
+| vår | 2 | 17 |
 | mentala | 2 | 3 |
 | fel | 2 | 10 |
 
@@ -168,7 +168,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.095 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.093 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.091 |
-| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.088 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.087 |
 | [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.083 |
 
 

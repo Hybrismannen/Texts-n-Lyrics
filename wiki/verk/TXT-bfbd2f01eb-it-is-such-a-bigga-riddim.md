@@ -178,9 +178,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.108 |
-| [Tellus sound](TXT-60d1964ad8-tellus-sound.md) | 0.099 |
+| [Tellus sound](TXT-60d1964ad8-tellus-sound.md) | 0.1 |
 | [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.099 |
-| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.097 |
+| [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.098 |
 | [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.096 |
 
 

@@ -171,7 +171,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Fast is my last name - Part 2 - The Seagull](TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.14 |
 | [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.139 |
 | [Tell soo](TXT-e65970e871-tell-soo.md) | 0.109 |
-| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.1 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.101 |
 | [Solid Scary](TXT-5e58245fcb-solid-scary.md) | 0.094 |
 
 

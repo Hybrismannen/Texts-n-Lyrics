@@ -1,25 +1,8 @@
 # Texts-n-Lyrics · Linus Fast
 
 <!-- repo-status:start -->
-> **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
+> **Aktuell korpus i denna revision:** 243 kanoniska källtexter · 259 verkshem · 71057 ordförekomster · 12553 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
-
-## Starta här · navigera i GitHub
-
-[**Research Hub — 32 forskningsstudier och fem hypoteser**](research/README.md) · Fördjupad forskning efter WP02 (förslag; inga nya resultat).
-
-> **Detta repository är arbetsytan. Ingen separat webbplats behövs.** Välj en ingång nedan; den öppnas som vanlig, läsbar GitHub Markdown. [Fullständig användarguide och karta](repository/NAVIGATOR.md).
-
-| Läs och upptäck | Fördjupa och analysera | Granska och förvalta |
-| --- | --- | --- |
-| [**Alla verkshem**](wiki/Verkshem.md) – per textenhet | [**WP02: författarskapet**](reports/WP02/README.md) – tio analyser | [**Korpusens status**](reports/REPOSITORY-STATUS.md) – verifierad bas |
-| [**Textindex**](wiki/Texts-Index.md) – titlar och källor | [**Teman och motiv**](wiki/Teman-och-motiv.md) | [**Kvalitetsöversikt**](wiki/Quality-Overview.md) – källgranskning |
-| [**Artistidentiteter**](wiki/Deep-Artists.md) | [**Språk och semantik**](wiki/Semantik.md) | [**Öppna källluckor**](catalog/COVERAGE_GAPS.md) |
-| [**Genrer och former**](wiki/Deep-Genres.md) | [**Litterära projekt**](production/) | [**Author Lock**](AUTHOR-LOCK.md) – rättigheter och beslut |
-
-**Läsordning:** [Välj ett verk](wiki/Verkshem.md) → öppna dess verkshem → följ käll-/analyslänkar → [kontrollera evidens och status](wiki/Quality-Overview.md). Källstatus är inte litterär värdering.
-
-
 
 - [WP02 – författarskapsanalys och tio rapporter](reports/WP02/README.md)
 
@@ -33,7 +16,7 @@
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 242 unika källtexter med individuella Markdown-sidor](wiki/Texts-Index.md)
+- [Alla 243 unika källtexter med individuella Markdown-sidor](wiki/Texts-Index.md)
 - [Analysmetod och tolv dimensioner](wiki/Deep-Method.md)
 - [Genre- och formgrupper](wiki/Deep-Genres.md)
 - [Artistidentiteter](wiki/Deep-Artists.md)
@@ -53,8 +36,8 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Unika textkällor | Ordförekomster | Distinkta ordformer | Ordförekomster efter borttagna upprepade rader |
 | --- | --- | --- | --- |
-| 242 | 70,884 | 12,478 | 64,403 |
-**Deduplicering:** 252 fysiska original → **242 unika källtexter**; 10 dubbletter/versioner exkluderade. 116 läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.
+| 243 | 71,057 | 12,553 | 64,576 |
+**Deduplicering:** 253 fysiska original → **243 unika källtexter**; 10 dubbletter/versioner exkluderade. 116 läskopior räknas inte separat. En källtext kan innehålla flera verk, så antalet är inte ett slutgiltigt antal litterära verk.
 
 ## Utforska samlingen
 
@@ -79,15 +62,15 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Form/källfamilj | Källfiler | Andel |
 | --- | --- | --- |
-| Dikt och prosalyrik | 103 | 42.6 % |
-| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.6 % |
+| Dikt och prosalyrik | 103 | 42.4 % |
+| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.4 % |
 | Inspelningslyrik (blandat) | 18 | 7.4 % |
-| Fristående text | 13 | 5.4 % |
+| Fristående text | 13 | 5.3 % |
 | Dubplate | 6 | 2.5 % |
 | Fristående låtprojekt | 5 | 2.1 % |
+| Dikt i samtalsarkiv | 2 | 0.8 % |
 | Grime / junglist | 2 | 0.8 % |
 | Övrig sångtext | 2 | 0.8 % |
-| Dikt i samtalsarkiv | 1 | 0.4 % |
 | Svensk rap / visa | 1 | 0.4 % |
 ## Återkommande teman – lexikala indikatorer
 
@@ -95,12 +78,12 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Tema | Källfiler | Andel | Visuell andel |
 | --- | --- | --- | --- |
-| Liv, existens och identitet | 60 | 24.8 % | ▰▰▰▰ |
-| Musik, ljud och dans | 51 | 21.1 % | ▰▰▰ |
+| Liv, existens och identitet | 60 | 24.7 % | ▰▰▰▰ |
+| Musik, ljud och dans | 51 | 21.0 % | ▰▰▰ |
 | Tid, minne och förändring | 40 | 16.5 % | ▰▰ |
 | Språk, kunskap och tänkande | 40 | 16.5 % | ▰▰ |
-| Konflikt, hot och våld | 21 | 8.7 % | ▰ |
-| Kärlek och relationer | 19 | 7.9 % | ▰ |
+| Konflikt, hot och våld | 21 | 8.6 % | ▰ |
+| Kärlek och relationer | 19 | 7.8 % | ▰ |
 | Vardag, hem och arbete | 18 | 7.4 % | ▰ |
 | Natur, rum och kosmos | 15 | 6.2 % | ▰ |
 | Solidaritet och gemenskap | 9 | 3.7 % | ▰ |
@@ -109,7 +92,7 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 | Fokus | Källfiler |
 | --- | --- |
-| Ej fastställt | 153 |
+| Ej fastställt | 154 |
 | Musik och scen | 42 |
 | Språk och reflektion | 22 |
 | Kärlek och relation | 19 |
@@ -135,7 +118,7 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 | --- | --- | --- |
 | inte | 216 | 52 |
 | man | 174 | 72 |
-| men | 169 | 60 |
+| men | 170 | 61 |
 | life | 124 | 69 |
 | tell | 122 | 48 |
 | love | 122 | 51 |
@@ -174,4 +157,4 @@ Ett källbevarande litterärt arkiv och en **öppen språklig atlas**: poesi, pr
 
 [Arkivets källstatus](catalog/INDEX.md) · [62 tidigare identifierade chattverk](catalog/chat-register-2024-2026.md) · [Källmanifest](catalog/SOURCE_MANIFEST.md)
 
-*Statistik genererad 2026-12-04 med tools/analyze_archive.py.*
+*Statistik genererad 2026-12-05 med tools/analyze_archive.py.*

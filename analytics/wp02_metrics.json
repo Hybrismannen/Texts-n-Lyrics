@@ -1,23 +1,23 @@
 {
   "all": {
-    "sources": 242,
-    "atlas_tokens": 70884,
-    "analysis_tokens": 70884,
-    "analysis_types": 12478,
-    "hapax_types": 7605,
-    "median_source_tokens": 251.5,
+    "sources": 243,
+    "atlas_tokens": 71057,
+    "analysis_tokens": 71057,
+    "analysis_types": 12553,
+    "hapax_types": 7667,
+    "median_source_tokens": 249,
     "mattr50_median": 0.822,
-    "mattr50_eligible": 234,
+    "mattr50_eligible": 235,
     "median_words_per_nonempty_line": 7.0,
-    "written_suffix_matches": 1131,
-    "eligible_suffix_pairs": 6289,
-    "written_suffix_match_rate": 0.1798,
-    "question_marks": 92,
+    "written_suffix_matches": 1136,
+    "eligible_suffix_pairs": 6310,
+    "written_suffix_match_rate": 0.18,
+    "question_marks": 93,
     "exclamations": 203,
-    "negation_markers": 1456,
-    "questions_per_1000": 1.3,
+    "negation_markers": 1457,
+    "questions_per_1000": 1.31,
     "forms": {
-      "poetry": 108,
+      "poetry": 109,
       "lyrics": 128,
       "other_or_unknown": 6
     },
@@ -32,7 +32,7 @@
       ],
       [
         "men",
-        169
+        170
       ],
       [
         "life",
@@ -84,7 +84,7 @@
       ],
       [
         "alla",
-        84
+        85
       ],
       [
         "need",
@@ -312,24 +312,24 @@
       ]
     },
     "linus-fast": {
-      "sources": 112,
-      "atlas_tokens": 29056,
-      "analysis_tokens": 29056,
-      "analysis_types": 8410,
-      "hapax_types": 5796,
-      "median_source_tokens": 226.5,
-      "mattr50_median": 0.843,
-      "mattr50_eligible": 106,
+      "sources": 113,
+      "atlas_tokens": 29229,
+      "analysis_tokens": 29229,
+      "analysis_types": 8488,
+      "hapax_types": 5860,
+      "median_source_tokens": 225,
+      "mattr50_median": 0.844,
+      "mattr50_eligible": 107,
       "median_words_per_nonempty_line": 6,
-      "written_suffix_matches": 399,
-      "eligible_suffix_pairs": 3129,
-      "written_suffix_match_rate": 0.1275,
-      "question_marks": 79,
+      "written_suffix_matches": 404,
+      "eligible_suffix_pairs": 3150,
+      "written_suffix_match_rate": 0.1283,
+      "question_marks": 80,
       "exclamations": 46,
-      "negation_markers": 489,
-      "questions_per_1000": 2.72,
+      "negation_markers": 490,
+      "questions_per_1000": 2.74,
       "forms": {
-        "poetry": 106,
+        "poetry": 107,
         "other_or_unknown": 6
       },
       "top_non_stop_forms": [
@@ -339,7 +339,7 @@
         ],
         [
           "men",
-          144
+          145
         ],
         [
           "oss",
@@ -347,23 +347,23 @@
         ],
         [
           "hur",
-          64
+          65
         ],
         [
           "mig",
           59
         ],
         [
+          "alla",
+          58
+        ],
+        [
           "från",
           57
         ],
         [
-          "alla",
-          57
-        ],
-        [
           "vad",
-          55
+          56
         ],
         [
           "never",
@@ -386,23 +386,23 @@
           44
         ],
         [
-          "about",
+          "upp",
           43
         ],
         [
-          "upp",
-          42
+          "about",
+          43
         ],
         [
           "min",
           40
         ],
         [
-          "allt",
-          38
+          "likt",
+          39
         ],
         [
-          "likt",
+          "allt",
           38
         ],
         [
@@ -936,24 +936,24 @@
       ]
     },
     "sv": {
-      "sources": 72,
-      "atlas_tokens": 18066,
-      "analysis_tokens": 18066,
-      "analysis_types": 5501,
-      "hapax_types": 3932,
-      "median_source_tokens": 228.0,
-      "mattr50_median": 0.853,
-      "mattr50_eligible": 67,
+      "sources": 73,
+      "atlas_tokens": 18239,
+      "analysis_tokens": 18239,
+      "analysis_types": 5578,
+      "hapax_types": 3996,
+      "median_source_tokens": 227,
+      "mattr50_median": 0.855,
+      "mattr50_eligible": 68,
       "median_words_per_nonempty_line": 6,
-      "written_suffix_matches": 252,
-      "eligible_suffix_pairs": 1932,
-      "written_suffix_match_rate": 0.1304,
-      "question_marks": 63,
+      "written_suffix_matches": 257,
+      "eligible_suffix_pairs": 1953,
+      "written_suffix_match_rate": 0.1316,
+      "question_marks": 64,
       "exclamations": 29,
-      "negation_markers": 245,
-      "questions_per_1000": 3.49,
+      "negation_markers": 246,
+      "questions_per_1000": 3.51,
       "forms": {
-        "poetry": 63,
+        "poetry": 64,
         "lyrics": 6,
         "other_or_unknown": 3
       },
@@ -964,11 +964,11 @@
         ],
         [
           "men",
-          161
+          162
         ],
         [
           "alla",
-          83
+          84
         ],
         [
           "oss",
@@ -976,11 +976,11 @@
         ],
         [
           "vad",
-          72
+          73
         ],
         [
           "hur",
-          70
+          71
         ],
         [
           "från",
@@ -1004,7 +1004,7 @@
         ],
         [
           "upp",
-          47
+          48
         ],
         [
           "något",
@@ -1023,12 +1023,12 @@
           42
         ],
         [
-          "många",
+          "likt",
           40
         ],
         [
-          "likt",
-          39
+          "många",
+          40
         ],
         [
           "ingen",
@@ -1043,37 +1043,77 @@
   },
   "genres": {
     "Dikt i samtalsarkiv": {
-      "sources": 1,
-      "atlas_tokens": 351,
-      "analysis_tokens": 351,
-      "analysis_types": 230,
-      "hapax_types": 194,
-      "median_source_tokens": 351,
-      "mattr50_median": 0.848,
-      "mattr50_eligible": 1,
-      "median_words_per_nonempty_line": 6.5,
-      "written_suffix_matches": 6,
-      "eligible_suffix_pairs": 15,
-      "written_suffix_match_rate": 0.4,
-      "question_marks": 0,
+      "sources": 2,
+      "atlas_tokens": 524,
+      "analysis_tokens": 524,
+      "analysis_types": 353,
+      "hapax_types": 306,
+      "median_source_tokens": 262.0,
+      "mattr50_median": 0.881,
+      "mattr50_eligible": 2,
+      "median_words_per_nonempty_line": 5.0,
+      "written_suffix_matches": 11,
+      "eligible_suffix_pairs": 36,
+      "written_suffix_match_rate": 0.3056,
+      "question_marks": 1,
       "exclamations": 0,
-      "negation_markers": 2,
-      "questions_per_1000": 0.0,
+      "negation_markers": 3,
+      "questions_per_1000": 1.91,
       "forms": {
-        "poetry": 1
+        "poetry": 2
       },
       "top_non_stop_forms": [
+        [
+          "skogen",
+          5
+        ],
+        [
+          "men",
+          4
+        ],
         [
           "oss",
           4
         ],
         [
-          "men",
+          "äro",
           3
         ],
         [
-          "skogen",
-          3
+          "vad",
+          2
+        ],
+        [
+          "rummet",
+          2
+        ],
+        [
+          "ser",
+          2
+        ],
+        [
+          "hur",
+          2
+        ],
+        [
+          "upp",
+          2
+        ],
+        [
+          "denna",
+          2
+        ],
+        [
+          "blå",
+          2
+        ],
+        [
+          "allas",
+          2
+        ],
+        [
+          "folket",
+          2
         ],
         [
           "svamp",
@@ -1102,46 +1142,6 @@
         [
           "visar",
           2
-        ],
-        [
-          "vara",
-          2
-        ],
-        [
-          "svampar",
-          2
-        ],
-        [
-          "foten",
-          2
-        ],
-        [
-          "finna",
-          2
-        ],
-        [
-          "känns",
-          2
-        ],
-        [
-          "höströst",
-          1
-        ],
-        [
-          "höstrusk",
-          1
-        ],
-        [
-          "dagens",
-          1
-        ],
-        [
-          "demokratiska",
-          1
-        ],
-        [
-          "baluns",
-          1
         ]
       ]
     },

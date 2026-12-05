@@ -173,10 +173,10 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.139 |
+| [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.14 |
 | [Daddy Ferma - Tribute to di woman](TXT-80a3695a43-daddy-ferma-tribute-to-di-woman.md) | 0.123 |
 | [Only one I need](TXT-ee9f6a3c3f-only-one-i-need.md) | 0.115 |
-| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.105 |
+| [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.106 |
 | [Three Citys](TXT-e43a1c5f19-three-citys.md) | 0.1 |
 
 

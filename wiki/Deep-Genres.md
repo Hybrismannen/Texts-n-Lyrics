@@ -38,6 +38,12 @@ Detta är källfamiljer enligt arkivstrukturen, inte bekräftade litteraturveten
 
 [Daddy Ferma  - Love is sky high](verk/TXT-25beee9d50-daddy-ferma-love-is-sky-high.md), [Daddy Ferma - Social Gravitation](verk/TXT-be51c7d52b-daddy-ferma-social-gravitation.md), [Daddy Ferma - To narrow](verk/TXT-dba64d64c9-daddy-ferma-to-narrow.md), [Daddy Ferma - Watering my inner](verk/TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md), [Daddy Ferma - What a ting](verk/TXT-dec47b3ea8-daddy-ferma-what-a-ting.md)
 
+### Dikt i samtalsarkiv
+
+- Unika källtexter: **2**; medianlängd **262 ord**; tematiska träffar: Vardag, hem och arbete (1).
+
+[Den machiavelliske häradsbetäckarens härdsmälta](verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md), [Höströst - Höstrusk](verk/TXT-d440497706-hostrost-hostrusk.md)
+
 ### Grime / junglist
 
 - Unika källtexter: **2**; medianlängd **207.5 ord**; tematiska träffar: Konflikt, hot och våld (1), Musik, ljud och dans (1).
@@ -49,12 +55,6 @@ Detta är källfamiljer enligt arkivstrukturen, inte bekräftade litteraturveten
 - Unika källtexter: **2**; medianlängd **386 ord**; tematiska träffar: Liv, existens och identitet (1).
 
 [Do somthing](verk/TXT-dfbaf807a2-do-somthing.md), [Peter Pan-ta - Panta mera](verk/TXT-2997b4087d-peter-pan-ta-panta-mera.md)
-
-### Dikt i samtalsarkiv
-
-- Unika källtexter: **1**; medianlängd **351 ord**; tematiska träffar: Vardag, hem och arbete (1).
-
-[Höströst - Höstrusk](verk/TXT-d440497706-hostrost-hostrusk.md)
 
 ### Svensk rap / visa
 

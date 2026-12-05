@@ -8,8 +8,8 @@
     "Begär": 16,
     "Ordlek": 16,
     "Kunskap": 14,
+    "Satir": 14,
     "Språk": 14,
-    "Satir": 13,
     "Tid": 13,
     "Kärlek": 11,
     "Humor": 10,
@@ -94,14 +94,17 @@
     "Jul": 2,
     "Jämlikhet": 2,
     "Klubb": 2,
+    "Kollektivt val": 2,
     "Konflikt": 2,
     "Läkning": 2,
     "Minne": 2,
     "Närhet": 2,
     "Närvaro": 2,
     "Perspektiv": 2,
+    "Politisk allegori": 2,
     "Resa": 2,
     "Riddim": 2,
+    "Samhällskritik": 2,
     "Samlingsfil": 2,
     "Stad": 2,
     "Tempo": 2,
@@ -162,7 +165,6 @@
     "Jungle": 1,
     "Kapital": 1,
     "Kodväxling": 1,
-    "Kollektivt val": 1,
     "Konfrontation": 1,
     "Kontinuitet": 1,
     "Kontrast": 1,
@@ -199,7 +201,6 @@
     "Nostalgi": 1,
     "Perception": 1,
     "Personifikation": 1,
-    "Politisk allegori": 1,
     "Populärkultur": 1,
     "Predikan": 1,
     "Prestationskultur": 1,
@@ -213,7 +214,6 @@
     "Rättigheter": 1,
     "Rättvisa": 1,
     "Rörelse": 1,
-    "Samhällskritik": 1,
     "Samordning": 1,
     "Scen": 1,
     "Scenidentitet": 1,
@@ -231,6 +231,7 @@
     "Sommar": 1,
     "Sound-system": 1,
     "Språkhybrid": 1,
+    "Språklig lek": 1,
     "Studio": 1,
     "Systemkritik": 1,
     "Sång": 1,
@@ -261,12 +262,19 @@
   },
   "sources": {
     "Kollektivt val": [
+      "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
       "originals/chat-poetry/Höströst - Höstrusk.txt"
     ],
     "Politisk allegori": [
+      "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
       "originals/chat-poetry/Höströst - Höstrusk.txt"
     ],
+    "Samhällskritik": [
+      "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "originals/lyrics/Ovastand.rtf"
+    ],
     "Satir": [
+      "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
       "originals/chat-poetry/Höströst - Höstrusk.txt",
       "originals/lyrics/Min första punk-text (typ) om julen.txt",
       "originals/other/Julen värmer vissa.txt",
@@ -280,6 +288,9 @@
       "originals/poetry/Triumf för é allt. - dikt-visa.rtf",
       "originals/poetry/Wondering Heights.txt",
       "originals/recording/Daddy Ferma - Its all Santastic.rtf"
+    ],
+    "Språklig lek": [
+      "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt"
     ],
     "Förväntan": [
       "originals/dubplates/Critical Hi-Fi - TXT.rtf"
@@ -932,9 +943,6 @@
     "Förståelse": [
       "originals/lyrics/Ovastand.rtf"
     ],
-    "Samhällskritik": [
-      "originals/lyrics/Ovastand.rtf"
-    ],
     "Generationsminne": [
       "originals/lyrics/People dance again.rtf"
     ],
@@ -1510,6 +1518,27 @@
     },
     {
       "tags": [
+        "Kollektivt val",
+        "Politisk allegori"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Kollektivt val",
+        "Satir"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
+        "Politisk allegori",
+        "Satir"
+      ],
+      "sources": 2
+    },
+    {
+      "tags": [
         "Förlöjligande",
         "Soundclash"
       ],
@@ -1826,21 +1855,49 @@
     {
       "tags": [
         "Kollektivt val",
-        "Politisk allegori"
+        "Samhällskritik"
       ],
       "sources": 1
     },
     {
       "tags": [
         "Kollektivt val",
-        "Satir"
+        "Språklig lek"
       ],
       "sources": 1
     },
     {
       "tags": [
         "Politisk allegori",
+        "Samhällskritik"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Politisk allegori",
+        "Språklig lek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samhällskritik",
         "Satir"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Samhällskritik",
+        "Språklig lek"
+      ],
+      "sources": 1
+    },
+    {
+      "tags": [
+        "Satir",
+        "Språklig lek"
       ],
       "sources": 1
     },

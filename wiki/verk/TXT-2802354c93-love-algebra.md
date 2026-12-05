@@ -157,8 +157,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.076 |
-| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.071 |
+| [Lyrical Bonde Rhymes](TXT-ec15b2d75d-lyrical-bonde-rhymes.md) | 0.077 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.072 |
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.071 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.068 |
 | [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.068 |

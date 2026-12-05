@@ -178,7 +178,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Couteraction Housecleaning](TXT-745fbf6c3b-couteraction-housecleaning.md) | 0.106 |
 | [Ovastand](TXT-16cce504b6-ovastand.md) | 0.098 |
 | [Black belt](TXT-c13b677b6e-black-belt.md) | 0.092 |
-| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.088 |
+| [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.089 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

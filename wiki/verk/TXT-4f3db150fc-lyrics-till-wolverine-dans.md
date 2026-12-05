@@ -179,7 +179,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.144 |
+| [People dance again](TXT-c8e9a43626-people-dance-again.md) | 0.145 |
 | [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.119 |
 | [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.113 |
 | [We love when we be dancing](TXT-4c42c56a9a-we-love-when-we-be-dancing.md) | 0.1 |

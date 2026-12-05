@@ -189,7 +189,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | 0.125 |
-| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.105 |
+| [Ovasize selecta](TXT-37251a5a89-ovasize-selecta.md) | 0.106 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.104 |
 | [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.104 |
 | [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.104 |

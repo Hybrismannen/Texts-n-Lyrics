@@ -1,18 +1,19 @@
 {
   "historical_snapshot": "4f5915f685b423542d2ea9b935280df44f916cbc",
   "historical_work_count": 252,
-  "current_work_count": 258,
+  "current_work_count": 259,
   "new_work_ids": [
     "W-38bc220bf83a",
     "W-75cfd3a6a6b1",
     "W-88d1cd27aef6",
     "W-9364b9c862f6",
+    "W-cce782513836",
     "W-e872fef8c513",
     "W-eb145320a47a"
   ],
   "removed_work_ids": [],
-  "metadata_coverage": 258,
-  "source_version_records": 252,
+  "metadata_coverage": 259,
+  "source_version_records": 253,
   "itr1": "inventory reconciled; original carriers and extracted text distinguished",
   "itr2": "current source byte and structural verification; full individual original-carrier review not certified",
   "itr3": "not defined in canonical table",

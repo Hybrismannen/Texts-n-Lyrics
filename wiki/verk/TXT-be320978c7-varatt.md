@@ -45,11 +45,11 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | olika | 3 | 9 |
-| vad | 3 | 35 |
+| vad | 3 | 36 |
 | gör | 3 | 27 |
 | årstiderna | 3 | 1 |
-| folket | 3 | 8 |
-| hur | 2 | 40 |
+| folket | 3 | 9 |
+| hur | 2 | 41 |
 | känner | 2 | 10 |
 | igen | 2 | 13 |
 | varje | 2 | 30 |
@@ -165,7 +165,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Ögon som fryser  -  Blickar som värmer](TXT-262ee793ea-ogon-som-fryser-blickar-som-varmer.md) | 0.11 |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.105 |
 | [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.096 |
-| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.087 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.087 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

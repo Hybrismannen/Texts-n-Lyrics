@@ -45,7 +45,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | säger | 2 | 10 |
 | lite | 2 | 21 |
 | hink | 2 | 1 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | långt | 2 | 5 |
 | slut | 2 | 18 |
 | triumf | 1 | 1 |
@@ -158,7 +158,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Folk-Mord-Slut](TXT-87dae4e603-folk-mord-slut.md) | 0.067 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.063 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.062 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.057 |
 | [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.055 |
 | [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.054 |

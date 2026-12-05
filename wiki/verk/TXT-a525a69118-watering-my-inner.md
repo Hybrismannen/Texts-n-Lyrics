@@ -188,7 +188,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.674 |
-| [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.117 |
+| [Oh Girl](TXT-988cfd0337-oh-girl.md) | 0.118 |
 | [Never never](TXT-a389d21127-never-never.md) | 0.101 |
 | [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.097 |
 | [Critical Hi-Fi - TXT](TXT-ac76e7601b-critical-hi-fi-txt.md) | 0.096 |

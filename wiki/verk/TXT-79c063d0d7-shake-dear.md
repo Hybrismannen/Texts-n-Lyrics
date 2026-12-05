@@ -186,8 +186,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.082 |
 | [Mr Dearhunter](TXT-42a169520a-mr-dearhunter.md) | 0.082 |
-| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.081 |
 | [Daddy Ferma - To narrow](TXT-dba64d64c9-daddy-ferma-to-narrow.md) | 0.081 |
 | [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.081 |
 | [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.08 |

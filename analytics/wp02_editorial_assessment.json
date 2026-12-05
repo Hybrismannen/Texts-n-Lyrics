@@ -2,6 +2,29 @@
   "protocol": "The Writer and the Beast v2.0, Appendix L; local application; no calibrated TCI/DGM or Beast Seal",
   "records": [
     {
+      "path": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "form": "poetry",
+      "evidence": [
+        "Elefanten i rummet är en brunsmetad blåval",
+        "Folkligt tyst kalabalik biter sig på",
+        "Sakta signar samhällskroppen ned"
+      ],
+      "editorial_comment": "En möjlig läsning är att diktens fem strofer förflyttar sig från valets drivkraft via moralisk frånvaro och fonetiskt driven grotesk till samhällskroppens utmattning. Val/blåval/samvetskval binder samman demokrati, djurbild och moral; politiska karikatyrer i fjärde strofen kan anspela på partier men de exakta referenterna är inte författarbekräftade. Slutets nedtoning kontrasterar mot den tidigare rimtätheten. Signar och Karl Ljungande lämnas oavgjorda som tolkningsfrågor.",
+      "layers": {
+        "0": "version_locked_readable_source",
+        "I": "form_candidate_not_VTP_certified",
+        "II": "source_specific_reading_plus_structure_indicators",
+        "III": "source_anchor_pass_external_reference_audit_pending",
+        "IV": "lexical_rhythm_indicators_no_audio_or_human_calibration",
+        "V": "HOLD_rights_author_version_and_destination_review"
+      },
+      "flags": [],
+      "tci": null,
+      "dgm": null,
+      "beast_seal": false
+    },
+    {
       "path": "originals/chat-poetry/Höströst - Höstrusk.txt",
       "title": "Höströst - Höstrusk",
       "form": "poetry",

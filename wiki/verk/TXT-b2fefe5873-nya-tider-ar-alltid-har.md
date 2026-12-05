@@ -44,7 +44,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | ibland | 4 | 13 |
 | något | 3 | 27 |
 | allt | 3 | 26 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | tar | 3 | 15 |
 | någon | 3 | 16 |
 | inte | 3 | 52 |
@@ -155,8 +155,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.141 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.139 |
 | [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.128 |
-| [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.123 |
 | [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.123 |
+| [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.123 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

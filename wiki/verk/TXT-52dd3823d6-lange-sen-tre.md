@@ -42,7 +42,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | inte | 6 | 52 |
 | räkningen | 4 | 1 |
-| hur | 4 | 40 |
+| hur | 4 | 41 |
 | sen | 3 | 13 |
 | ont | 3 | 4 |
 | magen | 3 | 2 |

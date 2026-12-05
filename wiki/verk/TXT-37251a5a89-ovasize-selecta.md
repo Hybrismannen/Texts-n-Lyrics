@@ -182,9 +182,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Wolverine Hi-Fi - Oversize Selecta vs Big Belly](TXT-254742174a-wolverine-hi-fi-oversize-selecta-vs-big-belly.md) | 0.724 |
-| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.507 |
+| [Oversize selecta dubplate cut](TXT-8b7ffed0fd-oversize-selecta-dubplate-cut.md) | 0.508 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.205 |
-| [Sir Maximus](TXT-66d9137804-sir-maximus.md) | 0.105 |
+| [Sir Maximus](TXT-66d9137804-sir-maximus.md) | 0.106 |
 | [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.103 |
 
 

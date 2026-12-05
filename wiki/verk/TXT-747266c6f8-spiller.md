@@ -45,7 +45,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | förstånd | 1 | 1 |
 | arbetar | 1 | 3 |
 | motstånd | 1 | 3 |
-| emfas | 1 | 1 |
+| emfas | 1 | 2 |
 | fas | 1 | 2 |
 | gör | 1 | 27 |
 | slutgiltig | 1 | 1 |
@@ -138,8 +138,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Till alla er som har grattt och kommer](TXT-ce61002937-till-alla-er-som-har-grattt-och-kommer.md) | 0.034 |
 | [Hrämndeologi](TXT-f65b1b5b99-hramndeologi.md) | 0.031 |
 | [Det bästa är  -  Blodigeln distanslöpning](TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | 0.027 |
+| [Den machiavelliske häradsbetäckarens härdsmälta](TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md) | 0.024 |
 | [Hantverket: Nervlåtning](TXT-2239e8cb76-hantverket-nervlatning.md) | 0.023 |
-| [Vårätt](TXT-be320978c7-varatt.md) | 0.023 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

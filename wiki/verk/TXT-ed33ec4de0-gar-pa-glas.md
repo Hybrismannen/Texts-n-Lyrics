@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inget | 4 | 16 |
-| hur | 4 | 40 |
+| hur | 4 | 41 |
 | går | 3 | 17 |
 | mig | 3 | 30 |
 | glas | 2 | 2 |
@@ -170,10 +170,10 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.087 |
+| [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.086 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.08 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.079 |
 | [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.079 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.078 |
 | [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.075 |
 
 

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T04:28:58Z",
+  "updated_at": "2026-12-05T08:19:04Z",
   "scope": "Canonical unique source texts only; readable copies and versions excluded. A collection file may still hold multiple works.",
-  "physical_original_files": 252,
+  "physical_original_files": 253,
   "readable_copy_files": 116,
-  "canonical_unique_texts": 242,
+  "canonical_unique_texts": 243,
   "copies_or_versions_excluded": 10,
   "unreadable_originals_excluded": 0,
-  "documents": 242,
-  "primary_documents": 242,
-  "tokens_including_refrains": 70884,
-  "tokens_without_repeated_lines": 64403,
-  "distinct_wordforms": 12478,
+  "documents": 243,
+  "primary_documents": 243,
+  "tokens_including_refrains": 71057,
+  "tokens_without_repeated_lines": 64576,
+  "distinct_wordforms": 12553,
   "exact_duplicate_groups": [
     [
       "originals/lyrics/Message from di yard.txt",
@@ -60,9 +60,9 @@
     "Fristående text": 13,
     "Dubplate": 6,
     "Fristående låtprojekt": 5,
+    "Dikt i samtalsarkiv": 2,
     "Grime / junglist": 2,
     "Övrig sångtext": 2,
-    "Dikt i samtalsarkiv": 1,
     "Svensk rap / visa": 1
   },
   "themes_document_frequency": {
@@ -89,7 +89,7 @@
     "Rättvisa och välfärd": 1
   },
   "focus_document_frequency": {
-    "Ej fastställt": 153,
+    "Ej fastställt": 154,
     "Musik och scen": 42,
     "Språk och reflektion": 22,
     "Kärlek och relation": 19,
@@ -119,7 +119,7 @@
     ],
     [
       "i",
-      1197
+      1202
     ],
     [
       "the",
@@ -159,7 +159,7 @@
     ],
     [
       "in",
-      555
+      556
     ],
     [
       "we",
@@ -167,7 +167,7 @@
     ],
     [
       "är",
-      504
+      505
     ],
     [
       "det",
@@ -175,7 +175,7 @@
     ],
     [
       "en",
-      471
+      479
     ],
     [
       "fi",
@@ -203,7 +203,7 @@
     ],
     [
       "som",
-      323
+      324
     ],
     [
       "when",
@@ -231,7 +231,7 @@
     ],
     [
       "på",
-      281
+      287
     ],
     [
       "that",
@@ -285,7 +285,7 @@
     ],
     [
       "men",
-      169
+      170
     ],
     [
       "life",
@@ -336,11 +336,11 @@
       86
     ],
     [
-      "need",
-      84
+      "alla",
+      85
     ],
     [
-      "alla",
+      "need",
       84
     ],
     [
@@ -393,11 +393,11 @@
     ],
     [
       "vad",
-      72
+      73
     ],
     [
       "hur",
-      70
+      71
     ],
     [
       "live",
@@ -443,7 +443,7 @@
     ],
     [
       "i",
-      1089
+      1094
     ],
     [
       "the",
@@ -479,11 +479,11 @@
     ],
     [
       "in",
-      516
+      517
     ],
     [
       "är",
-      489
+      490
     ],
     [
       "you",
@@ -494,12 +494,12 @@
       471
     ],
     [
-      "we",
-      461
+      "en",
+      465
     ],
     [
-      "en",
-      457
+      "we",
+      461
     ],
     [
       "dem",
@@ -519,7 +519,7 @@
     ],
     [
       "som",
-      318
+      319
     ],
     [
       "yuh",
@@ -538,16 +538,16 @@
       275
     ],
     [
+      "på",
+      274
+    ],
+    [
       "when",
       272
     ],
     [
       "that",
       270
-    ],
-    [
-      "på",
-      268
     ],
     [
       "all",
@@ -890,6 +890,10 @@
       33
     ],
     [
+      "är en",
+      32
+    ],
+    [
       "in di",
       32
     ],
@@ -904,10 +908,6 @@
     [
       "wid di",
       32
-    ],
-    [
-      "är en",
-      31
     ],
     [
       "know how",

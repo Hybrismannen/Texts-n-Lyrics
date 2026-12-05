@@ -42,16 +42,16 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | vid | 3 | 23 |
 | inte | 3 | 52 |
-| sista | 3 | 6 |
+| sista | 3 | 7 |
 | ingenting | 2 | 5 |
 | ställs | 2 | 3 |
 | varje | 2 | 30 |
 | dock | 2 | 20 |
 | innan | 2 | 10 |
 | hallucinationerna | 2 | 1 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | oss | 2 | 33 |
-| alla | 2 | 37 |
+| alla | 2 | 38 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen

@@ -6,8 +6,8 @@
 
 | Definition | Antal |
 | --- | --- |
-| Fysiska originalfiler | 252 |
-| Kanoniskt unika källtexter | 242 |
+| Fysiska originalfiler | 253 |
+| Kanoniskt unika källtexter | 243 |
 | Sammanslagna kopior/varianter | 10 |
 | Ej textläsbara källor | 0 |
 | Läskopior (räknas aldrig separat) | 116 |
@@ -17,6 +17,7 @@
 
 | Original | Läskopia | Ord |
 | --- | --- | --- |
+| [Den machiavelliske häradsbetäckarens härdsmälta.txt](../originals/chat-poetry/Den%20machiavelliske%20h%C3%A4radsbet%C3%A4ckarens%20h%C3%A4rdsm%C3%A4lta.txt) | [Läs text](../originals/chat-poetry/Den%20machiavelliske%20h%C3%A4radsbet%C3%A4ckarens%20h%C3%A4rdsm%C3%A4lta.txt) | 173 |
 | [Höströst - Höstrusk.txt](../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) | [Läs text](../originals/chat-poetry/H%C3%B6str%C3%B6st%20-%20H%C3%B6strusk.txt) | 351 |
 | [Critical Hi-Fi - TXT.rtf](../originals/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf) | [Läs text](../readable/dubplates/Critical%20Hi-Fi%20-%20TXT.rtf.txt) | 447 |
 | [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi.rtf](../originals/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf) | [Läs text](../readable/dubplates/Gun%20Sweet%20to%20mi%20heart%20-%20Dubplate%20Wolverine%20Hi-Fi.rtf.txt) | 383 |

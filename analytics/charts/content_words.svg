@@ -12,8 +12,8 @@
 <text x="955" y="161" font-size="15" font-weight="bold" fill="#173a40" font-family="system-ui,Arial">174</text>
 <text x="30" y="204" font-size="15" fill="#25474f" font-family="system-ui,Arial">men</text>
 <rect x="475" y="188" width="465" height="22" rx="6" fill="#e2ebec"/>
-<rect x="475" y="188" width="364" height="22" rx="6" fill="#4d6287"/>
-<text x="955" y="204" font-size="15" font-weight="bold" fill="#173a40" font-family="system-ui,Arial">169</text>
+<rect x="475" y="188" width="366" height="22" rx="6" fill="#4d6287"/>
+<text x="955" y="204" font-size="15" font-weight="bold" fill="#173a40" font-family="system-ui,Arial">170</text>
 <text x="30" y="247" font-size="15" fill="#25474f" font-family="system-ui,Arial">life</text>
 <rect x="475" y="231" width="465" height="22" rx="6" fill="#e2ebec"/>
 <rect x="475" y="231" width="267" height="22" rx="6" fill="#4d6287"/>

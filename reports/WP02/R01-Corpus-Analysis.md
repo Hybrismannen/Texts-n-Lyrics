@@ -8,25 +8,25 @@
 
 | Mått | Resultat |
 | --- | --- |
-| Kanoniska källor | 242 |
-| Fysiska originalfiler | 252 |
+| Kanoniska källor | 243 |
+| Fysiska originalfiler | 253 |
 | Läskopior (ej dubbelräknade) | 116 |
 | Exkluderade versioner | 10 |
-| Ord i atlas | 70 884 |
-| Distinkta ordformer i atlas | 12 478 |
-| Analysord efter fristående formrubriker | 70 884 |
-| Analysordformer | 12 478 |
-| Engångsformer | 7 605 |
+| Ord i atlas | 71 057 |
+| Distinkta ordformer i atlas | 12 553 |
+| Analysord efter fristående formrubriker | 71 057 |
+| Analysordformer | 12 553 |
+| Engångsformer | 7 667 |
 | MATTR50 median | 0.822 |
-| MATTR50 giltiga texter | 234 |
-| Frågetecken per 1 000 analysord | 1.3 |
-| Skrivna ändelsepar | 1131 / 6289 |
+| MATTR50 giltiga texter | 235 |
+| Frågetecken per 1 000 analysord | 1.31 |
+| Skrivna ändelsepar | 1136 / 6310 |
 
 ## Mätning efter källfamilj
 
 | Grupp | Källor | Atlasord | Median ord/källa | MATTR50 median | MATTR n | Ord/rad median | Ändelsepar % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dikt i samtalsarkiv | 1 | 351 | 351 | 0.848 | 1 | 6.5 | 40.0 |
+| Dikt i samtalsarkiv | 2 | 524 | 262.0 | 0.881 | 2 | 5.0 | 30.6 |
 | Dikt och prosalyrik | 103 | 25 426 | 221 | 0.84 | 98 | 6 | 12.7 |
 | Dubplate | 6 | 2 664 | 414.0 | 0.754 | 6 | 8 | 19.4 |
 | Fristående låtprojekt | 5 | 2 624 | 545 | 0.784 | 5 | 8 | 29.9 |
@@ -49,7 +49,7 @@ Den utökade korpusen gör jämförelsen mellan musiklyrik och poesi möjlig uta
 | --- | --- |
 | inte | 216 |
 | man | 174 |
-| men | 169 |
+| men | 170 |
 | life | 124 |
 | love | 122 |
 | tell | 122 |
@@ -62,7 +62,7 @@ Den utökade korpusen gör jämförelsen mellan musiklyrik och poesi möjlig uta
 | good | 99 |
 | bout | 89 |
 | right | 86 |
-| alla | 84 |
+| alla | 85 |
 | need | 84 |
 | sound | 83 |
 | look | 82 |

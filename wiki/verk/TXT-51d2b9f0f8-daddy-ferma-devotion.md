@@ -197,11 +197,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.139 |
+| [Do somthing](TXT-dfbaf807a2-do-somthing.md) | 0.14 |
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.117 |
 | [Two shoelace inna tangle](TXT-7f9ac197d8-two-shoelace-inna-tangle.md) | 0.114 |
 | [Tell soo](TXT-e65970e871-tell-soo.md) | 0.114 |
-| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.111 |
+| [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.112 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

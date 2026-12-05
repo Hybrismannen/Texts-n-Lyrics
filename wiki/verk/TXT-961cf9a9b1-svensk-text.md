@@ -43,12 +43,12 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | ofta | 2 | 9 |
 | gräver | 2 | 2 |
 | varannan | 1 | 3 |
-| ser | 1 | 16 |
+| ser | 1 | 17 |
 | lika | 1 | 18 |
 | snacka | 1 | 1 |
 | makter | 1 | 1 |
 | högre | 1 | 2 |
-| upp | 1 | 41 |
+| upp | 1 | 42 |
 | vissa | 1 | 12 |
 | lyssna | 1 | 7 |
 | mitt | 1 | 16 |
@@ -142,8 +142,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Varför äter vi ofta oss själva](TXT-481e0610cc-varfor-ater-vi-ofta-oss-sjalva.md) | 0.076 |
-| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.073 |
 | [Slöseriet](TXT-d62c9a848f-sloseriet.md) | 0.073 |
+| [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.073 |
 | [Illusionist varannan fredag](TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.064 |
 | [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.063 |
 

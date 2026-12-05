@@ -6,7 +6,7 @@
 
 | Enhet | Antal | Betydelse |
 | --- | --- | --- |
-| Kanoniskt unika textkällor | 242 | Individuella analyssidor; totalstatistik bygger enbart på dessa |
+| Kanoniskt unika textkällor | 243 | Individuella analyssidor; totalstatistik bygger enbart på dessa |
 | Identifierade delverk | 11 | Separat analys men redan del av ett källdokument |
 | Historiska chattreferenser | 62 | Bibliografiska chattbelägg, inte antal saknade verktexter |
 | Redaktionella transkriptioner | 2 | Ej kanoniska original och ingår ej i totalsiffrorna |
@@ -78,6 +78,7 @@
 | [Dead manners, Blood banners](verk/TXT-58bf719314-dead-manners-blood-banners.md) | Grime / junglist | 187 | daddy-ferma | 0 |
 | [Delicately addressing temptations](verk/TXT-ad34978ad4-delicately-addressing-temptations.md) | Dikt och prosalyrik | 211 | Ingen explicit persona | 0 |
 | [Den där](verk/TXT-6ab4e56dfc-den-dar.md) | Dikt och prosalyrik | 67 | Ingen explicit persona | 0 |
+| [Den machiavelliske häradsbetäckarens härdsmälta](verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md) | Dikt i samtalsarkiv | 173 | Ingen explicit persona | 0 |
 | [Det bästa är  -  Blodigeln distanslöpning](verk/TXT-b7d946d611-det-basta-ar-blodigeln-distanslopning.md) | Dikt och prosalyrik | 257 | Ingen explicit persona | 0 |
 | [Diamonds & Fruit](verk/TXT-584007e182-diamonds-fruit.md) | Musiklyrik / dancehall-reggae (blandat) | 329 | daddy-ferma | 0 |
 | [DnB Lyrics cuts each for](verk/TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | Musiklyrik / dancehall-reggae (blandat) | 337 | daddy-ferma | 0 |

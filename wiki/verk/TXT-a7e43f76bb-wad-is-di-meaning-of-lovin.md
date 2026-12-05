@@ -189,7 +189,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.091 |
-| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.087 |
+| [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.088 |
 | [Golddigga treaty](TXT-625fae6ea1-golddigga-treaty.md) | 0.079 |
 | [Courtesy](TXT-ff3c47611c-courtesy.md) | 0.076 |
 | [Diamonds & Fruit](TXT-584007e182-diamonds-fruit.md) | 0.075 |

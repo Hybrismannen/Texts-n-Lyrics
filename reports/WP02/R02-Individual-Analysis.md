@@ -6,10 +6,11 @@
 
 ## Täckning
 
-242 kanoniska källor med individuell tolkning, 125 nya och 117 tidigare poster med förnyad maskinell ankarkontroll. Samtliga 379 kanoniska ankare återfinns i lästexten. Det innebär inte 117 nya oberoende helhetsnärläsningar eller en fullständig litteraturhistorisk verifiering.
+243 kanoniska källor med individuell tolkning, 126 nya och 117 tidigare poster med förnyad maskinell ankarkontroll. Samtliga 382 kanoniska ankare återfinns i lästexten. Det innebär inte 117 nya oberoende helhetsnärläsningar eller en fullständig litteraturhistorisk verifiering.
 
 | Källtext | Lässtatus | Ankare | Tolkning |
 | --- | --- | --- | --- |
+| [Den machiavelliske häradsbetäckarens härdsmälta](../../wiki/verk/TXT-e54236a2e4-den-machiavelliske-haradsbetackarens-hardsmalta.md) | new_close_reading | 3 | Politisk drivkraft, grotesk och kollektiv utmattning |
 | [Höströst - Höstrusk](../../wiki/verk/TXT-d440497706-hostrost-hostrusk.md) | prior_reading_anchor_revalidated | 2 | Väljarens relation till politiska alternativ |
 | [Critical Hi-Fi - TXT](../../wiki/verk/TXT-ac76e7601b-critical-hi-fi-txt.md) | prior_reading_anchor_revalidated | 1 | Publikens väntan på soundet |
 | [Gun Sweet to mi heart - Dubplate Wolverine Hi-Fi](../../wiki/verk/TXT-65d176ff7d-gun-sweet-to-mi-heart-dubplate-wolverine-hi-fi.md) | prior_reading_anchor_revalidated | 1 | Kraftdemonstration på scen |

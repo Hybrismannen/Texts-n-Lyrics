@@ -14,12 +14,12 @@
 
 | Mätetal | Antal |
 | --- | --- |
-| Kanoniska källtexter | 242 |
-| Verkshem | 258 |
+| Kanoniska källtexter | 243 |
+| Verkshem | 259 |
 | Fulltextluckor | 2 |
 | Redaktionella transkriptioner | 2 |
-| Källfiler och läskopior med verifierad hash | 368 |
-| Källankrade AI-närläsningar | 242 |
+| Källfiler och läskopior med verifierad hash | 369 |
+| Källankrade AI-närläsningar | 243 |
 
 [WP01-kontrollrapport](reports/WP01-CORPUS-INTEGRITY.md) · [Datakvitto](analytics/wp01_integrity.json).
 

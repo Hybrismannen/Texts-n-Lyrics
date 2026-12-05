@@ -1,13 +1,25 @@
 {
   "definition": "One canonical, non-empty original text per normalized textual identity. Strong near-identical sources and explicit backups/versions collapse into canonical. Unreadable sources remain uncounted and visible. Editorial-only copies are excluded.",
-  "source_files": 252,
+  "source_files": 253,
   "readable_files": 116,
-  "canonical_unique_texts": 242,
+  "canonical_unique_texts": 243,
   "excluded_duplicate_or_version": 10,
   "unreadable_or_too_short": 0,
   "editorial_only_files": 2,
   "other_readable_file_count": 114,
   "records": [
+    {
+      "original": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "readable": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "text_hash": "ba0721e2694afc7e0b2dcee35968ee2f36ecc0d53c6074b5a1ea99ba5138418c",
+      "tokens": 173,
+      "is_version": false,
+      "title_key": "denmachiavelliskeharadsbetackarenshardsmalta",
+      "status": "canonical",
+      "canonical": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "similarity": 1.0,
+      "reason": "unique_source_text"
+    },
     {
       "original": "originals/chat-poetry/Höströst - Höstrusk.txt",
       "readable": "originals/chat-poetry/Höströst - Höstrusk.txt",
@@ -3034,6 +3046,12 @@
     }
   ],
   "groups": [
+    {
+      "canonical": "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt",
+      "members": [
+        "originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt"
+      ]
+    },
     {
       "canonical": "originals/chat-poetry/Höströst - Höstrusk.txt",
       "members": [

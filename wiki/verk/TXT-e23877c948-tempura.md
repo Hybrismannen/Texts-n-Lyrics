@@ -49,7 +49,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | städa | 1 | 1 |
 | bort | 1 | 15 |
 | fina | 1 | 4 |
-| men | 1 | 60 |
+| men | 1 | 61 |
 | billiga | 1 | 1 |
 | bubblet | 1 | 1 |
 

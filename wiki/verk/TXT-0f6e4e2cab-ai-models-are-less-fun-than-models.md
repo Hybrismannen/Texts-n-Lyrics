@@ -172,7 +172,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Message from di yard](TXT-2fd39b40e2-message-from-di-yard.md) | 0.067 |
 | [Never never](TXT-a389d21127-never-never.md) | 0.067 |
 | [Ton Load](TXT-5e8e6ad510-ton-load.md) | 0.066 |
-| [Anywhere we go there is a story to be heard  -  Volver mere atoma](TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.064 |
+| [Anywhere we go there is a story to be heard  -  Volver mere atoma](TXT-de51d732c4-anywhere-we-go-there-is-a-story-to-be-heard-volver-mere-atoma.md) | 0.065 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

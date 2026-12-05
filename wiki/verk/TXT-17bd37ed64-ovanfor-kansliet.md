@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inte | 9 | 52 |
-| men | 5 | 60 |
+| men | 5 | 61 |
 | kansliet | 3 | 1 |
 | ovanför | 2 | 3 |
 | genom | 2 | 10 |

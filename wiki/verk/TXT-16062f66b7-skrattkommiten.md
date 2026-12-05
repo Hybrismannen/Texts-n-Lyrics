@@ -48,9 +48,9 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | min | 2 | 26 |
 | skrattets | 2 | 1 |
 | svårt | 2 | 4 |
-| vad | 2 | 35 |
+| vad | 2 | 36 |
 | kostar | 1 | 1 |
-| alla | 1 | 37 |
+| alla | 1 | 38 |
 | dom | 1 | 12 |
 
 
@@ -158,7 +158,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.078 |
-| [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.078 |
+| [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.077 |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.076 |
 | [Sudda bort](TXT-494efebe3e-sudda-bort.md) | 0.073 |
 | [Ovanför kansliet](TXT-17bd37ed64-ovanfor-kansliet.md) | 0.072 |

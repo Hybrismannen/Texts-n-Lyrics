@@ -168,8 +168,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.105 |
-| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.086 |
+| [Daddy Ferma  - Love is sky high](TXT-25beee9d50-daddy-ferma-love-is-sky-high.md) | 0.106 |
+| [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.087 |
 | [Golddigga treaty](TXT-625fae6ea1-golddigga-treaty.md) | 0.083 |
 | [DnB Lyrics cuts each for](TXT-802d3ed107-dnb-lyrics-cuts-each-for.md) | 0.081 |
 | [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.08 |

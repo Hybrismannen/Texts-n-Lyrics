@@ -43,13 +43,13 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | emmalj | 4 | 1 |
 | kanske | 2 | 13 |
 | ändå | 2 | 16 |
-| hur | 2 | 40 |
+| hur | 2 | 41 |
 | även | 2 | 15 |
 | inte | 2 | 52 |
 | dess | 2 | 15 |
 | emmaljen | 2 | 1 |
 | lager | 2 | 2 |
-| men | 2 | 60 |
+| men | 2 | 61 |
 | vän | 2 | 6 |
 | särsdeles | 1 | 1 |
 
@@ -154,8 +154,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.079 |
 | [Önskar vitt och brett](TXT-11d3553a56-onskar-vitt-och-brett.md) | 0.074 |
 | [Blickar möts](TXT-cf767db9e2-blickar-mots.md) | 0.064 |
-| [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.064 |
 | [Hämden röda tråd](TXT-b4bf382af6-hamden-roda-trad.md) | 0.064 |
+| [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.063 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inte | 6 | 52 |
-| men | 4 | 60 |
+| men | 4 | 61 |
 | slav | 2 | 1 |
 | låt | 2 | 21 |
 | från | 2 | 34 |
@@ -154,9 +154,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.076 |
-| [Hantverket: Nervlåtning](TXT-2239e8cb76-hantverket-nervlatning.md) | 0.075 |
 | [Länge sen tre](TXT-52dd3823d6-lange-sen-tre.md) | 0.075 |
-| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.072 |
+| [Hantverket: Nervlåtning](TXT-2239e8cb76-hantverket-nervlatning.md) | 0.075 |
+| [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.071 |
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.069 |
 
 

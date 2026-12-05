@@ -51,7 +51,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | happy | 3 | 7 |
 | free | 3 | 19 |
 | we-ee | 3 | 1 |
-| upp | 3 | 41 |
+| upp | 3 | 42 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -189,7 +189,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.131 |
 | [Daddy Ferma - What a ting](TXT-dec47b3ea8-daddy-ferma-what-a-ting.md) | 0.109 |
 | [Daddy Ferma - Devotion](TXT-51d2b9f0f8-daddy-ferma-devotion.md) | 0.104 |
-| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.099 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.1 |
 | [Fast is my last name - Part 2 - The Seagull](TXT-831a6eef3c-fast-is-my-last-name-part-2-the-seagull.md) | 0.098 |
 
 

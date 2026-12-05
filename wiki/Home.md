@@ -1,23 +1,8 @@
 # Texts-n-Lyrics – verk och språklig atlas
 
 <!-- repo-status:start -->
-> **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
+> **Aktuell korpus i denna revision:** 243 kanoniska källtexter · 259 verkshem · 71057 ordförekomster · 12553 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](../reports/REPOSITORY-STATUS.md) · [Källavstämning](../catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
-
-## Navigera direkt i repot
-
-> Denna sida används som Markdown-dashboard. Ingen separat webbplats krävs. [Översikt med användarresor](../repository/NAVIGATOR.md).
-
-| Ingång | Syfte |
-| --- | --- |
-| [**Alla verkshem**](Verkshem.md) | Varje textenhets hem och källstatus |
-| [**Titlar och analyser**](Texts-Index.md) | Individuella källankrade Markdown-analyser |
-| [**Författarskapets WP02**](../reports/WP02/README.md) | Rapporter, förbehåll och analysnivåer |
-| [**Kvalitetsstatus**](Quality-Overview.md) | Integritet och kvarstående granskning |
-| [**Källluckor**](../catalog/COVERAGE_GAPS.md) | Vad som saknas eller är osäkert |
-| [**Rättigheter**](../AUTHOR-LOCK.md) | Originaltext och godkännanderegler |
-
-
 
 - [WP02 – författarskapsanalys och tio rapporter](../reports/WP02/README.md)
 
@@ -43,7 +28,7 @@
 
 ## Fördjupad text-för-text-analys
 
-- [Alla 242 unika källtexter med individuella Markdown-sidor](Texts-Index.md)
+- [Alla 243 unika källtexter med individuella Markdown-sidor](Texts-Index.md)
 - [Analysmetod och tolv dimensioner](Deep-Method.md)
 - [Genre- och formgrupper](Deep-Genres.md)
 - [Artistidentiteter](Deep-Artists.md)
@@ -57,13 +42,13 @@
 
 | Mått | Värde |
 | --- | --- |
-| Unika källtexter | 242 |
-| Fysiska originalfiler | 252 |
+| Unika källtexter | 243 |
+| Fysiska originalfiler | 253 |
 | Dubbletter eller versioner (ej räknade) | 10 |
 | Läskopior (räknas ej separat) | 116 |
-| Ordförekomster (inklusive upprepade refränger) | 70,884 |
-| Ordförekomster efter upprepade rader tagits bort | 64,403 |
-| Distinkta ordformer | 12,478 |
+| Ordförekomster (inklusive upprepade refränger) | 71,057 |
+| Ordförekomster efter upprepade rader tagits bort | 64,576 |
+| Distinkta ordformer | 12,553 |
 | Sammanslagna textfamiljer | 10 |
 
 ## Genre och ursprunglig form
@@ -72,15 +57,15 @@
 
 | Form/källfamilj | Filer | Andel |
 | --- | --- | --- |
-| Dikt och prosalyrik | 103 | 42.6 % |
-| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.6 % |
+| Dikt och prosalyrik | 103 | 42.4 % |
+| Musiklyrik / dancehall-reggae (blandat) | 91 | 37.4 % |
 | Inspelningslyrik (blandat) | 18 | 7.4 % |
-| Fristående text | 13 | 5.4 % |
+| Fristående text | 13 | 5.3 % |
 | Dubplate | 6 | 2.5 % |
 | Fristående låtprojekt | 5 | 2.1 % |
+| Dikt i samtalsarkiv | 2 | 0.8 % |
 | Grime / junglist | 2 | 0.8 % |
 | Övrig sångtext | 2 | 0.8 % |
-| Dikt i samtalsarkiv | 1 | 0.4 % |
 | Svensk rap / visa | 1 | 0.4 % |
 
 ## Tematiska signaler
@@ -89,12 +74,12 @@
 
 | Tematisk dimension | Filer | Andel | Fördelning |
 | --- | --- | --- | --- |
-| Liv, existens och identitet | 60 | 24.8 % | ▰▰▰▰ |
-| Musik, ljud och dans | 51 | 21.1 % | ▰▰▰ |
+| Liv, existens och identitet | 60 | 24.7 % | ▰▰▰▰ |
+| Musik, ljud och dans | 51 | 21.0 % | ▰▰▰ |
 | Tid, minne och förändring | 40 | 16.5 % | ▰▰ |
 | Språk, kunskap och tänkande | 40 | 16.5 % | ▰▰ |
-| Konflikt, hot och våld | 21 | 8.7 % | ▰ |
-| Kärlek och relationer | 19 | 7.9 % | ▰ |
+| Konflikt, hot och våld | 21 | 8.6 % | ▰ |
+| Kärlek och relationer | 19 | 7.8 % | ▰ |
 | Vardag, hem och arbete | 18 | 7.4 % | ▰ |
 | Natur, rum och kosmos | 15 | 6.2 % | ▰ |
 | Solidaritet och gemenskap | 9 | 3.7 % | ▰ |

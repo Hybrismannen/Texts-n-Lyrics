@@ -42,7 +42,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | mera | 21 | 3 |
 | panta | 19 | 1 |
-| alla | 8 | 37 |
+| alla | 8 | 38 |
 | peter | 7 | 2 |
 | pan-ta | 7 | 1 |
 | inte | 6 | 52 |
@@ -175,8 +175,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.121 |
-| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.11 |
 | [Alla sover sött](TXT-cfe4e6fa1d-alla-sover-sott.md) | 0.11 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.11 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.109 |
 | [Julen värmer vissa](TXT-1ae5766bcd-julen-varmer-vissa.md) | 0.106 |
 

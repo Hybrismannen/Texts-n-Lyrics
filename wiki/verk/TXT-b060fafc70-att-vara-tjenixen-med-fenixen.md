@@ -40,14 +40,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| men | 6 | 60 |
+| men | 6 | 61 |
 | livet | 4 | 14 |
 | inte | 4 | 52 |
 | mig | 4 | 30 |
 | kom | 4 | 13 |
 | fenixen | 3 | 1 |
 | ingen | 3 | 25 |
-| vad | 3 | 35 |
+| vad | 3 | 36 |
 | leran | 3 | 1 |
 | från | 3 | 34 |
 | tjenixen | 2 | 1 |
@@ -164,10 +164,10 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.132 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.131 |
 | [Välkommen till dig](TXT-867138343d-valkommen-till-dig.md) | 0.111 |
 | [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.109 |
-| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.109 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.108 |
 | [Slöseriet](TXT-d62c9a848f-sloseriet.md) | 0.107 |
 
 

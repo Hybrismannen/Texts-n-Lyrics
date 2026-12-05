@@ -8,7 +8,7 @@
     "live_calls": 0,
     "sources": 98,
     "field_observations": 839,
-    "work_homes": 258
+    "work_homes": 259
   },
   "method": "Form and theme discovery only; no score or editorial quality ranking; no live verification.",
   "works": [
@@ -36694,6 +36694,1574 @@
           "theme_signals": [
             "language"
           ],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000003",
+          "name": "Foglifter Journal & Press",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000063",
+          "name": "Frontier Poetry",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000010",
+          "name": "Guernica",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000001",
+          "name": "Haven Speculative",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000043",
+          "name": "Lyrikvännen",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000066",
+          "name": "Moko",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000006",
+          "name": "Okay Donkey",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000203",
+          "name": "ONE ART",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000013",
+          "name": "Palette Poetry",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000007",
+          "name": "Poet Lore",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000058",
+          "name": "Poetry Ireland Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000011",
+          "name": "Poetry London",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000057",
+          "name": "Rattle",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000012",
+          "name": "The Drift",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "declared_primary",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000098",
+          "name": "2River View",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000099",
+          "name": "45th Parallel",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000100",
+          "name": "805 Lit + Art",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000072",
+          "name": "African Writer Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000055",
+          "name": "AGNI",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000172",
+          "name": "ALOCASIA",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000121",
+          "name": "Amaranth",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000162",
+          "name": "American Literary Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000122",
+          "name": "Amsterdam Quarterly",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000094",
+          "name": "Arc Poetry Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000178",
+          "name": "AzonaL",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000079",
+          "name": "Baltimore Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000166",
+          "name": "Bellingham Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000014",
+          "name": "Birdy Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000173",
+          "name": "Blood Tree Literature",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000126",
+          "name": "Borderless",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000170",
+          "name": "Breakwater Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000125",
+          "name": "Brittle Paper",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000095",
+          "name": "Calyx",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000075",
+          "name": "Caribbean Poetry Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000110",
+          "name": "Channel",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000015",
+          "name": "Chestnut Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000097",
+          "name": "Cholla Needles",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000080",
+          "name": "Colorado Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000092",
+          "name": "Conjunctions",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000004",
+          "name": "Consequence",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000082",
+          "name": "Copper Nickel",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000127",
+          "name": "Cordite Poetry Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000164",
+          "name": "diaCRITICS",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000103",
+          "name": "Dream Catcher",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000025",
+          "name": "Dreams & Nightmares",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000128",
+          "name": "EgoPHobia",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000129",
+          "name": "Eunoia Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000180",
+          "name": "Fahmidan Journal",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000021",
+          "name": "Fantastic Other",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000146",
+          "name": "Fresh Words",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000106",
+          "name": "Gutter",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000109",
+          "name": "Irish Pages",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000116",
+          "name": "Island",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000070",
+          "name": "Itanile",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000020",
+          "name": "Josephine Quarterly",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000056",
+          "name": "Kenyon Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000130",
+          "name": "Kitaab",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000131",
+          "name": "KUDU",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000132",
+          "name": "Kyoto Journal",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000175",
+          "name": "La Piccioletta Barca",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000176",
+          "name": "Lake Effect",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000119",
+          "name": "Landfall",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000047",
+          "name": "Libertas",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000133",
+          "name": "Literary Cocktail Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000074",
+          "name": "Literesque",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000071",
+          "name": "Lolwe",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000181",
+          "name": "Long River Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000134",
+          "name": "Lotus-Eater",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000009",
+          "name": "MAYDAY",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000136",
+          "name": "Mediterranean Poetry",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000069",
+          "name": "Mekong Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000104",
+          "name": "Mslexia",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000137",
+          "name": "New Contrast",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000005",
+          "name": "New England Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000088",
+          "name": "Ninth Letter",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000150",
+          "name": "Ord & Bild",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000083",
+          "name": "Orion's Belt",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000117",
+          "name": "Overland",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000174",
+          "name": "Paper Dragon",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000019",
+          "name": "Paranoid Tree Press",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000159",
+          "name": "Paris Lit Up",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000120",
+          "name": "Peril Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000078",
+          "name": "Pleiades",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000076",
+          "name": "Ploughshares",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000105",
+          "name": "PN Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000064",
+          "name": "Poetry Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000138",
+          "name": "Poetry Salzburg Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000049",
+          "name": "Polarlit",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000045",
+          "name": "Ponton",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000044",
+          "name": "Provins",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000168",
+          "name": "Radar Poetry",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000139",
+          "name": "Raising Mothers",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000169",
+          "name": "Roanoke Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000016",
+          "name": "Room",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000093",
+          "name": "Salt Hill Journal",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000140",
+          "name": "Samjoko Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000141",
+          "name": "SAND",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000090",
+          "name": "Sixth Finch",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000143",
+          "name": "Small World City",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000024",
+          "name": "Southeast Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000081",
+          "name": "Split Lip Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000144",
+          "name": "State of Matter",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000145",
+          "name": "Suburban Witchcraft",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000086",
+          "name": "swamp pink",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000067",
+          "name": "sx salon",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000008",
+          "name": "Terrain.org",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000046",
+          "name": "Textur",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000085",
+          "name": "The Adroit Journal",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000177",
+          "name": "The AutoEthnographer",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000123",
+          "name": "The Berlin Literary Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000160",
+          "name": "The Black Herald",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000124",
+          "name": "The Bombay Literary Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000068",
+          "name": "The Caribbean Writer",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000028",
+          "name": "The Cincinnati Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000102",
+          "name": "The Dawntreader",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000165",
+          "name": "The Dodge Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000002",
+          "name": "The Ex-Puritan",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000087",
+          "name": "The Georgia Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000107",
+          "name": "The Honest Ulsterman",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000091",
+          "name": "The Iowa Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000073",
+          "name": "The Iroko Circle",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000060",
+          "name": "The London Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000053",
+          "name": "The Los Angeles Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000135",
+          "name": "The Mamba",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000077",
+          "name": "The Missouri Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000108",
+          "name": "The Moth",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000112",
+          "name": "The Poetry Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000048",
+          "name": "The Scandinavian Quarterly",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000022",
+          "name": "The School Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000142",
+          "name": "The Shallow Tales Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000163",
+          "name": "The Shore Poetry",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000059",
+          "name": "The Stinging Fly",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000054",
+          "name": "The Sun",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000171",
+          "name": "The Turning Leaf Journal",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000052",
+          "name": "The Yale Review",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000017",
+          "name": "Trampset",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000118",
+          "name": "Voiceworks",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000062",
+          "name": "Wasafiri",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000023",
+          "name": "West Branch",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        },
+        {
+          "publication_id": "PUB-000038",
+          "name": "Wild Greens Magazine",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
+          "profile_level": "legacy_unverified",
+          "status": "HOLD",
+          "reason": "Discovery only; author/version and current route rules not confirmed"
+        }
+      ],
+      "status": "HOLD",
+      "eligibility": "unverified; no live call, version or human approval",
+      "quality_rank": null
+    },
+    {
+      "work_id": "W-cce782513836",
+      "title": "Den machiavelliske häradsbetäckarens härdsmälta",
+      "source_status": "source_available",
+      "source_page": "wiki/hem/den-machiavelliske-haradsbetackarens-hardsmalta-cce7825138.md",
+      "forms": [
+        "poetry"
+      ],
+      "form_basis": "author_routing_or_source_form",
+      "theme_signals": [],
+      "candidate_count": 141,
+      "candidates": [
+        {
+          "publication_id": "PUB-000065",
+          "name": "Asymptote",
+          "forms": [
+            "poetry"
+          ],
+          "theme_signals": [],
           "profile_level": "declared_primary",
           "status": "HOLD",
           "reason": "Discovery only; author/version and current route rules not confirmed"
@@ -176176,8 +177744,8 @@
       "quality_rank": null
     }
   ],
-  "matched_works": 111,
-  "candidate_pairs": 15541,
-  "declared_profile_pairs": 1641,
+  "matched_works": 112,
+  "candidate_pairs": 15682,
+  "declared_profile_pairs": 1656,
   "ready": 0
 }

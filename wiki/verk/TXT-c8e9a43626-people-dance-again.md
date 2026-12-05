@@ -175,7 +175,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.144 |
+| [Lyrics till Wolverine dans](TXT-4f3db150fc-lyrics-till-wolverine-dans.md) | 0.145 |
 | [So they say  -  I been around since early one day](TXT-c548081fe9-so-they-say-i-been-around-since-early-one-day.md) | 0.12 |
 | [Daddy Ferma - Watering my inner](TXT-c18e3c5b01-daddy-ferma-watering-my-inner.md) | 0.12 |
 | [Ferma DJ - texter](TXT-2e693e0716-ferma-dj-texter.md) | 0.117 |

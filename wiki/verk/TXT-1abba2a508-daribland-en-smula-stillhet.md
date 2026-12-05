@@ -153,7 +153,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
 | [Nya tider är alltid här](TXT-b2fefe5873-nya-tider-ar-alltid-har.md) | 0.094 |
-| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.085 |
+| [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.084 |
 | [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.083 |
 | [Ovanför kansliet](TXT-17bd37ed64-ovanfor-kansliet.md) | 0.073 |
 | [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.07 |

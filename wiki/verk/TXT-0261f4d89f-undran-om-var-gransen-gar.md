@@ -41,7 +41,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | eller | 3 | 33 |
-| hur | 2 | 40 |
+| hur | 2 | 41 |
 | dig | 2 | 25 |
 | lär | 2 | 4 |
 | undran | 1 | 4 |
@@ -143,8 +143,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.106 |
 | [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.098 |
 | [Den där](TXT-6ab4e56dfc-den-dar.md) | 0.091 |
-| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.073 |
 | [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.073 |
+| [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.073 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

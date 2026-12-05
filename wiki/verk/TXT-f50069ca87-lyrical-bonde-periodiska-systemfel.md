@@ -40,11 +40,11 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
-| men | 8 | 60 |
+| men | 8 | 61 |
 | inte | 7 | 52 |
 | tid | 6 | 16 |
-| vår | 6 | 16 |
-| vad | 4 | 35 |
+| vår | 6 | 17 |
+| vad | 4 | 36 |
 | kalla | 4 | 7 |
 | rädda | 4 | 2 |
 | dom | 4 | 12 |
@@ -178,7 +178,7 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.116 |
 | [Peter Pan-ta - Panta mera](TXT-2997b4087d-peter-pan-ta-panta-mera.md) | 0.11 |
 | [Illusionist varannan fredag](TXT-ad3dffa7c0-illusionist-varannan-fredag.md) | 0.109 |
-| [Lyrical Bonde – Brand ny stil](TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 0.1 |
+| [Lyrical Bonde – Brand ny stil](TXT-2f3c78694f-lyrical-bonde-brand-ny-stil.md) | 0.099 |
 | [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.095 |
 
 

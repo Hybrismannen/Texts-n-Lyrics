@@ -41,8 +41,8 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | Ordform | Antal | Källfiler med ordformen |
 | --- | --- | --- |
 | inte | 5 | 52 |
-| val | 3 | 3 |
-| hur | 3 | 40 |
+| val | 3 | 4 |
+| hur | 3 | 41 |
 | allt | 3 | 26 |
 | rötter | 3 | 1 |
 | ashe | 2 | 2 |
@@ -51,7 +51,7 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | lämna | 2 | 1 |
 | din | 2 | 17 |
 | frihet | 2 | 2 |
-| ser | 2 | 16 |
+| ser | 2 | 17 |
 
 
 ### Ordformer som är sällsynta i den nuvarande korpusen
@@ -160,8 +160,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.109 |
-| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.102 |
+| [Däret Bort-anden](TXT-142ed8427d-daret-bort-anden.md) | 0.108 |
+| [Ingen blöt filt vid bästfronten](TXT-6e77963ff9-ingen-blot-filt-vid-bastfronten.md) | 0.103 |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.079 |
 | [Reder ut oreda…](TXT-0222a5f1c2-reder-ut-oreda.md) | 0.072 |
 | [En text till en youghurt (blåbär)](TXT-4e0616a9ae-en-text-till-en-youghurt-blabar.md) | 0.071 |

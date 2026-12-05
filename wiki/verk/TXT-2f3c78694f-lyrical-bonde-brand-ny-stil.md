@@ -42,14 +42,14 @@ MATTR beräknas över glidande 50-ordsfönster. Antal och längd på rader kan p
 | --- | --- | --- |
 | stil | 6 | 5 |
 | agrar-dancehall | 4 | 1 |
-| alla | 3 | 37 |
+| alla | 3 | 38 |
 | från | 3 | 34 |
 | många | 3 | 25 |
-| men | 3 | 60 |
+| men | 3 | 61 |
 | folk | 3 | 8 |
 | socken | 2 | 1 |
-| hur | 2 | 40 |
-| vad | 2 | 35 |
+| hur | 2 | 41 |
+| vad | 2 | 36 |
 | eller | 2 | 33 |
 | ingen | 2 | 25 |
 
@@ -164,8 +164,8 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 | --- | --- |
 | [Att vara tjenixen med Fenixen](TXT-b060fafc70-att-vara-tjenixen-med-fenixen.md) | 0.102 |
 | [En typis obelisk i arslet](TXT-a4985544fc-en-typis-obelisk-i-arslet.md) | 0.102 |
-| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.1 |
-| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.092 |
+| [Lyrical Bonde - Periodiska systemfel](TXT-f50069ca87-lyrical-bonde-periodiska-systemfel.md) | 0.099 |
+| [En mittfältare mitt i livet](TXT-39239960e2-en-mittfaltare-mitt-i-livet.md) | 0.091 |
 | [Dukat för längtan](TXT-f5b1213886-dukat-for-langtan.md) | 0.086 |
 
 

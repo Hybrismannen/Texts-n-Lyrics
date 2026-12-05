@@ -181,11 +181,11 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.153 |
+| [Fast are my last name](TXT-951f28e42a-fast-are-my-last-name.md) | 0.154 |
 | [refräng](TXT-6c2a0c9164-refrang.md) | 0.152 |
 | [Fast chat stylee live](TXT-49dce0ba37-fast-chat-stylee-live.md) | 0.14 |
 | [Daddy Ferma - Endless story](TXT-726ada876e-daddy-ferma-endless-story.md) | 0.134 |
-| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.122 |
+| [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.123 |
 
 
 Likheten är en normaliserad **ordförrådslikhet**, inte ett bevis för gemensam tematisk innebörd eller inspiration.

@@ -155,9 +155,9 @@ Namnet kan avse berättarröst, artistpersona, historisk person eller fiktion. E
 
 | Annan källtext | Lexikal TF–IDF-likhet |
 | --- | --- |
-| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.127 |
+| [Backseat mind](TXT-1f0c73e147-backseat-mind.md) | 0.128 |
 | [Daddy Ferma - More than ever](TXT-50d8a87b01-daddy-ferma-more-than-ever.md) | 0.121 |
-| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.117 |
+| [Workmanlike](TXT-7331e3c761-workmanlike.md) | 0.118 |
 | [Daddy Ferma  - From one to another](TXT-f3c91bfce9-daddy-ferma-from-one-to-another.md) | 0.11 |
 | [Sit dun pon di riddm introduce dynamite](TXT-fb3bd08ed5-sit-dun-pon-di-riddm-introduce-dynamite.md) | 0.109 |
 
