@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "hypotheses": [
+    {
+      "id": "H-D1",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D1.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D2",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D2.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D3",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D3.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D4",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D4.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D5",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D5.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D6",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D6.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D7",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D7.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D8",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D8.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D9",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D9.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-D10",
+      "status": "PROPOSED",
+      "protocol": "dimensions/D10.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-C01",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-C02",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-C03",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-A01",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-A02",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-A03",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-P01",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-G01",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-U01",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-U02",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    },
+    {
+      "id": "H-U03",
+      "status": "PROPOSED",
+      "protocol": "HYPOTHESES.md",
+      "preregistration": null,
+      "result": null,
+      "review": null
+    }
+  ]
+}

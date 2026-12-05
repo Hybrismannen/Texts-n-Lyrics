@@ -33,6 +33,9 @@ Arbetspaket WP04 (föreslaget inom forskningshubben). Alla studier PROPOSED.
 
 ## C04
 
+Metodutveckling och oberoende validering sker separat i [SSPx Lab](../sspx-lab/README.md). Endast validerade versioner får ligga till grund för bekräftande litterära slutsatser.
+
+
 **Poetisk polysemi**
 
 - Forskningsfråga: Vilka samtidiga läsningar stöds av texten?
