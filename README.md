@@ -4,6 +4,21 @@
 > **Aktuell korpus i denna revision:** 242 kanoniska källtexter · 258 verkshem · 70884 ordförekomster · 12478 distinkta ordformer. 2 titelposter utan fulltext; 2 redaktionella transkriptioner. [Aktuellt register](reports/REPOSITORY-STATUS.md) · [Källavstämning](catalog/upload_reconciliation_2026-12-04.json). Author Lock / RefA HOLD.
 <!-- repo-status:end -->
 
+## Starta här · navigera i GitHub
+
+> **Detta repository är arbetsytan. Ingen separat webbplats behövs.** Välj en ingång nedan; den öppnas som vanlig, läsbar GitHub Markdown. [Fullständig användarguide och karta](repository/NAVIGATOR.md).
+
+| Läs och upptäck | Fördjupa och analysera | Granska och förvalta |
+| --- | --- | --- |
+| [**Alla verkshem**](wiki/Verkshem.md) – per textenhet | [**WP02: författarskapet**](reports/WP02/README.md) – tio analyser | [**Korpusens status**](reports/REPOSITORY-STATUS.md) – verifierad bas |
+| [**Textindex**](wiki/Texts-Index.md) – titlar och källor | [**Teman och motiv**](wiki/Teman-och-motiv.md) | [**Kvalitetsöversikt**](wiki/Quality-Overview.md) – källgranskning |
+| [**Artistidentiteter**](wiki/Deep-Artists.md) | [**Språk och semantik**](wiki/Semantik.md) | [**Öppna källluckor**](catalog/COVERAGE_GAPS.md) |
+| [**Genrer och former**](wiki/Deep-Genres.md) | [**Litterära projekt**](production/) | [**Author Lock**](AUTHOR-LOCK.md) – rättigheter och beslut |
+
+**Läsordning:** [Välj ett verk](wiki/Verkshem.md) → öppna dess verkshem → följ käll-/analyslänkar → [kontrollera evidens och status](wiki/Quality-Overview.md). Källstatus är inte litterär värdering.
+
+
+
 - [WP02 – författarskapsanalys och tio rapporter](reports/WP02/README.md)
 
 - [Artistattribuering – regel och granskningskö](wiki/Artist-Routing.md)
