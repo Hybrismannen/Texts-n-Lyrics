@@ -135,5 +135,13 @@
   ],
   "empirical_runs": 0,
   "refa": "HOLD",
-  "hcc": "HOLD"
+  "hcc": "HOLD",
+  "technical_scaffold": {
+    "status": "SYNTHETIC_TESTS_PASS",
+    "tests_passed": 12,
+    "tests_total": 12,
+    "code_commit": "f5287b3aec4ce51d65f061fd1352334ff34faedc",
+    "receipt": "verification/2026-12-05.md",
+    "scientific_gate_effect": "NONE"
+  }
 }

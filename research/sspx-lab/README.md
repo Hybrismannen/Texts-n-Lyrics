@@ -9,7 +9,7 @@ A self-contained laboratory inside Texts-n-Lyrics Research Hub; not a new canoni
 | Original specification and contradiction register | Source inspected; candidate trace recorded |
 | Ten separate dimension protocols | PROPOSED |
 | Annotation, dataset population and preregistration | PLANNED; no gold data |
-| Runnable evaluation scaffold and synthetic fixtures | Implemented; see code and test status |
+| Runnable evaluation scaffold and synthetic fixtures | Implemented; 12/12 synthetic unit tests passed (see [receipt](verification/2026-12-05.md)) |
 | Classifier/architecture selection | NOT IMPLEMENTED / NOT VALIDATED |
 | Genealogy and version ledger | Initial trace established |
 | Blind external hard test | BLOCKED pending frozen model, licensed data and independent custodian |
@@ -19,13 +19,13 @@ A self-contained laboratory inside Texts-n-Lyrics Research Hub; not a new canoni
 
 | Workbench | Entry |
 |---|---|
-| Lab charter & gates | [CHARTER](CHARTER.md) |
+| Lab charter & gates | [CHARTER](CHARTER.md), [execution roadmap](ROADMAP.md) |
 | Original source & genealogy | [GENEALOGY](GENEALOGY.md), [machine trace](registry/genealogy.json) |
 | Dimension verification | [DIMENSIONS](DIMENSIONS.md), [ten individual protocols](dimensions/), [registry](registry/dimensions.json) |
 | Hypotheses & preregistration | [HYPOTHESES](HYPOTHESES.md), [design template](templates/PREREGISTRATION.md) |
 | Test populations | [POPULATION](POPULATION.md), [source registry](registry/sources.json), [manifest template](templates/corpus-manifest.json) |
 | Gold standard & annotation | [ANNOTATION](ANNOTATION.md) |
-| Code and experiments | [IMPLEMENTATION](IMPLEMENTATION.md), [src](src/), [tests](tests/) |
+| Code and experiments | [IMPLEMENTATION](IMPLEMENTATION.md), [src](src/), [tests](tests/), [technical test receipt](verification/2026-12-05.md) |
 | Statistical gates | [EVALUATION](EVALUATION.md) |
 | Hard conditions & incremental utility | [STRESS-UTILITY](STRESS-UTILITY.md) |
 | Evidence and results | [RUNS](runs/README.md), [gate ledger](registry/gates.json), [REFERENCES](REFERENCES.md) |

@@ -12,3 +12,7 @@ A8: D1–D8 semantic multilabel. A9: add D9 as ninth dimension (Codex pp.31,33).
 - CI tests can be run manually with command in README. Existing repository workflows are untouched to preserve author governance. For each run log machine, exact Python version, seed, input hashes, code revision and outputs. No automated full-corpus run.
 
 See [source trace](GENEALOGY.md), [per-D protocols](DIMENSIONS.md), [evaluation](EVALUATION.md).
+
+## Initial technical verification
+
+12/12 unit tests passed on Python 3.13.5 against five files whose Git blob IDs exactly match commit `f5287b3aec4ce51d65f061fd1352334ff34faedc`. [Receipt](verification/2026-12-05.md). This is not a full pipeline, classifier, statistical validity or empirical test. The evaluator's current input contract is intentionally minimal; it does not yet verify all rights, gold provenance, manifest completeness, disjoint lemma challenge, near-duplicate leakage or evidence spans. Implement and independently test those validators before L3/L5. No workflow changes.
