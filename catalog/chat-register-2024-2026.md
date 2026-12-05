@@ -70,3 +70,7 @@ Detta register bevarar de **62 tidigare identifierade titlarna/arbetsrubrikerna*
 62. So they say / I been around since early one day
 
 **Ytterligare möjlig kandidat:** ”Du är så himla genuin Grace” (fragment juni 2025, ej tillagd i antalet).
+
+## Ny författarinlämning 2026-12-05
+
+- Den machiavelliske häradsbetäckarens härdsmälta — fulltext i `originals/chat-poetry/Den machiavelliske häradsbetäckarens härdsmälta.txt`; reviderad version, genre #Poesi. Ny källa utanför den historiska listan med 62 titlar. Källans meddelandedatum är inte ett verifierat kompositionsdatum.
