@@ -1,0 +1,12 @@
+# Metod, evidens och forskningsintegritet
+
+- Källauktoritet: [WP01](../reports/WP01-CORPUS-INTEGRITY.md), [WP02](../reports/WP02/README.md), [HARP](../harp/README.md), Pius Codex 5.0 Appendix O och The Writer and the Beast v2.0. Original och låsmanifest får inte ändras. HARP:s lokala profil gäller; ingen egen omdefiniering av ITR3.
+- Frys exakt commit, käll-ID, verks-ID, filhash, språk, genre, persona, urvalsregler och exklusioner. Skilj källfil, delverk, version och verkshem. Undvik läckage mellan versioner i train/test. Behåll rad-/strofindelning och originalstavning; dokumentera alla härledda normaliseringar. Rapportera både full och refrängdeduplicerad analys där relevant.
+- Förregistrera fråga, hypotes, primärt mått, jämförelse, urval, tröskel, osäkerhet och alternativa förklaringar före bekräftande analys. Explorativa resultat märks separat. Rapportera effektstorlek och intervall där lämpligt; korrigera multipla tester. Ingen pseudoreplikation av rader inom samma verk.
+- Annotering: pilot, kodbok med positiva/negativa exempel, oberoende dubbelkodning där möjligt, överensstämmelse (t.ex. kappa eller alfa med lämplig modell), dokumenterad adjudicering. AI är inte oberoende mänsklig läsare. Ingen fabricerad annotator eller precision.
+- Evidens: skilj exakt källobservation, beräknat mått, tolkning, hypotes och okänt. Varje bärande påstående får källankare, sid-/rad-/tidsreferens, version och metod. HARP-kontroll av existens, åtkomst, sammanhang och rättigheter; RefA HOLD tills behörig kontroll.
+- Jämförelse: matcha språk, genre, längd och tidsperiod när belagt; redovisa obalanser, liten n och urvalsbias. Inga rättighetsosäkra fulltexter i repo. Likhet är inte påverkan; mått är inte automatiskt kvalitet.
+- Reception: separat beslut före rekrytering, samtycke, dataskydd, risk/etikbedömning, anonymiserade resultat. Inga persondata i publikt repo; endast tillåtna aggregerade resultat.
+- Performance: verifiera ljudkälla, rättigheter, framförd version och tidkod. Skriftproxy är inte flow eller uttal. Chronology: appdatum är inte kompositionsdatum.
+- Reproducerbarhet: miljö, paketversioner, seed, kod, inputmanifest, outputhash, bortfall och negativa resultat. Varje körning får unik ID och status. Inga låtsade körningar, resultat eller mänskliga godkännanden.
+- Status: PROPOSED → DESIGN_READY → PILOT → ANALYZED → REVIEWED; BLOCKED när grind saknas. AUTHOR_ACCEPTED och REFA_CLEARED är separata beslut, aldrig automatiska. Endast ägaren får personligen merga exakt PR-head; ingen automatisk extern publicering.
