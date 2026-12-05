@@ -3,9 +3,9 @@
   "policyVersion": "2.0.0",
   "tier": "T1",
   "authorityCommit": "6efbaa388e495089723f40c8bac323e50005b75e",
-  "reviewedBy": "ChatGPT — AI-assisted source and rendered-output inspection, not Director approval",
-  "reviewedAt": "2026-12-04",
-  "reviewedRevision": "4a069e66741f996ec3108a253413e5f1f5b9847d",
+  "reviewedBy": "ChatGPT — source-hash reconciliation for PR #12; renewed rendered review required, not Director approval",
+  "reviewedAt": "2026-12-05",
+  "reviewedRevision": "PR #12 head prior to renewed browser review",
   "reviewedFiles": [
     "analytics/charts/content_words.svg",
     "analytics/charts/source_families.svg",
@@ -53,8 +53,8 @@
     "docs/artists/senor-dia-y-noche.html": "01e163382eda0a6582278446e5a9c2c7cc1da82d",
     "docs/artists/sublime-groove.html": "b26a5f810c342ff0c8225d5812ad0bd338d86c81",
     "docs/artists/trubadur-o.html": "ef87fd786b37826b66ec4746fd60fbd5d9ef2f42",
-    "docs/assets/app.js": "471e2f0295c7b499eb4240c80c306b8eadf5f5ec",
-    "docs/assets/style.css": "c9eed4cfc4dffefe5bd6cd7fcda515495965e495",
+    "docs/assets/app.js": "a8a262e1363f281994ef9560b0e3d6c3f35fc467",
+    "docs/assets/style.css": "f7509622f16aad9b1cbb77a863c7cfe8fa2a7407",
     "docs/figures.html": "c1bc7e4e8dba50873006536a66bfd2f1f467f1ff",
     "docs/genres.html": "28b67c88e062e08df8a48ff2fa28063d45eb9bdc",
     "docs/homes.html": "5af371a9366a0a3f246e42714da0fd2a40ba795f",
@@ -84,9 +84,10 @@
     ".ff-brand/evidence/2026-12-04/contact-3.jpg",
     ".ff-brand/evidence/2026-12-04/contact-4.jpg",
     ".ff-brand/evidence/2026-12-04/contact-5.jpg",
-    ".ff-brand/evidence/2026-12-04/contact-6.jpg"
+    ".ff-brand/evidence/2026-12-04/contact-6.jpg",
+    "https://github.com/Hybrismannen/Texts-n-Lyrics/pull/12"
   ],
-  "decision": "PASS_SCOPED_SOURCE_RENDER_REVIEW_ONLY",
+  "decision": "PENDING_RENEWED_RENDERED_REVIEW",
   "roomResults": {
     "BDH-R04": {
       "status": "PASS_TESTED_LOCAL_CONTROLS",
@@ -122,10 +123,10 @@
       1440,
       390
     ],
-    "tests": 347,
-    "failures": 0,
-    "screenshots": 41,
-    "contactSheets": 7
+    "tests": null,
+    "failures": null,
+    "screenshots": null,
+    "contactSheets": null
   },
   "limitations": [
     "First-viewport screenshots, not exhaustive full-page manual interaction walkthrough.",
